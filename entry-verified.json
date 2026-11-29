@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-11-28T03:31:03.270Z",
+ "generated_at": "2026-11-29T02:37:11.211Z",
  "dates": {
   "AU": {
    "Albania": "2026-11-15",
@@ -716,7 +716,7 @@
    "Nicaragua": "2026-11-27",
    "Niger": "2026-11-28",
    "Nigeria": "2026-11-27",
-   "Niue": "2026-11-22",
+   "Niue": "2026-11-29",
    "Norfolk Island": "2026-11-15",
    "Northern Mariana Islands": "2026-11-27",
    "Norway": "2026-11-27",
@@ -968,7 +968,7 @@
    "Canada": "2026-11-27",
    "Cayman Islands": "2026-11-27",
    "Chile": "2026-11-27",
-   "China": "2026-11-27",
+   "China": "2026-11-29",
    "Christmas Island": "2026-11-15",
    "Cocos (Keeling) Islands": "2026-11-15",
    "Colombia": "2026-11-27",
@@ -1270,7 +1270,7 @@
    "Nicaragua": "2026-11-27",
    "Niger": "2026-11-27",
    "Nigeria": "2026-11-27",
-   "Niue": "2026-11-27",
+   "Niue": "2026-11-29",
    "Norfolk Island": "2026-11-15",
    "North Korea": "2026-11-27",
    "Northern Mariana Islands": "2026-11-27",
@@ -2480,19 +2480,19 @@
  ],
  "review_sentence": [],
  "stats": {
-  "run_date": "2026-11-28",
+  "run_date": "2026-11-29",
   "destinations_checked": 2,
-  "fetches": 5,
+  "fetches": 4,
   "fetch_failures": 0,
   "failure_rate": 0,
-  "sentences_checked": 22,
-  "sentences_found": 22,
-  "entries_checked": 2,
-  "dates_moved": 2,
+  "sentences_checked": 20,
+  "sentences_found": 20,
+  "entries_checked": 3,
+  "dates_moved": 3,
   "published": true,
   "pages_read": {
    "plain": 4,
-   "pdf": 1,
+   "pdf": 0,
    "browser": 0
   }
  }
