@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-27T02:16:13Z",
+  "generated_at": "2026-12-03T04:41:54Z",
   "entries": [
     {
       "passport": "AU",
@@ -7239,8 +7239,10 @@
       "passport": "CA",
       "destination": "Turks and Caicos Islands",
       "fields": {
-        "note": "Visa: Canada is named on the TCI Border Force visa-exempt list. TCI sets its own policy and the UK ETA does not apply.\nPassport: Validity differs by nationality. Border Force states US, UK and Canadian citizens need a passport valid for the duration of stay, while other visitors need six months.\nStay: No permitted stay period is published by TCI itself."
-      }
+        "note": "Visa: Canada is named on the TCI Border Force visa-exempt list. TCI sets its own policy and the UK ETA does not apply.\nPassport: Validity differs by nationality. Border Force states US, UK and Canadian citizens need a passport valid for the duration of stay, while other visitors need six months.\nStay: No permitted stay period is published by TCI itself.",
+        "ext_cost": "Not verified — no extension fee published"
+      },
+      "checked": "2026-12-03"
     },
     {
       "passport": "CA",
@@ -9429,35 +9431,38 @@
       "destination": "Tajikistan",
       "fields": {
         "stay": "Not more than 60 days",
-        "note": "Not visa-free: an e-Visa or a visa on arrival. Stays beyond 10 days require registration with local authorities."
+        "note": "Not visa-free: an e-Visa or a visa on arrival. e-Visa holders do not need to register. With a standard visa, register within 10 working days of arrival."
       },
-      "checked": "2026-11-27"
+      "checked": "2026-12-03"
     },
     {
       "passport": "IN",
       "destination": "Moldova",
       "fields": {
-        "stay": "Up to 90 days in any 180-day period"
+        "stay": "Up to 90 days in any 180-day period",
+        "note": "Not visa-exempt: a visa is needed and can be applied for online as an e-Visa. No visa is needed with a residence permit or valid visa (not a transit visa) issued by an EU or Schengen state, the United Kingdom, the United States or Canada."
       },
-      "checked": "2026-11-26"
+      "checked": "2026-12-03"
     },
     {
       "passport": "UK",
       "destination": "Turks and Caicos Islands",
       "fields": {
         "stay": "Up to 90 days",
-        "note": "Visa-free. UK ETA does NOT apply here; TCI runs its own immigration."
+        "note": "Visa-free. UK ETA does NOT apply here; TCI runs its own immigration.",
+        "ext_cost": "Not verified — no extension fee published"
       },
-      "checked": "2026-11-27"
+      "checked": "2026-12-03"
     },
     {
       "passport": "US",
       "destination": "Turks and Caicos Islands",
       "fields": {
         "stay": "Under 90 days",
-        "note": "Visa-free but passport required — a driver's licence or birth certificate will not do. USD is the local currency."
+        "note": "Visa-free but passport required — a driver's licence or birth certificate will not do. USD is the local currency.",
+        "ext_cost": "Not verified — no extension fee published"
       },
-      "checked": "2026-11-27"
+      "checked": "2026-12-03"
     },
     {
       "passport": "NL",
@@ -9502,6 +9507,48 @@
         "note": "No visa, but you need an eTA to board a flight to or through Canada. It is linked to your passport and lasts up to 5 years or until the passport expires. No eTA is needed if you arrive by car, bus, train or boat (except by sea from Saint-Pierre-et-Miquelon, other than cruise ships). A border officer may grant more or less than 6 months."
       },
       "checked": "2026-11-27"
+    },
+    {
+      "passport": "AU",
+      "destination": "Turks and Caicos Islands",
+      "fields": {
+        "stay": "Up to 90 days",
+        "note": "Visa-free. Passport valid 6 months beyond departure.",
+        "ext_cost": "Not verified — no extension fee published"
+      },
+      "checked": "2026-12-03"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Turks and Caicos Islands",
+      "fields": {
+        "ext_cost": "Not verified — no extension fee published"
+      },
+      "checked": "2026-12-03"
+    },
+    {
+      "passport": "IE",
+      "destination": "Turks and Caicos Islands",
+      "fields": {
+        "ext_cost": "Not verified — no extension fee published"
+      },
+      "checked": "2026-12-03"
+    },
+    {
+      "passport": "IN",
+      "destination": "Turks and Caicos Islands",
+      "fields": {
+        "ext_cost": "Not verified — no extension fee published"
+      },
+      "checked": "2026-12-03"
+    },
+    {
+      "passport": "KR",
+      "destination": "Turks and Caicos Islands",
+      "fields": {
+        "ext_cost": "Not verified — no extension fee published"
+      },
+      "checked": "2026-12-03"
     }
   ],
   "destinations": [
