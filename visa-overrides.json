@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T03:37:18Z",
+  "generated_at": "2026-12-04T03:37:42Z",
   "entries": [
     {
       "passport": "AU",
@@ -100,9 +100,11 @@
       "passport": "IN",
       "destination": "Russia",
       "fields": {
-        "stay": "a single entry with a stay of up to 16 days, including the days of arrival and departure",
-        "note": "The unified e-visa of the Russian Federation permits Indian citizens a single entry with a stay of up to 16 days, including the days of arrival and departure."
-      }
+        "stay": "Up to 30 days from the date of entry, single entry; the day of arrival and the day of departure each count as a day",
+        "note": "The unified e-visa of the Russian Federation permits Indian citizens a single entry with a stay of up to 30 days from the date of entry, counting the days of arrival and departure.",
+        "cost": "About USD 52 in total, including the consular fee, bank and payment charges and the document pre-check fee"
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "IN",
@@ -767,7 +769,8 @@
       "passport": "NL",
       "destination": "Montserrat",
       "fields": {
-        "stay": "Set by the immigration officer on entry, up to 6 months"
+        "stay": "Set by the immigration officer on entry, up to 6 months",
+        "note": "Visa-free. The southern part of the island, around the active Soufrière volcano, is uninhabitable after an earlier major eruption, and entry to it is forbidden. Access is via Antigua by ferry or helicopter."
       }
     },
     {
@@ -2265,7 +2268,7 @@
       "destination": "Taiwan",
       "fields": {
         "stay": "30 days on a TAC; not verified for a visitor visa",
-        "note": "Visa: not visa-exempt.\nTravel Authorization Certificate (TAC): if you hold a valid visa or residence card from the US, UK, Canada, Australia, New Zealand, Japan, Korea or an EU/Schengen country (or one that expired under 10 years ago), or an ROC visa from the past 10 years, you can apply online. It gives 14 days per stay, is valid 90 days with multiple entries, and allows at most six entries a calendar year.\nOtherwise: apply for a visitor visa at the Taipei Economic and Cultural Center in India.\neVisa: exists only for group tours with a Tourism Administration-designated agency, or business visits recommended by the Taiwan External Trade Development Council.\nTaiwan's Bureau of Consular Affairs page (dated 30 Dec 2015) says nationals of India who possess a valid resident/visitor visa (including an electronic one) or resident certificate (including a permanent one) issued by the U.S.A., Canada, Japan, the U.K., Schengen Agreement countries, Australia or New Zealand are eligible for the visa exemption program."
+        "note": "Visa: not visa-exempt.\nTravel Authorization Certificate (TAC): if you hold a valid visa or residence card from the US, UK, Canada, Australia, New Zealand, Japan, Korea or an EU/Schengen country (or one that expired under 10 years ago), or an ROC visa from the past 10 years, you can apply online. It permits a stay of up to 30 days, is valid 90 days with multiple entries, and allows at most six entries a calendar year.\nOtherwise: apply for a visitor visa at the Taipei Economic and Cultural Center in India.\neVisa: exists only for group tours with a Tourism Administration-designated agency, or business visits recommended by the Taiwan External Trade Development Council.\nTaiwan's Bureau of Consular Affairs page (dated 30 Dec 2015) says nationals of India who possess a valid resident/visitor visa (including an electronic one) or resident certificate (including a permanent one) issued by the U.S.A., Canada, Japan, the U.K., Schengen Agreement countries, Australia or New Zealand are eligible for the visa exemption program."
       }
     },
     {
@@ -2349,10 +2352,12 @@
       "destination": "Kazakhstan",
       "fields": {
         "stay": "30 days per entry, 60 per 180",
-        "note": "ETA: Kazakhstan has run a pilot of its Electronic Travel Authorization (ETA), QazETA, since January 2026 for visa-exempt visitors including Koreans. Once the ETA is mandatory, visitors without approval are refused entry.\nNot needed: if you get a visa from the Kazakh embassy or consulate in Korea.\nStay: Korean citizens may enter without a visa for up to 30 days after crossing the border, for a total of 60 days in each period of 180 days.",
-        "apply": "Apply for a QazETA ETA through its mobile app 72 hours before entry (pilot since January 2026; valid for up to 180 days). Longer stays: Not verified",
-        "visa": "vf"
-      }
+        "note": "ETA: Kazakhstan began phased operation of its Electronic Travel Authorization (ETA), QazETA, in November 2026 for visa-exempt visitors including Koreans. Until 30 June 2027 you will not be refused entry only for lacking an ETA, but Kazakhstan asks visitors to get one in advance. From 1 July 2027 the ETA is mandatory, and visitors without approval may be refused entry.\nNot needed: if you get a visa from the Kazakh embassy or consulate in Korea.\nStay: Korean citizens may enter without a visa for up to 30 days after crossing the border, for a total of 60 days in each period of 180 days.",
+        "apply": "Apply for a QazETA ETA, free, through its mobile app or at https://qazeta.kz/en at least 72 hours before entry (phased operation since November 2026; valid for up to 180 days after approval). Longer stays: Not verified",
+        "visa": "vf",
+        "cost": "Free (the QazETA application is free of charge)"
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "CA",
@@ -2926,8 +2931,10 @@
       "passport": "NZ",
       "destination": "Indonesia",
       "fields": {
-        "note": "Visa: New Zealand is on Indonesia's visa-on-arrival list. You can buy it at the airport counter or pre-apply for the e-VOA online.\nOfficial site: Only use the official immigration website.\nScam warning: Other websites that offer to submit the application for you are not operated by the Government of Indonesia and may charge an additional fee."
-      }
+        "note": "Visa: New Zealand is on Indonesia's visa-on-arrival list. You can buy it at the airport counter or pre-apply for the e-VOA online.\nOfficial site: Only use the official immigration website.\nScam warning: Other websites that offer to submit the application for you are not operated by the Government of Indonesia and may charge an additional fee.",
+        "extension": "Possible — one extension of 30 days, for 60 days total: e-VOA holders online at evisa.imigrasi.go.id; counter VOA holders at the nearest immigration office from their domicile"
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "CA",
@@ -3800,7 +3807,7 @@
       "fields": {
         "apply": "Apply online before travel through Liberia's official visa-on-arrival system; Hop has no working official link at present",
         "note": "Visa: There is no Liberian embassy in New Zealand, so New Zealanders use the official online visa-on-arrival system. Apply and pay online before flying, and the sticker is issued at the airport. It is not a walk-up visa.\nYellow fever: A vaccination certificate is required of every arriving traveller aged 9 months and over.",
-        "cost": "$100 USD, non-refundable"
+        "cost": "USD 102.5, non-refundable"
       }
     },
     {
@@ -4914,8 +4921,10 @@
       "passport": "IN",
       "destination": "Togo",
       "fields": {
-        "note": "Register on voyage.gouv.tg, preferably at least 7 working days before your flight. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Online payment by bank card or TMoney/Flooz only."
-      }
+        "note": "Register on voyage.gouv.tg, preferably at least 7 working days before your flight. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Online payment by bank card or TMoney/Flooz only.",
+        "stay": "1 to 15 days, 16 to 30 days or 31 to 90 days, as applied for"
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "NL",
@@ -4928,8 +4937,10 @@
       "passport": "IE",
       "destination": "Togo",
       "fields": {
-        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Pay online by bank card or TMoney/Flooz."
-      }
+        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Pay online by bank card or TMoney/Flooz.",
+        "stay": "1 to 15 days, 16 to 30 days or 31 to 90 days, as applied for"
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "AU",
@@ -5542,8 +5553,10 @@
       "passport": "NZ",
       "destination": "Djibouti",
       "fields": {
-        "note": "Visa: an e-visa (evisa.gouv.dj) before you travel.\nE-visa: The e-visa route is open to all ordinary passport holders, and covers tourism and business only. Any other purpose goes through a Djiboutian embassy or consulate.\nBring: A passport valid 6 months, onward travel, an accommodation address and an invitation letter.\nYellow fever: A certificate is needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
-      }
+        "note": "Visa: an e-visa (evisa.gouv.dj) before you travel.\nE-visa: The e-visa route is open to all ordinary passport holders, and covers tourism and business only. Any other purpose goes through a Djiboutian embassy or consulate.\nBring: A passport valid 6 months, onward travel, an accommodation address and an invitation letter.\nYellow fever: A certificate is needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "stay": "15 to 90 days short-stay e-visa; 3 to 15 days transit"
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "UK",
@@ -5937,7 +5950,8 @@
       "passport": "IN",
       "destination": "Malawi",
       "fields": {
-        "note": "Visa: apply for the e-visa online before travel. Visa on arrival is not confirmed for Indian passports.\nPassport: must be valid at least 6 months beyond arrival.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+        "note": "Visa: apply for the e-visa online before travel. Visa on arrival is not confirmed for Indian passports.\nPassport: must be valid at least 6 months beyond arrival.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "stay": "30 days on entry; may be extended for a further 60 days"
       }
     },
     {
@@ -6318,7 +6332,12 @@
       "passport": "KR",
       "destination": "Sao Tome and Principe",
       "fields": {
-        "note": "Visa: not eligible for the 15-day visa exemption. Request the Autorização de Entrada (AE) online via eVisaST. Decision in 7 working days, fee paid at the border.\nPassport: valid 3+ months beyond the stay.\nBring: a return or onward ticket is mandatory.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk."
+        "note": "Visa: South Korea is on the 15-day visa-exemption list (Korean nationals visa-free since 25 April 2017). Stays can be extended up to 90 days.\nPassport: valid at least three months on the date of entry.\nBring: a return ticket and proof of sufficient funds are often required.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk.",
+        "visa": "vf",
+        "stay": "15 days without a visa, extendable up to 90 days",
+        "cost": "Not required for the 15-day visa exemption",
+        "apply": "No visa needed for stays up to 15 days",
+        "extension": "Possible up to 90 days (procedure not published)"
       }
     },
     {
@@ -7657,8 +7676,9 @@
       "passport": "NZ",
       "destination": "Australia",
       "fields": {
-        "note": "Visa: No visa or ETA is applied for in advance. Presenting a valid NZ passport and passenger card counts as applying for the Special Category visa (subclass 444), granted at the border subject to health and character checks.\nGood to know: The visa ceases on departure and is re-granted each entry. It does not itself lead to permanent residence."
-      }
+        "note": "Visa: No visa or ETA is applied for in advance. Presenting a valid NZ passport, having submitted an Australia Travel Declaration and answered its health and character questions, counts as applying for the Special Category visa (subclass 444), granted at the border subject to health and character checks.\nGood to know: The visa ceases on departure and is re-granted each entry. It does not itself lead to permanent residence."
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "NZ",
@@ -7735,8 +7755,10 @@
       "passport": "NZ",
       "destination": "Dominican Republic",
       "fields": {
-        "note": "Visa: Entry is on a Tourist Card, for tourism only. Business travel needs a consular visa.\nFee: The USD 10 card has been built into air tickets issued outside the Dominican Republic since 2018, so most travellers have already paid it.\nBefore you fly: The free electronic entry/exit form (E-Ticket) is compulsory for every passenger."
-      }
+        "note": "Visa: Entry is on a Tourist Card, for tourism only. Business travel needs a consular visa.\nFee: The USD 10 card has been built into air tickets issued outside the Dominican Republic since 2018, so most travellers have already paid it.\nBefore you fly: The free electronic entry/exit form (E-Ticket) is compulsory for every passenger.",
+        "ext_cost": "RD$2,500 (about US$50) for one additional month, paid on departure at the migration counter; the charge is proportional to the length of stay"
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "NZ",
@@ -9806,6 +9828,85 @@
       "destination": "Solomon Islands",
       "fields": {
         "stay": "3 months, single entry (visa valid for 3 months)"
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Bangladesh",
+      "fields": {
+        "stay": "Multiple-entry tourist visa (valid up to 1 year): stay limited to 90 days in one stretch. Short-term visa: double entry, up to 3 months."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "IN",
+      "destination": "China",
+      "fields": {
+        "cost": "Rs2900 (single entry), Rs4400 (double entry), Rs5900 (six-month multiple entry) or Rs8800 (12 months or above multiple entry)"
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Japan",
+      "fields": {
+        "stay": "90, 30 or 15 days, as granted (or a set number of days up to 90)",
+        "note": "Not visa-exempt; e-Visa available. A multiple-entry temporary-visitor visa (tourism, business or visiting relatives or friends) allows stays of up to 90 days and is valid 5 years."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Kosovo",
+      "fields": {
+        "apply": "In person at Kosovo's embassy in Tirana or consulate in Istanbul (no mission in India), no more than 3 months before the start of the visit"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "IN",
+      "destination": "Lesotho",
+      "fields": {
+        "apply": "Through the Ministry of Home Affairs in Lesotho: a host there applies on your behalf, or you email the documents to visa-applications.immigration@gov.ls (eVisa suspended)",
+        "cost": "M1000 single entry; M2000 multiple entry",
+        "note": "Visa required. Applications are made at the Ministry of Home Affairs in Lesotho; while the eVisa system is suspended, email VISA-Applications.Immigration@gov.ls. All visitors transit South Africa and must meet its entry requirements too."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Suriname",
+      "fields": {
+        "cost": "Not verified — no e-Visa fee is given on the official pages read; the USD 50 or EUR 50 (plus USD 8 or EUR 8) price is the Entry Fee, which Indian passports cannot use"
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Venezuela",
+      "fields": {
+        "extension": "Possible — SAIME, with onward ticket; the 90-day stay can be extended by an equal period at the Interior Ministry's discretion"
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Turkmenistan",
+      "fields": {
+        "stay": "Set by the visa; the Seoul embassy lists fees for stays up to 10 days, 20 days and 1 month"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Anguilla",
+      "fields": {
+        "stay": "30 to 90 days, granted at the port (shorter only in special circumstances)",
+        "note": "New Zealand does not appear on Anguilla's list of nationalities requiring a visa. Visitors may be given permission at the port to stay for 30 to 90 days, shorter only in special circumstances."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Lesotho",
+      "fields": {
+        "stay": "Up to 14 days without a visa; a visa is needed to stay more than 14 days",
+        "note": "Lesotho's embassy list marks New Zealand as not needing a visa, except to stay in Lesotho for more than 14 days. Lesotho's eVisa system is currently suspended with applications by email only."
       }
     }
   ],
