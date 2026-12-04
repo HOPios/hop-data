@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T03:38:10Z",
+  "generated_at": "2026-12-04T13:18:41Z",
   "entries": [
     {
       "passport": "AU",
@@ -218,6 +218,14 @@
       "fields": {
         "stay": "Set by the immigration officer on entry, up to 6 months",
         "note": "Visa-free. The southern part of the island, around the active Soufrière volcano, is uninhabitable after an earlier major eruption, and entry to it is forbidden. Access is via Antigua by ferry or helicopter."
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Burundi",
+      "fields": {
+        "stay": "30 days from your arrival date",
+        "note": "Visa: Nationals of the East African Community (EAC) and the DRC are exempt, and Burundi's visa-exemption agreements for ordinary passports cover only Maldives, Singapore and Serbia (suspended). New Zealand is not listed, so New Zealanders need a visa.\nApply: Apply online at the government migration portal before travel.\nYellow fever: A vaccination certificate is required of every arriving traveller aged 9 months and over."
       }
     },
     {
@@ -439,6 +447,15 @@
       "checked": "2026-11-13"
     },
     {
+      "passport": "AU",
+      "destination": "Liberia",
+      "fields": {
+        "apply": "Pre-apply online before travel at https://visaonarrival.lis.gov.lr, unless there is a Liberian embassy in your country, in which case apply there; visa on arrival is available only at Roberts International Airport (ROB) in Monrovia",
+        "note": "No Liberian mission operates in Australia, so apply through the Liberia Immigration Service visa-on-arrival portal before travel; the officer sets 30 or 90 days at entry. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over."
+      },
+      "checked": "2026-12-04"
+    },
+    {
       "passport": "NZ",
       "destination": "Liberia",
       "fields": {
@@ -483,6 +500,39 @@
         "note": "Visa: get your Nigerian visa online before you travel. The Nigeria Immigration Service lists the Tourism Visa as an e-Visa class: single entry, 30 days.\nDocuments: return ticket, proof of accommodation and a bank statement.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.\nHealth form: complete the NCDC online Health Declaration Form before boarding, or on arrival if you cannot do it in advance."
       },
       "checked": "2026-12-04"
+    },
+    {
+      "passport": "AU",
+      "destination": "Burkina Faso",
+      "fields": {
+        "note": "Apply on the Ministry of Security's e-visa portal (visaburkina.bf) before travel; short-stay visas cap at 90 days. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "cost": "XOF 66,000 (tourist visa, single or multiple entry)"
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Burkina Faso",
+      "fields": {
+        "note": "Visa: Apply online before travel. The portal also mentions visas issued at the border by immigration services, but that is not something to rely on.\nRequired: A hotel booking is required for a tourist visa.\nYellow fever: A vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "cost": "XOF 66,000 (tourist visa, single or multiple entry)"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "IE",
+      "destination": "Burkina Faso",
+      "fields": {
+        "note": "Ireland has no resident Embassy in Burkina Faso; emergency consular assistance is routed via the Irish Embassy in Senegal. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "cost": "XOF 66,000 (tourist visa, single or multiple entry)"
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Cameroon",
+      "fields": {
+        "note": "A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over.",
+        "apply": "Apply online via the Cameroonian Government's E-visa system before departing for Cameroon"
+      }
     },
     {
       "passport": "AU",
@@ -606,6 +656,15 @@
       "destination": "Cabo Verde",
       "fields": {
         "note": "Visa-exempt for South Korean passports, but online EASE pre-registration is required before travel; no visa document is issued. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nPassport: at least 3 months validity remaining, counted from your planned departure date."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "AU",
+      "destination": "Djibouti",
+      "fields": {
+        "note": "Visa: an e-visa (evisa.gouv.dj) before you travel.\nE-visa needs: a passport valid 6 months, onward travel, an accommodation address and an invitation letter. Tourism and business only.\nYellow fever: certificate needed only if you are aged 1 or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "stay": "15 to 90 days short-stay e-visa; 3 to 15 days transit"
       },
       "checked": "2026-12-04"
     },
@@ -757,6 +816,15 @@
       "checked": "2026-12-04"
     },
     {
+      "passport": "IE",
+      "destination": "Gibraltar",
+      "fields": {
+        "stay": "90 days in any 180-day period",
+        "note": "Gibraltar law in force since 15 July 2026 lets citizens of the Union stay without a visa for a maximum of 90 days in any 180-day period."
+      },
+      "checked": "2026-12-04"
+    },
+    {
       "passport": "CA",
       "destination": "Indonesia",
       "fields": {
@@ -805,6 +873,14 @@
       "fields": {
         "note": "Visa: required. Normally issued by the North Korean embassy in Berlin (exceptionally another DPRK embassy, e.g. Beijing).\nInvitation: always required from the Korean side. Processing takes at least four weeks.\nPassport: must be valid at least three months from entry.\nExtension: possible locally only in exceptional cases.",
         "stay": "Not verified — no stay length published. Tourist trips are possible; the travel agency arranges the required invitation."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Zimbabwe",
+      "fields": {
+        "note": "Visa: on arrival, or apply online in advance at evisa.gov.zw. Processing averages 7 working days, so apply at least 3 weeks ahead.\nMultiple entry: available online or on arrival at the port of entry.\nKAZA UniVisa: valid for three months from the date of issue. It covers Zimbabwe and Zambia, plus Botswana day trips at Kazungula.",
+        "cost": "USD 55 (single entry), USD 75 (double entry) or USD 90 (multiple entry), online or at the port of entry"
       }
     },
     {
@@ -1388,9 +1464,9 @@
       "fields": {
         "stay": "Up to 90 days",
         "note": "Visa-free. Passport valid 6 months beyond departure.",
-        "ext_cost": "Not verified — no extension fee published"
+        "ext_cost": "$50 to extend a visitor's permission to stay"
       },
-      "checked": "2026-12-03"
+      "checked": "2026-12-04"
     },
     {
       "passport": "NZ",
@@ -1776,6 +1852,112 @@
       "fields": {
         "extension": "Not possible — the 14 visa-free days cannot be extended or transferred",
         "ext_cost": "Not applicable"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "AU",
+      "destination": "Comoros",
+      "fields": {
+        "cost": "KMF 20,000 (16 to 45 days, single entry); the national tourism office says about €30 to 50",
+        "note": "Comoros's tax code (2023 edition, art. 405) lists an entry visa at KMF 6,000 up to 5 days, KMF 12,000 for 6 to 15 days and KMF 20,000 for 16 to 45 days (single entry). The national tourism office gives about €30 to 50 and says the stay is renewable. Confirm the amount on arrival."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "AU",
+      "destination": "Honduras",
+      "fields": {
+        "extension": "One 30-day extension after the 90 days, in justified cases, from the Instituto Nacional de Migración",
+        "ext_cost": "$20 per month",
+        "note": "CA-4 zone — the officer writes the days granted into your stamp, and 90 is not guaranteed; in justified cases one 30-day extension can be granted after the 90 days, at $20 a month. Land entry costs USD 3 (or lempira equivalent); air entry is free."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "IE",
+      "destination": "Iran",
+      "fields": {
+        "visa": "voa",
+        "cost": "EUR 75 (visa on arrival at the airport), plus EUR 10 travel insurance; pay in cash",
+        "apply": "Register in the electronic visa system at evisa.mfa.ir, choosing an international airport in Iran as the place to get the visa",
+        "note": "Passport must be valid more than 6 months. Travel insurance has been mandatory since 21 May 2024 and is issued with the visa. Entry is refused if the passport shows travel to Israel. No Irish embassy in Iran; Iran's Embassy in Dublin handles applications."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "IE",
+      "destination": "North Macedonia",
+      "fields": {
+        "note": "Visa-exempt for up to 90 days in any 180. Passport valid 3+ months beyond departure.\nRegistration: Paid accommodation providers report your stay to the Ministry of Interior within 12 hours. Other hosts report it within 48 hours of your arrival. If neither applies, you must report your place of stay to the Ministry of Interior yourself within 48 hours of crossing the border."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "IE",
+      "destination": "Syria",
+      "fields": {
+        "visa": "vr",
+        "apply": "In advance from a Syrian diplomatic mission, unless exempt",
+        "note": "Same rules as other non-exempt nationalities."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Afghanistan",
+      "fields": {
+        "cost": "Free for Indian citizens (tourist and visit visas); $50 for expedited service",
+        "apply": "Consulate General of the Islamic Emirate of Afghanistan in Mumbai, 115, Walkeshwar Rd, Krishanaraj Society, Walkeshwar, Malabar Hill, Mumbai",
+        "extension": "Apply to the Consulate Directorate of the Ministry of Foreign Affairs in Kabul"
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Antigua and Barbuda",
+      "fields": {
+        "extension": "Possible — further periods not exceeding six months, upon application to the Chief Immigration Officer"
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Bhutan",
+      "fields": {
+        "stay": "Up to 30 days (the entry permit is endorsed for your stay, not exceeding 30 days); extension of stay from the Department of Immigration, Thimphu"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "IN",
+      "destination": "Honduras",
+      "fields": {
+        "cost": "$30 single entry; $60 multiple entry (valid 1 year, only after a single-entry visa)"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "IN",
+      "destination": "Iran",
+      "fields": {
+        "visa": "voa",
+        "cost": "EUR 50 (visa on arrival at the airport), plus EUR 10 travel insurance; pay in cash",
+        "apply": "Register in the electronic visa system at evisa.mfa.ir, choosing an international airport in Iran as the place to get the visa",
+        "note": "India's Ministry of External Affairs does not list Iran in its e-visa, visa-free or visa-on-arrival tables. Iran's own airport visa page, however, offers Indian passport holders an on-arrival visa at the airport after registering at evisa.mfa.ir. Foreign bank cards are not used in Iran, so bring cash for the visa and insurance."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "IN",
+      "destination": "Jordan",
+      "fields": {
+        "cost": "JOD 40 (waived with a Jordan Pass if you spend 3 or more consecutive nights in Jordan and qualify for a visa on arrival)",
+        "note": "Visa on arrival (JOD 40) or e-visa in advance. Indians get a visa on arrival only via a tour operator or with a valid GCC residency or Schengen, UK or US visa; otherwise get a visa before arrival. Passport valid 6+ months from arrival. If you qualify for a visa on arrival, the Jordan Pass waives the visa fee if you spend 3 or more consecutive nights in Jordan."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "San Marino",
+      "fields": {
+        "extension": "Over 30 days: apply to the Gendarmerie - Foreigners’ Office for a stay permit; a tourist stay permit lasts up to 90 days every six months and normally cannot run past the Schengen visa’s expiry (with a San Marino host’s letter of invitation it can run up to 90 days from the Schengen entry stamp)"
       },
       "checked": "2026-12-04"
     }
