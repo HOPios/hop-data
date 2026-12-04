@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T04:41:54Z",
+  "generated_at": "2026-12-04T02:05:39Z",
   "entries": [
     {
       "passport": "AU",
@@ -248,6 +248,14 @@
       "checked": "2026-11-25"
     },
     {
+      "passport": "NL",
+      "destination": "Tajikistan",
+      "fields": {
+        "note": "Visa-free for 30 days since 1 January 2022. Longer stays need a visa: for 60 days or less you can apply online for an e-visa; the Embassy of Tajikistan in Brussels can give more information. Register with OVIR within 10 days of arrival (mandatory)."
+      },
+      "checked": "2026-12-04"
+    },
+    {
       "passport": "CA",
       "destination": "Montserrat",
       "fields": {
@@ -320,6 +328,17 @@
       }
     },
     {
+      "passport": "AU",
+      "destination": "Mauritius",
+      "fields": {
+        "stay": "Under 60 days (visa given free on arrival); other types of visit need a visa before you travel",
+        "apply": "On arrival",
+        "note": "If you're staying less than 60 days, a visa will be provided to you free of charge on arrival. The immigration officer decides how long you may stay on each visit. Bring a return ticket, adequate funds and a confirmed accommodation booking, and complete the online arrival form.\nEbola: non-Mauritians who were in or passed through DR Congo or South Sudan in the previous 21 days are temporarily banned from entry; holders of a valid work, residence or occupation permit, or a business or student visa, may enter but face a 21-day quarantine.",
+        "visa": "voa"
+      },
+      "checked": "2026-12-04"
+    },
+    {
       "passport": "IN",
       "destination": "Pakistan",
       "fields": {
@@ -378,6 +397,14 @@
       }
     },
     {
+      "passport": "NL",
+      "destination": "Ghana",
+      "fields": {
+        "note": "The Netherlands is not on any of Ghana's visa-exemption lists — an e-Visa is required. All travellers must complete a health declaration online within 48 hours before departure. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over."
+      },
+      "checked": "2026-12-04"
+    },
+    {
       "passport": "AU",
       "destination": "Togo",
       "fields": {
@@ -402,6 +429,14 @@
         "apply": "Visa-on-arrival",
         "visa": "voa"
       }
+    },
+    {
+      "passport": "KR",
+      "destination": "Cabo Verde",
+      "fields": {
+        "note": "Visa-exempt for South Korean passports, but online EASE pre-registration is required before travel; no visa document is issued. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nPassport: at least 3 months validity remaining, counted from your planned departure date."
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "US",
@@ -442,6 +477,14 @@
       }
     },
     {
+      "passport": "UK",
+      "destination": "Malawi",
+      "fields": {
+        "note": "Visa: on arrival for Category Two nationals (public notice, Feb 2026). US$50 single entry, cash advised. E-visas remain available online.\nStay: 30-day permit on arrival, extendable to 90.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola: arrivals from or through Uganda, Kenya or Nigeria are monitored daily for 21 days; arrivals from or through DRC must self-isolate for 21 days."
+      },
+      "checked": "2026-12-04"
+    },
+    {
       "passport": "US",
       "destination": "Malawi",
       "fields": {
@@ -453,6 +496,14 @@
       }
     },
     {
+      "passport": "UK",
+      "destination": "Rwanda",
+      "fields": {
+        "note": "Visa: on arrival for all nationalities (since Jan 2018). 30 days, on arrival or via evisa.irembo.gov.rw.\nEast Africa Tourist Visa: USD 100, 90 days. It covers Kenya, Rwanda and Uganda.\nGood to know: one of Africa's safest countries.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-04"
+    },
+    {
       "passport": "IN",
       "destination": "Sao Tome and Principe",
       "fields": {
@@ -462,6 +513,14 @@
       }
     },
     {
+      "passport": "DE",
+      "destination": "Zambia",
+      "fields": {
+        "note": "Visa: not needed.\nBring: air arrivals need a return ticket. Land and water arrivals need enough funds for the stay and departure.\nKAZA UniVisa: USD 50, also covers Zimbabwe and Botswana day trips. Germany is on its eligible list, but it isn't needed just to enter Zambia.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola: all travellers must submit an Ebola-prevention health declaration on entry; it can be filled in online in advance or handed in at the border."
+      },
+      "checked": "2026-12-04"
+    },
+    {
       "passport": "CA",
       "destination": "Peru",
       "fields": {
@@ -469,6 +528,15 @@
         "stay": "90 days, extendable once by the same period, within 365 days of first entry",
         "extension": "Extendable once by the same period, within 365 days of first entry"
       }
+    },
+    {
+      "passport": "CA",
+      "destination": "Solomon Islands",
+      "fields": {
+        "note": "Visa: Visitor visas must be applied for in advance through the e-visa portal.\nBring: A passport valid 6 months, a return or onward air ticket and proof of funds.\nGood to know: Work is prohibited on a visitor visa.\nGood to know: Canada is not named on any published list that can be checked. The Immigration Division's concessional-entry list is a scanned image with no text layer. Verify before travelling.",
+        "stay": "3 months stay, single entry"
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "CA",
@@ -493,6 +561,15 @@
       "fields": {
         "note": "Visa: Visa V (Visitor) required, unless you hold a valid Schengen or US residence permit, or a Schengen or US visa with at least 180 days' validity left on arrival. Then you may be allowed in without a visa.\nTransit: a transit visa is needed even for direct airport transit.\nBefore you fly: Check-Mig online pre-registration is recommended.\nResolucion 5488 of 2022, article 3, literal C (as modified by Resolucion 3717 of 2023), lists India among the nationals who may be authorised to enter without a visa and stay temporarily if they hold a valid residence permit in a Schengen state or in the United States, or a Schengen or United States visa with a minimum validity of 180 days when entering Colombia."
       }
+    },
+    {
+      "passport": "NL",
+      "destination": "Solomon Islands",
+      "fields": {
+        "note": "Visa: EU passports (official, diplomatic and ordinary) are covered by Solomon Islands' mutual visa arrangement with the EU. Visa fee exempted, maximum stay 90 days, single entry, work prohibited.\nApply: online through the e-visa portal from outside Solomon Islands, with a sponsor support letter, your passport biopage, a return ticket and a cover letter giving the purpose of travel.\nGrant letter: emailed to you. You must present a copy when you enter.\nPassport: you may not be allowed in if your passport validity is less than 6 months.",
+        "stay": "90 days, single entry"
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "NZ",
@@ -583,6 +660,33 @@
         "note": "Visa-free for tourism up to 30 days under Mongolia's temporary exemption list, in force to end-2026 — check before booking 2027 travel.\nPublished only to 31 Dec 2026.",
         "apply": "Not required (visa-free) — present passport at any Mongolian port of entry."
       }
+    },
+    {
+      "passport": "DE",
+      "destination": "Belarus",
+      "fields": {
+        "note": "Visa: visa-free for up to 30 days, under Belarus's own waiver for European countries, not EU free movement.\nBy road or rail: any international crossing, 30 days per entry, up to 90 days in a calendar year, until 31 Dec 2027 inclusive.\nBy air: enter and leave only through Minsk National, Brest, Gomel, Grodno, Mogilev or Vitebsk, not on flights to or from Russia. Needs an ordinary passport valid at least 90 days beyond departure, medical insurance of at least EUR 10,000 and proof of funds.\nPublished only to 31 Dec 2027 (road and rail route).",
+        "stay": "30 days. By road or rail: 30 days per entry, 90 days in a calendar year, to 31 Dec 2027. By air: only through six airports."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "IE",
+      "destination": "Belarus",
+      "fields": {
+        "note": "Visa: visa-free for up to 30 days. Ireland is named on Belarus's own 38-state visa-free list, a Belarusian waiver, not EU free movement. Poland, Lithuania and Latvia get 90 days.\nBy road or rail: any international crossing, 30 days per entry, up to 90 days in a calendar year, until 31 Dec 2027 inclusive.\nBy air: enter and leave only through Minsk National, Brest, Gomel, Grodno, Mogilev or Vitebsk, not on flights to or from Russia. Needs an ordinary passport valid at least 90 days beyond departure, medical insurance of at least EUR 10,000 and proof of funds.\nPublished only to 31 Dec 2027 (road and rail route).",
+        "stay": "30 days. By road or rail: 30 days per entry, 90 days in a calendar year, to 31 Dec 2027. By air: only through six airports."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "NL",
+      "destination": "Belarus",
+      "fields": {
+        "note": "Visa: visa-free for up to 30 days. The Netherlands is named on Belarus's own 38-state visa-free list, a Belarusian waiver, not EU free movement. Poland, Lithuania and Latvia get 90 days.\nBy road or rail: any international crossing, 30 days per entry, up to 90 days in a calendar year, until 31 Dec 2027 inclusive.\nBy air: enter and leave only through Minsk National, Brest, Gomel, Grodno, Mogilev or Vitebsk, not on flights to or from Russia. Needs an ordinary passport valid at least 90 days beyond departure, medical insurance of at least EUR 10,000 and proof of funds.\nPublished only to 31 Dec 2027 (road and rail route).",
+        "stay": "30 days. By road or rail: 30 days per entry, 90 days in a calendar year, to 31 Dec 2027. By air: only through six airports."
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "AU",
@@ -1014,9 +1118,11 @@
       "passport": "IN",
       "destination": "Turks and Caicos Islands",
       "fields": {
-        "ext_cost": "Not verified — no extension fee published"
+        "ext_cost": "Not verified — no extension fee published",
+        "note": "India is not on the TCI Border Force's visa-exempt list, so a visa must be obtained in advance.\nException: lawful residents of the United Kingdom, United States or Canada, or holders of a valid visa for travel to any of these three countries, can enter without a visa.",
+        "cost": "USD 100 administrative fee (non-refundable) plus USD 150 on approval"
       },
-      "checked": "2026-12-03"
+      "checked": "2026-12-04"
     },
     {
       "passport": "KR",
@@ -1025,6 +1131,98 @@
         "ext_cost": "Not verified — no extension fee published"
       },
       "checked": "2026-12-03"
+    },
+    {
+      "passport": "KR",
+      "destination": "Solomon Islands",
+      "fields": {
+        "stay": "3 months stay, single entry"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Solomon Islands",
+      "fields": {
+        "stay": "3 months stay, single entry"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "UK",
+      "destination": "Solomon Islands",
+      "fields": {
+        "stay": "3 months stay, single entry"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "US",
+      "destination": "Solomon Islands",
+      "fields": {
+        "stay": "3 months stay, single entry"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "DE",
+      "destination": "Iraq",
+      "fields": {
+        "extension": "Kurdistan Region only: the 30-day visa can be extended twice by 30 days",
+        "ext_cost": "Not verified — no extension fee published",
+        "note": "A visa is required for all of Iraq. Central Iraq: the Iraqi mission gives binding information on visa issue on entry and fees. Kurdistan Region: on direct entry from abroad a 30-day visa is issued, extendable twice by 30 days, valid only in the Kurdistan Region."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "DE",
+      "destination": "Brazil",
+      "fields": {
+        "note": "German ordinary-passport holders may enter Brazil visa-free for tourism or business; a passport valid for at least the planned stay with sufficient blank pages is required (a German national ID card is not accepted)."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "NL",
+      "destination": "Mexico",
+      "fields": {
+        "note": "Dutch passport holders staying 180 days or fewer don't need a visa but must register their stay (at customs or an E-Gate). Longer stays require a visa from Mexico's embassy in The Hague. Travelling alone with children under 18? You need a completed consent form."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "IN",
+      "destination": "New Zealand",
+      "fields": {
+        "note": "Not NZeTA-eligible — an approved Visitor Visa is needed before travel. 80% of applications are decided within 2.5 weeks."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "DE",
+      "destination": "Kosovo",
+      "fields": {
+        "extension": "Possible — apply to the Interior Ministry (DCAM) 15 days before the 90 days end",
+        "note": "Kosovo is outside the EU and Schengen, so German citizens enter under the ordinary visa exemption: 90 days. A biometric ID card is accepted as an alternative to the passport.\nRegister at the border or the nearest police station within three days of entry."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "AU",
+      "destination": "Guatemala",
+      "fields": {
+        "cost": "Tourist card bought at the airport (the page gives no price)"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "AU",
+      "destination": "Qatar",
+      "fields": {
+        "visa": "voa",
+        "note": "Australian passport holders are entitled to apply for a visa on arrival. You may be asked to show proof of your accommodation."
+      },
+      "checked": "2026-12-04"
     }
   ],
   "destinations": [
