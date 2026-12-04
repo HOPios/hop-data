@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T13:19:27Z",
+  "generated_at": "2026-12-04T14:33:40Z",
   "entries": [
     {
       "passport": "AU",
@@ -1019,6 +1019,14 @@
       "destination": "Zambia",
       "fields": {
         "note": "Visa: not needed.\nBring: air arrivals need a return ticket. Land and water arrivals need enough funds for the stay and departure.\nKAZA UniVisa: USD 50, also covers Zimbabwe and Botswana day trips. Germany is on its eligible list, but it isn't needed just to enter Zambia.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola: all travellers must submit an Ebola-prevention health declaration on entry; it can be filled in online in advance or handed in at the border."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "NL",
+      "destination": "Zambia",
+      "fields": {
+        "note": "Complete an online health declaration (Zambian Ministry of Health website) before departure and be able to show it on arrival. Air arrivals need a return ticket; land and water arrivals need sufficient funds for the stay and departure. A yellow fever certificate is needed only if you are aged one year or over and arrive from, or transit more than twelve hours through, a country with yellow fever risk."
       },
       "checked": "2026-12-04"
     },

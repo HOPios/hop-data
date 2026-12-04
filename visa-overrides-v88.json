@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T13:19:27Z",
+  "generated_at": "2026-12-04T14:33:40Z",
   "entries": [
     {
       "passport": "AU",
@@ -6324,8 +6324,9 @@
       "passport": "NL",
       "destination": "Zambia",
       "fields": {
-        "note": "Air arrivals need a return ticket; land and water arrivals need sufficient funds for the stay and departure. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
-      }
+        "note": "Complete an online health declaration (Zambian Ministry of Health website) before departure and be able to show it on arrival. Air arrivals need a return ticket; land and water arrivals need sufficient funds for the stay and departure. A yellow fever certificate is needed only if you are aged one year or over and arrive from, or transit more than twelve hours through, a country with yellow fever risk."
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "UK",
