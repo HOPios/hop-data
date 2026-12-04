@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T02:05:39Z",
+  "generated_at": "2026-12-04T02:06:23Z",
   "entries": [
     {
       "passport": "AU",
@@ -13,8 +13,10 @@
       "passport": "AU",
       "destination": "El Salvador",
       "fields": {
-        "cost": "You'll need to purchase a tourist card at the airport."
-      }
+        "cost": "You'll need to purchase a tourist card at the airport.",
+        "note": "Category A — no visa, per El Salvador's foreign-ministry table. CA-4 zone: the 90 days is a shared allowance across El Salvador, Guatemala, Honduras and Nicaragua, set at your first CA-4 entry point.\nEbola: you will need to quarantine for 21 days if you visited or transited Angola, Burundi, Ethiopia, Kenya, the Central African Republic, DR Congo, Rwanda or Uganda in the 21 days before arrival."
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "AU",
@@ -188,6 +190,17 @@
       "fields": {
         "note": "Apply online before travel; biometrics are captured on arrival. All travelers to Uganda must have a valid yellow fever immunization card. The East Africa Tourist Visa (USD 100, multiple entry, 90 days) covers Uganda, Kenya and Rwanda only."
       }
+    },
+    {
+      "passport": "AU",
+      "destination": "India",
+      "fields": {
+        "extension": "Not possible: the e-Tourist Visa is non-extendable and non-convertible",
+        "ext_cost": "Not applicable: the e-Tourist Visa cannot be extended",
+        "stay": "30 days from arrival on the 30-day e-Tourist Visa; 1- and 5-year versions: up to 180 days per calendar year",
+        "note": "Designated airports and seaports only.\nBefore travel: complete the online e-Arrival Card up to 3 days before arriving.\nEbola: complete the online health self-declaration form up to 24 hours before arrival."
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "UK",
@@ -369,8 +382,9 @@
       "passport": "AU",
       "destination": "Mexico",
       "fields": {
-        "note": "Mexico charges all visitors an immigration fee, included in your ticket if you arrive on a commercial flight."
-      }
+        "note": "Mexico charges all visitors an immigration fee, included in your ticket if you arrive on a commercial flight.\nEntry form: if you do not use the airport e-gates, fill in the online Multiple Immigration Form (FMM) and get a QR code, online before you arrive or on arrival. The e-gates need an ordinary passport with a chip, age 18 or over, a tourism-only visit and no minors travelling with you."
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "CA",
@@ -466,6 +480,15 @@
       "checked": "2026-12-04"
     },
     {
+      "passport": "US",
+      "destination": "Guam",
+      "fields": {
+        "visa": "vf",
+        "note": "US territory: domestic travel, no visa or passport needed\nEntry form: all arriving passengers, or a responsible family member, must complete the Guam Electronic Declaration Form, available up to 72 hours before arrival."
+      },
+      "checked": "2026-12-04"
+    },
+    {
       "passport": "IN",
       "destination": "Pakistan",
       "fields": {
@@ -535,6 +558,15 @@
       }
     },
     {
+      "passport": "AU",
+      "destination": "Nigeria",
+      "fields": {
+        "apply": "Online at evisa.immigration.gov.ng",
+        "note": "Visa: get your Nigerian visa online before you travel. The Nigeria Immigration Service lists the Tourism Visa as an e-Visa class: single entry, 30 days.\nDocuments: return ticket, proof of accommodation and a bank statement.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.\nHealth form: complete the NCDC online Health Declaration Form before boarding, or on arrival if you cannot do it in advance."
+      },
+      "checked": "2026-12-04"
+    },
+    {
       "passport": "UK",
       "destination": "Burkina Faso",
       "fields": {
@@ -556,6 +588,14 @@
         "note": "Visa in advance from a CAR diplomatic mission (Paris handles UK applications) — form, passport, photos and a letter of invitation. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over. There is no national CAR visa portal.",
         "ext_cost": "Not applicable"
       }
+    },
+    {
+      "passport": "AU",
+      "destination": "Cote d'Ivoire",
+      "fields": {
+        "note": "Via Port Bouet Airport. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.\nEbola: you may need to complete an online health declaration form before travelling."
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "NL",
@@ -692,6 +732,14 @@
       "fields": {
         "note": "Good to know: serious civil unrest in 2024 caused deaths, a state of emergency and months of airport closure. Tensions over independence remain.\nVisa: visa-free 90 days.\nSchengen: not in Schengen.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
       }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Papua New Guinea",
+      "fields": {
+        "note": "Visa: New Zealand is explicitly excluded from PNG's visa-on-arrival list, by name. Only New Zealand's dependent territories (Cook Islands, Niue, Tokelau passports) qualify.\nBefore you fly: arrange the visa through a PNG mission.\nE-visa: the immigration authority's own pages disagree about whether New Zealanders can use the e-visa portal, so confirm the channel before applying.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk.\nBefore you fly: complete the free online Digital Arrival Card up to 72 hours before you arrive (pngdac.ica.gov.pg)."
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "UK",
@@ -885,9 +933,10 @@
       "passport": "AU",
       "destination": "Trinidad and Tobago",
       "fields": {
-        "note": "Visa: Australia is excluded by name from Trinidad and Tobago's Commonwealth exemption. The Airports Authority list admits Commonwealth citizens but names eleven exceptions: Fiji, South Africa, Mozambique, Sri Lanka, New Zealand, Tanzania, Australia, Nigeria, Uganda, Cameroon and Papua New Guinea. Australia does not appear on the Ministry of Homeland Security's visa-free country list either.\nCommon mistake: assuming Commonwealth citizens are exempt gets this wrong.",
+        "note": "Visa: Australia is excluded by name from Trinidad and Tobago's Commonwealth exemption. The Airports Authority list admits Commonwealth citizens but names eleven exceptions: Fiji, South Africa, Mozambique, Sri Lanka, New Zealand, Tanzania, Australia, Nigeria, Uganda, Cameroon and Papua New Guinea. Australia does not appear on the Ministry of Homeland Security's visa-free country list either.\nCommon mistake: assuming Commonwealth citizens are exempt gets this wrong.\nEntry form: complete the digital Immigration and Customs form within 72 hours before travel.",
         "cost": "The multiple entry e-visa fee is TTD800."
-      }
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "AU",
@@ -993,8 +1042,9 @@
       "destination": "Haiti",
       "fields": {
         "ext_cost": "Not verified",
-        "note": "No visa for stays under 90 days; formalities are completed on arrival. You'll need to pay the USD 10 tourist fee at the airport in cash — a fee, not a visa, and it cannot be bought in advance."
-      }
+        "note": "No visa for stays under 90 days; formalities are completed on arrival. You'll need to pay the USD 10 tourist fee at the airport in cash — a fee, not a visa, and it cannot be bought in advance.\nEbola: if you have travelled from DR Congo or Uganda you must spend 21 days in a third country not affected by Ebola."
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "AU",
@@ -1733,6 +1783,55 @@
       "fields": {
         "visa": "voa",
         "note": "Australian passport holders are entitled to apply for a visa on arrival. You may be asked to show proof of your accommodation."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "AU",
+      "destination": "British Virgin Islands",
+      "fields": {
+        "note": "Visa-free. Proof of onward travel, accommodation and funds required. Often reached by ferry from St Thomas (USVI) — that routing needs US entry clearance too.\nBefore you fly: complete the online Immigration and Customs (ED) form at bviedcard.gov.vg, available 72 hours before arrival."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "US",
+      "destination": "British Virgin Islands",
+      "fields": {
+        "note": "Visa-free but passport required. Commonly reached by ferry from St Thomas (USVI). Proof of onward travel and accommodation required.\nBefore you fly: complete the online Immigration and Customs (ED) form at bviedcard.gov.vg, available 72 hours before arrival."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "AU",
+      "destination": "Uganda",
+      "fields": {
+        "note": "East Africa visa option.\nEntry form: complete the online Passenger Locator Form before you arrive in or depart from Uganda."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "AU",
+      "destination": "Libya",
+      "fields": {
+        "note": "Visa in advance only — there is no visa on arrival. An official e-visa portal now exists but is new and unstable, and Libyan missions issue visas only to residents of the country where the application is made. Passport valid 6 months; processing takes about 20 working days.\nOn arrival: you must register your passport with a police station."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "AU",
+      "destination": "Brunei",
+      "fields": {
+        "cost": "BND20.00 / BND30.00 (Single or Multiple Entry Visa)"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "IE",
+      "destination": "Yemen",
+      "fields": {
+        "apply": "Non-Yemenis must obtain entry visa approval from inside Yemen.",
+        "note": "Visa required. Non-Yemenis must obtain entry visa approval from inside Yemen. Passport must be valid at least 6 months; passport cards are not accepted."
       },
       "checked": "2026-12-04"
     }
