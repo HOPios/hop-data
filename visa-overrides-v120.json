@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T03:37:42Z",
+  "generated_at": "2026-12-04T03:38:10Z",
   "entries": [
     {
       "passport": "AU",
@@ -292,6 +292,16 @@
       "checked": "2026-12-04"
     },
     {
+      "passport": "UK",
+      "destination": "Libya",
+      "fields": {
+        "note": "Visa: in advance only. There is no visa on arrival.\nE-visa: an official e-visa portal now exists but is new and unstable.\nEmbassy: Libyan missions issue visas only to residents of the country where the application is made (London handles UK residents).\nPassport: valid for the duration of your stay.\nProcessing: about 20 working days.",
+        "ext_cost": "Not applicable",
+        "extension": "Not practically available",
+        "cost": "£200 (single-entry visitor visa, Libyan Embassy London; paid by bank transfer)"
+      }
+    },
+    {
       "passport": "NL",
       "destination": "Tajikistan",
       "fields": {
@@ -507,6 +517,15 @@
       "checked": "2026-12-04"
     },
     {
+      "passport": "US",
+      "destination": "South Sudan",
+      "fields": {
+        "note": "Apply before travel through the Embassy of South Sudan in Washington DC — e-visa and online applications are temporarily suspended, and visas are not issued on arrival. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "visa": "vr",
+        "apply": "Embassy of South Sudan, 1101 Vermont Ave N.W, STE 850, Washington DC (visa services Mon, Wed, Fri 10:00 AM–1:00 PM; mail-in accepted). E-visa and online applications are temporarily suspended."
+      }
+    },
+    {
       "passport": "AU",
       "destination": "Togo",
       "fields": {
@@ -538,6 +557,22 @@
       "fields": {
         "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Pay online by bank card or TMoney/Flooz.",
         "stay": "1 to 15 days, 16 to 30 days or 31 to 90 days, as applied for"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "UK",
+      "destination": "Nigeria",
+      "fields": {
+        "note": "Visa: eVisa required (visa on arrival discontinued May 2025). Apply at evisa.immigration.gov.ng before travel.\nBefore you fly: also complete the Landing Card and Health Declaration Form online within 72h of departure.\nYellow fever: certificate required. Infants aged 8 months or younger and adults aged 61 or older are exempt."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "UK",
+      "destination": "Mauritania",
+      "fields": {
+        "note": "e-Visa via the ANRPTS portal — the MFA lists no visa on arrival; biometrics are captured at the border. 30 days at the rest-of-world tier (€55/US$60). A yellow fever vaccination certificate is required if you are coming from a country listed as a yellow fever transmission risk."
       },
       "checked": "2026-12-04"
     },
@@ -584,13 +619,24 @@
       "checked": "2026-12-04"
     },
     {
+      "passport": "UK",
+      "destination": "Djibouti",
+      "fields": {
+        "note": "Visa: a visa on arrival, paid in cash in US dollars, is also currently available. The e-visa (evisa.gouv.dj) remains a valid alternative.\nE-visa needs: a passport valid 6 months, onward travel, an accommodation address and an invitation letter. Tourism and business only.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "stay": "15 to 90 days short-stay e-visa; 3 to 15 days transit"
+      },
+      "checked": "2026-12-04"
+    },
+    {
       "passport": "US",
       "destination": "Djibouti",
       "fields": {
         "note": "Visa: on arrival, paid in cash in US dollars. This is currently available.\nE-visa: The Djiboutian eVisa site is still up and accepting applications, but we have received reports that applications do not go through successfully.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
         "cost": "$23 on arrival",
-        "apply": "On arrival at the airport, or apply for a visa before you travel (evisa.gouv.dj)"
-      }
+        "apply": "On arrival at the airport, or apply for a visa before you travel (evisa.gouv.dj)",
+        "stay": "15 to 90 days short-stay e-visa; 3 to 15 days transit"
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "DE",
@@ -855,11 +901,21 @@
     },
     {
       "passport": "UK",
+      "destination": "Somalia",
+      "fields": {
+        "note": "Visa: eTA mandatory for all foreign passports since 1 Sep 2025. Apply via the Immigration & Citizenship Agency before travel.\nSomaliland: a separate regime with its own immigration authority and e-visa. The federal authorisation may not be recognised there.\nData breach: there are reports of a data breach affecting Somalia's eVisa system. The UK government says it is ongoing and could expose any personal data you enter.",
+        "ext_cost": "Not applicable",
+        "apply": "etas.gov.so · gov.uk/foreign-travel-advice/somalia"
+      }
+    },
+    {
+      "passport": "UK",
       "destination": "Suriname",
       "fields": {
         "note": "Visa: not plain visa-free. British travellers must buy Suriname's Entry Fee voucher online through VFS Global before departure and show it at check-in. Airlines have checked it since 15 January 2024. Apply at least 72 hours ahead.\nFee: single-entry by default. A multiple-entry voucher covering 5 entries in 3 months is sold separately. Children under 3 are exempt from the fee.\nPassport: needs 6 months validity and 1 blank page.",
-        "cost": "54 US dollars or EUR 50, plus USD 8 or EUR 8 service fee"
-      }
+        "cost": "USD 50 or EUR 50, plus USD 8 or EUR 8 VFS service fee"
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "AU",
@@ -938,6 +994,15 @@
         "extension": "Extendable once by the same period, within 365 days of first entry",
         "ext_cost": "Not verified — no official fee published"
       }
+    },
+    {
+      "passport": "US",
+      "destination": "Russia",
+      "fields": {
+        "apply": "Not verified",
+        "note": "A visa must be obtained before travelling via the MFA questionnaire portal and a Russian mission. The Russian Embassy in Washington accepts visa issuance requests by appointment, with documents submitted in person."
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "DE",
@@ -1331,9 +1396,10 @@
       "passport": "NZ",
       "destination": "Turks and Caicos Islands",
       "fields": {
-        "ext_cost": "Not verified — no extension fee published"
-      },
-      "checked": "2026-12-03"
+        "ext_cost": "$50 (Extension of Visitor's permission to be in Islands)",
+        "extension": "Possible — on application to the Director, for a further period or periods not exceeding six months in aggregate from the date of the most recent entry",
+        "note": "New Zealand is on the Turks and Caicos visa-exempt list. The COVID-era travel authorisation was abolished in May 2022 and nothing has replaced it, so there is nothing to apply for. The Immigration Ordinance lets an immigration officer give a bona fide visitor a period not exceeding 90 days."
+      }
     },
     {
       "passport": "IE",
@@ -1657,6 +1723,61 @@
         "stay": "Up to 14 days without a visa; a visa is needed to stay more than 14 days",
         "note": "Lesotho's embassy list marks New Zealand as not needing a visa, except to stay in Lesotho for more than 14 days. Lesotho's eVisa system is currently suspended with applications by email only."
       }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Uruguay",
+      "fields": {
+        "extension": "Possible — in person at the Migración office of your choice, at least 15 days before your permitted stay ends"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "UK",
+      "destination": "Nauru",
+      "fields": {
+        "stay": "Up to 3 months (if granted), single entry"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Anguilla",
+      "fields": {
+        "stay": "30 to 90 days, granted at the port (shorter only in special circumstances)"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Cuba",
+      "fields": {
+        "stay": "Tourist card: single entry, a trip of up to 90 days, extendable by 90 more days with immigration (DIIE)",
+        "ext_cost": "Not verified — no official fee published for the 90-day extension"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "US",
+      "destination": "Nauru",
+      "fields": {
+        "stay": "Up to 3 months (if granted), single entry"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Niue",
+      "fields": {
+        "note": "Visa-free, but pre-booked accommodation is strictly enforced — you will not be allowed to board without it. Air New Zealand from Auckland is the only air link (twice weekly until 19 October 2026, then once a week), so you will transit New Zealand and need an NZeTA. Exceptional diving and whale watching."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "US",
+      "destination": "Oman",
+      "fields": {
+        "extension": "Not possible — the 14 visa-free days cannot be extended or transferred",
+        "ext_cost": "Not applicable"
+      },
+      "checked": "2026-12-04"
     }
   ],
   "destinations": [
