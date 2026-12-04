@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T08:29:28.016Z",
+ "generated_at": "2026-12-04T10:48:51.019Z",
  "dates": {
   "AU": {
    "Albania": "2026-11-29",
@@ -2657,18 +2657,19 @@
  "review_sentence": [],
  "stats": {
   "run_date": "2026-12-04",
-  "method": "page",
-  "pages": 1207,
-  "entries_checked": 2289,
-  "fetches": 1293,
-  "fetch_failures": 47,
-  "failure_rate": 0.0363,
-  "unchanged": 1819,
-  "changed": 29,
-  "held": 1,
-  "unreachable_entries": 24,
-  "manual_waiting": 133,
-  "dates_moved": 222,
-  "published": true
+  "destinations_checked": 2,
+  "fetches": 6,
+  "fetch_failures": 1,
+  "failure_rate": 0.1667,
+  "sentences_checked": 15,
+  "sentences_found": 10,
+  "entries_checked": 2,
+  "dates_moved": 0,
+  "published": true,
+  "pages_read": {
+   "plain": 4,
+   "pdf": 0,
+   "browser": 1
+  }
  }
 }
