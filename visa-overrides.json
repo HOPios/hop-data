@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T02:06:23Z",
+  "generated_at": "2026-12-04T03:37:18Z",
   "entries": [
     {
       "passport": "AU",
@@ -3563,8 +3563,9 @@
       "passport": "CA",
       "destination": "Togo",
       "fields": {
-        "note": "Visa: Togo no longer issues visa on arrival. Under the new law on the policing of foreigners, all visa applications are made online before arrival.\nGood to know: Visa exemption covers essentially the ECOWAS member countries. Canada is on the visa-required list.\nBefore you fly: Apply at least 6 working days before arrival. Processing takes up to 5 working days.\nYellow fever: A certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
-      }
+        "note": "Visa: Togo no longer issues visa on arrival. Under the new law on the policing of foreigners, all visa applications are made online before arrival.\nGood to know: Visa exemption covers 55 African countries. Canada is on the visa-required list.\nBefore you fly: Apply at least 6 working days before arrival. Processing takes up to 5 working days.\nYellow fever: A certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "KR",
@@ -3834,7 +3835,7 @@
       "fields": {
         "apply": "Visa applications from Ireland should be submitted to the Embassy of the Republic of Liberia in London.",
         "note": "Passport: valid 6+ months.\nVisa: Irish citizens require a valid visa to enter Liberia.\nOn arrival: fingerprints and face are captured.\nYellow fever: vaccination certificate required for every arriving traveller aged 9 months and over.",
-        "cost": "$100 USD, non-refundable",
+        "cost": "£60 single entry, 1–3 months (regular, 7 days); £80 express (same or next day); non-refundable — Embassy of Liberia, London",
         "visa": "vr"
       }
     },
@@ -4754,7 +4755,8 @@
       "passport": "DE",
       "destination": "Niger",
       "fields": {
-        "note": "Visa: required in advance from a Nigerien mission. Niger maintains a mission in Berlin serving German residents directly.\nTransit: air-side transit without leaving the airport is exempt.\nPassport: valid 6 months.\nYellow fever: certificate required for every arriving traveller aged 9 months and over."
+        "note": "Visa: required in advance. Since 22.08.2025, only Niger's embassies in Geneva (Switzerland), Ankara (Türkiye) and Moscow (Russia) issue entry visas to German nationals.\nTransit: air-side transit without leaving the airport is exempt.\nPassport: valid 6 months.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.",
+        "apply": "Niger embassies in Geneva, Ankara or Moscow (the only ones issuing visas to German nationals since 22.08.2025)"
       }
     },
     {
@@ -4789,8 +4791,9 @@
       "passport": "CA",
       "destination": "Sierra Leone",
       "fields": {
-        "note": "Visa: Apply on the official e-visa portal before travel. Once approved, the visa is issued to you on arrival at the airport or border.\nGood to know: The Government of Canada still offers visa on arrival as an alternative, but neither Sierra Leonean mission checked mentions it and the immigration department publishes no visa-policy page. The pre-approved e-visa is the reliable route.\nFee: A separate USD 25 airport security fee is payable per passenger, arriving and departing.\nYellow fever: A vaccination certificate is required of every arriving traveller."
-      }
+        "note": "Visa: Apply on the official e-visa portal before travel. Once approved, the visa is issued to you on arrival at the airport or border.\nGood to know: Sierra Leone's Ministry of Foreign Affairs says tourists can now obtain visas on arrival, and the Government of Canada also lists visa on arrival. Sierra Leone's embassy in Washington, which handles applicants from Canada, says a visa must be obtained before arriving. The pre-approved e-visa is the reliable route.\nFee: A separate USD 25 airport security fee is payable per passenger, arriving and departing.\nYellow fever: A vaccination certificate is required of every arriving traveller."
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "NZ",
@@ -4902,8 +4905,10 @@
       "passport": "DE",
       "destination": "Togo",
       "fields": {
-        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Pay online by bank card or TMoney/Flooz."
-      }
+        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Pay online by bank card or TMoney/Flooz.",
+        "stay": "1 to 15 days, 16 to 30 days or 31 to 90 days, as applied for"
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "IN",
@@ -5266,7 +5271,7 @@
       "passport": "DE",
       "destination": "Mauritania",
       "fields": {
-        "note": "Germany is not on Mauritania's published list of visa-waiver agreements, so an e-visa is needed. The e-visa portal offers 30-, 90- and 360-day packages. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over."
+        "note": "Germany is not on Mauritania's published list of visa-waiver agreements, so an e-visa is needed. The e-visa portal offers 30-, 90- and 360-day packages. No vaccination is compulsory on direct entry from Germany; a yellow fever vaccination certificate is required of everyone aged 1 year and over arriving from a yellow fever area."
       }
     },
     {
@@ -5687,10 +5692,11 @@
       "destination": "Eswatini",
       "fields": {
         "note": "Visa: not needed.\nPassport: travel documents must still be valid for at least six months at the time of entry and have at least two to three free pages.\nEntry stamp: check it carries the correct date. A wrong date can lead to refused re-entry for up to a year.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit through, a country with yellow fever risk.",
-        "apply": "Visa on entry (\"on arrival\"): for tourist stays, this is issued on entry (\"on arrival\") at the border for 30 days.",
-        "extension": "Possible — a maximum of a further 90 days, from the Ministry of Home Affairs",
-        "visa": "voa"
-      }
+        "apply": "Not required — on entry you get only an entry stamp in your passport, valid for a 30-day stay.",
+        "extension": "Possible — a maximum of a further 60 days, from the Ministry of Home Affairs",
+        "visa": "vf"
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "IN",
@@ -5876,7 +5882,8 @@
       "passport": "AU",
       "destination": "Malawi",
       "fields": {
-        "note": "Visa: on arrival at all designated ports, restored for Category Two nationals since 24 Feb 2026. Airlines are instructed to board you without a pre-obtained visa. Online e-visas remain available (about 3 working days).\nStay: the visa admits you, but the officer's permit sets your days.\nYellow fever: certificate needed only if you are aged 1 or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+        "note": "Visa: on arrival at all designated ports, restored for Category Two nationals since 24 Feb 2026. Airlines are instructed to board you without a pre-obtained visa. Online e-visas remain available (about 3 working days).\nStay: the visa admits you, but the officer's permit sets your days.\nYellow fever: certificate needed only if you are aged 1 or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "stay": "30 days on entry; may be extended for a further 60 days"
       }
     },
     {
@@ -6282,7 +6289,8 @@
       "passport": "AU",
       "destination": "Sao Tome and Principe",
       "fields": {
-        "note": "Under 15 days: nothing needed.\nFrom 15 days: apply for the e-visa online with the Migration Service (decided within 7 working days). The fee is paid at the border on arrival, not online.\nBring: a passport valid 3+ months beyond the stay, and a return ticket (mandatory).\nYellow fever: certificate needed only if you are aged 1 or over and arrive from, or transit through, a country with yellow fever risk."
+        "note": "Visa: Australia is not on the 15-day visa-exemption list. Apply for the e-visa (Autorização de Entrada) online with the Migration Service before travel (decided within 7 working days). The fee is paid at the border on arrival, not online.\nException: with a passport valid over three months and a valid Schengen or US visa, you can use the 15-day exemption.\nBring: a passport valid 3+ months beyond the stay, and a return ticket (mandatory).\nYellow fever: certificate needed only if you are aged 1 or over and arrive from, or transit through, a country with yellow fever risk.",
+        "stay": "Not verified — entry authorisation (AE) needed; no stay length given"
       }
     },
     {
@@ -6762,8 +6770,9 @@
       "passport": "CA",
       "destination": "Indonesia",
       "fields": {
-        "note": "Visa: Canadians are not visa-exempt for Indonesia. You use the visa on arrival, which can be bought online in advance as an e-VOA or at the counter at an approved entry point. It cannot be converted to another stay permit.\nGood to know: don't confuse it with Indonesia's 60-day B1 tourist e-visa at IDR 1,500,000, which is a different product.\nCustoms: an electronic customs declaration is also required of all international arrivals."
-      }
+        "note": "Visa: Canadians are not visa-exempt for Indonesia. You use the visa on arrival, which can be bought online in advance as an e-VOA or at the counter at an approved entry point. It is eligible for conversion into another type of stay permit through a bridging visa mechanism.\nGood to know: the visa on arrival is Indonesia's B1 Tourism Visitor Visa, at IDR 500,000 for 30 days.\nCustoms: an electronic customs declaration is also required of all international arrivals."
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "CA",
@@ -7350,7 +7359,8 @@
       "passport": "DE",
       "destination": "North Korea",
       "fields": {
-        "note": "Visa: required. Normally issued by the North Korean embassy in Berlin (exceptionally another DPRK embassy, e.g. Beijing).\nInvitation: always required from the Korean side. Processing takes at least four weeks.\nPassport: must be valid at least three months from entry.\nExtension: possible locally only in exceptional cases."
+        "note": "Visa: required. Normally issued by the North Korean embassy in Berlin (exceptionally another DPRK embassy, e.g. Beijing).\nInvitation: always required from the Korean side. Processing takes at least four weeks.\nPassport: must be valid at least three months from entry.\nExtension: possible locally only in exceptional cases.",
+        "stay": "Not verified — no stay length published. Tourist trips are possible; the travel agency arranges the required invitation."
       }
     },
     {
@@ -9249,8 +9259,10 @@
       "destination": "Bahrain",
       "fields": {
         "extension": "Not verified",
-        "ext_cost": "Not verified"
-      }
+        "ext_cost": "Not verified",
+        "cost": "BHD 25 (3-month eVisa for Irish citizens)"
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "KR",
@@ -9383,8 +9395,10 @@
       "passport": "AU",
       "destination": "Benin",
       "fields": {
-        "stay": "30 days or 90 days"
-      }
+        "stay": "30 days or 90 days",
+        "note": "A valid yellow fever vaccination certificate is needed to enter Benin. Some airlines may want to see one when you leave."
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "US",
@@ -9716,6 +9730,83 @@
         "note": "Visa required. Non-Yemenis must obtain entry visa approval from inside Yemen. Passport must be valid at least 6 months; passport cards are not accepted."
       },
       "checked": "2026-12-04"
+    },
+    {
+      "passport": "AU",
+      "destination": "Anguilla",
+      "fields": {
+        "stay": "30 to 90 days, granted at the port (shorter only in special circumstances)"
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Nauru",
+      "fields": {
+        "stay": "Up to 3 months (if granted), single entry"
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Saint Kitts and Nevis",
+      "fields": {
+        "stay": "Set by Immigration on arrival; the maximum stay is initially one month (the eTA is valid for travel within 90 days of issue, not a stay grant)"
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Turkmenistan",
+      "fields": {
+        "cost": "From USD 35 (single entry, up to 10 days) at the Embassy in Pakistan; the price depends on where the visa is issued, its validity, entries and urgency"
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Suriname",
+      "fields": {
+        "note": "Tourists need the online Entry Fee; other purposes need an e-visa. Passport must be valid 6+ months. Print and carry the approval. The entry form can only be filed from 7 days before departure."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "DE",
+      "destination": "Syria",
+      "fields": {
+        "visa": "voa",
+        "apply": "Usually on arrival with a German passport; not always possible at land border crossings with neighbouring countries. Check current rules with the responsible Syrian mission before travel.",
+        "note": "Visa required, but German passport holders can usually get it on arrival. Visas are not always issued at Syria's land border crossings with neighbouring countries. Check the current entry rules with the Syrian mission responsible for you before travel."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Tuvalu",
+      "fields": {
+        "stay": "90 days in any 180-day period"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "IE",
+      "destination": "North Korea",
+      "fields": {
+        "stay": "Not verified — no stay length published. Irish visitors usually travel as part of an organised tour."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Russia",
+      "fields": {
+        "cost": "About USD 52 in total, including the consular fee, bank and payment charges and the document pre-check fee",
+        "extension": "Only if you cannot leave because of emergency treatment, force majeure or natural disasters; handled by the Ministry of Internal Affairs",
+        "note": "Russia's unified e-visa is open to Irish passports: single entry, stay up to 30 days from the date of entry. Passport must be valid at least 6 months from the date you submit the e-visa application."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "IE",
+      "destination": "Solomon Islands",
+      "fields": {
+        "stay": "3 months, single entry (visa valid for 3 months)"
+      }
     }
   ],
   "destinations": [
