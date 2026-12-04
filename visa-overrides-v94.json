@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T13:18:41Z",
+  "generated_at": "2026-12-04T13:19:27Z",
   "entries": [
     {
       "passport": "AU",
@@ -247,6 +247,15 @@
       "checked": "2026-11-16"
     },
     {
+      "passport": "US",
+      "destination": "Aruba",
+      "fields": {
+        "stay": "30 days on arrival; US nationals may stay up to 90 days without requesting an extension; up to 180 days on request if you own property in Aruba (a house, condominium, timeshare, apartment or a 14 m+ moored yacht) or have a declaration of guarantee from a resident of Aruba; at most 180 days in a calendar year",
+        "note": "Visa: visa-free, but the online ED card is still mandatory.\nFee: USD 20 sustainability fee applies.\nGood to know: Aruba has US pre-clearance, so you arrive home as a domestic passenger.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+      },
+      "checked": "2026-12-04"
+    },
+    {
       "passport": "NL",
       "destination": "Montserrat",
       "fields": {
@@ -443,6 +452,15 @@
         "note": "New Zealand is on Montserrat's own visa-not-required list. Separately, every traveller must complete the online Immigration and Customs Form, available 72 hours before travel, and present the receipt on arrival — that is a declaration, not a visa. Montserrat's Immigration Act lets an immigration officer grant a visitor a permit to remain in Montserrat for such period not exceeding six months as may be specified in the permit."
       },
       "checked": "2026-11-25"
+    },
+    {
+      "passport": "UK",
+      "destination": "India",
+      "fields": {
+        "stay": "30 days from arrival on the 30-day e-Tourist Visa; 1- and 5-year versions: up to 180 days per calendar year",
+        "extension": "Not permitted — the 30-day e-Tourist Visa is non-extendable and non-convertible",
+        "ext_cost": "Not applicable"
+      }
     },
     {
       "passport": "AU",
@@ -770,6 +788,13 @@
         "stay": "1 to 15 days, 16 to 30 days or 31 to 90 days, as applied for"
       },
       "checked": "2026-12-04"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Congo",
+      "fields": {
+        "note": "Confidence: Medium, stated in the ministry's own words.\nVisa: The Ministry of Foreign Affairs page for foreigners travelling to the Republic of the Congo states that most travellers need a visa, applied for as either a tourist or a business visa at the nearest Congolese embassy or consulate.\nExemptions: It publishes no exemption list, so New Zealand's position rests on that general statement rather than on being named.\nBring: Expect to need a valid passport, a photo, a letter of invitation and proof of accommodation.\nYellow fever: A vaccination certificate is required of every arriving traveller aged 9 months and over.\nFee and stay: Under Congo's 2017 entry law, a visitor's stay cannot exceed three months. Confirm the fee with the mission."
+      }
     },
     {
       "passport": "UK",
@@ -1121,10 +1146,26 @@
     },
     {
       "passport": "NZ",
+      "destination": "Chad",
+      "fields": {
+        "note": "Visa: Since 2026 all Chad visa applications must be lodged online. New Zealand is not on Chad's visa-exemption list.\nApply: Apply at least 7 days before arrival and no more than 60 days ahead.\nYellow fever: A certificate is required.\nStay: The 30-day figure comes from an embassy page that predates the online-only change, so confirm when applying."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "NZ",
       "destination": "Dominican Republic",
       "fields": {
         "note": "Visa: Entry is on a Tourist Card, for tourism only. Business travel needs a consular visa.\nFee: The USD 10 card has been built into air tickets issued outside the Dominican Republic since 2018, so most travellers have already paid it.\nBefore you fly: The free electronic entry/exit form (E-Ticket) is compulsory for every passenger.",
         "ext_cost": "RD$2,500 (about US$50) for one additional month, paid on departure at the migration counter; the charge is proportional to the length of stay"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Egypt",
+      "fields": {
+        "note": "Visa: New Zealand is on Egypt's e-visa eligible list. Apply at least 7 days before departure.\nVisa on arrival: Nationals of New Zealand can also obtain a visa upon arrival at any Egyptian port of entry, per the Egyptian Consulate General in London.\nPassport: Must be valid 6+ months.\nDo not rely on: The often-quoted free South Sinai entry stamp for Sharm El Sheikh arrivals. The Egyptian Consulate General in London lists it only for UK, EU and US nationals."
       },
       "checked": "2026-12-04"
     },
@@ -1295,8 +1336,10 @@
       "passport": "US",
       "destination": "Haiti",
       "fields": {
-        "ext_cost": "Not verified"
-      }
+        "ext_cost": "Not verified",
+        "note": "No visa for stays under 90 days; formalities are completed on arrival. Visitors pay the USD 10 tourist fee at the airport in cash, except children aged 0 to 5 and holders of a diplomatic or official passport — a fee, not a visa, and it cannot be bought in advance."
+      },
+      "checked": "2026-12-04"
     },
     {
       "passport": "US",
@@ -1528,7 +1571,9 @@
       "passport": "US",
       "destination": "Iran",
       "fields": {
-        "apply": "Not verified"
+        "apply": "Not verified",
+        "cost": "USD 75 tourist visa (USD 113 expedited), plus a USD 13 insurance fee per application and USD 40 processing/postage per package, by money order",
+        "note": "Visa required in advance: US passports must apply only through travel agencies or their host in Iran, via evisa.mfa.ir. There are no US-Iran diplomatic relations and no US consular help inside Iran. An Israeli stamp or visa in your passport means refusal."
       }
     },
     {
@@ -2439,6 +2484,43 @@
       "destination": "San Marino",
       "fields": {
         "extension": "Over 30 days: apply to the Gendarmerie - Foreigners’ Office for a stay permit; a tourist stay permit lasts up to 90 days every six months and normally cannot run past the Schengen visa’s expiry (with a San Marino host’s letter of invitation it can run up to 90 days from the Schengen entry stamp)"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Honduras",
+      "fields": {
+        "visa": "vf",
+        "stay": "90 days",
+        "extension": "One 30-day extension after the 90 days, in justified cases, from the Dirección General de Migración y Extranjería",
+        "ext_cost": "$20 per month",
+        "note": "Visa: New Zealand ordinary passports are listed as exempt (Exento A), so no visa is needed to enter Honduras.\nStay: Tourists get 90 days, and one 30-day extension may be granted in justified cases."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Iran",
+      "fields": {
+        "cost": "EUR 150 (visa on arrival at the airport), plus EUR 10 travel insurance issued with the visa",
+        "note": "New Zealand passport holders can obtain a visa on arrival at the airport, per the Iranian Embassy in Wellington. Iran's airport visa price list sets the fee at EUR 150, plus EUR 10 travel insurance."
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Jordan",
+      "fields": {
+        "note": "New Zealand is not on Jordan's restricted list, so a visa is issued at the airport or border. The Jordan Pass waives the visa fee if you're spending 3 or more consecutive nights in Jordan."
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Comoros",
+      "fields": {
+        "cost": "KMF 20,000 (16 to 45 days, single entry); the national tourism office says about €30 to 50",
+        "note": "Comoros's tax code (2023 edition, art. 405) lists an entry visa at KMF 6,000 up to 5 days, KMF 12,000 for 6 to 15 days and KMF 20,000 for 16 to 45 days (single entry). The national tourism office gives about €30 to 50 and says the stay is renewable. Confirm the amount on arrival."
       },
       "checked": "2026-12-04"
     }
