@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T03:25:35Z",
+  "generated_at": "2026-12-05T03:26:00Z",
   "entries": [
     {
       "passport": "AU",
@@ -2575,6 +2575,13 @@
       "destination": "Kuwait",
       "fields": {
         "stay": "Up to 90 days from entry"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Vietnam",
+      "fields": {
+        "stay": "Up to 90 days"
       }
     }
   ],
