@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T03:25:08Z",
+  "generated_at": "2026-12-05T03:25:35Z",
   "entries": [
     {
       "passport": "AU",
@@ -703,7 +703,8 @@
       "destination": "Montserrat",
       "fields": {
         "stay": "Set by the immigration officer on entry, up to 6 months",
-        "note": "Visa-free. The southern part of the island, around the active Soufrière volcano, is uninhabitable after an earlier major eruption, and entry to it is forbidden. Access is via Antigua by ferry or helicopter."
+        "note": "Visa-free. The southern part of the island, around the active Soufrière volcano, is uninhabitable after an earlier major eruption, and entry to it is forbidden. Access is via Antigua by ferry or helicopter.",
+        "ext_cost": "$100 for a grant of extension of permit to remain as a visitor"
       }
     },
     {
@@ -2781,8 +2782,10 @@
       "destination": "Cote d'Ivoire",
       "fields": {
         "visa": "ev",
-        "note": "E-visa: The only site officially recognised by the state for visa applications is SNEDAI (snedai.com). The online E-visa is for ordinary passports valid at least 6 months.\nVisa: New Zealand is named on Côte d'Ivoire's visa-required list.\nHow to apply: The practical route is online pre-enrolment, approval within about 48 working hours, then biometrics at the 'Visa aéroport' desk at Abidjan, where the visa is printed and handed over on the spot.\nYellow fever: A vaccination certificate is required of every arriving traveller aged 9 months and over."
-      }
+        "note": "E-visa: The only site officially recognised by the state for visa applications is SNEDAI (snedai.com). The online E-visa is for ordinary passports valid at least 6 months.\nVisa: New Zealand is named on Côte d'Ivoire's visa-required list.\nHow to apply: The practical route is online pre-enrolment, approval within about 48 working hours, then biometrics at the 'Visa aéroport' desk at Abidjan, where the visa is printed and handed over on the spot.\nYellow fever: A vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "stay": "Up to 3 months, multiple entry"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "UK",
@@ -2835,7 +2838,7 @@
       "destination": "Bolivia",
       "fields": {
         "stay": "90 days on entry, up to 90 per year",
-        "note": "Visa-free since 2 December 2025 under Decreto Supremo 5497. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "note": "Visa-free since 2 December 2025 under Decreto Supremo 5497. A yellow fever vaccination certificate may be requested if you plan to visit the eastern tropical and jungle areas (Santa Cruz, northern La Paz, Beni, Pando), and entry may be restricted without it. It is not mandatory if you visit only La Paz and Uyuni."
       }
     },
     {
@@ -3723,9 +3726,9 @@
       "fields": {
         "apply": "Apply for a visa at the embassy of Liberia in Brussels, Belgium.",
         "note": "Visa: there is no Liberian embassy in the Netherlands. Apply for a visa at the embassy of Liberia in Brussels, Belgium.\nChildren also need a valid passport and a visa for a trip to Liberia.\nPassport: valid at least 6 months.\nOn arrival: fingerprints and face captured.\nYellow fever: certificate required of every arriving traveller aged 9 months and over.",
-        "visa": "vr"
-      },
-      "checked": "2026-11-26"
+        "visa": "vr",
+        "cost": "EUR 100 (three months, single entry) or EUR 150 (six months, multiple entry, only after several entries to Liberia)"
+      }
     },
     {
       "passport": "IE",
@@ -4118,7 +4121,9 @@
       "passport": "KR",
       "destination": "Cameroon",
       "fields": {
-        "note": "No exemption for ordinary Korean passports (diplomatic and official only); apply for the standard e-visa. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over."
+        "note": "No exemption for ordinary Korean passports (diplomatic and official only); apply for the standard e-visa. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over.",
+        "extension": "Only in cases of force majeure, as assessed by the Minister of External Relations",
+        "ext_cost": "Not verified — no official fee published"
       }
     },
     {
@@ -4141,7 +4146,9 @@
       "passport": "NL",
       "destination": "Cameroon",
       "fields": {
-        "note": "The e-visa is an approval; biometric enrolment and the physical visa stamp/sticker happen at the border post on arrival. Onward/return ticket required. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over."
+        "note": "The e-visa is an approval; biometric enrolment and the physical visa stamp/sticker happen at the border post on arrival. Onward/return ticket required. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over.",
+        "extension": "Only in cases of force majeure, as assessed by the Minister of External Relations",
+        "ext_cost": "Not verified — no official fee published"
       }
     },
     {
@@ -4274,7 +4281,8 @@
       "passport": "NL",
       "destination": "Cote d'Ivoire",
       "fields": {
-        "note": "Passport: valid 6+ months from the application date.\nUpload: the passport ID page, a round-trip flight booking, and an invitation letter or accommodation certificate. Missing any one means automatic rejection.\nYellow fever: certificate required of every arriving traveller aged 9 months and over."
+        "note": "Passport: valid 6+ months from the application date.\nUpload: the passport ID page, a round-trip flight booking, and an invitation letter or accommodation certificate. Missing any one means automatic rejection.\nYellow fever: certificate required of every arriving traveller aged 9 months and over.",
+        "stay": "Up to 3 months"
       }
     },
     {
@@ -4592,7 +4600,8 @@
       "destination": "Mali",
       "fields": {
         "note": "Visa: New Zealand residents can apply by email to Mali's embassy in Tokyo via the form above. The visa is emailed back, with no in-person visit or posted passport.\nResidence: this route is by residence, not passport. It does not apply if you live outside New Zealand, Australia, South Korea or the Philippines.\nExemption: Mali's exemption list covers ECOWAS states and a short list of others. New Zealand is not on it.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.",
-        "ext_cost": "Not applicable"
+        "ext_cost": "Not applicable",
+        "apply": "For applicants residing in New Zealand, the Embassy of Mali in Tokyo may accept the application by mail or courier, with a return stamped envelope; pay the visa fee by bank transfer, in Japanese yen"
       }
     },
     {
@@ -4841,7 +4850,8 @@
       "passport": "NL",
       "destination": "Togo",
       "fields": {
-        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Pay online by bank card or TMoney/Flooz."
+        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. A yellow fever vaccination certificate is required when you travel to Togo; without it you may not be allowed in. Pay online by bank card or TMoney/Flooz.",
+        "stay": "1 to 15 days, 16 to 30 days or 31 to 90 days, depending on the visa bought"
       }
     },
     {
@@ -5049,7 +5059,8 @@
       "passport": "KR",
       "destination": "Equatorial Guinea",
       "fields": {
-        "note": "E-visa entry only via Malabo International Airport. Passport must be valid 6+ months from entry. There is no Equatorial Guinea mission in South Korea. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over."
+        "note": "E-visa entry only via Malabo International Airport. Passport must be valid 6+ months from entry. There is no Equatorial Guinea mission in South Korea. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "stay": "Up to 90 days"
       }
     },
     {
@@ -6357,9 +6368,10 @@
       "passport": "NL",
       "destination": "Zambia",
       "fields": {
-        "note": "Complete an online health declaration (Zambian Ministry of Health website) before departure and be able to show it on arrival. Air arrivals need a return ticket; land and water arrivals need sufficient funds for the stay and departure. A yellow fever certificate is needed only if you are aged one year or over and arrive from, or transit more than twelve hours through, a country with yellow fever risk."
+        "note": "Complete an online health declaration (Zambian Ministry of Health website) before departure and be able to show it on arrival. Air arrivals need a return ticket; land and water arrivals need sufficient funds for the stay and departure. A yellow fever certificate is needed only if you are aged one year or over and arrive from, or transit more than twelve hours through, a country with yellow fever risk.",
+        "stay": "Up to 90 days. Arrivals are usually stamped for 30 days; ask Zambian Immigration to extend before day 30"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-05"
     },
     {
       "passport": "UK",
@@ -6403,10 +6415,9 @@
       "passport": "NL",
       "destination": "Gibraltar",
       "fields": {
-        "stay": "No stay limit stated by Gibraltar",
-        "note": "Gibraltar is a British Overseas Territory outside the EU and Schengen, so EU free movement does not apply. Dutch citizens are visa-exempt and may enter with a passport or a national identity card; Gibraltar's border page gives no stay limit for them."
-      },
-      "checked": "2026-11-15"
+        "stay": "Up to 90 days in any 180-day period",
+        "note": "Gibraltar is a British Overseas Territory outside the EU and Schengen, so EU free movement does not apply. Dutch citizens are visa-exempt and may enter with a passport or a national identity card. Citizens of the Union may stay in Gibraltar without a visa for a maximum of 90 days in any 180-day period."
+      }
     },
     {
       "passport": "IE",
@@ -7548,7 +7559,8 @@
       "passport": "NL",
       "destination": "Namibia",
       "fields": {
-        "note": "Visa: required since 1 April 2025, available on arrival or as an e-visa.\nPassport: must be valid at least 6 months beyond arrival, with at least 3 blank pages.\nUnder 18: travellers need a full unabridged birth certificate showing both parents' details, or an affidavit of consent if not travelling with both parents or legal guardians."
+        "note": "Visa: required since 1 April 2025, available on arrival or as an e-visa.\nPassport: must be valid at least 6 months beyond arrival, with at least 3 blank pages.\nUnder 18: travellers need a full unabridged birth certificate showing both parents' details, or an affidavit of consent if not travelling with both parents or legal guardians.",
+        "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek)"
       }
     },
     {
@@ -7978,7 +7990,7 @@
       "passport": "NZ",
       "destination": "North Macedonia",
       "fields": {
-        "note": "Visa: not needed. The Ministry of Foreign Affairs' own inbound checker, Do you need a visa?, returns \"Visa for foreign citizens: not needed\" for New Zealand.\nStay: the ministry publishes no permitted stay alongside that answer and no visa-free country list in text form, so the length of stay is not confirmed here.\nExtra route: a separate temporary decision, valid 1 January to 31 December 2026, lets holders of a valid multiple-entry British, American or Canadian visa enter for up to 15 days. That is an additional route, not a limit on the exemption above."
+        "note": "Visa: not needed. The Ministry of Foreign Affairs' own inbound checker, Do you need a visa?, returns \"Visa for foreign citizens: not needed\" for New Zealand.\nExtra route: a separate temporary decision, valid 1 January to 31 December 2026, lets holders of a valid multiple-entry British, American or Canadian visa enter for up to 15 days. That is an additional route, not a limit on the exemption above."
       }
     },
     {
@@ -8079,7 +8091,8 @@
       "passport": "NZ",
       "destination": "Singapore",
       "fields": {
-        "note": "Stay: do not assume 90 days. Singapore publishes no fixed visa-free period and the officer grants what they grant. The High Commission in Wellington says 14 to 30 days is normal, and the extension rules imply a 30-day norm.\nArrival card: the SG Arrival Card is compulsory, free, and must be submitted within 3 days before arrival. Sites charging for it are not official."
+        "note": "Stay: New Zealand visitors to Singapore are able to stay for 90 days. The period of stay is decided by the immigration officer at the point of entry.\nArrival card: the SG Arrival Card is compulsory, free, and must be submitted within 3 days before arrival. Sites charging for it are not official.",
+        "stay": "Up to 90 days, as the immigration officer decides"
       }
     },
     {
@@ -9384,8 +9397,10 @@
       "fields": {
         "visa": "ev",
         "note": "Passport must be valid at least 6 months from date of entry. A recent passport-standard photo, a confirmed round-trip flight ticket and proof of accommodation in Kuwait are required for the e-visa application.",
-        "apply": "Online e-visa at kuwaitvisa.moi.gov.kw"
-      }
+        "apply": "Online e-visa at kuwaitvisa.moi.gov.kw",
+        "stay": "Up to 90 days from entry"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IE",
@@ -10032,9 +10047,10 @@
         "stay": "90 days",
         "extension": "One 30-day extension after the 90 days, in justified cases, from the Dirección General de Migración y Extranjería",
         "ext_cost": "$20 per month",
-        "note": "Visa: New Zealand ordinary passports are listed as exempt (Exento A), so no visa is needed to enter Honduras.\nStay: Tourists get 90 days, and one 30-day extension may be granted in justified cases."
+        "note": "Visa: New Zealand ordinary passports are listed as exempt (Exento A), so no visa is needed to enter Honduras.\nStay: Tourists get 90 days, and one 30-day extension may be granted in justified cases.",
+        "apply": "Not required — visa-free"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-05"
     },
     {
       "passport": "NZ",
@@ -10160,6 +10176,43 @@
       "fields": {
         "cost": "INR 8,700 (single entry), INR 52,200 (6-month multiple) or INR 104,400 (12-month multiple)",
         "note": "No separate tourist visa — apply under the closest category with a covering letter and an invitation letter approved by Sudan's Ministry of Foreign Affairs. INR 600 postal charge if the application is mailed."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Afghanistan",
+      "fields": {
+        "extension": "Not verified for Korean passports — the Afghan consulate in Mumbai says those wishing to stay longer can apply to the Consulate Directorate of the Ministry of Foreign Affairs in Kabul"
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Namibia",
+      "fields": {
+        "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek)"
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "North Macedonia",
+      "fields": {
+        "note": "Visa-free for up to 90 days in any 180-day period. Passport must be valid at least 3 months beyond departure. Registration: paid accommodation providers register your stay with the Ministry of Interior within 12 hours; other hosts within 48 hours of your arrival; if you use neither, register your place of stay yourself within 48 hours of crossing the border."
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "UK",
+      "destination": "Barbados",
+      "fields": {
+        "stay": "Up to 6 months, as the immigration officer decides"
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "UK",
+      "destination": "Kuwait",
+      "fields": {
+        "stay": "Up to 90 days from entry"
       }
     }
   ],
