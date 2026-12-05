@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T06:51:18.469Z",
+ "generated_at": "2026-12-05T07:34:01.491Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-05",
@@ -9,6 +9,7 @@
    "Andorra": "2026-12-05",
    "Angola": "2026-11-29",
    "Anguilla": "2026-12-05",
+   "Antarctica": "2026-12-05",
    "Antigua and Barbuda": "2026-12-05",
    "Armenia": "2026-12-05",
    "Aruba": "2026-12-05",
@@ -909,6 +910,7 @@
    "Cayman Islands": "2026-12-05",
    "Central African Republic": "2026-12-05",
    "Chile": "2026-12-05",
+   "China": "2026-12-05",
    "Christmas Island": "2026-11-15",
    "Cocos (Keeling) Islands": "2026-11-15",
    "Comoros": "2026-11-29",
@@ -1553,6 +1555,7 @@
    "Cocos (Keeling) Islands": "2026-11-15",
    "Colombia": "2026-12-05",
    "Comoros": "2026-12-05",
+   "Congo": "2026-12-05",
    "Cook Islands": "2026-11-16",
    "Croatia": "2026-12-05",
    "Cuba": "2026-12-05",
@@ -2085,6 +2088,7 @@
    "Oman": "2026-12-05",
    "Pakistan": "2026-12-05",
    "Palau": "2026-12-05",
+   "Palestine": "2026-12-05",
    "Panama": "2026-12-05",
    "Papua New Guinea": "2026-12-05",
    "Paraguay": "2026-12-05",
@@ -2806,17 +2810,17 @@
  "stats": {
   "run_date": "2026-12-05",
   "method": "page",
-  "pages": 1246,
-  "entries_checked": 2352,
-  "fetches": 1361,
-  "fetch_failures": 48,
-  "failure_rate": 0.0353,
-  "unchanged": 1889,
+  "pages": 1249,
+  "entries_checked": 2355,
+  "fetches": 1367,
+  "fetch_failures": 44,
+  "failure_rate": 0.0322,
+  "unchanged": 1904,
   "changed": 19,
   "held": 1,
   "unreachable_entries": 17,
   "manual_waiting": 137,
-  "dates_moved": 6,
+  "dates_moved": 4,
   "published": true
  }
 }
