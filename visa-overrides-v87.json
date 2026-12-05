@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T03:26:00Z",
+  "generated_at": "2026-12-05T04:30:41Z",
   "entries": [
     {
       "passport": "AU",
@@ -2696,8 +2696,9 @@
       "passport": "CA",
       "destination": "Singapore",
       "fields": {
-        "stay": "Set by ICA at the checkpoint and shown on your e-Pass; you can apply online to extend it",
-        "note": "Visa: No visa required.\nStay: Singapore publishes no fixed visa-free period. An ICA officer decides the length of stay at the checkpoint and shows it on your visit pass. Any 90-day figure you see elsewhere is unsourced.\nBefore you fly: The SG Arrival Card with health declaration is mandatory and free. Submit it within the 3 days before arrival, including the arrival day."
+        "stay": "Set by ICA at the checkpoint and shown on your e-Pass; you can apply to ICA to extend it",
+        "note": "Visa: No visa required.\nStay: Singapore publishes no fixed visa-free period. An ICA officer decides the length of stay at the checkpoint and shows it on your visit pass.\nBefore you fly: The SG Arrival Card with health declaration is mandatory and free. Submit it within the 3 days before arrival, including the arrival day.",
+        "extension": "Possible — apply to ICA before your visit pass expires; assessed case by case"
       }
     },
     {
@@ -2837,9 +2838,11 @@
       "passport": "KR",
       "destination": "Bolivia",
       "fields": {
-        "stay": "90 days on entry, up to 90 per year",
-        "note": "Visa-free since 2 December 2025 under Decreto Supremo 5497. A yellow fever vaccination certificate may be requested if you plan to visit the eastern tropical and jungle areas (Santa Cruz, northern La Paz, Beni, Pando), and entry may be restricted without it. It is not mandatory if you visit only La Paz and Uyuni."
-      }
+        "stay": "Up to 90 days in total per year",
+        "note": "Visa-free since 2 December 2025 under Decreto Supremo 5497. A yellow fever vaccination certificate may be requested if you plan to visit the eastern tropical and jungle areas (Santa Cruz, northern La Paz, Beni, Pando), and entry may be restricted without it. It is not mandatory if you visit only La Paz and Uyuni.",
+        "extension": "Not verified"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "NL",
@@ -2936,8 +2939,10 @@
       "destination": "Namibia",
       "fields": {
         "note": "Visa: required since 1 April 2025. Available on arrival or as an e-visa.\nPassport: must be valid at least 6 months beyond the trip, with at least 3 blank pages.\nUnder 18: travellers need a full unabridged birth certificate showing both parents' details, or an affidavit of consent if not travelling with both parents or legal guardians.",
-        "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek)"
-      }
+        "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek), up to 90 days in a calendar year in total",
+        "stay": "As requested at application, up to 90 days in a calendar year"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "DE",
@@ -4103,7 +4108,8 @@
       "passport": "UK",
       "destination": "Cameroon",
       "fields": {
-        "note": "eVisa required (evisacameroon.com). A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over."
+        "note": "eVisa required (evisacam.cm). A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over.",
+        "stay": "As authorised on your visa (short-stay visa valid up to 180 days)"
       }
     },
     {
@@ -4122,7 +4128,7 @@
       "destination": "Cameroon",
       "fields": {
         "note": "No exemption for ordinary Korean passports (diplomatic and official only); apply for the standard e-visa. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over.",
-        "extension": "Only in cases of force majeure, as assessed by the Minister of External Relations",
+        "extension": "Only in cases of force majeure, as assessed by the Minister of External Relations, with the security service's agreement",
         "ext_cost": "Not verified — no official fee published"
       }
     },
@@ -4138,7 +4144,7 @@
       "destination": "Cameroon",
       "fields": {
         "note": "MEA lists Cameroon under its e-Visa table for Indian nationals, consistent with the universal evisacam.cm requirement found for all other passports. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over.",
-        "extension": "Only in cases of force majeure, as assessed by the Minister of External Relations",
+        "extension": "Only in cases of force majeure, as assessed by the Minister of External Relations, with the security service's agreement",
         "ext_cost": "Not verified — no official fee published"
       }
     },
@@ -4147,7 +4153,7 @@
       "destination": "Cameroon",
       "fields": {
         "note": "The e-visa is an approval; biometric enrolment and the physical visa stamp/sticker happen at the border post on arrival. Onward/return ticket required. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over.",
-        "extension": "Only in cases of force majeure, as assessed by the Minister of External Relations",
+        "extension": "Only in cases of force majeure, as assessed by the Minister of External Relations, with the security service's agreement",
         "ext_cost": "Not verified — no official fee published"
       }
     },
@@ -4156,7 +4162,7 @@
       "destination": "Cameroon",
       "fields": {
         "note": "Show the approved e-visa's QR code at the border, where the visa is stamped in the passport. Apply for a visa covering the whole stay: an extension is possible only in cases of force majeure. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over.",
-        "extension": "Only in cases of force majeure, as assessed by the Minister of External Relations",
+        "extension": "Only in cases of force majeure, as assessed by the Minister of External Relations, with the security service's agreement",
         "ext_cost": "Not verified — no official fee published"
       }
     },
@@ -4850,9 +4856,10 @@
       "passport": "NL",
       "destination": "Togo",
       "fields": {
-        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. A yellow fever vaccination certificate is required when you travel to Togo; without it you may not be allowed in. Pay online by bank card or TMoney/Flooz.",
+        "note": "Apply online at voyage.gouv.tg, 5 working days. A yellow fever vaccination certificate is required when you travel to Togo; without it you may not be allowed in. Pay online by bank card or TMoney.",
         "stay": "1 to 15 days, 16 to 30 days or 31 to 90 days, depending on the visa bought"
-      }
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IE",
@@ -5209,8 +5216,9 @@
       "destination": "Mauritania",
       "fields": {
         "note": "Germany is not on Mauritania's published list of visa-waiver agreements, so an e-visa is needed. The e-visa portal offers 30-, 90- and 360-day packages. No vaccination is compulsory on direct entry from Germany; a yellow fever vaccination certificate is required of everyone aged 1 year and over arriving from a yellow fever area.",
-        "stay": "Normally 30 days; 90 days only in individual cases; the visa portal also lists a 360-day visa"
-      }
+        "stay": "Normally 30 days; 90 days only in individual cases"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IN",
@@ -5419,7 +5427,11 @@
       "passport": "NZ",
       "destination": "Cabo Verde",
       "fields": {
-        "note": "Visa: New Zealand is not on the list of 91 countries whose nationals must hold a visa before arrival from 1 January 2026, so no visa is needed for a tourist stay.\nBefore you fly: Online EASE pre-registration is still required before travel, and the airport security tax is paid through it. No visa document is issued.\nYellow fever: A certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "note": "Visa: required. New Zealand is not on the list of visa-free countries, and not on the list of countries whose nationals must hold a visa before arrival.\nBefore you fly: Online EASE pre-registration is still required before travel, and the airport security tax is paid through it.\nYellow fever: A certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "visa": "voa",
+        "stay": "Up to 90 days, extendable by at most an equal period",
+        "cost": "CVE 4,898 (visa); the airport security fee is paid through EASE where applicable",
+        "extension": "Possible — by at most an equal period"
       }
     },
     {
@@ -6408,16 +6420,18 @@
       "destination": "Gibraltar",
       "fields": {
         "stay": "Up to 90 days in any 180-day period",
-        "note": "Gibraltar is outside the EU and Schengen, so EU free movement does not apply. German citizens are visa-exempt and may enter with a passport or a national identity card. Citizens of the Union may stay in Gibraltar without a visa for a maximum of 90 days in any 180-day period."
-      }
+        "note": "German citizens are visa-exempt and may enter with a passport or a national identity card. Citizens of the Union may stay in Gibraltar without a visa for a maximum of 90 days in any 180-day period."
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "NL",
       "destination": "Gibraltar",
       "fields": {
         "stay": "Up to 90 days in any 180-day period",
-        "note": "Gibraltar is a British Overseas Territory outside the EU and Schengen, so EU free movement does not apply. Dutch citizens are visa-exempt and may enter with a passport or a national identity card. Citizens of the Union may stay in Gibraltar without a visa for a maximum of 90 days in any 180-day period."
-      }
+        "note": "Dutch citizens are visa-exempt and may enter with a passport or a national identity card. Citizens of the Union may stay in Gibraltar without a visa for a maximum of 90 days in any 180-day period."
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IE",
@@ -7389,8 +7403,10 @@
       "destination": "Namibia",
       "fields": {
         "note": "Visa: required since 1 April 2025, available on arrival or as an e-visa.\nPassport: valid at least 6 months beyond arrival, with at least 3 blank pages.\nTravellers under 18: need a full unabridged birth certificate showing both parents' details, or an affidavit of consent if not travelling with both parents or legal guardians.",
-        "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek)"
-      }
+        "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek), up to 90 days in a calendar year in total",
+        "stay": "As requested at application, up to 90 days in a calendar year"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IE",
@@ -7560,8 +7576,10 @@
       "destination": "Namibia",
       "fields": {
         "note": "Visa: required since 1 April 2025, available on arrival or as an e-visa.\nPassport: must be valid at least 6 months beyond arrival, with at least 3 blank pages.\nUnder 18: travellers need a full unabridged birth certificate showing both parents' details, or an affidavit of consent if not travelling with both parents or legal guardians.",
-        "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek)"
-      }
+        "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek), up to 90 days in a calendar year in total",
+        "stay": "As requested at application, up to 90 days in a calendar year"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "NL",
@@ -7990,7 +8008,8 @@
       "passport": "NZ",
       "destination": "North Macedonia",
       "fields": {
-        "note": "Visa: not needed. The Ministry of Foreign Affairs' own inbound checker, Do you need a visa?, returns \"Visa for foreign citizens: not needed\" for New Zealand.\nExtra route: a separate temporary decision, valid 1 January to 31 December 2026, lets holders of a valid multiple-entry British, American or Canadian visa enter for up to 15 days. That is an additional route, not a limit on the exemption above."
+        "note": "Visa: not needed. The Ministry of Foreign Affairs' own inbound checker, Do you need a visa?, returns \"Visa for foreign citizens: not needed\" for New Zealand.\nExtra route: a separate temporary decision, valid 1 January to 31 December 2026, lets holders of a valid multiple-entry British, American or Canadian visa enter for up to 15 days. That is an additional route, not a limit on the exemption above.",
+        "stay": "Up to 90 days in any 180-day period"
       }
     },
     {
@@ -10150,7 +10169,7 @@
       "passport": "IN",
       "destination": "Namibia",
       "fields": {
-        "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek)",
+        "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek), up to 90 days in a calendar year in total",
         "apply": "Online e-visa, obtained before travelling to Namibia",
         "note": "E-visa required. Passport valid 6+ months beyond arrival with at least 3 blank pages. Travellers under 18 need a full birth certificate or affidavit of consent. Indian nationals cannot apply for a visa on arrival: get the e-visa before travelling."
       },
@@ -10189,8 +10208,10 @@
       "passport": "KR",
       "destination": "Namibia",
       "fields": {
-        "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek)"
-      }
+        "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek), up to 90 days in a calendar year in total",
+        "stay": "As requested at application, up to 90 days in a calendar year"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "NL",
@@ -10212,7 +10233,10 @@
       "passport": "UK",
       "destination": "Kuwait",
       "fields": {
-        "stay": "Up to 90 days from entry"
+        "stay": "Up to 90 days from entry",
+        "apply": "kuwaitvisa.moi.gov.kw (official) · gov.uk/foreign-travel-advice/kuwait",
+        "extension": "Not verified",
+        "ext_cost": "Not verified"
       }
     },
     {
@@ -10220,6 +10244,22 @@
       "destination": "Vietnam",
       "fields": {
         "stay": "Up to 90 days"
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Cambodia",
+      "fields": {
+        "note": "Standard e-Visa (Visa T) route — the same online application and terms apply regardless of nationality.\nEntry form: All arrivals must complete Cambodia's e-Arrival declaration in advance, at arrival.gov.kh or the Cambodia e-Arrival app. It can be filed from 7 days before arrival. If the online form fails, it can be filed after landing."
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Afghanistan",
+      "fields": {
+        "cost": "USD 80 (published MFA tourist visa fee). E-visa: USD 8.25 initial fee, then USD 123.71 (standard) or USD 175.26 (express) once approved",
+        "apply": "Online e-visa at evisa.mfa.gov.af"
       }
     }
   ],
