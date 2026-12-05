@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T04:42:09Z",
+  "generated_at": "2026-12-05T04:58:31Z",
   "entries": [
     {
       "passport": "AU",
@@ -3145,7 +3145,8 @@
       "passport": "DE",
       "destination": "Gabon",
       "fields": {
-        "note": "Entry: by air only, at Léon Mba International Airport, Libreville. No land or sea entry.\nPassport: must be valid for at least three months after the visa expires.\nPhoto: colour, 35×45mm, taken within the last 6 months, no shadow.\nYellow fever: certificate required for every arriving traveller aged 9 months and over."
+        "note": "Entry: by air only, at Léon Mba International Airport, Libreville. No land or sea entry.\nPassport: must be valid for at least three months after the visa expires.\nPhoto: colour, 35×45mm, taken within the last 6 months, no shadow.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.",
+        "stay": "Up to 90 days on a short-stay visa; e-visas are granted for 1 to 3 months single entry or 6 months multiple entry"
       }
     },
     {
@@ -4556,43 +4557,57 @@
       "passport": "CA",
       "destination": "Gabon",
       "fields": {
-        "note": "Visa: Canada is not on Gabon's bilateral exemption list, so the e-visa applies.\nE-visa limit: the e-visa is only valid for arrival by air at Leon Mba International Airport in Libreville. It does not cover land or sea entry.\nProcessing: 72 hours, and it cannot be rushed.\nBefore you fly: do not travel before the arrival date on your registration or without the Travel Authorization Receipt, or you will be turned back.\nFee: payment is made on arrival when the sticker is issued.\nPassport: valid at least 6 months.\nYellow fever: certificate required for every arriving traveller aged 9 months and over."
-      }
+        "note": "Visa: Canada is not on Gabon's bilateral exemption list, so the e-visa applies.\nE-visa limit: the e-visa is only valid for arrival by air at Leon Mba International Airport in Libreville. It does not cover land or sea entry.\nProcessing: 72 hours, and it cannot be rushed.\nBefore you fly: do not travel before the arrival date on your registration or without the Travel Authorization Receipt, or you will be turned back.\nFee: payment is made on arrival when the sticker is issued.\nPassport: valid at least 6 months.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.",
+        "stay": "Up to 90 days on a short-stay visa; e-visas are granted for 1 to 3 months single entry or 6 months multiple entry"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "NZ",
       "destination": "Gabon",
       "fields": {
-        "note": "Air arrival at Léon Mba International Airport, Libreville only — no land or sea entry. Passport must be valid at least 6 months. Colour photo (35×45mm) taken within the last 6 months, no shadow. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over."
-      }
+        "note": "Air arrival at Léon Mba International Airport, Libreville only — no land or sea entry. Passport must be valid at least 6 months. Colour photo (35×45mm) taken within the last 6 months, no shadow. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "stay": "Up to 90 days on a short-stay visa; e-visas are granted for 1 to 3 months single entry or 6 months multiple entry"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "UK",
       "destination": "Gabon",
       "fields": {
-        "note": "eVisa required — apply at evisa.dgdi.ga before travel. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over. Political instability since 2023 coup — check FCDO before booking. Huge national parks (Loango, Lopé) major tourism draws."
-      }
+        "note": "eVisa required — apply at evisa.dgdi.ga before travel. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over. Political instability since 2023 coup — check FCDO before booking. Huge national parks (Loango, Lopé) major tourism draws.",
+        "stay": "Up to 90 days on a short-stay visa; e-visas are granted for 1 to 3 months single entry or 6 months multiple entry",
+        "extension": "At the DGDI visa department in Libreville: a 1-month visa may be extended by 2 months and a 2-month visa by 1 month; 3-month and 6-month visas are not extended",
+        "ext_cost": "Not verified — no official extension fee published"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IN",
       "destination": "Gabon",
       "fields": {
-        "note": "Air arrival at Léon Mba International Airport, Libreville only — no land or sea entry. Passport must be valid at least 6 months. Colour photo (35×45mm) taken within the last 6 months, no shadow. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over."
-      }
+        "note": "Air arrival at Léon Mba International Airport, Libreville only — no land or sea entry. Passport must be valid at least 6 months. Colour photo (35×45mm) taken within the last 6 months, no shadow. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "stay": "Up to 90 days on a short-stay visa; e-visas are granted for 1 to 3 months single entry or 6 months multiple entry"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "NL",
       "destination": "Gabon",
       "fields": {
-        "note": "Air arrival at Léon Mba International Airport, Libreville only — no land or sea entry. Passport must be valid at least 6 months. Colour photo (35×45mm) taken within the last 6 months, no shadow. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over."
-      }
+        "note": "Air arrival at Léon Mba International Airport, Libreville only — no land or sea entry. Passport must be valid at least 6 months. Colour photo (35×45mm) taken within the last 6 months, no shadow. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "stay": "Up to 90 days on a short-stay visa; e-visas are granted for 1 to 3 months single entry or 6 months multiple entry"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IE",
       "destination": "Gabon",
       "fields": {
-        "note": "Air arrival at Léon Mba International Airport, Libreville only — no land or sea entry. Passport must be valid at least 6 months. Colour photo (35×45mm) taken within the last 6 months, no shadow. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over."
-      }
+        "note": "Air arrival at Léon Mba International Airport, Libreville only — no land or sea entry. Passport must be valid at least 6 months. Colour photo (35×45mm) taken within the last 6 months, no shadow. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "stay": "Up to 90 days on a short-stay visa; e-visas are granted for 1 to 3 months single entry or 6 months multiple entry"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "AU",
@@ -5009,8 +5024,10 @@
       "passport": "AU",
       "destination": "Congo",
       "fields": {
-        "note": "Which Congo: this is the Republic of the Congo (Brazzaville), not the DRC.\nVisa: from a Congolese embassy before travel. There is no visa on arrival and no official e-visa.\nWatch out: 'Congo e-visa' sites are commercial or DRC products.\nYellow fever: certificate required for every arriving traveller aged 9 months and over."
-      }
+        "note": "Which Congo: this is the Republic of the Congo (Brazzaville), not the DRC.\nVisa: from a Congolese embassy before travel. There is no visa on arrival and no official e-visa.\nWatch out: 'Congo e-visa' sites are commercial or DRC products.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.",
+        "stay": "Up to 3 months"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "CA",
@@ -5058,7 +5075,8 @@
       "passport": "IN",
       "destination": "Congo",
       "fields": {
-        "note": "Which Congo: this is the Republic of the Congo (Brazzaville), not the DRC.\nVisa: no e-visa or visa on arrival. Get the visa in advance from a Congolese embassy or consulate.\nStay: the standard tourist/business visa is issued for 90 days (3 months), multiple entry.\nYellow fever: vaccination certificate required of every arriving traveller aged 9 months and over."
+        "note": "Which Congo: this is the Republic of the Congo (Brazzaville), not the DRC.\nVisa: no e-visa or visa on arrival. Get the visa in advance from a Congolese embassy or consulate.\nStay: the standard tourist/business visa is issued for 90 days (3 months), multiple entry.\nYellow fever: vaccination certificate required of every arriving traveller aged 9 months and over.",
+        "stay": "Up to 3 months"
       }
     },
     {
@@ -5166,7 +5184,8 @@
       "passport": "AU",
       "destination": "Equatorial Guinea",
       "fields": {
-        "note": "Visa: every foreign passport needs a valid visa at entry. Complete the e-visa application and hold approval before arrival.\nDocuments: a police clearance certificate under 3 months old, a letter of invitation and proof of funds.\nValidity: use the visa within 60 days of issue.\nYellow fever: certificate required for every arriving traveller aged 9 months and over."
+        "note": "Visa: every foreign passport needs a valid visa at entry. Complete the e-visa application and hold approval before arrival.\nDocuments: a police clearance certificate under 3 months old, a letter of invitation and proof of funds.\nValidity: use the visa within 60 days of issue.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.",
+        "stay": "Up to 90 days"
       }
     },
     {
@@ -5194,7 +5213,8 @@
       "passport": "US",
       "destination": "Equatorial Guinea",
       "fields": {
-        "note": "Visa: every foreign passport must present a valid visa at entry. Complete the e-visa application and hold approval before arrival.\nDocuments: a police clearance certificate under 3 months old, a letter of invitation and proof of funds.\nValidity: use the visa within 60 days of issue.\nYellow fever: certificate required for every arriving traveller aged 9 months and over."
+        "note": "Visa: every foreign passport must present a valid visa at entry. Complete the e-visa application and hold approval before arrival.\nDocuments: a police clearance certificate under 3 months old, a letter of invitation and proof of funds.\nValidity: use the visa within 60 days of issue.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.",
+        "stay": "Up to 90 days"
       }
     },
     {
@@ -5216,7 +5236,8 @@
       "passport": "IN",
       "destination": "Equatorial Guinea",
       "fields": {
-        "note": "Apply through VFS Global. Entry only through Malabo International Airport. Passport must be valid 6+ months from entry. There is no Equatorial Guinea mission in India. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over."
+        "note": "Apply through VFS Global. Entry only through Malabo International Airport. Passport must be valid 6+ months from entry. There is no Equatorial Guinea mission in India. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "stay": "Up to 90 days"
       }
     },
     {
@@ -6900,8 +6921,9 @@
       "passport": "CA",
       "destination": "Iraq",
       "fields": {
-        "note": "Good to know: there are two separate regimes, federal Iraq and the Kurdistan Region.\nFederal Iraq: e-visa from the Ministry of Interior at evisa.iq, 30 days, single or multiple entry, used within 3 months of grant. Register with the Iraqi Residence Office after 10 days and apply for a residence permit after 3 months.\nKurdistan Region (Erbil, Sulaymaniyah): runs its own e-visa at visit.gov.krd. Canada is on its List A, 30 days, valid 90 days from issue, extendable twice to 90 days total, roughly 100,000 IQD.\nWarning: a Kurdistan visa does not let you travel into the rest of Iraq.\nIsraeli stamps: extra screening applies if your passport shows an Israeli visa or stamp, except for Kurdistan travel."
-      }
+        "note": "Good to know: there are two separate regimes, federal Iraq and the Kurdistan Region.\nFederal Iraq: e-visa from the Ministry of Interior at evisa.iq, 30-day stay, single or multiple entry; the Ottawa embassy says it is valid for 60 days. Register with the Iraqi Residence Office after 10 days and apply for a residence permit after 3 months.\nKurdistan Region (Erbil, Sulaymaniyah): runs its own e-visa at visit.gov.krd. Canada is on its List A, 30 days, valid 90 days from issue, extendable twice to 90 days total, roughly 100,000 IQD.\nWarning: a Kurdistan visa does not let you travel into the rest of Iraq.\nIsraeli stamps: extra screening applies if your passport shows an Israeli visa or stamp, except for Kurdistan travel."
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "CA",
@@ -6986,8 +7008,10 @@
       "passport": "CA",
       "destination": "Libya",
       "fields": {
-        "note": "Visa: must be obtained in advance. There is no visa on arrival.\nWhere to apply: visas are only issued to residents of the country where the application is made, so Canadians apply in person at the Embassy of Libya in Ottawa. Mail-in applications are not accepted.\nPassport: valid at least 6 months.\nProcessing: normally about 20 working days.\nConsular help: there is no Government of Canada office in Libya. Consular support runs from the Embassy of Canada in Tunis."
-      }
+        "note": "Visa: must be obtained in advance. There is no visa on arrival.\nWhere to apply: visas are only issued to residents of the country where the application is made, so Canadians apply in person at the Embassy of Libya in Ottawa. Mail-in applications are not accepted.\nPassport: valid at least 6 months.\nProcessing: normally about 20 working days.\nConsular help: there is no Government of Canada office in Libya. Consular support runs from the Embassy of Canada in Tunis.",
+        "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "CA",
@@ -8034,8 +8058,10 @@
       "passport": "NZ",
       "destination": "Libya",
       "fields": {
-        "note": "Visa: Libya's official e-visa portal is live and takes individual, agency and company applications, but it is new and unstable.\nSources: Be careful what you read elsewhere. Every Libyan embassy on Libya's own official mission register still publishes nothing about visas. The site most often cited for Libyan visa fees is not on that register at all and contradicts itself, so it is not used here.\nIn practice: Entry runs through an in-country sponsor or tour operator, tourist visas are not reliably issued, and you should not book on the assumption of getting one."
-      }
+        "note": "Visa: Libya's official e-visa portal is live and takes individual, agency and company applications, but it is new and unstable.\nSources: Be careful what you read elsewhere. Every Libyan embassy on Libya's own official mission register still publishes nothing about visas. The site most often cited for Libyan visa fees is not on that register at all and contradicts itself, so it is not used here.\nIn practice: Entry runs through an in-country sponsor or tour operator, tourist visas are not reliably issued, and you should not book on the assumption of getting one.",
+        "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "NZ",
@@ -9277,8 +9303,10 @@
       "fields": {
         "apply": "Not verified",
         "cost": "USD 75 tourist visa (USD 113 expedited), plus a USD 13 insurance fee per application and USD 40 processing/postage per package, by money order",
-        "note": "Visa required in advance: US passports must apply only through travel agencies or their host in Iran, via evisa.mfa.ir. There are no US-Iran diplomatic relations and no US consular help inside Iran. An Israeli stamp or visa in your passport means refusal."
-      }
+        "note": "Visa required in advance: US passports must apply only through travel agencies or their host in Iran, via evisa.mfa.ir. There are no US-Iran diplomatic relations and no US consular help inside Iran. An Israeli stamp or visa in your passport means refusal.",
+        "stay": "The period indicated on your visa, starting from arrival (if a visa is issued)"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "US",
@@ -10215,9 +10243,10 @@
       "destination": "Iran",
       "fields": {
         "cost": "EUR 150 (visa on arrival at the airport), plus EUR 10 travel insurance issued with the visa",
-        "note": "New Zealand passport holders can obtain a visa on arrival at the airport, per the Iranian Embassy in Wellington. Iran's airport visa price list sets the fee at EUR 150, plus EUR 10 travel insurance."
+        "note": "New Zealand passport holders can obtain a visa on arrival at the airport, per the Iranian Embassy in Wellington. Iran's airport visa price list sets the fee at EUR 150, plus EUR 10 travel insurance.",
+        "stay": "Up to 30 days (you can choose a stay of 1 to 30 days)"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-05"
     },
     {
       "passport": "NZ",
@@ -10401,6 +10430,22 @@
         "cost": "USD 80 (published MFA tourist visa fee). E-visa: USD 8.25 initial fee, then USD 123.71 (standard) or USD 175.26 (express) once approved",
         "apply": "Online e-visa at evisa.mfa.gov.af"
       }
+    },
+    {
+      "passport": "IE",
+      "destination": "Libya",
+      "fields": {
+        "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)"
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "US",
+      "destination": "Libya",
+      "fields": {
+        "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)"
+      },
+      "checked": "2026-12-05"
     }
   ],
   "destinations": [
