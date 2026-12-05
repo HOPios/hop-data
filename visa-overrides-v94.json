@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T02:14:35Z",
+  "generated_at": "2026-12-05T03:25:08Z",
   "entries": [
     {
       "passport": "AU",
@@ -319,9 +319,10 @@
       "passport": "IN",
       "destination": "Taiwan",
       "fields": {
-        "stay": "30 days on a TAC; not verified for a visitor visa",
-        "note": "Visa: not visa-exempt.\nTravel Authorization Certificate (TAC): if you hold a valid visa or residence card from the US, UK, Canada, Australia, New Zealand, Japan, Korea or an EU/Schengen country (or one that expired under 10 years ago), or an ROC visa from the past 10 years, you can apply online. It permits a stay of up to 30 days, is valid 90 days with multiple entries, and allows at most six entries a calendar year.\nOtherwise: apply for a visitor visa at the Taipei Economic and Cultural Center in India.\neVisa: exists only for group tours with a Tourism Administration-designated agency, or business visits recommended by the Taiwan External Trade Development Council.\nTaiwan's Bureau of Consular Affairs page (dated 30 Dec 2015) says nationals of India who possess a valid resident/visitor visa (including an electronic one) or resident certificate (including a permanent one) issued by the U.S.A., Canada, Japan, the U.K., Schengen Agreement countries, Australia or New Zealand are eligible for the visa exemption program."
-      }
+        "stay": "14 days on a TAC, starting from the day after arrival; not verified for a visitor visa",
+        "note": "Visa: not visa-exempt.\nTravel Authorization Certificate (TAC): if you hold a valid visa or residence card from the US, UK, Canada, Australia, New Zealand, Japan, Korea or an EU/Schengen country (or one that expired under 10 years ago), or an ROC visa from the past 10 years, you can apply online. It permits a stay of 14 days, starting from the day after arrival, is valid 90 days with multiple entries, and allows at most six entries a calendar year.\nOtherwise: apply for a visitor visa at the Taipei Economic and Cultural Center in India.\neVisa: exists only for group tours with a Tourism Administration-designated agency, or business visits recommended by the Taiwan External Trade Development Council.\nTaiwan's Bureau of Consular Affairs page (dated 30 Dec 2015) says nationals of India who possess a valid resident/visitor visa (including an electronic one) or resident certificate (including a permanent one) issued by the U.S.A., Canada, Japan, the U.K., Schengen Agreement countries, Australia or New Zealand are eligible for the visa exemption program."
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "KR",
@@ -429,6 +430,14 @@
         "extension": "Possible — one extension of 30 days, for 60 days total: e-VOA holders online at evisa.imigrasi.go.id; counter VOA holders at the nearest immigration office from their domicile"
       },
       "checked": "2026-12-04"
+    },
+    {
+      "passport": "DE",
+      "destination": "Namibia",
+      "fields": {
+        "note": "Visa: required since 1 April 2025. Available on arrival or as an e-visa.\nPassport: must be valid at least 6 months beyond the trip, with at least 3 blank pages.\nUnder 18: travellers need a full unabridged birth certificate showing both parents' details, or an affidavit of consent if not travelling with both parents or legal guardians.",
+        "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek)"
+      }
     },
     {
       "passport": "UK",
@@ -731,6 +740,24 @@
       "checked": "2026-12-05"
     },
     {
+      "passport": "IN",
+      "destination": "Cameroon",
+      "fields": {
+        "note": "MEA lists Cameroon under its e-Visa table for Indian nationals, consistent with the universal evisacam.cm requirement found for all other passports. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over.",
+        "extension": "Only in cases of force majeure, as assessed by the Minister of External Relations",
+        "ext_cost": "Not verified — no official fee published"
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Cameroon",
+      "fields": {
+        "note": "Show the approved e-visa's QR code at the border, where the visa is stamped in the passport. Apply for a visa covering the whole stay: an extension is possible only in cases of force majeure. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over.",
+        "extension": "Only in cases of force majeure, as assessed by the Minister of External Relations",
+        "ext_cost": "Not verified — no official fee published"
+      }
+    },
+    {
       "passport": "UK",
       "destination": "Central African Republic",
       "fields": {
@@ -742,9 +769,27 @@
       "passport": "AU",
       "destination": "Cote d'Ivoire",
       "fields": {
-        "note": "Via Port Bouet Airport. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.\nEbola: you may need to complete an online health declaration form before travelling."
+        "note": "Via Port Bouet Airport. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.\nEbola: you may need to complete an online health declaration form before travelling.",
+        "stay": "Up to 3 months"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "DE",
+      "destination": "Cote d'Ivoire",
+      "fields": {
+        "note": "Passport: valid 6+ months beyond the end of the requested stay.\nUpload: the passport ID page, a round-trip flight booking, and an invitation letter or accommodation certificate. Missing any one means automatic rejection.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.",
+        "stay": "Up to 3 months"
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "IE",
+      "destination": "Cote d'Ivoire",
+      "fields": {
+        "note": "Passport: valid 6+ months from the application date.\nUpload: the passport ID page, a round-trip flight booking, and an invitation letter or accommodation certificate. Missing any one means automatic rejection.\nYellow fever: vaccination certificate required for every arriving traveller aged 9 months and over.",
+        "stay": "Up to 3 months"
+      }
     },
     {
       "passport": "NL",
@@ -846,6 +891,15 @@
       }
     },
     {
+      "passport": "IE",
+      "destination": "Congo",
+      "fields": {
+        "note": "Which Congo: this is the Republic of the Congo (Brazzaville), not the DRC.\nVisa: there is no e-visa and no visa on arrival. Get the visa in advance from a Congolese embassy, likely London for Ireland.\nYellow fever: vaccination certificate required for every arriving traveller aged 9 months and over.",
+        "stay": "Up to 3 months"
+      },
+      "checked": "2026-12-05"
+    },
+    {
       "passport": "UK",
       "destination": "Nigeria",
       "fields": {
@@ -865,7 +919,8 @@
       "passport": "DE",
       "destination": "Mauritania",
       "fields": {
-        "note": "Germany is not on Mauritania's published list of visa-waiver agreements, so an e-visa is needed. The e-visa portal offers 30-, 90- and 360-day packages. No vaccination is compulsory on direct entry from Germany; a yellow fever vaccination certificate is required of everyone aged 1 year and over arriving from a yellow fever area."
+        "note": "Germany is not on Mauritania's published list of visa-waiver agreements, so an e-visa is needed. The e-visa portal offers 30-, 90- and 360-day packages. No vaccination is compulsory on direct entry from Germany; a yellow fever vaccination certificate is required of everyone aged 1 year and over arriving from a yellow fever area.",
+        "stay": "Normally 30 days; 90 days only in individual cases; the visa portal also lists a 360-day visa"
       }
     },
     {
@@ -900,6 +955,15 @@
         "apply": "Visa-on-arrival",
         "visa": "voa"
       }
+    },
+    {
+      "passport": "AU",
+      "destination": "Cabo Verde",
+      "fields": {
+        "note": "Not all entry points. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "stay": "Up to 90 days, extendable by at most an equal period"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "KR",
@@ -1173,6 +1237,14 @@
       "checked": "2026-12-04"
     },
     {
+      "passport": "DE",
+      "destination": "Gibraltar",
+      "fields": {
+        "stay": "Up to 90 days in any 180-day period",
+        "note": "Gibraltar is outside the EU and Schengen, so EU free movement does not apply. German citizens are visa-exempt and may enter with a passport or a national identity card. Citizens of the Union may stay in Gibraltar without a visa for a maximum of 90 days in any 180-day period."
+      }
+    },
+    {
       "passport": "IE",
       "destination": "Gibraltar",
       "fields": {
@@ -1195,6 +1267,15 @@
         "note": "Visa: Canadians are not visa-exempt for Indonesia. You use the visa on arrival, which can be bought online in advance as an e-VOA or at the counter at an approved entry point. It is eligible for conversion into another type of stay permit through a bridging visa mechanism.\nGood to know: the visa on arrival is Indonesia's B1 Tourism Visitor Visa, at IDR 500,000 for 30 days.\nCustoms: an electronic customs declaration is also required of all international arrivals."
       },
       "checked": "2026-12-04"
+    },
+    {
+      "passport": "CA",
+      "destination": "Kuwait",
+      "fields": {
+        "note": "Visa: Kuwait's own foreign ministry lists Canada among the nationalities that may either take the visa on arrival or apply through the eVisa portal. The eVisa portal is live.\nPassport: valid 6+ months. The eVisa route wants a return ticket and proof of accommodation.\nEntry refusal: entry is refused if the passport holds Israeli visas or stamps, or Egyptian or Jordanian stamps from an office bordering Israel.\nFee: not published anywhere Hop could read without creating an account. Confirm with your airline.",
+        "stay": "Up to 90 days from entry"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "CA",
@@ -1237,6 +1318,14 @@
       "fields": {
         "note": "Visa: required. Normally issued by the North Korean embassy in Berlin (exceptionally another DPRK embassy, e.g. Beijing).\nInvitation: always required from the Korean side. Processing takes at least four weeks.\nPassport: must be valid at least three months from entry.\nExtension: possible locally only in exceptional cases.",
         "stay": "Not verified — no stay length published. Tourist trips are possible; the travel agency arranges the required invitation."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Namibia",
+      "fields": {
+        "note": "Visa: required since 1 April 2025, available on arrival or as an e-visa.\nPassport: valid at least 6 months beyond arrival, with at least 3 blank pages.\nTravellers under 18: need a full unabridged birth certificate showing both parents' details, or an affidavit of consent if not travelling with both parents or legal guardians.",
+        "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek)"
       }
     },
     {
@@ -2608,8 +2697,10 @@
       "fields": {
         "cost": "Free for Indian citizens (tourist and visit visas); $50 for expedited service",
         "apply": "Consulate General of the Islamic Emirate of Afghanistan in Mumbai, 115, Walkeshwar Rd, Krishanaraj Society, Walkeshwar, Malabar Hill, Mumbai",
-        "extension": "Apply to the Consulate Directorate of the Ministry of Foreign Affairs in Kabul"
-      }
+        "extension": "Apply to the Consulate Directorate of the Ministry of Foreign Affairs in Kabul",
+        "stay": "1 month (single entry)"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IN",
@@ -2630,9 +2721,10 @@
       "passport": "IN",
       "destination": "Honduras",
       "fields": {
-        "cost": "$30 single entry; $60 multiple entry (valid 1 year, only after a single-entry visa)"
+        "cost": "$30 single entry; $60 multiple entry (valid 1 year, only after a single-entry visa)",
+        "stay": "Up to 90 days"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-05"
     },
     {
       "passport": "IN",
@@ -2744,6 +2836,60 @@
         "note": "The visa is issued on arrival at Hahaya airport or other points of entry. Bring a hotel booking or proof of funds."
       },
       "checked": "2026-12-05"
+    },
+    {
+      "passport": "DE",
+      "destination": "Kuwait",
+      "fields": {
+        "stay": "Up to 90 days from entry"
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "IN",
+      "destination": "Australia",
+      "fields": {
+        "stay": "Generally up to 3 months; up to 12 months in certain circumstances"
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Guam",
+      "fields": {
+        "stay": "Set by the officer at entry — normally at least six months if your passport is valid, never more than one year"
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Namibia",
+      "fields": {
+        "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek)",
+        "apply": "Online e-visa, obtained before travelling to Namibia",
+        "note": "E-visa required. Passport valid 6+ months beyond arrival with at least 3 blank pages. Travellers under 18 need a full birth certificate or affidavit of consent. Indian nationals cannot apply for a visa on arrival: get the e-visa before travelling."
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "IN",
+      "destination": "Puerto Rico",
+      "fields": {
+        "stay": "Normally up to 6 months, as the officer decides"
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Saint Martin",
+      "fields": {
+        "note": "Saint-Martin is outside Schengen, so Indian nationals need a separate French overseas short-stay visa. You do not need this visa if you have a residence permit or a valid D-type long-stay visa issued by a French authority or another Schengen country. Other exemptions cover diplomatic passports, holders of a French multi-entry visa valid 6 months to 5 years, and cruise passengers on a port call of 24 hours or less."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Sudan",
+      "fields": {
+        "cost": "INR 8,700 (single entry), INR 52,200 (6-month multiple) or INR 104,400 (12-month multiple)",
+        "note": "No separate tourist visa — apply under the closest category with a covering letter and an invitation letter approved by Sudan's Ministry of Foreign Affairs. INR 600 postal charge if the application is mailed."
+      }
     }
   ],
   "destinations": [
