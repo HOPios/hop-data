@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T05:29:24Z",
+  "generated_at": "2026-12-05T05:42:40Z",
   "entries": [
     {
       "passport": "AU",
@@ -320,8 +320,10 @@
       "passport": "US",
       "destination": "Saint Lucia",
       "fields": {
-        "note": "No visa. The stay is 6 WEEKS, not three months — shorter than most of the Caribbean. A return ticket is required of all visitors, and the online customs and immigration form at travelslu.govt.lc can be completed wherever the internet is available."
-      }
+        "note": "No visa. The stay is 6 WEEKS, not three months — shorter than most of the Caribbean. A return ticket is required of all visitors, and the online customs and immigration form at travelslu.govt.lc can be completed wherever the internet is available.",
+        "stay": "Up to 6 weeks"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "US",
@@ -2275,8 +2277,8 @@
       "passport": "IN",
       "destination": "Taiwan",
       "fields": {
-        "stay": "14 days on a TAC, starting from the day after arrival; not verified for a visitor visa",
-        "note": "Visa: not visa-exempt.\nTravel Authorization Certificate (TAC): if you hold a valid visa or residence card from the US, UK, Canada, Australia, New Zealand, Japan, Korea or an EU/Schengen country (or one that expired under 10 years ago), or an ROC visa from the past 10 years, you can apply online. It permits a stay of 14 days, starting from the day after arrival, is valid 90 days with multiple entries, and allows at most six entries a calendar year.\nOtherwise: apply for a visitor visa at the Taipei Economic and Cultural Center in India.\neVisa: exists only for group tours with a Tourism Administration-designated agency, or business visits recommended by the Taiwan External Trade Development Council.\nTaiwan's Bureau of Consular Affairs page (dated 30 Dec 2015) says nationals of India who possess a valid resident/visitor visa (including an electronic one) or resident certificate (including a permanent one) issued by the U.S.A., Canada, Japan, the U.K., Schengen Agreement countries, Australia or New Zealand are eligible for the visa exemption program."
+        "stay": "14 days on a TAC, starting from the day after arrival; on a visitor visa, 14, 30, 60 or 90 days",
+        "note": "Visa: not visa-exempt.\nTravel Authorization Certificate (TAC): if you hold a valid visa or residence card from the US, UK, Canada, Australia, New Zealand, Japan, Korea or an EU/Schengen country (or one that expired under 10 years ago), or an ROC visa from the past 10 years, you can apply online. It permits a stay of 14 days, starting from the day after arrival, is valid 90 days with multiple entries, and allows at most six entries a calendar year.\nOtherwise: apply for a visitor visa at the Taipei Economic and Cultural Center in India.\neVisa: exists only for group tours with a Tourism Administration-designated agency, or business visits recommended by the Taiwan External Trade Development Council."
       },
       "checked": "2026-12-05"
     },
@@ -3078,11 +3080,13 @@
       "passport": "UK",
       "destination": "Libya",
       "fields": {
-        "note": "Visa: in advance only. There is no visa on arrival.\nE-visa: an official e-visa portal now exists but is new and unstable.\nEmbassy: Libyan missions issue visas only to residents of the country where the application is made (London handles UK residents).\nPassport: valid for the duration of your stay.\nProcessing: about 20 working days.",
+        "note": "Visa: in advance only. There is no visa on arrival.\nE-visa: an official e-visa portal now exists but is new and unstable.\nEmbassy: Libyan missions issue visas only to residents of the country where the application is made (London handles UK residents).\nPassport: valid at least 6 months.\nProcessing: about 20 working days.",
         "ext_cost": "Not applicable",
         "extension": "Not practically available",
-        "cost": "£200 (single-entry visitor visa, Libyan Embassy London; paid by bank transfer)"
-      }
+        "cost": "£200 (single-entry visitor visa, Libyan Embassy London; paid by bank transfer)",
+        "stay": "Up to 3 months from entry on an entry visa (Libyan entry and residence law of 1987); your visa referral note states the length of stay"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "US",
@@ -4404,8 +4408,10 @@
       "passport": "UK",
       "destination": "Cote d'Ivoire",
       "fields": {
-        "note": "Visa: eVisa required. Apply at snedai.com (pre-enrolment) at least 10 working days before travel (UK government advice). Biometrics are taken on arrival at Abidjan airport.\nYellow fever: certificate required for every arriving traveller aged 9 months and over."
-      }
+        "note": "Visa: eVisa required. Apply at snedai.com (pre-enrolment) at least 10 working days before travel (UK government advice). Biometrics are taken on arrival at Abidjan airport.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.",
+        "stay": "Up to 3 months"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "US",
@@ -8449,8 +8455,11 @@
       "passport": "NZ",
       "destination": "Turkmenistan",
       "fields": {
-        "note": "Visa: one of the hardest anywhere. You cannot get one without a letter of invitation certified by the State Migration Service, valid only 3 months from certification.\nTourists: those with no personal host must go through a Turkmen travel agency.\nAirport: a visa can be collected at Ashgabat airport, but only if you already hold the certified invitation. That is not visa on arrival in any useful sense."
-      }
+        "note": "Visa: one of the hardest anywhere. You cannot get one without a letter of invitation certified by the State Migration Service, valid only 3 months from certification.\nTourists: those with no personal host must go through a Turkmen travel agency.\nAirport: a visa can be collected at Ashgabat airport, but only if you already hold the certified invitation. That is not visa on arrival in any useful sense.",
+        "stay": "Per visa issued — the embassy fee tables list visa validity of up to 12 months",
+        "cost": "Regular fees: USD 35 (single entry, up to 10 days) to USD 385 (single entry, up to 12 months); multiple entry up to USD 515. Express service costs more"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "NZ",
@@ -8837,7 +8846,8 @@
       "passport": "US",
       "destination": "Yemen",
       "fields": {
-        "note": "Visa: tourist entry now runs through Yemen's e-visa portal (yemenevisa.org) via a Yemen-accredited travel agency. This means a group of 10 or more, or an agency-requested urgent visa. There is no independent visa on arrival.\nRegistration: register your passport if staying more than 14 days."
+        "note": "Visa: tourist entry now runs through Yemen's e-visa portal (yemenevisa.org) via a Yemen-accredited travel agency. This means a group of 10 or more, or an agency-requested urgent visa. There is no independent visa on arrival.\nRegistration: register your passport if staying more than 14 days.",
+        "stay": "30 days from arrival (Yemen's 1994 entry regulation; some nationalities may differ on a reciprocity basis)"
       }
     },
     {
@@ -9273,8 +9283,10 @@
       "passport": "UK",
       "destination": "Pakistan",
       "fields": {
-        "note": "Terrorism risk."
-      }
+        "note": "Terrorism risk.",
+        "stay": "Up to three months; extendable up to six months including the initial period"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "UK",
@@ -9360,7 +9372,9 @@
       "passport": "US",
       "destination": "Venezuela",
       "fields": {
-        "apply": "Not verified"
+        "apply": "Not verified",
+        "stay": "Up to 90 days; tourist visa valid 1 year, multiple entries",
+        "cost": "Not verified — the Barcelona consulate lists a €50 consular fee; none published for US applicants"
       }
     },
     {
@@ -10309,9 +10323,10 @@
       "destination": "Comoros",
       "fields": {
         "cost": "KMF 20,000 (16 to 45 days, single entry); the national tourism office says about €30 to 50",
-        "note": "Comoros's tax code (2023 edition, art. 405) lists an entry visa at KMF 6,000 up to 5 days, KMF 12,000 for 6 to 15 days and KMF 20,000 for 16 to 45 days (single entry). The national tourism office gives about €30 to 50 and says the stay is renewable. Confirm the amount on arrival."
+        "note": "Comoros's tax code (2023 edition, art. 405) lists an entry visa at KMF 6,000 up to 5 days, KMF 12,000 for 6 to 15 days and KMF 20,000 for 16 to 45 days (single entry). The national tourism office gives about €30 to 50 and says the stay is renewable. Confirm the amount on arrival.",
+        "stay": "Up to 45 days"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-05"
     },
     {
       "passport": "AU",
@@ -10461,7 +10476,8 @@
       "passport": "US",
       "destination": "Vietnam",
       "fields": {
-        "stay": "Up to 90 days"
+        "stay": "Up to 90 days",
+        "note": "eVisa required, except visa-free stays of up to 30 days on Phu Quoc Island only, when flying into Phu Quoc from abroad, directly or through the international transit lounge of a Vietnamese airport; you need a visa to travel on to the rest of Vietnam."
       }
     },
     {
@@ -10565,6 +10581,72 @@
       "destination": "Saint Kitts and Nevis",
       "fields": {
         "stay": "Up to 90 days (Saint Kitts's Washington embassy says the maximum stay is initially one month)"
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "DE",
+      "destination": "Saint Vincent and the Grenadines",
+      "fields": {
+        "stay": "Up to 90 days in any 6 months (German advice says visa-free for up to six months)"
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "IE",
+      "destination": "Uganda",
+      "fields": {
+        "stay": "Officials may give up to three months for tourism; recent practice has been one month"
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "NL",
+      "destination": "Tuvalu",
+      "fields": {
+        "stay": "Up to 30 days"
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "UK",
+      "destination": "Benin",
+      "fields": {
+        "stay": "Not verified as a stay — the e-visa is valid 30 or 90 days, whichever you choose to match your trip"
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "UK",
+      "destination": "Japan",
+      "fields": {
+        "visa": "voa",
+        "stay": "Up to 90 days",
+        "apply": "On arrival — you do not need to apply before you travel · gov.uk/foreign-travel-advice/japan",
+        "note": "No advance authorisation for UK citizens."
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "US",
+      "destination": "Afghanistan",
+      "fields": {
+        "stay": "Up to 30 days from entry (single entry)"
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "US",
+      "destination": "Bermuda",
+      "fields": {
+        "ext_cost": "Not verified"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Saudi Arabia",
+      "fields": {
+        "stay": "Up to 90 days in total during the visa's 1-year validity (multiple entry)"
       },
       "checked": "2026-12-05"
     }
