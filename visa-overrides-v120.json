@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T05:42:40Z",
+  "generated_at": "2026-12-05T07:15:09Z",
   "entries": [
     {
       "passport": "AU",
@@ -79,8 +79,10 @@
       "fields": {
         "apply": "The requirements must be sent to the nearest Diplomatic and Consular Representation to carry out the visa application procedure.",
         "note": "Foreigners who wish to enter El Salvador temporarily and who, according to the type of passport they hold, require a consular visa, must meet the requirements, based on the category of visa to be requested",
-        "visa": "vr"
-      }
+        "visa": "vr",
+        "stay": "Up to 90 days"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IN",
@@ -1661,6 +1663,15 @@
     },
     {
       "passport": "NZ",
+      "destination": "El Salvador",
+      "fields": {
+        "note": "Stay: The 90 days is a single allowance covering El Salvador, Guatemala, Honduras and Nicaragua together. Crossing between them does not reset the clock, and overstay is assessed regionally. Leaving the CA-4 area entirely starts a fresh period.\nNicaragua: As of 2026, Nicaragua now requires New Zealanders to hold a Visa Consultada under Disposición 002-2026. Even though Nicaragua is a CA-4 member, you cannot cross into it on this permit. Treat the practical free-movement zone as El Salvador, Guatemala and Honduras.",
+        "stay": "Up to 90 days, shared across the CA-4 region"
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "NZ",
       "destination": "Guam",
       "fields": {
         "note": "Visa: Guam counts as the United States for Visa Waiver Program purposes, so a New Zealander flies in on an approved ESTA and is admitted for up to 90 days.\nOther option: There is a separate Guam-CNMI waiver that gives only 45 days and only for Guam and the Northern Marianas. ESTA is the better route.\nFee: The ESTA fee is adjusted for inflation annually, so re-check it.",
@@ -3186,6 +3197,30 @@
       "destination": "Saudi Arabia",
       "fields": {
         "stay": "Up to 90 days in total during the visa's 1-year validity (multiple entry)"
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "AU",
+      "destination": "Antarctica",
+      "fields": {
+        "stay": "Per tour: most visitors go by ship, on voyages lasting from 10 days to several weeks. Best conditions on the Antarctic Peninsula: mid-November to early March",
+        "note": "Entry is arranged entirely through your tour operator, who holds the necessary permits under the Antarctic Treaty System; there is no independent visa process and no immigration authority to apply to directly. Best conditions for visiting the Antarctic Peninsula occur between mid-November and early March; East Antarctica visits take place in late December-March."
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "US",
+      "destination": "El Salvador",
+      "fields": {
+        "stay": "Up to 90 days"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Iraq",
+      "fields": {
+        "note": "Two regimes: Federal Iraq’s e-visa (evisa.iq) — 30-day stay, single or multiple entry; the Detroit consulate says it is valid for 30 days. The Kurdistan Region runs its own e-visa (visit.gov.krd) valid for the KRI only; neither admits you to the other. Register with the Residence Office after 10 days in-country."
       },
       "checked": "2026-12-05"
     }
