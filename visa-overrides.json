@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T04:30:41Z",
+  "generated_at": "2026-12-05T04:42:09Z",
   "entries": [
     {
       "passport": "AU",
@@ -773,10 +773,11 @@
       "passport": "NL",
       "destination": "Montserrat",
       "fields": {
-        "stay": "Set by the immigration officer on entry, up to 6 months",
+        "stay": "Up to 90 days without asking for an extension; the officer sets the period, up to 6 months",
         "note": "Visa-free. The southern part of the island, around the active Soufrière volcano, is uninhabitable after an earlier major eruption, and entry to it is forbidden. Access is via Antigua by ferry or helicopter.",
         "ext_cost": "$100 for a grant of extension of permit to remain as a visitor"
-      }
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "NL",
@@ -4153,8 +4154,10 @@
       "destination": "Burkina Faso",
       "fields": {
         "note": "Apply on the Ministry of Security's e-visa portal (visaburkina.bf) before travel; short-stay visas cap at 90 days. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
-        "cost": "XOF 66,000 (tourist visa, single or multiple entry)"
-      }
+        "cost": "XOF 66,000 (tourist visa, single or multiple entry)",
+        "stay": "Up to 90 days (if granted); a longer stay needs a long-stay visa or residence permit"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "NZ",
@@ -4177,37 +4180,47 @@
       "passport": "KR",
       "destination": "Burkina Faso",
       "fields": {
-        "note": "E-visa required; Korean passports have no exemption of any kind. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over."
-      }
+        "note": "E-visa required; Korean passports have no exemption of any kind. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "stay": "Up to 90 days; a longer stay needs a long-stay visa or residence permit"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "DE",
       "destination": "Burkina Faso",
       "fields": {
-        "note": "Visa: apply for the e-visa online before travel. Applications are no longer accepted at the Burkina Faso embassy, and \"Visa on Arrival\" is explicitly discouraged.\nEntry form: complete it online (it has a QR code). You can only start it from 72 hours before departure.\nYellow fever: certificate required for every arriving traveller aged 9 months and over."
-      }
+        "note": "Visa: apply for the e-visa online before travel. Applications are no longer accepted at the Burkina Faso embassy, and \"Visa on Arrival\" is explicitly discouraged.\nEntry form: complete it online (it has a QR code). You can only start it from 72 hours before departure.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.",
+        "stay": "Up to 90 days; a longer stay needs a long-stay visa or residence permit"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IN",
       "destination": "Burkina Faso",
       "fields": {
-        "note": "MEA lists Burkina Faso under its e-Visa table for Indian nationals, consistent with the universal visaburkina.bf requirement found for all other passports. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over."
-      }
+        "note": "MEA lists Burkina Faso under its e-Visa table for Indian nationals, consistent with the universal visaburkina.bf requirement found for all other passports. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "stay": "Up to 90 days; a longer stay needs a long-stay visa or residence permit"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "NL",
       "destination": "Burkina Faso",
       "fields": {
-        "note": "Apply via the Burkinese ministry e-visa portal or the Burkinese Embassy in Brussels. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over."
-      }
+        "note": "Apply via the Burkinese ministry e-visa portal or the Burkinese Embassy in Brussels. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "stay": "Up to 90 days; a longer stay needs a long-stay visa or residence permit"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IE",
       "destination": "Burkina Faso",
       "fields": {
         "note": "Ireland has no resident Embassy in Burkina Faso; emergency consular assistance is routed via the Irish Embassy in Senegal. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
-        "cost": "XOF 66,000 (tourist visa, single or multiple entry)"
-      }
+        "cost": "XOF 66,000 (tourist visa, single or multiple entry)",
+        "stay": "Up to 90 days; a longer stay needs a long-stay visa or residence permit"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "AU",
@@ -4407,9 +4420,10 @@
       "passport": "NL",
       "destination": "Cote d'Ivoire",
       "fields": {
-        "note": "Passport: valid 6+ months from the application date.\nUpload: the passport ID page, a round-trip flight booking, and an invitation letter or accommodation certificate. Missing any one means automatic rejection.\nYellow fever: certificate required of every arriving traveller aged 9 months and over.",
+        "note": "Passport: valid 6+ months on the e-visa application date, and still 6+ months when you leave Cote d'Ivoire.\nUpload: the passport ID page, a round-trip flight booking, and an invitation letter or accommodation certificate. Missing any one means automatic rejection.\nYellow fever: certificate required of every arriving traveller aged 9 months and over.",
         "stay": "Up to 3 months"
-      }
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IE",
@@ -4725,7 +4739,7 @@
       "passport": "NZ",
       "destination": "Mali",
       "fields": {
-        "note": "Visa: New Zealand residents can apply by email to Mali's embassy in Tokyo via the form above. The visa is emailed back, with no in-person visit or posted passport.\nResidence: this route is by residence, not passport. It does not apply if you live outside New Zealand, Australia, South Korea or the Philippines.\nExemption: Mali's exemption list covers ECOWAS states and a short list of others. New Zealand is not on it.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.",
+        "note": "Visa: for New Zealand residents, Mali's embassy in Tokyo may accept applications by mail or courier; send a return stamped envelope for the passport.\nResidence: this route is by residence, not passport. It does not apply if you live outside New Zealand, Australia, South Korea or the Philippines.\nExemption: Mali's exemption list covers ECOWAS states and a short list of others. New Zealand is not on it.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.",
         "ext_cost": "Not applicable",
         "apply": "For applicants residing in New Zealand, the Embassy of Mali in Tokyo may accept the application by mail or courier, with a return stamped envelope; pay the visa fee by bank transfer, in Japanese yen"
       }
@@ -4841,9 +4855,9 @@
       "passport": "CA",
       "destination": "Sierra Leone",
       "fields": {
-        "note": "Visa: Apply on the official e-visa portal before travel. Once approved, the visa is issued to you on arrival at the airport or border.\nGood to know: Sierra Leone's Ministry of Foreign Affairs says tourists can now obtain visas on arrival, and the Government of Canada also lists visa on arrival. Sierra Leone's embassy in Washington, which handles applicants from Canada, says a visa must be obtained before arriving. The pre-approved e-visa is the reliable route.\nFee: A separate USD 25 airport security fee is payable per passenger, arriving and departing.\nYellow fever: A vaccination certificate is required of every arriving traveller."
+        "note": "Visa: Apply on the official e-visa portal before travel. Once approved, the visa is issued to you on arrival at the airport or border.\nGood to know: Sierra Leone's Ministry of Foreign Affairs says tourists can now obtain visas on arrival, and the Government of Canada also lists visa on arrival. Sierra Leone's embassy in Washington, which handles applicants from Canada, says a visa must be obtained before arriving. The pre-approved e-visa is the reliable route.\nFee: A separate airport security fee is payable before arrival or departure, at the airport or online.\nYellow fever: A vaccination certificate is required of every arriving traveller.\nHealth form: You must complete a health declaration form online within 72 hours before you travel, to enter and to leave Sierra Leone. Keep your confirmation QR code or reference number to show customs and immigration."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-05"
     },
     {
       "passport": "NZ",
@@ -4935,9 +4949,10 @@
       "passport": "AU",
       "destination": "Togo",
       "fields": {
-        "note": "Visa: apply online at voyage.gouv.tg at least 7 working days before your flight. Togo no longer issues visas on arrival.\nExemption: African passport holders are exempt for stays of up to 30 days. Australia is not.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "note": "Visa: apply online at voyage.gouv.tg ideally at least six business days before arrival. Togo no longer issues visas on arrival.\nExemption: nationals of all African countries are exempt from visa requirements. Australia is not.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEntry form: all travellers entering or leaving Togo by air must complete the online immigration form on voyage.gouv.tg.",
         "stay": "1 to 15 days Single 25 000 Fr CFA 1 to 15 days Multiple 35 000 Fr CFA 16 to 30 days Multiple 45 000 Fr CFA 31 to 90 days Multiple 65 000 Fr CFA"
-      }
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "NZ",
@@ -5080,9 +5095,9 @@
       "passport": "UK",
       "destination": "Nigeria",
       "fields": {
-        "note": "Visa: eVisa required (visa on arrival discontinued May 2025). Apply at evisa.immigration.gov.ng before travel.\nBefore you fly: also complete the Landing Card and Health Declaration Form online within 72h of departure.\nYellow fever: certificate required. Infants aged 8 months or younger and adults aged 61 or older are exempt."
+        "note": "Visa: eVisa required (visa on arrival no longer available). Apply at evisa.immigration.gov.ng before travel.\nBefore you fly: complete the Nigeria Health Declaration Form online before boarding. Also complete the online landing card before entry.\nYellow fever: certificate required. Infants aged 8 months or younger and adults aged 61 or older are exempt."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-05"
     },
     {
       "passport": "KR",
@@ -5387,8 +5402,10 @@
       "passport": "KR",
       "destination": "Gambia",
       "fields": {
-        "note": "Visa: no visa, but Entry Clearance is needed. It is a pre-arrival authorisation approved through a host or sponsor in the Gambia, valid 30 days, and not obtainable on arrival.\nHost: must present the original approved copy before you arrive.\nFee: airport security fee USD 20 each way.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
-      }
+        "note": "Visa: Gambia Immigration lists South Korea as needing only Entry Clearance, not a visa. South Korea's foreign ministry says a 30-day single-entry visa on arrival is issued at the airport only to holders of an Entry Clearance obtained in advance. It is approved through a host or sponsor in the Gambia and is valid 30 days.\nHost: must present the original approved copy on or before your arrival.\nFee: airport security fee USD 20 each way.\nYellow fever: South Korea's embassy says vaccination is required before entry and you must carry the card.",
+        "cost": "10,000 Dalasi for a short-term visa of up to 30 days arranged through Korea's consular cooperator in the Gambia (7,000 Dalasi entry clearance stamp duty plus 3,000 Dalasi express fee)"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "DE",
@@ -5940,10 +5957,11 @@
       "passport": "AU",
       "destination": "Madagascar",
       "fields": {
-        "note": "Visa: on arrival at Ivato airport, or in advance from a Malagasy mission or the e-visa portal. Airport processing can be slow.\nBring: two blank passport pages and a return ticket.\nFree 15-day visa: For trips shorter than 15 days there's no visa fee, however you'll need to pay a 10 euro administration fee for border control formalities.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "note": "Visa: on arrival at Ivato airport, or in advance from a Malagasy mission or the e-visa portal. Airport processing can be slow.\nBring: two blank passport pages and a return ticket.\nFree 15-day visa: For trips shorter than 15 days there's no visa fee, however you'll need to pay a 10 euro administration fee for border control formalities.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola: all travellers entering Madagascar must complete the Health Declaration Form, given out by airlines, shipping companies or on arrival.",
         "stay": "up to 60 days",
         "cost": "For trips shorter than 15 days there's no visa fee, however you'll need to pay a 10 euro administration fee for border control formalities; USD 41 or EUR 35 (16 days to 30 days); USD 47 or EUR 40 (31 days to 60 days); or USD 59 or EUR 50 (61 days to 90 days). Prices are the same whether paid online in advance or on arrival."
-      }
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "CA",
@@ -8136,9 +8154,10 @@
       "passport": "NZ",
       "destination": "Northern Mariana Islands",
       "fields": {
-        "note": "Visa: the Northern Marianas count as the United States for Visa Waiver Program purposes, so a New Zealander travels on an approved ESTA and is admitted for up to 90 days.\nGuam-CNMI waiver: a separate waiver gives only 45 days for those islands alone.\nBefore you fly: an approved ESTA is needed before boarding, and an e-passport is mandatory.",
+        "note": "Visa: the Northern Marianas count as the United States for Visa Waiver Program purposes, so a New Zealander can travel on an approved ESTA and is admitted for up to 90 days.\nGuam-CNMI waiver: a separate waiver gives only 45 days for those islands alone, and since 29 November 2024 it needs a Guam-CNMI electronic travel authorization (G-CNMI ETA).\nBefore you fly: an approved ESTA, or a G-CNMI ETA under the Guam-CNMI waiver, is needed before boarding. An e-passport is mandatory for the Visa Waiver Program.",
         "stay": "45 days (G-CNMI) or 90 days (ESTA)"
-      }
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "NZ",
@@ -10275,7 +10294,8 @@
       "passport": "IN",
       "destination": "Australia",
       "fields": {
-        "stay": "Generally up to 3 months; up to 12 months in certain circumstances"
+        "stay": "Generally up to 3 months; up to 12 months in certain circumstances",
+        "note": "India is absent from both the ETA (601) and eVisitor (651) eligible-passport lists. Indian nationals must obtain a Visitor visa (subclass 600) Tourist stream in advance, not an instant electronic authority."
       }
     },
     {
