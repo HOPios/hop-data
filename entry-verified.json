@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T02:35:21.724Z",
+ "generated_at": "2026-12-05T03:03:02.036Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-05",
@@ -775,7 +775,7 @@
    "New Caledonia": "2026-12-05",
    "New Zealand": "2026-12-05",
    "Nicaragua": "2026-12-05",
-   "Niger": "2026-11-28",
+   "Niger": "2026-12-05",
    "Nigeria": "2026-12-05",
    "Niue": "2026-11-29",
    "Norfolk Island": "2026-11-15",
@@ -2735,18 +2735,19 @@
  "review_sentence": [],
  "stats": {
   "run_date": "2026-12-05",
-  "method": "page",
-  "pages": 1232,
-  "entries_checked": 2320,
-  "fetches": 1335,
-  "fetch_failures": 32,
-  "failure_rate": 0.024,
-  "unchanged": 2071,
-  "changed": 20,
-  "held": 1,
-  "unreachable_entries": 23,
-  "manual_waiting": 137,
-  "dates_moved": 1965,
-  "published": true
+  "destinations_checked": 2,
+  "fetches": 5,
+  "fetch_failures": 0,
+  "failure_rate": 0,
+  "sentences_checked": 22,
+  "sentences_found": 22,
+  "entries_checked": 2,
+  "dates_moved": 1,
+  "published": true,
+  "pages_read": {
+   "plain": 4,
+   "pdf": 1,
+   "browser": 0
+  }
  }
 }
