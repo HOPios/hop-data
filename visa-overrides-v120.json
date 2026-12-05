@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T05:14:57Z",
+  "generated_at": "2026-12-05T05:29:24Z",
   "entries": [
     {
       "passport": "AU",
@@ -22,7 +22,7 @@
       "passport": "AU",
       "destination": "Jordan",
       "fields": {
-        "stay": "Single-entry visas valid for 90 days",
+        "stay": "Up to 90 days (Australian advice: arrange a visa in advance to stay longer than 90 days)",
         "apply": "Single-entry visas valid for 90 days can be obtained at Amman's Queen Alia International Airport or at any border crossing. The visa fee must be paid for in cash at land border crossings. Exchange services and card facilities are available at the airport, but may not always be available at the land crossings.",
         "note": "Over 30 days: If you stay more than 30 days, you must register with the police."
       },
@@ -554,10 +554,9 @@
       "passport": "NZ",
       "destination": "Pakistan",
       "fields": {
-        "stay": "Three months validity and stay, double entry; extendable to a maximum of six months including the initial period. Visa on arrival is also available.",
+        "stay": "Up to three months, double entry; extendable to a maximum of six months including the initial period",
         "note": "Apply online in advance. New Zealand also appears on Pakistan's visa-on-arrival list, but that route should not be relied on — the same official pages read inconsistently and there is unconfirmed reporting that an on-arrival scheme was suspended. There is no visa-free entry. Applicants from 175 countries would be able to apply E-Visa, which will be augmented with Electronic Travel Authorization (ETA)"
-      },
-      "checked": "2026-11-13"
+      }
     },
     {
       "passport": "AU",
@@ -575,8 +574,10 @@
       "fields": {
         "apply": "Apply online before travel through Liberia's official visa-on-arrival system; Hop has no working official link at present",
         "note": "Visa: There is no Liberian embassy in New Zealand, so New Zealanders use the official online visa-on-arrival system. Apply and pay online before flying, and the sticker is issued at the airport. It is not a walk-up visa.\nYellow fever: A vaccination certificate is required of every arriving traveller aged 9 months and over.",
-        "cost": "USD 102.5, non-refundable"
-      }
+        "cost": "USD 102.5, non-refundable",
+        "stay": "Not verified — the airport officer sets the visa's validity (30 or 90 days); no permitted stay is published"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "CA",
@@ -1004,8 +1005,10 @@
       "passport": "NZ",
       "destination": "Congo",
       "fields": {
-        "note": "Confidence: Medium, stated in the ministry's own words.\nVisa: The Ministry of Foreign Affairs page for foreigners travelling to the Republic of the Congo states that most travellers need a visa, applied for as either a tourist or a business visa at the nearest Congolese embassy or consulate.\nExemptions: It publishes no exemption list, so New Zealand's position rests on that general statement rather than on being named.\nBring: Expect to need a valid passport, a photo, a letter of invitation and proof of accommodation.\nYellow fever: A vaccination certificate is required of every arriving traveller aged 9 months and over.\nFee and stay: Under Congo's 2017 entry law, a visitor's stay cannot exceed three months. Confirm the fee with the mission."
-      }
+        "note": "Confidence: Medium, stated in the ministry's own words.\nVisa: The Ministry of Foreign Affairs page for foreigners travelling to the Republic of the Congo states that most travellers need a visa, applied for as either a tourist or a business visa at the nearest Congolese embassy or consulate.\nExemptions: It publishes no exemption list, so New Zealand's position rests on that general statement rather than on being named.\nBring: Expect to need a valid passport, a photo, a letter of invitation and proof of accommodation.\nYellow fever: A vaccination certificate is required of every arriving traveller aged 9 months and over.\nFee and stay: Under Congo's 2017 entry law, a visitor's stay cannot exceed three months. Confirm the fee with the mission.",
+        "stay": "Up to 3 months"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IN",
@@ -1121,6 +1124,14 @@
       "fields": {
         "note": "No tourist visa for Group I nationals. Passport valid 6+ months. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk. The 90 days is an annual allowance, not per entry.",
         "stay": "30 days on entry; an extension can be requested, up to 90 days per calendar year"
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Bolivia",
+      "fields": {
+        "note": "Visa: New Zealand sits in Bolivia's Group I, which needs no tourist visa.\nStay: The stamp given is 30 days.\nExtension: Not verified — Supreme Decree 4828 allows visa or entry-authorisation holders up to 60 more days; no rule is stated for visa-free New Zealanders.\nYellow fever: A certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "extension": "Not verified — Supreme Decree 4828 allows visa or entry-authorisation holders up to 60 more days; no rule is stated for visa-free New Zealanders"
       }
     },
     {
@@ -1262,8 +1273,10 @@
       "destination": "Malawi",
       "fields": {
         "note": "Visa: apply for the e-visa online before travel. Visa on arrival is not confirmed for Indian passports.\nPassport: must be valid at least 6 months beyond arrival.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
-        "stay": "30 days on entry; may be extended for a further 60 days"
-      }
+        "stay": "30 days on entry; may be extended for a further 60 days",
+        "cost": "USD 50 (single entry) or USD 150 (multiple entry, 6 or 12 months), from the Brussels embassy fee table"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "CA",
@@ -1372,6 +1385,14 @@
       "fields": {
         "note": "Visa: Australia is not on the 15-day visa-exemption list. Apply for the e-visa (Autorização de Entrada) online with the Migration Service before travel (decided within 7 working days). The fee is paid at the border on arrival, not online.\nException: with a passport valid over three months and a valid Schengen or US visa, you can use the 15-day exemption.\nBring: a passport valid 3+ months beyond the stay, and a return ticket (mandatory).\nYellow fever: certificate needed only if you are aged 1 or over and arrive from, or transit through, a country with yellow fever risk.",
         "stay": "Not verified — entry authorisation (AE) needed; no stay length given"
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Sao Tome and Principe",
+      "fields": {
+        "note": "Visa: there is no São Toméan consulate to apply to, so travellers must get an entry authorisation online before flying. Visa on arrival is explicitly refused for people coming from countries with no São Toméan post.\nTiming: allow 7 working days.\nBring: a passport valid 3 months beyond the stay, return tickets, proof of accommodation and funds of about EUR 100 per day.\nPayment: made at the border.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk.",
+        "cost": "Not verified for the entry authorisation — the SMF FAQ gives 490,000 STD for a temporary tourism visa; pay at the border"
       }
     },
     {
@@ -1536,9 +1557,25 @@
     },
     {
       "passport": "IN",
+      "destination": "Armenia",
+      "fields": {
+        "note": "Visa: required for ordinary passports. Use the e-visa, or get a visa on arrival if you hold a valid visa or residence permit from the EU/Schengen states, the USA, Australia, New Zealand, South Korea, the UK, Canada, Russia or Japan, or a UAE, Saudi, Kuwait, Qatar, Bahrain or Oman residence permit.\nBring: without one of those, bring travel insurance, a return air ticket, an invitation letter and proof of funds.\nInsurance: travel/medical insurance is mandatory for the e-visa.",
+        "stay": "Up to 21 days or up to 120 days, by visa option"
+      }
+    },
+    {
+      "passport": "IN",
       "destination": "Colombia",
       "fields": {
         "note": "Visa: Visa V (Visitor) required, unless you hold a valid Schengen or US residence permit, or a Schengen or US visa with at least 180 days' validity left on arrival. Then you may be allowed in without a visa.\nTransit: a transit visa is needed even for direct airport transit.\nBefore you fly: Check-Mig online pre-registration is recommended.\nResolucion 5488 of 2022, article 3, literal C (as modified by Resolucion 3717 of 2023), lists India among the nationals who may be authorised to enter without a visa and stay temporarily if they hold a valid residence permit in a Schengen state or in the United States, or a Schengen or United States visa with a minimum validity of 180 days when entering Colombia."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "French Polynesia",
+      "fields": {
+        "note": "Visa: required in advance; not available on arrival.\nExemption: holders of a valid residence permit or valid long-stay (type D) visa from France or a Schengen state.\nPassport: valid 3+ months beyond departure, 2 blank pages, issued within the last 10 years.\nShow: accommodation, funds, a return or onward ticket and trip purpose.",
+        "stay": "Up to 3 months in any 6-month period"
       }
     },
     {
@@ -1626,12 +1663,30 @@
     },
     {
       "passport": "NZ",
+      "destination": "Kuwait",
+      "fields": {
+        "note": "Visa: New Zealand is on Kuwait's official list of nationalities that may get a visa at the border or online.\nStay: Official pages differ: the e-visa portal gives a tourist visa up to 90 days from entry; the embassy page gives airport visas one month.\nNot verified — the current fee. Check the portal before you fly.",
+        "stay": "Official pages differ: the e-visa portal gives a tourist visa up to 90 days from entry; the embassy page gives airport visas one month"
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "NZ",
       "destination": "Libya",
       "fields": {
         "note": "Visa: Libya's official e-visa portal is live and takes individual, agency and company applications, but it is new and unstable.\nSources: Be careful what you read elsewhere. Every Libyan embassy on Libya's own official mission register still publishes nothing about visas. The site most often cited for Libyan visa fees is not on that register at all and contradicts itself, so it is not used here.\nIn practice: Entry runs through an in-country sponsor or tour operator, tourist visas are not reliably issued, and you should not book on the assumption of getting one.",
         "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)"
       },
       "checked": "2026-12-05"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Morocco",
+      "fields": {
+        "note": "Visa: New Zealand is on the visa-exempt list on Morocco's Ministry of Foreign Affairs consular portal, listed as \"Nouvelle Zélande\" on its Liste des pays dont les ressortissants sont dispensés du visa d'entrée au Maroc.\nConditions: New Zealand carries no annotation on that list. That means no AEVM travel authorisation and no shortened stay, both of which the list flags where they apply (Mali, Congo-Brazzaville and Guinea need an AEVM; Hong Kong and the Maldives are capped at 30 days).\nStay: for all nationalities, the maximum duration of the tourist trip is 90 days. Under Moroccan law 02-03, stays of up to 90 days need no carte d'immatriculation.\nCheck: confirm your own case at acces-maroc.ma before flying.",
+        "stay": "Up to 90 days",
+        "extension": "Stays beyond 90 days require a carte d'immatriculation; to stay an additional 90 days, a request for an extension can be made at the nearest police station"
+      }
     },
     {
       "passport": "NZ",
@@ -2222,8 +2277,10 @@
       "fields": {
         "ext_cost": "$50 (Extension of Visitor's permission to be in Islands)",
         "extension": "Possible — on application to the Director, for a further period or periods not exceeding six months in aggregate from the date of the most recent entry",
-        "note": "New Zealand is on the Turks and Caicos visa-exempt list. The COVID-era travel authorisation was abolished in May 2022 and nothing has replaced it, so there is nothing to apply for. The Immigration Ordinance lets an immigration officer give a bona fide visitor a period not exceeding 90 days."
-      }
+        "note": "New Zealand is on the Turks and Caicos visa-exempt list. The COVID-era travel authorisation was abolished in May 2022 and nothing has replaced it, so there is nothing to apply for. The Immigration Ordinance lets an immigration officer give a bona fide visitor a period not exceeding 90 days.",
+        "stay": "Up to 90 days"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IE",
@@ -2426,9 +2483,10 @@
       "passport": "DE",
       "destination": "Suriname",
       "fields": {
-        "note": "Tourists need the online Entry Fee; other purposes need an e-visa. Passport must be valid 6+ months. Print and carry the approval. The entry form can only be filed from 7 days before departure."
+        "note": "Tourists need the online Entry Fee; other purposes need an e-visa. Passport must be valid 6+ months. Print and carry the approval. The entry form can only be filed from 7 days before departure.",
+        "stay": "Up to 90 days"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-05"
     },
     {
       "passport": "DE",
@@ -2491,7 +2549,8 @@
       "destination": "Japan",
       "fields": {
         "stay": "90, 30 or 15 days, as granted (or a set number of days up to 90)",
-        "note": "Not visa-exempt; e-Visa available. A multiple-entry temporary-visitor visa (tourism, business or visiting relatives or friends) allows stays of up to 90 days and is valid 5 years."
+        "note": "Not visa-exempt; e-Visa available. A multiple-entry temporary-visitor visa (tourism, business or visiting relatives or friends) allows stays of up to 90 days and is valid 5 years.",
+        "extension": "As a rule, only for genuinely unavoidable humanitarian or similar special reasons, such as medical treatment"
       }
     },
     {
@@ -2522,7 +2581,10 @@
       "passport": "IN",
       "destination": "Venezuela",
       "fields": {
-        "extension": "Possible — SAIME, with onward ticket; the 90-day stay can be extended by an equal period at the Interior Ministry's discretion"
+        "extension": "Possible — SAIME, with onward ticket; the 90-day stay can be extended by an equal period at the Interior Ministry's discretion",
+        "stay": "Up to 90 days",
+        "cost": "Not verified — the Barcelona consulate lists a €50 consular fee; none published for Indian applicants",
+        "note": "A Tourist Visa (T) is required in advance, with the standard nine-document checklist. The Barcelona consulate asks for a passport valid at least 6 months; not published for Indian applicants."
       }
     },
     {
@@ -2957,6 +3019,58 @@
         "apply": "In advance from a Syrian diplomatic mission, unless exempt; for visa questions contact the Syrian embassy in Brussels",
         "note": "Visa required. Contact the Syrian embassy in Brussels with questions about the visa."
       }
+    },
+    {
+      "passport": "AU",
+      "destination": "Bermuda",
+      "fields": {
+        "ext_cost": "Not verified"
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Grenada",
+      "fields": {
+        "stay": "As granted on entry — for example 14, 30, 60 or 90 days, or 6 months"
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "IE",
+      "destination": "Kuwait",
+      "fields": {
+        "stay": "Official pages differ: the e-visa portal gives a tourist visa up to 90 days from entry; the embassy page gives airport visas one month"
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Albania",
+      "fields": {
+        "stay": "Up to 90 days in any 180-day period"
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Dominican Republic",
+      "fields": {
+        "stay": "Up to 30 days as a tourist"
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "IN",
+      "destination": "Georgia",
+      "fields": {
+        "stay": "Varies by passport — select your passport on the e-Visa application page to check the days allowed"
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Saint Kitts and Nevis",
+      "fields": {
+        "stay": "Up to 90 days (Saint Kitts's Washington embassy says the maximum stay is initially one month)"
+      },
+      "checked": "2026-12-05"
     }
   ],
   "destinations": [
