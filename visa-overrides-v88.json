@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T14:33:40Z",
+  "generated_at": "2026-12-05T02:13:51Z",
   "entries": [
     {
       "passport": "AU",
@@ -23,8 +23,10 @@
       "destination": "Jordan",
       "fields": {
         "stay": "Single-entry visas valid for 90 days",
-        "apply": "Single-entry visas valid for 90 days can be obtained at Amman's Queen Alia International Airport or at any border crossing. The visa fee must be paid for in cash at land border crossings. Exchange services and card facilities are available at the airport, but may not always be available at the land crossings."
-      }
+        "apply": "Single-entry visas valid for 90 days can be obtained at Amman's Queen Alia International Airport or at any border crossing. The visa fee must be paid for in cash at land border crossings. Exchange services and card facilities are available at the airport, but may not always be available at the land crossings.",
+        "note": "Over 30 days: If you stay more than 30 days, you must register with the police."
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "AU",
@@ -161,8 +163,9 @@
       "destination": "Rwanda",
       "fields": {
         "cost": "Free for a 30-day visit (Commonwealth fee waiver); otherwise USD 50 single entry, USD 70 multiple entry. East Africa Tourist Visa USD 100",
-        "note": "Visa: Rwanda grants a visa on arrival to citizens of every country with no prior application, and has since 1 January 2018. Canadians get the V1 visitor visa.\nWhere to get it: you can also get it in advance online through Irembo, at an immigration office or at a Rwandan mission.\nFee: As a Commonwealth country, Canadians get the visa on arrival free for a 30-day visit.\nExtension: The East Africa Tourist Visa (class V11, USD 100) covers Kenya, Uganda and Rwanda. Rwanda's immigration directorate says it may be extended in exceptional circumstances, while Canada's travel advice says it cannot be extended.\nYellow fever: A certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
-      }
+        "note": "Visa: Rwanda grants a visa on arrival to citizens of every country with no prior application, and has since 1 January 2018. Canadians get the V1 visitor visa.\nWhere to get it: you can also get it in advance online through Irembo, at an immigration office or at a Rwandan mission.\nFee: As a Commonwealth country, Canadians get the visa on arrival free for a 30-day visit.\nExtension: The East Africa Tourist Visa (class V11, USD 100) covers Kenya, Uganda and Rwanda. Rwanda's immigration directorate says it may be extended in exceptional circumstances, while Canada's travel advice says it cannot be extended.\nYellow fever: A certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "UK",
@@ -445,7 +448,7 @@
       "fields": {
         "apply": "Online at evisamada.gov.mg, 1 week to 6 months ahead, or on arrival at the eVisa counters",
         "cost": "EUR 30 (1–15 days), EUR 35 (16–30), EUR 40 (31–60) or EUR 50 (61–90), on arrival",
-        "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+        "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola: if you have been in or transited through the DR Congo in the last 21 days, you will be refused entry, with few exceptions. If you have been in or transited through Kenya or Nigeria in the last 21 days, you must fill in and sign a health declaration and are monitored by phone after arrival."
       }
     },
     {
@@ -3454,9 +3457,9 @@
       "passport": "CA",
       "destination": "Togo",
       "fields": {
-        "note": "Visa: Togo no longer issues visa on arrival. Under the new law on the policing of foreigners, all visa applications are made online before arrival.\nGood to know: Visa exemption covers 55 African countries. Canada is on the visa-required list.\nBefore you fly: Apply at least 6 working days before arrival. Processing takes up to 5 working days.\nYellow fever: A certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+        "note": "Visa: Togo no longer issues visa on arrival. Under the new law on the policing of foreigners, all visa applications are made online before arrival.\nGood to know: Visa exemption covers 55 African countries. Canada is on the visa-required list.\nBefore you fly: Apply at least 6 working days before arrival. Processing takes up to 5 working days.\nYellow fever: A certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEntry form: The immigration procedures you must complete to enter or leave Togo are done online on the Togo Voyage platform (voyage.gouv.tg)."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-05"
     },
     {
       "passport": "KR",
@@ -3464,8 +3467,9 @@
       "fields": {
         "stay": "1 to 90 days, as applied for",
         "extension": "With the online visa there is no need to go to the national documentation office (DGDN) seven days after arrival to extend it",
-        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Pay online by bank card or TMoney/Flooz."
-      }
+        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Pay online by bank card or TMoney/Flooz.\nEntry form: All travellers entering or leaving Togo by air must complete the online immigration form. Show the airline the registration certificate when flying in, and the exit form certificate when flying out."
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IN",
@@ -3612,13 +3616,12 @@
       "passport": "IN",
       "destination": "Pakistan",
       "fields": {
-        "note": "A non-extendable tourist visa valid for 14 days is issued by the Pakistan High Commission, New Delhi through approved tour operators or travel agents.",
+        "note": "A non-extendable tourist visa valid for 14 days is issued by the Pakistan High Commission, New Delhi through approved tour operators or travel agents.\nPolice registration: report for police registration within 24 hours of entry, and before departure from or arrival at each later place you visit in Pakistan.",
         "stay": "14 days, not extendable",
         "apply": "Through approved tour operators or travel agents (Pakistan High Commission, New Delhi)",
         "extension": "Not possible",
         "cost": "The fee at present is Rs.15/- inclusive of all charges for issuance, extension or transit visas."
-      },
-      "checked": "2026-11-13"
+      }
     },
     {
       "passport": "AU",
@@ -3905,9 +3908,9 @@
       "destination": "Nigeria",
       "fields": {
         "apply": "Online at evisa.immigration.gov.ng",
-        "note": "Visa: get your Nigerian visa online before you travel. The Nigeria Immigration Service lists the Tourism Visa as an e-Visa class: single entry, 30 days.\nDocuments: return ticket, proof of accommodation and a bank statement.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.\nHealth form: complete the NCDC online Health Declaration Form before boarding, or on arrival if you cannot do it in advance."
+        "note": "Visa: get your Nigerian visa online before you travel. The Nigeria Immigration Service lists the Tourism Visa as an e-Visa class: single entry, 30 days.\nDocuments: return ticket, proof of accommodation and a bank statement.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.\nHealth form: complete the NCDC online Health Declaration Form before boarding, or on arrival if you cannot do it in advance.\nEntry form: foreign nationals must complete landing and departure cards before arriving and departing. You may be asked to show them at airports, including before boarding."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-05"
     },
     {
       "passport": "AU",
@@ -4804,19 +4807,19 @@
       "passport": "DE",
       "destination": "Togo",
       "fields": {
-        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Pay online by bank card or TMoney/Flooz.",
+        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Pay online by bank card or TMoney/Flooz.\nEntry form: Register online in advance; you receive a confirmation with a QR code. It must be shown at passport control on arrival, so carry a printout.",
         "stay": "1 to 15 days, 16 to 30 days or 31 to 90 days, as applied for"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-05"
     },
     {
       "passport": "IN",
       "destination": "Togo",
       "fields": {
-        "note": "Register on voyage.gouv.tg, preferably at least 7 working days before your flight. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Online payment by bank card or TMoney/Flooz only.",
+        "note": "Register on voyage.gouv.tg, preferably at least 7 working days before your flight. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Online payment by bank card or TMoney/Flooz only.\nEntry form: All travellers entering or leaving Togo by air must complete the online immigration form. Show the airline the registration certificate when flying in, and the exit form certificate when flying out.",
         "stay": "1 to 15 days, 16 to 30 days or 31 to 90 days, as applied for"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-05"
     },
     {
       "passport": "NL",
@@ -4829,10 +4832,10 @@
       "passport": "IE",
       "destination": "Togo",
       "fields": {
-        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Pay online by bank card or TMoney/Flooz.",
+        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Pay online by bank card or TMoney/Flooz.\nEntry form: The immigration procedures you must complete to enter or leave Togo are done online on the Togo Voyage platform.",
         "stay": "1 to 15 days, 16 to 30 days or 31 to 90 days, as applied for"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-05"
     },
     {
       "passport": "AU",
@@ -6075,8 +6078,9 @@
       "passport": "CA",
       "destination": "Papua New Guinea",
       "fields": {
-        "note": "Visa: Canada is on PNG's visa-on-arrival list. You can take the visa on arrival or lodge in advance through the ICA e-visa portal.\nNot on the list: mainland New Zealand, France and the United States are excluded by name, so do not read a New Zealand source across.\nFee: the tourist visa application fee itself is nil. The online route adds a service fee.\nBring: a confirmed onward or return ticket and evidence of funds.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk."
-      }
+        "note": "Visa: Canada is on PNG's visa-on-arrival list. You can take the visa on arrival or lodge in advance through the ICA e-visa portal.\nNot on the list: mainland New Zealand, France and the United States are excluded by name, so do not read a New Zealand source across.\nFee: the tourist visa application fee itself is nil. The online route adds a service fee.\nBring: a confirmed onward or return ticket and evidence of funds.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk.\nArrival card: complete the free online Digital Arrival Card (PNGDAC) up to 72 hours before you arrive. It is not a visa."
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "NZ",
@@ -6111,8 +6115,9 @@
       "passport": "DE",
       "destination": "Papua New Guinea",
       "fields": {
-        "note": "Germany is not on PNG's VOA list. German passport holders must apply in advance through the electronic visa portal. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk."
-      }
+        "note": "Germany is not on PNG's VOA list. German passport holders must apply in advance through the electronic visa portal. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk.\nArrival card: complete the free online Digital Arrival Card (PNGDAC) up to 72 hours before you arrive. It is not a visa."
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IN",
@@ -6132,14 +6137,15 @@
       "passport": "IE",
       "destination": "Papua New Guinea",
       "fields": {
-        "note": "Ireland is not on PNG's VOA list. Irish passport holders must apply in advance through the electronic visa portal. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk."
-      }
+        "note": "Ireland is not on PNG's VOA list. Irish passport holders must apply in advance through the electronic visa portal. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk.\nArrival card: complete the free online Digital Arrival Card (PNGDAC) up to 72 hours before you arrive. It is not a visa."
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "AU",
       "destination": "Rwanda",
       "fields": {
-        "note": "30-day tourist visa issued free on arrival for Commonwealth citizens — no prior application needed. Multiple-entry and East Africa Tourist visas carry fees. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "note": "30-day tourist visa issued free on arrival for Commonwealth citizens — no prior application needed. Multiple-entry and East Africa Tourist visas carry fees. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Permanent residents of Rwanda may be allowed in but may need to quarantine for 21 days."
       }
     },
     {
@@ -6168,22 +6174,24 @@
       "passport": "KR",
       "destination": "Rwanda",
       "fields": {
-        "note": "Visa: no prior application is required. South Korea is not a member of the African Union, the Commonwealth or La Francophonie, so South Korean citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "note": "Visa: no prior application is required. South Korea is not a member of the African Union, the Commonwealth or La Francophonie, so South Korean citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
       }
     },
     {
       "passport": "DE",
       "destination": "Rwanda",
       "fields": {
-        "note": "Fee: Germany is not a member of the African Union, the Commonwealth or La Francophonie, so German citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nVisa: no prior application is required.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
-      }
+        "note": "Fee: Germany is not a member of the African Union, the Commonwealth or La Francophonie, so German citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nVisa: no prior application is required.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IN",
       "destination": "Rwanda",
       "fields": {
-        "note": "Visa issued at the border for 30 days. As a Commonwealth country, India's visa-on-arrival fee is waived. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
-      }
+        "note": "Visa issued at the border for 30 days. As a Commonwealth country, India's visa-on-arrival fee is waived. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "NL",
@@ -6196,8 +6204,9 @@
       "passport": "IE",
       "destination": "Rwanda",
       "fields": {
-        "note": "Fee: Ireland left the Commonwealth in 1949 and is not a member of the African Union or La Francophonie, so Irish citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nVisa: no prior application is required.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
-      }
+        "note": "Fee: Ireland left the Commonwealth in 1949 and is not a member of the African Union or La Francophonie, so Irish citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nVisa: no prior application is required.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "AU",
@@ -10019,6 +10028,37 @@
         "note": "Comoros's tax code (2023 edition, art. 405) lists an entry visa at KMF 6,000 up to 5 days, KMF 12,000 for 6 to 15 days and KMF 20,000 for 16 to 45 days (single entry). The national tourism office gives about €30 to 50 and says the stay is renewable. Confirm the amount on arrival."
       },
       "checked": "2026-12-04"
+    },
+    {
+      "passport": "AU",
+      "destination": "Guam",
+      "fields": {
+        "note": "Two routes: the Guam-CNMI Visa Waiver Program gives 45 days with a separate electronic travel authorization (the G-CNMI ETA, the electronic Form I-736), for Guam and the Northern Marianas only. A standard ESTA gives 90 days and covers the United States, including Guam.\nEntry form: Before entering Guam, complete the mandatory electronic declaration form, available 72 hours before departure."
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "AU",
+      "destination": "Suriname",
+      "fields": {
+        "note": "NOT plain visa-free: Australians must buy Suriname's Entry Fee voucher online before departure and show it at check-in — airlines have checked it before boarding since 15 January 2024. Australia is not on the 21-country visa-required list and not CARICOM-exempt.\nEntry form: Entry Fee travellers must also fill in the ICF form at icf.sr."
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "IE",
+      "destination": "Laos",
+      "fields": {
+        "note": "Single-entry eVisa. Enter on the same passport used to apply, or entry may be refused. Ordinary passports only, valid more than 180 days from arrival. The tourist stay returned to 30 days on 1 January 2025.\nEntry form: Complete the Laos Digital Immigration Form (LDIF) within 3 days before arrival and again within 3 days before departure. It applies at Wattay (Vientiane), Luang Prabang and Pakse international airports and Lao-Thai Friendship Bridge I."
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "KR",
+      "destination": "Iraq",
+      "fields": {
+        "note": "Health: If your stay in Iraq will exceed 15 days, you must register on Iraq's electronic platform to book the date and place of your medical screening."
+      }
     }
   ],
   "destinations": [
