@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T04:58:31Z",
+  "generated_at": "2026-12-05T05:14:57Z",
   "entries": [
     {
       "passport": "AU",
@@ -104,8 +104,10 @@
       "passport": "IN",
       "destination": "Saint Lucia",
       "fields": {
-        "extension": "No extension in normal case."
-      }
+        "extension": "No extension in normal case.",
+        "stay": "Up to 6 weeks from the date of entry"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IN",
@@ -502,9 +504,10 @@
       "passport": "DE",
       "destination": "Gabon",
       "fields": {
-        "note": "Entry: by air only, at Léon Mba International Airport, Libreville. No land or sea entry.\nPassport: must be valid for at least three months after the visa expires.\nPhoto: colour, 35×45mm, taken within the last 6 months, no shadow.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.",
+        "note": "Entry: by air only, at Léon Mba International Airport, Libreville. No land or sea entry.\nPassport: German advice says it must be valid for at least three months after the visa expires; Gabon's e-visa page asks for at least six months' validity.\nPhoto: colour, 35×45mm, taken within the last 6 months, no shadow.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.",
         "stay": "Up to 90 days on a short-stay visa; e-visas are granted for 1 to 3 months single entry or 6 months multiple entry"
-      }
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "CA",
@@ -640,11 +643,12 @@
       "destination": "Pakistan",
       "fields": {
         "note": "A non-extendable tourist visa valid for 14 days is issued by the Pakistan High Commission, New Delhi through approved tour operators or travel agents.\nPolice registration: report for police registration within 24 hours of entry, and before departure from or arrival at each later place you visit in Pakistan.",
-        "stay": "14 days, not extendable",
+        "stay": "Non-extendable tourist visa valid for 14 days",
         "apply": "Through approved tour operators or travel agents (Pakistan High Commission, New Delhi)",
         "extension": "Not possible",
         "cost": "The fee at present is Rs.15/- inclusive of all charges for issuance, extension or transit visas."
-      }
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "NZ",
@@ -660,9 +664,10 @@
       "destination": "Liberia",
       "fields": {
         "apply": "Pre-apply online before travel at https://visaonarrival.lis.gov.lr, unless there is a Liberian embassy in your country, in which case apply there; visa on arrival is available only at Roberts International Airport (ROB) in Monrovia",
-        "note": "No Liberian mission operates in Australia, so apply through the Liberia Immigration Service visa-on-arrival portal before travel; the officer sets 30 or 90 days at entry. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over."
+        "note": "No Liberian mission operates in Australia, so apply through the Liberia Immigration Service visa-on-arrival portal before travel; the officer sets 30 or 90 days at entry. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "stay": "Not verified — the airport officer sets the visa's validity (30 or 90 days); no permitted stay is published"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-05"
     },
     {
       "passport": "NZ",
@@ -672,6 +677,24 @@
         "note": "Visa: There is no Liberian embassy in New Zealand, so New Zealanders use the official online visa-on-arrival system. Apply and pay online before flying, and the sticker is issued at the airport. It is not a walk-up visa.\nYellow fever: A vaccination certificate is required of every arriving traveller aged 9 months and over.",
         "cost": "USD 102.5, non-refundable"
       }
+    },
+    {
+      "passport": "CA",
+      "destination": "Liberia",
+      "fields": {
+        "apply": "Apply online before travel through Liberia's official visa-on-arrival system (Hop has no working official link at present) — apply at least 7 days before travel; the visa is issued on arrival at Roberts International",
+        "note": "Visa: the online pre-approved visa on arrival is the correct route for Canadians.\nWhy: Liberia's online portal excludes applicants whose country has a Liberian embassy. Liberia's own foreign ministry publishes its mission list, and no Liberian embassy or consulate in Canada is on it.\nApply: at least 7 days before your flight and no more than 3 months ahead. The approval is then valid 3 months.\nPassport: valid 6 months.\nYellow fever: vaccination certificate required of every arriving traveller aged 9 months and over."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Liberia",
+      "fields": {
+        "apply": "Online through Liberia's official visa-on-arrival system (Hop has no working official link at present); show the approval PDF (QR code) at the airport's Visa on Arrival counter",
+        "note": "Passport: valid at least 6 months.\nApply: 7 days to 3 months before travel. Approval is valid 3 months for a single visit, only at Roberts International Airport (ROB), Monrovia.\nAt the airport: fingerprints and face are captured.\nEmbassy: there is no Liberian embassy in South Korea.\nYellow fever: vaccination certificate required of every arriving traveller aged 9 months and over.",
+        "stay": "Not verified — the airport officer sets the visa's validity (30 or 90 days); no permitted stay is published"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "NL",
@@ -799,8 +822,10 @@
       "destination": "Cameroon",
       "fields": {
         "note": "A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over.",
-        "apply": "Apply online via the Cameroonian Government's E-visa system before departing for Cameroon"
-      }
+        "apply": "Apply online via the Cameroonian Government's E-visa system before departing for Cameroon",
+        "stay": "Cameroon's missions differ: its Madrid embassy gives a tourist visa a maximum of 30 days; its London High Commission lists a short-stay visa as 1–180 days"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "UK",
@@ -827,8 +852,10 @@
       "fields": {
         "note": "No exemption for ordinary Korean passports (diplomatic and official only); apply for the standard e-visa. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over.",
         "extension": "Only in cases of force majeure, as assessed by the Minister of External Relations, with the security service's agreement",
-        "ext_cost": "Not verified — no official fee published"
-      }
+        "ext_cost": "Not verified — no official fee published",
+        "stay": "Cameroon's missions differ: its Madrid embassy gives a tourist visa a maximum of 30 days; its London High Commission lists a short-stay visa as 1–180 days"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IN",
@@ -843,10 +870,13 @@
       "passport": "NL",
       "destination": "Cameroon",
       "fields": {
-        "note": "The e-visa is an approval; biometric enrolment and the physical visa stamp/sticker happen at the border post on arrival. Onward/return ticket required. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over.",
+        "note": "The e-visa is an approval: the visa is affixed at the embassy in The Hague if you can travel there, or you take the option of getting it at the border. Onward/return ticket required. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over.",
         "extension": "Only in cases of force majeure, as assessed by the Minister of External Relations, with the security service's agreement",
-        "ext_cost": "Not verified — no official fee published"
-      }
+        "ext_cost": "Not verified — no official fee published",
+        "stay": "Cameroon's missions differ: its Madrid embassy gives a tourist visa a maximum of 30 days; its London High Commission lists a short-stay visa as 1–180 days",
+        "apply": "Apply online at www.evisacam.cm; applicants who can travel to The Hague have the visa affixed at the Cameroon embassy, the other option is to get it at the border"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IE",
@@ -858,12 +888,31 @@
       }
     },
     {
+      "passport": "AU",
+      "destination": "Central African Republic",
+      "fields": {
+        "note": "Visa in advance from a CAR diplomatic mission — form, passport, photos and a letter of invitation. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over. There is no national CAR visa portal.",
+        "stay": "Set by the visa granted — short-stay visas are offered for 0-1 month or 45 days"
+      },
+      "checked": "2026-12-05"
+    },
+    {
       "passport": "UK",
       "destination": "Central African Republic",
       "fields": {
         "note": "Visa in advance from a CAR diplomatic mission (Paris handles UK applications) — form, passport, photos and a letter of invitation. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over. There is no national CAR visa portal.",
         "ext_cost": "Not applicable"
       }
+    },
+    {
+      "passport": "KR",
+      "destination": "Central African Republic",
+      "fields": {
+        "note": "Visa required; no exemption for Korean passports. There is no national visa portal — apply through the Central African Republic's Embassy in Paris, online or by paper form. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "stay": "Set by the visa granted — the CAR Embassy in Paris short-stay visa is for 1 to 30 days or 30 to 45 days",
+        "cost": "EUR 80 (1 to 30 days) or EUR 160 (30 to 45 days), plus EUR 20 for express (CAR Embassy in Paris form)"
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "AU",
@@ -875,10 +924,28 @@
       "checked": "2026-12-05"
     },
     {
+      "passport": "KR",
+      "destination": "Cote d'Ivoire",
+      "fields": {
+        "note": "Passport: valid 6+ months from the application date.\nUpload: the passport ID page, a round-trip flight booking, and an invitation letter or accommodation certificate. Missing any one means automatic rejection.\nYellow fever: vaccination certificate required of every arriving traveller aged 9 months and over.",
+        "stay": "Up to 3 months"
+      },
+      "checked": "2026-12-05"
+    },
+    {
       "passport": "DE",
       "destination": "Cote d'Ivoire",
       "fields": {
         "note": "Passport: valid 6+ months beyond the end of the requested stay.\nUpload: the passport ID page, a round-trip flight booking, and an invitation letter or accommodation certificate. Missing any one means automatic rejection.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.",
+        "stay": "Up to 3 months"
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "IN",
+      "destination": "Cote d'Ivoire",
+      "fields": {
+        "note": "Passport: valid 6+ months from the application date.\nUpload: the passport ID page, a round-trip flight booking, and an invitation letter or accommodation certificate. Missing any one means automatic rejection.\nYellow fever: vaccination certificate required of every arriving traveller aged 9 months and over.",
         "stay": "Up to 3 months"
       },
       "checked": "2026-12-05"
@@ -1079,9 +1146,10 @@
       "passport": "IN",
       "destination": "Congo",
       "fields": {
-        "note": "Which Congo: this is the Republic of the Congo (Brazzaville), not the DRC.\nVisa: no e-visa or visa on arrival. Get the visa in advance from a Congolese embassy or consulate.\nStay: the standard tourist/business visa is issued for 90 days (3 months), multiple entry.\nYellow fever: vaccination certificate required of every arriving traveller aged 9 months and over.",
+        "note": "Which Congo: this is the Republic of the Congo (Brazzaville), not the DRC.\nVisa: no e-visa or visa on arrival. Get the visa in advance from a Congolese embassy or consulate.\nStay: the Paris embassy issues the tourist visa for 2 weeks to 3 months, as the consulate decides, with single or multiple entry.\nYellow fever: vaccination certificate required of every arriving traveller aged 9 months and over.",
         "stay": "Up to 3 months"
-      }
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "IE",
@@ -1097,6 +1165,15 @@
       "destination": "Nigeria",
       "fields": {
         "note": "Visa: eVisa required (visa on arrival no longer available). Apply at evisa.immigration.gov.ng before travel.\nBefore you fly: complete the Nigeria Health Declaration Form online before boarding. Also complete the online landing card before entry.\nYellow fever: certificate required. Infants aged 8 months or younger and adults aged 61 or older are exempt."
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "KR",
+      "destination": "Nigeria",
+      "fields": {
+        "note": "Tourism e-Visa required. Two mandatory online forms: the Landing and Exit Card, and a health declaration. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "cost": "USD 40 single entry (Nigeria Immigration Service fee table)"
       },
       "checked": "2026-12-05"
     },
@@ -1122,6 +1199,13 @@
       "fields": {
         "note": "E-visa entry only via Malabo International Airport. Passport must be valid 6+ months from entry. There is no Equatorial Guinea mission in South Korea. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
         "stay": "Up to 90 days"
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Equatorial Guinea",
+      "fields": {
+        "note": "The e-visa is processed by VFS Global. Only Malabo International Airport is enabled. Passport valid 6+ months beyond the end of the trip. Equatorial Guinea's embassy in Berlin most recently did not consider itself responsible for issuing tourist visas. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over."
       }
     },
     {
@@ -1682,9 +1766,9 @@
       "passport": "NZ",
       "destination": "Chad",
       "fields": {
-        "note": "Visa: Since 2026 all Chad visa applications must be lodged online. New Zealand is not on Chad's visa-exemption list.\nApply: Apply at least 7 days before arrival and no more than 60 days ahead.\nYellow fever: A certificate is required.\nStay: The 30-day figure comes from an embassy page that predates the online-only change, so confirm when applying."
+        "note": "Visa: Since 2026 all Chad visa applications must be lodged online. New Zealand is not on Chad's visa-exemption list.\nApply: Apply at least 7 days before arrival and no more than 90 days ahead.\nYellow fever: A certificate is required.\nStay: The 30-day figure comes from an embassy page that predates the online-only change, so confirm when applying."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-05"
     },
     {
       "passport": "NZ",
@@ -2586,9 +2670,10 @@
       "passport": "IE",
       "destination": "Turks and Caicos Islands",
       "fields": {
-        "ext_cost": "Not verified — no extension fee published"
+        "ext_cost": "$50 for an extension of visitor's permission (Immigration Ordinance fee schedule)",
+        "stay": "Up to 90 days"
       },
-      "checked": "2026-12-03"
+      "checked": "2026-12-05"
     },
     {
       "passport": "IN",
@@ -2604,9 +2689,10 @@
       "passport": "KR",
       "destination": "Turks and Caicos Islands",
       "fields": {
-        "ext_cost": "Not verified — no extension fee published"
+        "ext_cost": "$50 for an extension of visitor's permission (Immigration Ordinance fee schedule)",
+        "stay": "Up to 90 days"
       },
-      "checked": "2026-12-03"
+      "checked": "2026-12-05"
     },
     {
       "passport": "KR",
@@ -2966,9 +3052,10 @@
       "destination": "Comoros",
       "fields": {
         "cost": "KMF 20,000 (16 to 45 days, single entry); the national tourism office says about €30 to 50",
-        "note": "Comoros's tax code (2023 edition, art. 405) lists an entry visa at KMF 6,000 up to 5 days, KMF 12,000 for 6 to 15 days and KMF 20,000 for 16 to 45 days (single entry). The national tourism office gives about €30 to 50 and says the stay is renewable. Confirm the amount on arrival."
+        "note": "Comoros's tax code (2023 edition, art. 405) lists an entry visa at KMF 6,000 up to 5 days, KMF 12,000 for 6 to 15 days and KMF 20,000 for 16 to 45 days (single entry). The national tourism office gives about €30 to 50 and says the stay is renewable. Confirm the amount on arrival.",
+        "stay": "Up to 45 days"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-05"
     },
     {
       "passport": "AU",
@@ -3291,6 +3378,26 @@
         "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)"
       },
       "checked": "2026-12-05"
+    },
+    {
+      "passport": "DE",
+      "destination": "Libya",
+      "fields": {
+        "stay": "Up to 3 months from entry on an entry visa (Libyan entry and residence law of 1987)",
+        "apply": "Germans living in Germany apply at the Libyan embassy in Berlin (German Foreign Office advice)",
+        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable."
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "NL",
+      "destination": "Syria",
+      "fields": {
+        "visa": "vr",
+        "stay": "Not verified — no official stay length published",
+        "apply": "In advance from a Syrian diplomatic mission, unless exempt; for visa questions contact the Syrian embassy in Brussels",
+        "note": "Visa required. Contact the Syrian embassy in Brussels with questions about the visa."
+      }
     }
   ],
   "destinations": [
