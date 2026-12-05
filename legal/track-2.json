@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "track": 2,
-  "version": 4,
-  "published": "2026-11-20",
+  "version": 5,
+  "published": "2026-12-05",
   "privacy": {
     "title": "Hop Privacy Policy",
     "subtitle": "You don’t need an account. Your trips, bookings and documents stay in Hop on your phone.",
-    "applies_from": "2026-11-20",
-    "version_line": "Version 4, applying from 20 November 2026",
+    "applies_from": "2026-12-05",
+    "version_line": "Version 5, applying from 5 December 2026",
     "body": [
       {
         "type": "paragraph",
@@ -22,7 +22,7 @@
       {
         "type": "paragraph",
         "lead": "What stays on your device.",
-        "text": "Your chosen passport; your settings and display choices (such as your theme, which tips you’ve already seen and whether Explore shows the map or the list, and whether usage counting is on); your saved trips and their details, including stops, places, notes and the bookings you add; your travel history (the countries you’ve been to, with any years and months you add); your currency picks and favourites; the last exchange rates Hop downloaded; the latest copy of these legal texts and which version you’ve agreed to; whether your Hop Premium subscription was active when Hop last checked and the date it runs to; the random Support ID described below, once it exists; Premium photos you have opened or saved; and a few technical settings. These are kept in Hop’s own storage on your phone. Photos and PDFs you attach to a stop, a trip or a booking (a visa, an approval, insurance, a booking confirmation) are kept there too."
+        "text": "Your chosen passport; your settings and display choices (such as your theme, which tips you’ve already seen and whether Explore shows the map or the list, and whether usage counting is on); your saved trips and their details, including stops, places, notes and the bookings you add; your travel history (the countries you’ve been to, with any years and months you add); your currency picks and favourites; the last exchange rates Hop downloaded; the latest copy of these legal texts and which version you’ve agreed to; whether your Hop Premium subscription was active when Hop last checked and the date it runs to; the random Support ID described below, once it exists; Premium photos you have opened or saved; and a few technical settings. These are kept in Hop’s own storage on your phone. Photos and PDFs you attach to a stop, a trip or a booking (a visa, an approval, insurance, a booking confirmation) are kept there too. If you use them, this includes your passport expiry dates, a second passport and the passport you pick for each stop, your visa reminders, and Schengen stays you add. None of this is sent to us."
       },
       {
         "type": "paragraph",
@@ -32,12 +32,12 @@
       {
         "type": "paragraph",
         "lead": "Backups and deleting.",
-        "text": "Your phone’s own backups (iCloud, or Google’s backup on Android, which is on by default for apps) may include copies of everything above; a locked document’s contents stay encrypted in a backup. How a backup is protected depends on your phone, its settings and the backup provider. Removing a stop, trip or booking removes its documents and attachments. Countries a trip added to your travel history stay there until you remove them. Deleting Hop or clearing its data removes Hop’s copy of everything above, but not copies in your phone’s backups, files you saved or shared, or the original photo or PDF you attached. We keep no other copy, so keep your own."
+        "text": "Your phone’s own backups (iCloud, or Google’s backup on Android, which is on by default for apps) may include copies of everything above; a locked document’s contents stay encrypted in a backup. How a backup is protected depends on your phone, its settings and the backup provider. Removing a stop, trip or booking removes its documents and attachments. Countries a trip or a Schengen stay added to your travel history stay there until you remove them. Deleting Hop or clearing its data removes Hop’s copy of everything above, but not copies in your phone’s backups, files you saved or shared, or the original photo or PDF you attached. If you use Back up trips in Settings, you get a file of your trips and passport details: your passport expiry dates and any second passport, the passport you picked for each stop, your visa reminders and the Schengen stays you added. You choose where it's saved, such as on your phone or in your own cloud storage, and it never comes to us. We keep no other copy, so keep your own."
       },
       {
         "type": "paragraph",
         "lead": "Network requests Hop makes.",
-        "text": "Hop’s screens and information are built into the app, so it works without a connection. When you’re online, Hop downloads public data files to keep its information current between app updates: government travel-advisory levels, entry-rule corrections, the dates on which Hop last checked each destination’s entry rules, the current version of these legal texts, and short in-app notices. They come from raw.githubusercontent.com (GitHub), or from a jsDelivr mirror if that fails. Hop also fetches exchange rates directly from ExchangeRate-API about once a day, with Frankfurter (European Central Bank rates) as a fallback. Like any web request, these send your IP address and standard technical details, such as the time and your device’s network software, to the provider, which handles them under its own privacy policy. Hop adds no personal information, trip details, documents or identifier to them. Offline, Hop uses the last rates and texts it saved, or the ones built into the app."
+        "text": "Hop’s screens and information are built into the app, so it works without a connection. When you’re online, Hop downloads public data files to keep its information current between app updates: government travel-advisory levels, entry-rule corrections, the dates on which Hop last checked each destination’s entry rules, the current version of these legal texts, passport validity, power socket and Schengen country data, switches that can turn new features off, and short in-app notices. They come from raw.githubusercontent.com (GitHub), or from a jsDelivr mirror if that fails. Hop also fetches exchange rates directly from ExchangeRate-API about once a day, with Frankfurter (European Central Bank rates) as a fallback. Like any web request, these send your IP address and standard technical details, such as the time and your device’s network software, to the provider, which handles them under its own privacy policy. Hop adds no personal information, trip details, documents or identifier to them. Offline, Hop uses the last rates and texts it saved, or the ones built into the app."
       },
       {
         "type": "paragraph",
@@ -47,7 +47,7 @@
       {
         "type": "paragraph",
         "lead": "Notifications.",
-        "text": "Hop can send you notifications. They are made on your phone from the same daily data; nothing about you or your trips is sent to us."
+        "text": "Hop can send you notifications. They are made on your phone from the same daily data; nothing about you or your trips is sent to us. Visa reminders are scheduled on your phone for the dates you pick."
       },
       {
         "type": "paragraph",
@@ -190,16 +190,16 @@
       }
     ],
     "change": "minor",
-    "summary": "Hop 1.2.3 counts a few more things: places opened from the Check tab or the destination of the day, official links tapped, trips created and stops added, whether Auto-fill worked, Redeem code taps, places marked as visited, whether Hop was opened offline, and downloads that fail. Still no ID, and you can turn counting off in Settings.",
+    "summary": "Hop 1.2.5 can keep passport expiry dates, a second passport, visa reminders and Schengen stays on your phone. None of it is sent to us. It also downloads three more public data files.",
     "what_changed": [
-      "Hop 1.2.3 counts a few more things: places opened from the Check tab or the destination of the day, official links tapped, trips created and stops added, whether Auto-fill worked, Redeem code taps, places marked as visited, whether Hop was opened offline, and downloads that fail. Still no ID, and you can turn counting off in Settings."
+      "Hop 1.2.5 can keep passport expiry dates, a second passport, visa reminders and Schengen stays on your phone. None of it is sent to us. It also downloads three more public data files."
     ]
   },
   "terms": {
     "title": "Hop Terms of Service",
     "subtitle": "The short version: Hop is a travel reference. Always confirm the rules with official sources before you book and again before you travel.",
-    "applies_from": "2026-11-20",
-    "version_line": "Version 4, applying from 20 November 2026",
+    "applies_from": "2026-12-05",
+    "version_line": "Version 5, applying from 5 December 2026",
     "body": [
       {
         "type": "heading",
@@ -716,8 +716,8 @@
   },
   "disclaimer": {
     "title": "Hop Disclaimer",
-    "applies_from": "2026-11-20",
-    "version_line": "Version 4, applying from 20 November 2026",
+    "applies_from": "2026-12-05",
+    "version_line": "Version 5, applying from 5 December 2026",
     "body": [
       {
         "type": "paragraph",
@@ -886,6 +886,23 @@
       "disclaimer": {
         "change": "minor",
         "applies_from": "2026-11-19"
+      }
+    },
+    {
+      "version": 4,
+      "applies_from": "2026-11-20",
+      "privacy": {
+        "change": "minor",
+        "summary": "Hop 1.2.3 counts a few more things: places opened from the Check tab or the destination of the day, official links tapped, trips created and stops added, whether Auto-fill worked, Redeem code taps, places marked as visited, whether Hop was opened offline, and downloads that fail. Still no ID, and you can turn counting off in Settings.",
+        "applies_from": "2026-11-20"
+      },
+      "terms": {
+        "change": "minor",
+        "applies_from": "2026-11-20"
+      },
+      "disclaimer": {
+        "change": "minor",
+        "applies_from": "2026-11-20"
       }
     }
   ]
