@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T07:34:01.491Z",
+ "generated_at": "2026-12-05T17:25:16.011Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-05",
@@ -709,6 +709,7 @@
    "Congo": "2026-12-05",
    "Cook Islands": "2026-11-16",
    "Costa Rica": "2026-12-05",
+   "Cote d'Ivoire": "2026-12-05",
    "Croatia": "2026-12-05",
    "Cuba": "2026-12-05",
    "Curaçao": "2026-12-05",
@@ -1814,7 +1815,6 @@
    "Israel": "2026-12-05",
    "Italy": "2026-12-05",
    "Jamaica": "2026-12-05",
-   "Japan": "2026-12-05",
    "Jersey": "2026-12-05",
    "Kazakhstan": "2026-12-05",
    "Kenya": "2026-12-05",
@@ -2760,6 +2760,7 @@
   "NL|Cocos (Keeling) Islands",
   "NL|Cook Islands",
   "NL|Egypt",
+  "NL|Malawi",
   "NL|Norfolk Island",
   "NL|Palau",
   "NL|Rwanda",
@@ -2810,17 +2811,17 @@
  "stats": {
   "run_date": "2026-12-05",
   "method": "page",
-  "pages": 1249,
+  "pages": 1248,
   "entries_checked": 2355,
-  "fetches": 1367,
-  "fetch_failures": 44,
-  "failure_rate": 0.0322,
-  "unchanged": 1904,
-  "changed": 19,
+  "fetches": 1365,
+  "fetch_failures": 27,
+  "failure_rate": 0.0198,
+  "unchanged": 2120,
+  "changed": 20,
   "held": 1,
   "unreachable_entries": 17,
   "manual_waiting": 137,
-  "dates_moved": 4,
+  "dates_moved": 1,
   "published": true
  }
 }
