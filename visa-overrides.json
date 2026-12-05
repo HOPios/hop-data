@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T07:15:09Z",
+  "generated_at": "2026-12-05T17:05:12Z",
   "entries": [
     {
       "passport": "AU",
@@ -1055,7 +1055,10 @@
       "destination": "Burundi",
       "fields": {
         "stay": "30 days from your arrival date",
-        "note": "Burundi issues a single-entry visa for 1 month, online, at Bujumbura airport or at its embassies, for USD 90. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over. Onward ticket required."
+        "note": "Visa: arrange it before travel, at the Burundian Embassy in Ottawa or online for a visa certificate. The embassy in Ottawa charges CAD 90 for each month of stay. A yellow fever vaccination certificate is required. Onward ticket required.",
+        "visa": "vr",
+        "cost": "CAD 90 for each month of stay",
+        "apply": "Before travel: at the Burundian Embassy in Ottawa, or online for a visa certificate at https://migration.gov.bi/Apply/"
       }
     },
     {
@@ -4462,9 +4465,10 @@
       "passport": "IE",
       "destination": "Cote d'Ivoire",
       "fields": {
-        "note": "Passport: valid 6+ months from the application date.\nUpload: the passport ID page, a round-trip flight booking, and an invitation letter or accommodation certificate. Missing any one means automatic rejection.\nYellow fever: vaccination certificate required for every arriving traveller aged 9 months and over.",
+        "note": "Passport: valid 6+ months from the application date and from the date of entry.\nUpload: the passport ID page, a round-trip flight booking, and an invitation letter or accommodation certificate. Missing any one means automatic rejection.\nYellow fever: vaccination certificate required to enter.",
         "stay": "Up to 3 months"
-      }
+      },
+      "checked": "2026-12-05"
     },
     {
       "passport": "AU",
@@ -8135,7 +8139,8 @@
       "passport": "NZ",
       "destination": "Maldives",
       "fields": {
-        "note": "Visa: free 30-day visa on arrival, for all nationalities.\nDeclaration: submit the IMUGA Traveller Declaration online within 96 hours before arrival, and again before departure. Both are compulsory.\nBring: a confirmed onward ticket, a prepaid booking at a registered property or sufficient funds, and a passport valid at least a month."
+        "note": "Visa: free 30-day visa on arrival, for all nationalities.\nDeclaration: submit the IMUGA Traveller Declaration online within 96 hours before arrival, and again before departure. Both are compulsory.\nBring: a confirmed onward ticket, a prepaid booking at a registered property or sufficient funds, and a passport valid at least a month.",
+        "stay": "Up to 30 days"
       }
     },
     {
@@ -10621,17 +10626,6 @@
       "checked": "2026-12-05"
     },
     {
-      "passport": "UK",
-      "destination": "Japan",
-      "fields": {
-        "visa": "voa",
-        "stay": "Up to 90 days",
-        "apply": "On arrival — you do not need to apply before you travel · gov.uk/foreign-travel-advice/japan",
-        "note": "No advance authorisation for UK citizens."
-      },
-      "checked": "2026-12-05"
-    },
-    {
       "passport": "US",
       "destination": "Afghanistan",
       "fields": {
@@ -10675,6 +10669,29 @@
       "destination": "Iraq",
       "fields": {
         "note": "Two regimes: Federal Iraq’s e-visa (evisa.iq) — 30-day stay, single or multiple entry; the Detroit consulate says it is valid for 30 days. The Kurdistan Region runs its own e-visa (visit.gov.krd) valid for the KRI only; neither admits you to the other. Register with the Residence Office after 10 days in-country."
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "AU",
+      "destination": "Maldives",
+      "fields": {
+        "stay": "Up to 30 days"
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Maldives",
+      "fields": {
+        "stay": "Up to 30 days"
+      },
+      "checked": "2026-12-05"
+    },
+    {
+      "passport": "IN",
+      "destination": "Maldives",
+      "fields": {
+        "stay": "Up to 30 days"
       },
       "checked": "2026-12-05"
     }
