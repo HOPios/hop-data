@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T04:32:36Z",
+  "generated_at": "2026-12-06T07:20:45Z",
   "entries": [
     {
       "passport": "AU",
@@ -277,6 +277,14 @@
       }
     },
     {
+      "passport": "DE",
+      "destination": "Burundi",
+      "fields": {
+        "stay": "30 days from your arrival date, or 3 days",
+        "note": "Visa required, issued only on arrival at Bujumbura airport. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.\nHealth form: fill it in online before or at entry. Its QR code is checked at Bujumbura airport; carry a screenshot of the QR code."
+      }
+    },
+    {
       "passport": "IN",
       "destination": "Taiwan",
       "fields": {
@@ -355,10 +363,11 @@
       "passport": "CA",
       "destination": "Singapore",
       "fields": {
-        "stay": "Set by ICA at the checkpoint and shown on your e-Pass; you can apply to ICA to extend it",
-        "note": "Visa: No visa required.\nStay: Singapore publishes no fixed visa-free period. An ICA officer decides the length of stay at the checkpoint and shows it on your visit pass.\nBefore you fly: The SG Arrival Card with health declaration is mandatory and free. Submit it within the 3 days before arrival, including the arrival day.",
-        "extension": "Possible — apply to ICA before your visit pass expires; assessed case by case"
-      }
+        "stay": "Up to 90 days, set by the officer at entry",
+        "note": "Visa: No visa required.\nStay: up to 90 days. An ICA officer sets the length of stay at the checkpoint and shows it on your visit pass.\nBefore you fly: The SG Arrival Card with health declaration is mandatory and free. Submit it within the 3 days before arrival, including the arrival day.",
+        "extension": "Possible — apply to ICA before your visit pass expires; assessed case by case by ICA"
+      },
+      "checked": "2026-12-06"
     },
     {
       "passport": "NZ",
