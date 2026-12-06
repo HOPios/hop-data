@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-06T07:03:42.106Z",
+ "generated_at": "2026-12-06T07:40:38.192Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-06",
@@ -1364,7 +1364,7 @@
    "Dominica": "2026-12-06",
    "Dominican Republic": "2026-12-06",
    "Ecuador": "2026-12-06",
-   "Egypt": "2026-12-03",
+   "Egypt": "2026-12-06",
    "El Salvador": "2026-12-06",
    "Equatorial Guinea": "2026-12-06",
    "Eritrea": "2026-12-06",
@@ -2665,8 +2665,6 @@
   }
  },
  "review": [
-  "AU|Montenegro",
-  "AU|Vietnam",
   "CA|Guinea-Bissau",
   "CA|Singapore",
   "DE|Burundi",
@@ -2675,7 +2673,6 @@
   "IE|Dominican Republic",
   "IE|Solomon Islands",
   "IN|Dominican Republic",
-  "NL|Egypt",
   "NL|Malawi",
   "US|Dominican Republic"
  ],
@@ -2686,14 +2683,14 @@
   "pages": 1253,
   "entries_checked": 2362,
   "fetches": 1374,
-  "fetch_failures": 28,
-  "failure_rate": 0.0204,
-  "unchanged": 2138,
-  "changed": 21,
+  "fetch_failures": 30,
+  "failure_rate": 0.0218,
+  "unchanged": 2107,
+  "changed": 19,
   "held": 1,
   "unreachable_entries": 23,
-  "manual_waiting": 139,
-  "dates_moved": 6,
+  "manual_waiting": 159,
+  "dates_moved": 0,
   "published": true
  }
 }
