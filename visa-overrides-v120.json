@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T01:49:35Z",
+  "generated_at": "2026-12-06T04:32:36Z",
   "entries": [
     {
       "passport": "AU",
@@ -779,13 +779,12 @@
       "passport": "NL",
       "destination": "Cameroon",
       "fields": {
-        "note": "The e-visa is an approval: the visa is affixed at the embassy in The Hague if you can travel there, or you take the option of getting it at the border. Onward/return ticket required. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over.",
+        "note": "The e-visa is an approval; biometric enrolment and the physical visa stamp/sticker happen at the border post on arrival. Onward/return ticket required. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over.",
         "extension": "Only in cases of force majeure, as assessed by the Minister of External Relations, with the security service's agreement",
         "ext_cost": "Not verified — no official fee published",
         "stay": "Cameroon's missions differ: its Madrid embassy gives a tourist visa a maximum of 30 days; its London High Commission lists a short-stay visa as 1–180 days",
         "apply": "Apply online at www.evisacam.cm; applicants who can travel to The Hague have the visa affixed at the Cameroon embassy, the other option is to get it at the border"
-      },
-      "checked": "2026-12-05"
+      }
     },
     {
       "passport": "IE",
@@ -1104,13 +1103,6 @@
       "fields": {
         "note": "E-visa entry only via Malabo International Airport. Passport must be valid 6+ months from entry. There is no Equatorial Guinea mission in South Korea. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
         "stay": "Up to 90 days"
-      }
-    },
-    {
-      "passport": "DE",
-      "destination": "Equatorial Guinea",
-      "fields": {
-        "note": "The e-visa is processed by VFS Global. Only Malabo International Airport is enabled. Passport valid 6+ months beyond the end of the trip. Equatorial Guinea's embassy in Berlin most recently did not consider itself responsible for issuing tourist visas. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over."
       }
     },
     {
@@ -1664,9 +1656,8 @@
       "passport": "NZ",
       "destination": "Chad",
       "fields": {
-        "note": "Visa: Since 2026 all Chad visa applications must be lodged online. New Zealand is not on Chad's visa-exemption list.\nApply: Apply at least 7 days before arrival and no more than 90 days ahead.\nYellow fever: A certificate is required.\nStay: The 30-day figure comes from an embassy page that predates the online-only change, so confirm when applying."
-      },
-      "checked": "2026-12-05"
+        "note": "Visa: Since 2026 all Chad visa applications must be lodged online. New Zealand is not on Chad's visa-exemption list.\nApply: Apply at least 7 days before arrival and no more than 60 days ahead.\nYellow fever: A certificate is required.\nStay: The 30-day figure comes from an embassy page that predates the online-only change, so confirm when applying."
+      }
     },
     {
       "passport": "NZ",
@@ -1681,9 +1672,10 @@
       "passport": "NZ",
       "destination": "Egypt",
       "fields": {
-        "note": "Visa: New Zealand is on Egypt's e-visa eligible list. Apply at least 7 days before departure.\nVisa on arrival: Nationals of New Zealand can also obtain a visa upon arrival at any Egyptian port of entry, per the Egyptian Consulate General in London.\nPassport: Must be valid 6+ months.\nDo not rely on: The often-quoted free South Sinai entry stamp for Sharm El Sheikh arrivals. The Egyptian Consulate General in London lists it only for UK, EU and US nationals."
+        "note": "Visa: New Zealand is on Egypt's e-visa eligible list. Apply at least 7 days before departure.\nVisa on arrival: Nationals of New Zealand can also obtain a visa upon arrival at any Egyptian port of entry, per the Egyptian Consulate General in London.\nPassport: Must be valid 6+ months.\nDo not rely on: The often-quoted free South Sinai entry stamp for Sharm El Sheikh arrivals. The Egyptian Consulate General in London lists it only for UK, EU and US nationals.",
+        "stay": "Up to 30 days (single-entry visa)"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-06"
     },
     {
       "passport": "NZ",
@@ -1792,10 +1784,9 @@
       "destination": "Turkmenistan",
       "fields": {
         "note": "Visa: one of the hardest anywhere. You cannot get one without a letter of invitation certified by the State Migration Service, valid only 3 months from certification.\nTourists: those with no personal host must go through a Turkmen travel agency.\nAirport: a visa can be collected at Ashgabat airport, but only if you already hold the certified invitation. That is not visa on arrival in any useful sense.",
-        "stay": "Per visa issued — the embassy fee tables list visa validity of up to 12 months",
+        "stay": "Per visa issued — 10 days to 6 months",
         "cost": "Regular fees: USD 35 (single entry, up to 10 days) to USD 385 (single entry, up to 12 months); multiple entry up to USD 515. Express service costs more"
-      },
-      "checked": "2026-12-05"
+      }
     },
     {
       "passport": "UK",
@@ -1970,7 +1961,7 @@
       "destination": "Venezuela",
       "fields": {
         "apply": "Not verified",
-        "stay": "Up to 90 days; tourist visa valid 1 year, multiple entries",
+        "stay": "90 days, multiple-entry tourist e-visa valid 1 year",
         "cost": "Not verified — the Barcelona consulate lists a €50 consular fee; none published for US applicants"
       }
     },
@@ -3221,9 +3212,8 @@
       "passport": "US",
       "destination": "Saudi Arabia",
       "fields": {
-        "stay": "Up to 90 days in total during the visa's 1-year validity (multiple entry)"
-      },
-      "checked": "2026-12-05"
+        "stay": "90 days per visit (1 year validity)"
+      }
     },
     {
       "passport": "AU",
@@ -3305,6 +3295,38 @@
       "fields": {
         "extension": "May be extended once, at a double fee, at the Director General's discretion",
         "ext_cost": "A double fee (Residence Law 76/2017, article 17); no amount published"
+      },
+      "checked": "2026-12-06"
+    },
+    {
+      "passport": "AU",
+      "destination": "Egypt",
+      "fields": {
+        "stay": "Up to 30 days (single-entry visa)"
+      },
+      "checked": "2026-12-06"
+    },
+    {
+      "passport": "IE",
+      "destination": "Egypt",
+      "fields": {
+        "stay": "Up to 30 days (single-entry visa)"
+      },
+      "checked": "2026-12-06"
+    },
+    {
+      "passport": "UK",
+      "destination": "Egypt",
+      "fields": {
+        "stay": "Up to 30 days (single-entry visa)"
+      },
+      "checked": "2026-12-06"
+    },
+    {
+      "passport": "US",
+      "destination": "Egypt",
+      "fields": {
+        "stay": "Up to 30 days (single-entry visa)"
       },
       "checked": "2026-12-06"
     }
