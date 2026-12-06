@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T17:05:12Z",
+  "generated_at": "2026-12-06T01:49:35Z",
   "entries": [
     {
       "passport": "AU",
@@ -2960,9 +2960,11 @@
       "passport": "CA",
       "destination": "Cameroon",
       "fields": {
-        "note": "Visa: the e-visa is now the only route. The postal embassy application is superseded, though Cameroon's Ottawa mission still publishes stale COVID-era postal instructions.\nHow it works: the online grant is a visa authorisation. If you live in the city where an embassy or consulate is, biometric enrolment and printing of the physical sticker happen there. If you live far from any post, you get a QR authorisation and the visa is put in your passport at the border post.\nBring: an onward or return ticket.\nYellow fever: certificate required for every arriving traveller aged 1 year and over.",
-        "apply": "https://evisacam.cm/ then enrol at the embassy or consulate if you live in the city where it is; if you live in an area far from any post you get a QR authorisation and the visa is put in your passport at the border post."
-      }
+        "note": "Visa: the e-visa is now the only route. Documents are uploaded and the fee is paid online at evisacam.cm.\nHow it works: the online grant is a visa authorisation. If you live in the city where an embassy or consulate is, biometric enrolment and printing of the physical sticker happen there. If you live far from any post, you get a QR authorisation and the visa is put in your passport at the border post.\nBring: an onward or return ticket.\nYellow fever: certificate required for every arriving traveller aged 1 year and over.",
+        "apply": "https://evisacam.cm/ then enrol at the embassy or consulate if you live in the city where it is; if you live in an area far from any post you get a QR authorisation and the visa is put in your passport at the border post.",
+        "stay": "Cameroon's missions differ: its Madrid embassy gives a tourist visa a maximum of 30 days; its London High Commission lists a short-stay visa as 1–180 days"
+      },
+      "checked": "2026-12-06"
     },
     {
       "passport": "KR",
@@ -6334,9 +6336,11 @@
       "passport": "NZ",
       "destination": "Papua New Guinea",
       "fields": {
-        "note": "Visa: New Zealand is explicitly excluded from PNG's visa-on-arrival list, by name. Only New Zealand's dependent territories (Cook Islands, Niue, Tokelau passports) qualify.\nBefore you fly: arrange the visa through a PNG mission.\nE-visa: the immigration authority's own pages disagree about whether New Zealanders can use the e-visa portal, so confirm the channel before applying.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk.\nBefore you fly: complete the free online Digital Arrival Card up to 72 hours before you arrive (pngdac.ica.gov.pg)."
+        "note": "Visa: New Zealand is explicitly excluded from PNG's visa-on-arrival list, by name. Only New Zealand's dependent territories (Cook Islands, Niue, Tokelau passports) qualify.\nBefore you fly: apply online through eVisa (evisa.ica.gov.pg) and receive your visa before you travel.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk.\nBefore you fly: complete the free online Digital Arrival Card up to 72 hours before you arrive (pngdac.ica.gov.pg).",
+        "visa": "ev",
+        "stay": "Up to 60 days, single entry"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-06"
     },
     {
       "passport": "UK",
@@ -8051,7 +8055,8 @@
       "passport": "NZ",
       "destination": "Iraq",
       "fields": {
-        "note": "Visa: Iraq suspended visa on arrival for New Zealanders. Get an e-visa before you fly.\nConflicting sources: One Iraqi consulate page still advertises visa on arrival at USD 75 and has not been withdrawn, so Iraq's own sources contradict each other. The e-visa is the later instruction.\nKurdistan Region: It runs a completely separate visa system (30 days, extendable to 90, about USD 72 online). The two systems are not interchangeable.\nHealth: If your stay in Iraq will exceed 15 days, you must register on Iraq's electronic platform to book the date and place of your medical screening."
+        "note": "Visa: Iraq suspended visa on arrival for New Zealanders. Get an e-visa before you fly.\nConflicting sources: One Iraqi consulate page still advertises visa on arrival at USD 75 and has not been withdrawn, so Iraq's own sources contradict each other. The e-visa is the later instruction.\nKurdistan Region: It runs a completely separate visa system (30 days, extendable to 90, about USD 72 online). The two systems are not interchangeable.\nHealth: If your stay in Iraq will exceed 15 days, you must register on Iraq's electronic platform to book the date and place of your medical screening.",
+        "extension": "May be extended once, at a double fee, at the Director General's discretion"
       }
     },
     {
@@ -10365,8 +10370,11 @@
       "passport": "KR",
       "destination": "Iraq",
       "fields": {
-        "note": "Health: If your stay in Iraq will exceed 15 days, you must register on Iraq's electronic platform to book the date and place of your medical screening."
-      }
+        "note": "Health: If your stay in Iraq will exceed 15 days, you must register on Iraq's electronic platform to book the date and place of your medical screening.",
+        "extension": "May be extended once, at a double fee, at the Director General's discretion",
+        "ext_cost": "A double fee (Residence Law 76/2017, article 17); no amount published"
+      },
+      "checked": "2026-12-06"
     },
     {
       "passport": "NL",
@@ -10694,6 +10702,42 @@
         "stay": "Up to 30 days"
       },
       "checked": "2026-12-05"
+    },
+    {
+      "passport": "DE",
+      "destination": "Anguilla",
+      "fields": {
+        "extension": "Possible — Extension of Stay Form 1-1 at the Immigration Department",
+        "ext_cost": "EC$150 (pro-rated for multiple-month extensions)"
+      },
+      "checked": "2026-12-06"
+    },
+    {
+      "passport": "IE",
+      "destination": "Iraq",
+      "fields": {
+        "extension": "May be extended once, at a double fee, at the Director General's discretion",
+        "ext_cost": "A double fee (Residence Law 76/2017, article 17); no amount published"
+      },
+      "checked": "2026-12-06"
+    },
+    {
+      "passport": "KR",
+      "destination": "Anguilla",
+      "fields": {
+        "extension": "Possible — Extension of Stay Form 1-1 at the Immigration Department",
+        "ext_cost": "EC$150 (pro-rated for multiple-month extensions)"
+      },
+      "checked": "2026-12-06"
+    },
+    {
+      "passport": "NL",
+      "destination": "Iraq",
+      "fields": {
+        "extension": "May be extended once, at a double fee, at the Director General's discretion",
+        "ext_cost": "A double fee (Residence Law 76/2017, article 17); no amount published"
+      },
+      "checked": "2026-12-06"
     }
   ],
   "destinations": [
