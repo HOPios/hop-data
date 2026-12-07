@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T07:20:45Z",
+  "generated_at": "2026-12-07T02:04:16Z",
   "entries": [
     {
       "passport": "AU",
@@ -4609,7 +4609,7 @@
       "passport": "CA",
       "destination": "Guinea-Bissau",
       "fields": {
-        "note": "Visa: required.\nVisa portal: Guinea-Bissau publishes no traveller-facing visa portal. The foreign ministry's visa page (mne.gw) says only that it is being updated.\nScam warning: at least one site styling itself the official e-visa openly declares it has no official mandate. Do not trust third-party 'official' Guinea-Bissau visa sites.\nPassport: valid at least 3 months.\nYellow fever: certificate required for every arriving traveller aged 1 year and over."
+        "note": "Visa: required.\nVisa portal: Guinea-Bissau publishes no traveller-facing visa portal. The foreign ministry's visa page (mne.gw) says only that it is being updated.\nScam warning: at least one site styling itself the official e-visa openly declares it has no official mandate. Do not trust third-party 'official' Guinea-Bissau visa sites.\nPassport: valid at least 6 months after the date you arrive in Guinea-Bissau.\nYellow fever: certificate required for every arriving traveller aged 1 year and over."
       }
     },
     {
@@ -7415,8 +7415,10 @@
       "passport": "DE",
       "destination": "Honduras",
       "fields": {
-        "note": "Passport: valid 6+ months from arrival.\nEntry stamp: make sure your passport is stamped. Some CA-4 land borders don't stamp, and a missing stamp can bring a fine of up to USD 250.\nPre-register: at prechequeo.inm.gob.hn before arrival and departure, and carry the confirmation.\nStay: the CA-4 allowance is 90 days from first entry. An extension is possible, up to 120 days in total in the CA-4 area."
-      }
+        "note": "Passport: valid 6+ months from arrival.\nEntry stamp: make sure your passport is stamped. Some CA-4 land borders don't stamp, and a missing stamp can bring a fine of up to USD 250.\nPre-register: at prechequeo.inm.gob.hn before arrival and departure, and carry the confirmation.\nStay: the CA-4 allowance is 90 days from first entry. An extension is possible, up to 120 days in total in Honduras. It does not automatically cover the whole CA-4 area: each country's migration authority decides.",
+        "extension": "Possible — at an INM office, up to 120 days in total in Honduras. It does not automatically cover the whole CA-4 area: each country's migration authority decides"
+      },
+      "checked": "2026-12-07"
     },
     {
       "passport": "DE",
