@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T02:04:16Z",
+  "generated_at": "2026-12-08T12:20:22Z",
   "entries": [
     {
       "passport": "AU",
@@ -2972,9 +2972,10 @@
         "ext_cost": "Not applicable",
         "extension": "Not practically available",
         "cost": "£200 (single-entry visitor visa, Libyan Embassy London; paid by bank transfer)",
-        "stay": "Up to 3 months from entry on an entry visa (Libyan entry and residence law of 1987); your visa referral note states the length of stay"
-      },
-      "checked": "2026-12-05"
+        "stay": "Up to 3 months from entry on an entry visa (Libyan entry and residence law of 1987); your visa referral note states the length of stay",
+        "visa": "ev",
+        "apply": "Online through Libya's E-Visa system with a registered Libyan tourism company as sponsor, or Libyan Embassy London · gov.uk/foreign-travel-advice/libya"
+      }
     },
     {
       "passport": "US",
@@ -6937,10 +6938,12 @@
       "passport": "CA",
       "destination": "Libya",
       "fields": {
-        "note": "Visa: must be obtained in advance. There is no visa on arrival.\nWhere to apply: visas are only issued to residents of the country where the application is made, so Canadians apply in person at the Embassy of Libya in Ottawa. Mail-in applications are not accepted.\nPassport: valid at least 6 months.\nProcessing: normally about 20 working days.\nConsular help: there is no Government of Canada office in Libya. Consular support runs from the Embassy of Canada in Tunis.",
-        "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)"
-      },
-      "checked": "2026-12-05"
+        "note": "Visa: must be obtained in advance. There is no visa on arrival.\nOnline: Libya's E-Visa site lists the tourist visa as open for online application. The sponsor, a tourism company, must be registered with the Passports, Nationality and Foreigners Affairs Authority and hold a delegate card, and a copy of its letter identifying the tourist group and the destination of the visit is uploaded to the system.\nFunds: for the e-visa, at least one thousand US dollars or its equivalent in a convertible currency.\nIn person: Canada's travel advice says visas are only issued to residents of the country where the application is made, so apply in person at a Libyan embassy or consulate. Mail-in applications are not accepted.\nPassport: valid at least 6 months.\nProcessing: normally about 20 working days for an embassy application.\nConsular help: there is no Government of Canada office in Libya. Consular support runs from the Embassy of Canada in Tunis.",
+        "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)",
+        "visa": "ev",
+        "cost": "CAD 102.50 one month single entry; CAD 205.00 three months; CAD 410.00 six months (embassy)",
+        "apply": "Online through Libya's E-Visa system with a registered Libyan tourism company as sponsor, or in person at the Embassy of Libya, Consular Section, 360 Albert Street, Suite 800, Ottawa, Ontario K1R 7X7"
+      }
     },
     {
       "passport": "CA",
@@ -7996,10 +7999,12 @@
       "passport": "NZ",
       "destination": "Libya",
       "fields": {
-        "note": "Visa: Libya's official e-visa portal is live and takes individual, agency and company applications, but it is new and unstable.\nSources: Be careful what you read elsewhere. Every Libyan embassy on Libya's own official mission register still publishes nothing about visas. The site most often cited for Libyan visa fees is not on that register at all and contradicts itself, so it is not used here.\nIn practice: Entry runs through an in-country sponsor or tour operator, tourist visas are not reliably issued, and you should not book on the assumption of getting one.",
-        "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)"
+        "note": "Visa: Libya's official e-visa portal lists the tourist visa as open for online application with a registered Libyan tourism company as sponsor, but it is new and unstable.\nSources: Be careful what you read elsewhere. Every Libyan embassy on Libya's own official mission register still publishes nothing about visas. The site most often cited for Libyan visa fees is not on that register at all and contradicts itself, so it is not used here.\nIn practice: Entry runs through an in-country sponsor or tour operator, tourist visas are not reliably issued, and you should not book on the assumption of getting one.",
+        "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)",
+        "visa": "ev",
+        "apply": "Online through Libya's E-Visa system with a registered Libyan tourism company as sponsor"
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "passport": "NZ",
@@ -9835,9 +9840,10 @@
       "passport": "AU",
       "destination": "Libya",
       "fields": {
-        "note": "Visa in advance only — there is no visa on arrival. An official e-visa portal now exists but is new and unstable, and Libyan missions issue visas only to residents of the country where the application is made. Passport valid 6 months; processing takes about 20 working days.\nOn arrival: you must register your passport with a police station."
-      },
-      "checked": "2026-12-04"
+        "note": "Visa in advance only — there is no visa on arrival. An official e-visa portal now exists but is new and unstable, and Libyan missions issue visas only to residents of the country where the application is made. Passport valid 6 months; processing takes about 20 working days.\nOn arrival: you must register your passport with a police station.",
+        "visa": "ev",
+        "apply": "Apply online at https://evisa.gov.ly (official, often unstable) with a registered Libyan tourism company as sponsor, or contact the nearest Libyan embassy"
+      }
     },
     {
       "passport": "AU",
@@ -10398,9 +10404,11 @@
       "passport": "IE",
       "destination": "Libya",
       "fields": {
-        "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)"
+        "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)",
+        "visa": "ev",
+        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority; there is no individual route. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable."
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "passport": "US",
@@ -10415,10 +10423,11 @@
       "destination": "Libya",
       "fields": {
         "stay": "Up to 3 months from entry on an entry visa (Libyan entry and residence law of 1987)",
-        "apply": "Germans living in Germany apply at the Libyan embassy in Berlin (German Foreign Office advice)",
-        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable."
+        "apply": "Online through Libya's E-Visa system with a registered Libyan tourism company as sponsor; Germans living in Germany apply at the Libyan embassy in Berlin (German Foreign Office advice)",
+        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable.",
+        "visa": "ev"
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "passport": "NL",
@@ -10650,6 +10659,31 @@
         "stay": "Up to 30 days (single-entry visa)"
       },
       "checked": "2026-12-06"
+    },
+    {
+      "passport": "IN",
+      "destination": "Libya",
+      "fields": {
+        "visa": "ev",
+        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority; there is no individual route. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Libya",
+      "fields": {
+        "visa": "ev",
+        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority; there is no individual route. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable."
+      },
+      "checked": "2026-12-08"
+    },
+    {
+      "passport": "NL",
+      "destination": "Libya",
+      "fields": {
+        "visa": "ev",
+        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority; there is no individual route. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable."
+      }
     }
   ],
   "destinations": [
