@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T09:51:25.543Z",
+ "generated_at": "2026-12-08T07:16:48.211Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-07",
@@ -750,7 +750,7 @@
    "Eritrea": "2026-12-07",
    "Estonia": "2026-12-07",
    "Eswatini": "2026-12-07",
-   "Ethiopia": "2026-12-07",
+   "Ethiopia": "2026-12-08",
    "Falkland Islands": "2026-12-07",
    "Faroe Islands": "2026-12-07",
    "Fiji": "2026-12-07",
@@ -1481,7 +1481,7 @@
    "Panama": "2026-12-07",
    "Papua New Guinea": "2026-12-07",
    "Paraguay": "2026-12-07",
-   "Peru": "2026-12-07",
+   "Peru": "2026-12-08",
    "Philippines": "2026-12-07",
    "Pitcairn Islands": "2026-12-07",
    "Poland": "2026-12-07",
@@ -2707,19 +2707,20 @@
  ],
  "review_sentence": [],
  "stats": {
-  "run_date": "2026-12-07",
-  "method": "page",
-  "pages": 1254,
-  "entries_checked": 2362,
-  "fetches": 1373,
-  "fetch_failures": 33,
-  "failure_rate": 0.024,
-  "unchanged": 2191,
-  "changed": 14,
-  "held": 1,
-  "unreachable_entries": 22,
-  "manual_waiting": 55,
-  "dates_moved": 5,
-  "published": true
+  "run_date": "2026-12-08",
+  "destinations_checked": 2,
+  "fetches": 4,
+  "fetch_failures": 0,
+  "failure_rate": 0,
+  "sentences_checked": 21,
+  "sentences_found": 21,
+  "entries_checked": 2,
+  "dates_moved": 2,
+  "published": true,
+  "pages_read": {
+   "plain": 2,
+   "pdf": 0,
+   "browser": 2
+  }
  }
 }
