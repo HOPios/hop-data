@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T12:20:22Z",
+  "generated_at": "2026-12-08T12:30:36Z",
   "entries": [
     {
       "passport": "AU",
@@ -791,7 +791,7 @@
       "passport": "AU",
       "destination": "Saint Vincent and the Grenadines",
       "fields": {
-        "stay": "90 days from your arrival date",
+        "stay": "Up to 3 months",
         "note": "No visa — only ten nationalities need one. Australians get a three-month Visitor's Permit on arrival."
       }
     },
@@ -799,7 +799,7 @@
       "passport": "US",
       "destination": "Saint Vincent and the Grenadines",
       "fields": {
-        "stay": "180 days from your arrival date"
+        "stay": "Up to 6 months"
       }
     },
     {
@@ -820,7 +820,7 @@
       "passport": "NZ",
       "destination": "Saint Vincent and the Grenadines",
       "fields": {
-        "stay": "90 days from your arrival date",
+        "stay": "Up to 3 months",
         "note": "New Zealand is not on the list of nationalities requiring an entry visa. New Zealanders get a three-month Visitor's Permit on arrival. Extensions are bought monthly at the immigration office."
       }
     },
@@ -835,7 +835,7 @@
       "passport": "KR",
       "destination": "Saint Vincent and the Grenadines",
       "fields": {
-        "stay": "90 days from your arrival date"
+        "stay": "Up to 3 months"
       }
     },
     {
@@ -849,7 +849,7 @@
       "passport": "IN",
       "destination": "Saint Vincent and the Grenadines",
       "fields": {
-        "stay": "90 days from your arrival date"
+        "stay": "Up to 3 months"
       }
     },
     {
@@ -1274,7 +1274,8 @@
       "passport": "NL",
       "destination": "Lebanon",
       "fields": {
-        "stay": "30 days from your arrival date, extendable to 90 days in total"
+        "stay": "30 days from your arrival date, extendable to 90 days in total",
+        "note": "Tourist visa on arrival at the airport — free, valid 1 month, extendable to 3. Passport must be valid at least 6 months from arrival. A previous stay in Israel can be a reason to refuse entry."
       }
     },
     {
@@ -6332,7 +6333,7 @@
       "passport": "NL",
       "destination": "Rwanda",
       "fields": {
-        "note": "Visa: the Netherlands is not a member of the African Union, the Commonwealth or La Francophonie. Dutch citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nApply: no prior application is required.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
+        "note": "Visa: the Netherlands is not a member of the African Union, the Commonwealth or La Francophonie. Dutch citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nApply: no prior application is required.\nYellow fever: certificate required.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you may be refused entry. Foreign residents of Rwanda may face different rules."
       }
     },
     {
@@ -10414,9 +10415,11 @@
       "passport": "US",
       "destination": "Libya",
       "fields": {
-        "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)"
-      },
-      "checked": "2026-12-05"
+        "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)",
+        "visa": "ev",
+        "apply": "Online at https://evisa.gov.ly (official, unstable) with a registered Libyan tourism company as sponsor, or contact the Libyan Embassy in Washington, D.C.",
+        "note": "Visa in advance only — there is no visa on arrival. An official e-visa portal now exists but is new and unstable, and Libyan missions issue visas only to residents of the country where the application is made. Passport valid 6 months; processing takes about 20 working days."
+      }
     },
     {
       "passport": "DE",
@@ -10472,7 +10475,8 @@
       "passport": "IN",
       "destination": "Dominican Republic",
       "fields": {
-        "stay": "Up to 30 days as a tourist"
+        "stay": "Up to 30 days as a tourist",
+        "note": "Visa required in advance, through the Dominican Embassy in New Delhi. Most visa types need a Police Clearance Certificate and Spanish translations of supporting documents. Every traveller entering or leaving the Dominican Republic, foreign or Dominican, must complete the online E-Ticket (eticket.migracion.gob.do), once for arrival and once for departure, before passing immigration, and show its QR code."
       },
       "checked": "2026-12-05"
     },
@@ -10683,6 +10687,34 @@
       "fields": {
         "visa": "ev",
         "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority; there is no individual route. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Dominican Republic",
+      "fields": {
+        "note": "Visa-free 30 days — tourist card previously required but bilateral agreement allows UK passport-only entry (valid to 31 Dec 2026, rules may change after). Extendable to 120 days. Must show onward ticket. Every traveller entering or leaving the Dominican Republic, foreign or Dominican, must complete the online E-Ticket (eticket.migracion.gob.do), once for arrival and once for departure, before passing immigration, and show its QR code."
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Dominican Republic",
+      "fields": {
+        "note": "US$10 tourist card. Every traveller entering or leaving the Dominican Republic, foreign or Dominican, must complete the online E-Ticket (eticket.migracion.gob.do), once for arrival and once for departure, before passing immigration, and show its QR code."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "South Korea",
+      "fields": {
+        "note": "Visa-free for 90 days. K-ETA waived until 31 Dec 2026, mandatory from 1 Jan 2027. A Korea Electronic Arrival Card is required for tourist arrivals without a K-ETA."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "South Korea",
+      "fields": {
+        "note": "The Netherlands' own government page (nederlandwereldwijd.nl) confirms visa-free travel to South Korea either way, but a K-ETA is required from 1 Jan 2027 onward. A Korea Electronic Arrival Card is required for tourist arrivals without a K-ETA."
       }
     }
   ],
