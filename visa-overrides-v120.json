@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T12:33:37Z",
+  "generated_at": "2026-12-09T12:34:06Z",
   "entries": [
     {
       "passport": "AU",
@@ -1636,6 +1636,14 @@
     },
     {
       "passport": "CA",
+      "destination": "Guatemala",
+      "fields": {
+        "note": "Stay: CA-4 zone. The 90 days is shared with El Salvador, Honduras and Nicaragua.\nEntry form: an electronic traveller declaration exists. Not verified — that it must be completed before arriving and again before leaving.\nGood to know: Guatemala's own government sites could not be reached, so this rests on the Government of Canada plus El Salvador's CA-4 harmonised table, which records no divergent treatment for Canada.",
+        "apply": "Not required. An electronic declaration exists (Not verified — whether it must be completed before arrival and before departure)"
+      }
+    },
+    {
+      "passport": "CA",
       "destination": "Indonesia",
       "fields": {
         "note": "Visa: Canadians are not visa-exempt for Indonesia. You use the visa on arrival, which can be bought online in advance as an e-VOA or at the counter at an approved entry point. It is eligible for conversion into another type of stay permit through a bridging visa mechanism.\nGood to know: the visa on arrival is Indonesia's B1 Tourism Visitor Visa, at IDR 500,000 for 30 days.\nCustoms: an electronic customs declaration is also required of all international arrivals."
@@ -1681,6 +1689,13 @@
     },
     {
       "passport": "CA",
+      "destination": "Philippines",
+      "fields": {
+        "note": "Visa: Canadians enter visa-free for up to 30 days under Executive Order 408.\nPassport: Valid at least 6 months beyond the intended stay. You also need a return or onward ticket.\nGood to know: Admission is at the Bureau of Immigration's discretion.\nBefore you fly: eTravel registration is mandatory for arriving passengers, with official exceptions such as foreign diplomats and holders of diplomatic or official passports. It can only be filed within the 72 hours before arrival and is free on the official website.\nScam warning: Other websites that offer to fill it in for you are not operated by the Government of the Philippines and may charge a fee."
+      }
+    },
+    {
+      "passport": "CA",
       "destination": "Saint Lucia",
       "fields": {
         "note": "Visa: Canada is named on the Department of External Affairs schedule as not requiring a visa.\nStay: 6 weeks, not three months. That is shorter than most of the Caribbean and easy to get wrong.\nBring: A return ticket is explicitly required of all visitors.\nBefore you fly: Complete the online customs and immigration form at travelslu.govt.lc. The official launch notice sets no time limit on early submission. Show the emailed receipt on arrival.",
@@ -1703,6 +1718,20 @@
         "note": "Stay: Canada gets an unusually generous allowance. The K-ETA eligible-countries table lists Canada at six months, where most nationalities get 90 days.\nBefore you fly: The K-ETA is currently waived. The Ministry of Justice extended the temporary exemption to 31 December 2027.\nFee: Unless it is extended again, the K-ETA requirement returns after 31 December 2027 at 10,000 KRW (about USD 7-8).\nGood to know: You can still apply for one voluntarily if you want the pre-approval."
       },
       "checked": "2026-12-09"
+    },
+    {
+      "passport": "CA",
+      "destination": "Taiwan",
+      "fields": {
+        "note": "Visa: Canada is named on Taiwan's visa-exempt list. Canadian and UK passport holders get an extension right most nationalities don't have.\nPassport: Valid at least six months. You need a confirmed return or onward ticket.\nBefore you fly: The free Taiwan Arrival Card is for foreign nationals without an Alien Resident Certificate, Resident Visa or Diplomatic ID card.\nScam warning: Other websites that offer to submit the application for you are not operated by the Government of Taiwan and may charge an additional fee."
+      }
+    },
+    {
+      "passport": "CA",
+      "destination": "Timor-Leste",
+      "fields": {
+        "note": "Visa: A visa on arrival is available to travellers of any nationality except those covered by a visa-waiver agreement. Canada is not in that waiver group.\nGood to know: It is single entry, except for travellers to Oecussi, who may receive multiple entries.\nBefore you travel: complete and submit the official declaration online, up to 3 days before travel."
+      }
     },
     {
       "passport": "CA",
@@ -1953,6 +1982,13 @@
     },
     {
       "passport": "NZ",
+      "destination": "South Africa",
+      "fields": {
+        "note": "Passport: must have at least two unused pages for stamps and be valid at least 30 days beyond your intended departure. Both cause real refusals.\nAuthorisation: South Africa's new travel authorisation is for visa-required nationalities only, so New Zealanders do not need one.\nTraveller declaration: new from 1 July 2026, everyone entering or leaving must submit an online traveller declaration no more than 24 hours before departure. It is a customs form, not an entry permit, and it is free."
+      }
+    },
+    {
+      "passport": "NZ",
       "destination": "South Korea",
       "fields": {
         "note": "Visa: visa-free entry for 90 days is permanent under the Korea–New Zealand agreement.\nK-ETA: visa-free travellers normally need one, but it has been waived for New Zealand since April 2023. That exemption runs only to 31 December 2027 and has been extended before. Re-check before booking anything after 31 December 2027. If it lapses, you need a K-ETA before boarding.\nVoluntary K-ETA: you may apply for one meanwhile, but the only benefit is skipping the arrival card and the fee is non-refundable."
@@ -1966,6 +2002,13 @@
         "note": "Coded as an authorisation rather than visa-free deliberately. Suriname abolished the visa for most nationalities in 2022 and replaced it with a compulsory Entry Fee — you buy the voucher online before departure and show it at check-in, so calling it visa-free would mislead you into boarding without it. New Zealand is not on the 21-country visa-required list. There is no tourist card for New Zealanders.\nEntry form: Entry Fee travellers must also fill in the ICF form at icf.sr."
       },
       "checked": "2026-12-05"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Taiwan",
+      "fields": {
+        "note": "Visa: visa-exempt for 90 days, counted from the day after arrival. It cannot be extended for New Zealanders. Only Canadian and British passport holders can extend.\nPassport: must have 6 months validity.\nBring: a confirmed onward ticket.\nArrival card: the free Taiwan Arrival Card is for foreign nationals without an Alien Resident Certificate, Resident Visa or Diplomatic ID card."
+      }
     },
     {
       "passport": "NZ",
@@ -2101,6 +2144,15 @@
       "checked": "2026-12-04"
     },
     {
+      "passport": "KR",
+      "destination": "Brunei",
+      "fields": {
+        "apply": "No visa needed for ordinary multiple-use passports (30 days); single-use passports are not visa-free and need a visa. e-Arrival Card at imm.gov.bn (Not verified — whether it is compulsory)",
+        "extension": "Possible — apply for a Social Visit Pass (temporary stay permit) to stay beyond 30 days"
+      },
+      "checked": "2026-11-16"
+    },
+    {
       "passport": "US",
       "destination": "Haiti",
       "fields": {
@@ -2143,6 +2195,14 @@
         "stay": "90 days, extendable once by the same period, within 365 days of first entry",
         "extension": "Extendable once by the same period, within 365 days of first entry",
         "ext_cost": "Not verified — no official fee published"
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Thailand",
+      "fields": {
+        "note": "Visa-exempt stay cut from 60 to 30 days for tourism, effective 15 September 2026. TDAC digital arrival card required (free). A proposed entry fee, now 450 THB, has not been confirmed in force — check before you fly.",
+        "cost": "Free (visa-exempt) — proposed 450 THB entry fee not yet in force"
       }
     },
     {
@@ -2682,7 +2742,8 @@
       "passport": "AU",
       "destination": "Guatemala",
       "fields": {
-        "cost": "Tourist card bought at the airport (the page gives no price)"
+        "cost": "Tourist card bought at the airport (the page gives no price)",
+        "note": "CA-4 zone — the 90 days is shared with El Salvador, Honduras and Nicaragua. An electronic traveller declaration exists. Not verified — whether it must be completed before arriving and again before leaving."
       },
       "checked": "2026-12-04"
     },
@@ -2732,7 +2793,8 @@
       "passport": "AU",
       "destination": "Brunei",
       "fields": {
-        "cost": "BND20.00 / BND30.00 (Single or Multiple Entry Visa)"
+        "cost": "BND20.00 / BND30.00 (Single or Multiple Entry Visa)",
+        "note": "30-day visa issued on arrival — Brunei's own country table puts Australian passports in the visa-on-arrival category. A Brunei e-Arrival Card is offered online. Not verified — whether it is compulsory, and the 3-day window."
       },
       "checked": "2026-12-04"
     },
@@ -2763,7 +2825,9 @@
       "passport": "AU",
       "destination": "Saint Kitts and Nevis",
       "fields": {
-        "stay": "Set by Immigration on arrival; the maximum stay is initially one month (the eTA is valid for travel within 90 days of issue, not a stay grant)"
+        "stay": "Set by Immigration on arrival; the maximum stay is initially one month (the eTA is valid for travel within 90 days of issue, not a stay grant)",
+        "note": "No visa needed, but not plain visa-free: the eTA launched 26 May 2025 applies to visa-free travellers — obtain it at knatravelform.kn before entry. It is valid 90 days from ISSUE, so don't apply too early.",
+        "apply": "https://www.knatravelform.kn"
       }
     },
     {
@@ -3116,7 +3180,7 @@
       "passport": "AU",
       "destination": "Guam",
       "fields": {
-        "note": "Two routes: the Guam-CNMI Visa Waiver Program gives 45 days with a separate electronic travel authorization (the G-CNMI ETA, the electronic Form I-736), for Guam and the Northern Marianas only. A standard ESTA gives 90 days and covers the United States, including Guam.\nEntry form: Before entering Guam, complete the mandatory electronic declaration form, available 72 hours before departure."
+        "note": "Two routes: the Guam-CNMI Visa Waiver Program gives 45 days with a separate electronic travel authorization (the G-CNMI ETA, the electronic Form I-736), for Guam and the Northern Marianas only. A standard ESTA gives 90 days and covers the United States, including Guam.\nEntry form: Before entering Guam, complete the mandatory electronic declaration form, available up to 72 hours before arrival."
       },
       "checked": "2026-12-05"
     },
@@ -3732,6 +3796,51 @@
         "note": "Visa-free 6 weeks on entry (reciprocates UK's 6-week grant to St Lucians). Complete immigration and customs form online before arrival (travelslu.govt.lc). Commonwealth / OECS member.",
         "apply": "travelslu.govt.lc · gov.uk/foreign-travel-advice/st-lucia"
       }
+    },
+    {
+      "passport": "US",
+      "destination": "Brunei",
+      "fields": {
+        "note": "No visa for visits of up to 90 days under Brunei's Category D. A Brunei e-Arrival Card is offered online. Not verified — whether it is compulsory, and the 3-day window."
+      }
+    },
+    {
+      "passport": "CA",
+      "destination": "Brunei",
+      "fields": {
+        "note": "Canada is in Brunei's Category D — no visa — and Brunei's own visa-arrangements table allows Canadians to stay up to 90 days. The Brunei Immigration e-Arrival Card is offered online. Not verified — that it must be completed, and the 3-day window.",
+        "apply": "No visa. e-Arrival Card at imm.gov.bn (Not verified — whether it is compulsory, and the 3-day window)."
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Thailand",
+      "fields": {
+        "note": "Visa-exempt stay cut from 60 to 30 days for tourism, effective 15 September 2026. TDAC digital arrival card required (free). A proposed entry fee, now 450 THB, has not been confirmed in force — check before you fly.",
+        "cost": "Free (visa-exempt) — proposed 450 THB entry fee not yet in force"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Thailand",
+      "fields": {
+        "note": "Visa-exempt stay cut from 60 to 30 days for tourism, effective 15 September 2026. TDAC digital arrival card required (free). A proposed entry fee, now 450 THB, has not been confirmed in force — check before you fly.",
+        "cost": "Free (visa-exempt) — proposed 450 THB entry fee not yet in force"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Guatemala",
+      "fields": {
+        "note": "CA-4 zone — the 90 days is shared with El Salvador, Honduras and Nicaragua. An electronic traveller declaration exists. Not verified — whether it must be completed before arriving and again before leaving."
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Timor-Leste",
+      "fields": {
+        "note": "Visa on arrival (US$30, single entry) for nationalities outside the waiver group. Complete and submit the official declaration online, up to 3 days before travel."
+      }
     }
   ],
   "destinations": [
@@ -4098,6 +4207,30 @@
       "destination": "Bonaire",
       "fields": {
         "blurb": "Bonaire is part of the Caribbean Netherlands and sets its own entry rules, outside Schengen. You need proof of return and a passport valid for the whole visit, and officers can shorten your stay based on purpose and means. Every visitor also pays a Visitor Entry Tax (USD 10 for children aged 12 and under). It is a tax, not a visa."
+      }
+    },
+    {
+      "destination": "Taiwan",
+      "fields": {
+        "blurb": "The free Taiwan Arrival Card should be submitted by foreign nationals without an Alien Resident Certificate, Resident Visa or Diplomatic ID card. Visa-exempt stays are counted from the day after arrival and only a couple of nationalities may extend them. A confirmed onward ticket and six months' passport validity are required."
+      }
+    },
+    {
+      "destination": "Philippines",
+      "fields": {
+        "blurb": "The free eTravel registration is compulsory for arriving passengers, with official exceptions such as foreign diplomats and their dependents, foreign dignitaries and holders of diplomatic or official passports, and must be completed within 72 hours before arrival. Passports need 6+ months validity beyond departure, and a return or onward ticket is checked. Visa-free entry covers ordinary passports only; diplomatic and official passports need a visa."
+      }
+    },
+    {
+      "destination": "South Africa",
+      "fields": {
+        "blurb": "Two requirements cause real refusals: your passport needs at least two unused pages for stamps, and must be valid at least 30 days beyond your intended departure. New from 1 July 2026, everyone entering or leaving must submit an online traveller declaration no more than 24 hours before departure — that is a free customs form, not an entry permit."
+      }
+    },
+    {
+      "destination": "Palau",
+      "fields": {
+        "blurb": "Every visitor signs the Palau Pledge, an environmental commitment stamped into the passport, and is assessed a USD 100 Pristine Paradise Environmental Fee included by international airlines in the price of the ticket into Palau. Passports need 6+ months validity and proof of onward travel."
       }
     }
   ]
