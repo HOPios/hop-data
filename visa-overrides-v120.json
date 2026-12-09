@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T02:05:30Z",
+  "generated_at": "2026-12-09T12:32:47Z",
   "entries": [
     {
       "passport": "AU",
@@ -300,6 +300,15 @@
       "checked": "2026-12-09"
     },
     {
+      "passport": "UK",
+      "destination": "Bahamas",
+      "fields": {
+        "stay": "240 days from your arrival date (subject to proof of means of support; at the immigration officer's discretion)",
+        "note": "Visa-free entry for up to 8 months, subject to proof of means of support and at the immigration officer's discretion. Customs form C17 is a baggage declaration; visitors with only used personal belongings declare orally. If arriving from USA, Bahamas time counts toward your ESTA 90 days.",
+        "apply": "No visa. Customs form C17 is a baggage declaration; visitors with only used personal belongings declare orally · gov.uk/foreign-travel-advice/bahamas"
+      }
+    },
+    {
       "passport": "CA",
       "destination": "Burundi",
       "fields": {
@@ -562,6 +571,16 @@
       "destination": "Cocos (Keeling) Islands",
       "fields": {
         "note": "Australian territory: no passport or visa needed from the mainland. The Department of Infrastructure says \"Passports and visas are not required when travelling to the Cocos (Keeling) Islands from the Australian mainland.\""
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Dominican Republic",
+      "fields": {
+        "visa": "voa",
+        "cost": "Tourist card, usually included in the air ticket; private-boat arrivals pay on arrival",
+        "note": "Category C — a tourist card, valid 30 days. The US$10 tourist card is usually included in the air ticket; private-boat arrivals pay on arrival. The free E-Ticket form is mandatory for entry and exit on commercial flights; cruise, ferry and private-flight passengers do not need it.",
+        "apply": "No application; the tourist card is usually included in the air ticket and private-boat arrivals pay on arrival"
       }
     },
     {
@@ -1562,6 +1581,14 @@
     },
     {
       "passport": "CA",
+      "destination": "Dominican Republic",
+      "fields": {
+        "note": "Visa: Canada is named on the Dominican Republic's own category C list. Entry is on a tourist card only, no visa.\nFee: the USD 10 tourist card is normally included in the price of air tickets issued outside the Dominican Republic (since 25 April 2018), so most Canadians pay nothing extra. Tickets bought inside the country do not include it, and private-boat arrivals pay on arrival.\nEntry form: the free E-Ticket form is mandatory for every passenger entering or leaving on a commercial flight, Dominican or foreign; cruise, ferry and private-flight passengers do not need it.",
+        "apply": "No visa. On a commercial flight, complete the E-Ticket online at eticket.migracion.gob.do before travel — about 5 minutes, free. Not needed on cruise, ferry or private flights."
+      }
+    },
+    {
+      "passport": "CA",
       "destination": "Indonesia",
       "fields": {
         "note": "Visa: Canadians are not visa-exempt for Indonesia. You use the visa on arrival, which can be bought online in advance as an e-VOA or at the counter at an approved entry point. It is eligible for conversion into another type of stay permit through a bridging visa mechanism.\nGood to know: the visa on arrival is Indonesia's B1 Tourism Visitor Visa, at IDR 500,000 for 30 days.\nCustoms: an electronic customs declaration is also required of all international arrivals."
@@ -1751,8 +1778,9 @@
       "passport": "NZ",
       "destination": "Dominican Republic",
       "fields": {
-        "note": "Visa: Entry is on a Tourist Card, for tourism only. Business travel needs a consular visa.\nFee: The USD 10 card has been built into air tickets issued outside the Dominican Republic since 2018, so most travellers have already paid it.\nBefore you fly: The free electronic entry/exit form (E-Ticket) is compulsory for every passenger.",
-        "ext_cost": "RD$2,500 (about US$50) for one additional month, paid on departure at the migration counter; the charge is proportional to the length of stay"
+        "note": "Visa: Entry is on a Tourist Card, for tourism only. Business travel needs a consular visa.\nFee: The USD 10 card is normally included in air tickets issued outside the Dominican Republic (since 2018), so most travellers have already paid it; private-boat arrivals pay on arrival.\nBefore you fly: The free electronic entry/exit form (E-Ticket) is compulsory for every passenger on a commercial flight; cruise, ferry and private-flight passengers do not need it.",
+        "ext_cost": "RD$2,500 (about US$50) for one additional month, paid on departure at the migration counter; the charge is proportional to the length of stay",
+        "apply": "Not required — but on a commercial flight complete the free E-Ticket at https://eticket.migracion.gob.do/ (not needed on cruise, ferry or private flights)"
       },
       "checked": "2026-12-04"
     },
@@ -1863,6 +1891,13 @@
     },
     {
       "passport": "NZ",
+      "destination": "Sint Maarten",
+      "fields": {
+        "note": "Which island: this is the Dutch half of the island and a constituent country of the Kingdom of the Netherlands, not French Saint Martin.\nBring: a passport issued within the last 10 years, proof of onward or return travel, funds of roughly USD 150–200 a day if you stay in a hotel and medical insurance covering at least USD 15,000 including repatriation.\nEntry form: an ED card is required by law. The official online form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory."
+      }
+    },
+    {
+      "passport": "NZ",
       "destination": "South Korea",
       "fields": {
         "note": "Visa: visa-free entry for 90 days is permanent under the Korea–New Zealand agreement.\nK-ETA: visa-free travellers normally need one, but it has been waived for New Zealand since April 2023. That exemption runs only to 31 December 2027 and has been extended before. Re-check before booking anything after 31 December 2027. If it lapses, you need a K-ETA before boarding.\nVoluntary K-ETA: you may apply for one meanwhile, but the only benefit is skipping the arrival card and the fee is non-refundable."
@@ -1914,6 +1949,13 @@
     },
     {
       "passport": "UK",
+      "destination": "Sint Maarten",
+      "fields": {
+        "note": "Visa: visa-free. An ED card is required by law, including for passengers merely transiting to Anguilla, Saba, St Barths or St Kitts. The official form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory.\nFee: the official ED card is free. Other websites that offer to fill it in for you are not operated by the Government of Sint Maarten and may charge a fee.\nGood to know: the airport (SXM) also serves French Saint-Martin."
+      }
+    },
+    {
+      "passport": "UK",
       "destination": "Somalia",
       "fields": {
         "note": "Visa: eTA mandatory for all foreign passports since 1 Sep 2025. Apply via the Immigration & Citizenship Agency before travel.\nSomaliland: a separate regime with its own immigration authority and e-visa. The federal authorisation may not be recognised there.\nData breach: there are reports of a data breach affecting Somalia's eVisa system. The UK government says it is ongoing and could expose any personal data you enter.",
@@ -1932,10 +1974,24 @@
     },
     {
       "passport": "US",
+      "destination": "Sint Maarten",
+      "fields": {
+        "note": "Visa: visa-free with a generous 180-day allowance, helped by the 1956 Friendship Treaty giving US citizens broadly Dutch-national treatment.\nArrival card: an ED card is required by law, including for transit passengers. The official form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory.\nScam warning: the official ED card is free. Other websites that offer to fill it in for you are not operated by the Government of Sint Maarten and may charge a fee."
+      }
+    },
+    {
+      "passport": "US",
       "destination": "Yemen",
       "fields": {
         "note": "Visa: tourist entry now runs through Yemen's e-visa portal (yemenevisa.org) via a Yemen-accredited travel agency. This means a group of 10 or more, or an agency-requested urgent visa. There is no independent visa on arrival.\nRegistration: register your passport if staying more than 14 days.",
         "stay": "30 days from arrival (Yemen's 1994 entry regulation; some nationalities may differ on a reciprocity basis)"
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Sint Maarten",
+      "fields": {
+        "note": "Visa: visa-free.\nED card: required by law, including for passengers transiting to Anguilla, Saba, St Barths or St Kitts. The official form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory.\nScam warning: the official ED card is free. Other websites that offer to fill it in for you are not operated by the Government of Sint Maarten and may charge a fee.\nGood to know: the airport (SXM) also serves French Saint-Martin."
       }
     },
     {
@@ -3248,7 +3304,7 @@
       "destination": "Dominican Republic",
       "fields": {
         "stay": "Up to 30 days as a tourist",
-        "note": "Visa required in advance, through the Dominican Embassy in New Delhi. Most visa types need a Police Clearance Certificate and Spanish translations of supporting documents. Every traveller entering or leaving the Dominican Republic, foreign or Dominican, must complete the online E-Ticket (eticket.migracion.gob.do), once for arrival and once for departure, before passing immigration, and show its QR code."
+        "note": "Visa required in advance, through the Dominican Embassy in New Delhi. Most visa types need a Police Clearance Certificate and Spanish translations of supporting documents. Every traveller entering or leaving the Dominican Republic on a commercial flight, foreign or Dominican, must complete the online E-Ticket (eticket.migracion.gob.do), once for arrival and once for departure, before passing immigration, and show its QR code. Cruise, ferry and private-flight passengers do not need it."
       }
     },
     {
@@ -3464,7 +3520,7 @@
       "passport": "UK",
       "destination": "Dominican Republic",
       "fields": {
-        "note": "Visa-free 30 days — tourist card previously required but bilateral agreement allows UK passport-only entry (valid to 31 Dec 2026, rules may change after). Extendable to 120 days. Must show onward ticket. Every traveller entering or leaving the Dominican Republic, foreign or Dominican, must complete the online E-Ticket (eticket.migracion.gob.do), once for arrival and once for departure, before passing immigration, and show its QR code."
+        "note": "Visa-free 30 days — tourist card previously required but bilateral agreement allows UK passport-only entry (valid to 31 Dec 2026, rules may change after). Extendable to 120 days. Must show onward ticket. Every traveller entering or leaving the Dominican Republic on a commercial flight, foreign or Dominican, must complete the online E-Ticket (eticket.migracion.gob.do), once for arrival and once for departure, before passing immigration, and show its QR code. Cruise, ferry and private-flight passengers do not need it."
       },
       "checked": "2026-12-09"
     },
@@ -3472,7 +3528,8 @@
       "passport": "US",
       "destination": "Dominican Republic",
       "fields": {
-        "note": "US$10 tourist card. Every traveller entering or leaving the Dominican Republic, foreign or Dominican, must complete the online E-Ticket (eticket.migracion.gob.do), once for arrival and once for departure, before passing immigration, and show its QR code."
+        "note": "US$10 tourist card, usually included in the air ticket (private-boat arrivals pay on arrival). Every traveller entering or leaving the Dominican Republic on a commercial flight, foreign or Dominican, must complete the online E-Ticket (eticket.migracion.gob.do), once for arrival and once for departure, before passing immigration, and show its QR code. Cruise, ferry and private-flight passengers do not need it.",
+        "apply": "No application; the US$10 tourist card is usually included in the air ticket"
       }
     },
     {
@@ -3519,6 +3576,71 @@
         "note": "Visa-free up to 90 days. K-ETA is waived for US passports until 31 Dec 2027; after that a K-ETA is required before departure unless the exemption is extended."
       },
       "checked": "2026-12-09"
+    },
+    {
+      "passport": "KR",
+      "destination": "Dominican Republic",
+      "fields": {
+        "apply": "Not required — on a commercial flight, complete the free E-Ticket at eticket.migracion.gob.do before travel (not needed on cruise, ferry or private flights)"
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Dominican Republic",
+      "fields": {
+        "apply": "Not required — on a commercial flight, complete the free E-Ticket at eticket.migracion.gob.do before travel (not needed on cruise, ferry or private flights)"
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Dominican Republic",
+      "fields": {
+        "apply": "Not required — on a commercial flight, complete the free E-Ticket at eticket.migracion.gob.do before travel (not needed on cruise, ferry or private flights)"
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Dominican Republic",
+      "fields": {
+        "apply": "Not required — on a commercial flight, complete the free E-Ticket at eticket.migracion.gob.do before travel (not needed on cruise, ferry or private flights)"
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Sint Maarten",
+      "fields": {
+        "note": "Visa-free for up to 90 days per 180-day period. An ED card is required by law, and the official form at entry.sx is free and fulfils it; completing it before travel is strongly encouraged but not yet mandatory. It is not a visa.",
+        "apply": "Online at entry.sx — the ED card is required by law (completing it before travel is strongly encouraged but not yet mandatory); not a visa"
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Sint Maarten",
+      "fields": {
+        "apply": "Online at entry.sx — the ED card is required by law (completing it before travel is strongly encouraged but not yet mandatory); not a visa"
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Sint Maarten",
+      "fields": {
+        "apply": "Online at entry.sx — the ED card is required by law (completing it before travel is strongly encouraged but not yet mandatory); not a visa"
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Sint Maarten",
+      "fields": {
+        "note": "Indian nationals need a Caribbean visa unless they hold a valid multiple-entry US or Canadian visa (not an ESTA). An ED card is also required by law; the free official form is at entry.sx (completing it before travel is strongly encouraged but not yet mandatory)."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Sint Maarten",
+      "fields": {
+        "note": "Dutch nationals are Kingdom nationals and not subject to Sint Maarten's visa regime; they may stay as tourists for up to 180 consecutive days in any 365-day period. An ED card is required by law; the official form is at entry.sx (completing it before travel is strongly encouraged but not yet mandatory).",
+        "apply": "No visa application — the ED card is required by law; the official form is at entry.sx (completing it before travel is strongly encouraged but not yet mandatory)"
+      }
     }
   ],
   "destinations": [
@@ -3868,6 +3990,18 @@
         "official_link": null
       },
       "checked": "2026-11-24"
+    },
+    {
+      "destination": "Dominican Republic",
+      "fields": {
+        "blurb": "Entry is on a Tourist Card and covers tourism only; business travel needs a consular visa. The free electronic entry/exit form, the E-Ticket, is compulsory for passengers on commercial flights; cruise, ferry and private-flight passengers do not need it."
+      }
+    },
+    {
+      "destination": "Bahamas",
+      "fields": {
+        "blurb": "Customs form C17 is a baggage declaration; visitors travelling with only used personal belongings declare orally instead. If you are arriving from the United States, time spent in the Bahamas counts toward your US 90-day allowance rather than pausing it. Work is not permitted on a visitor entry."
+      }
     }
   ]
 }
