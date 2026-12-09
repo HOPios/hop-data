@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T12:32:47Z",
+  "generated_at": "2026-12-09T12:33:37Z",
   "entries": [
     {
       "passport": "AU",
@@ -416,7 +416,7 @@
       "destination": "Saint Lucia",
       "fields": {
         "stay": "90 days",
-        "apply": "Complete the online arrival form (travelslu.govt.lc) from 72 hours before departure; no visa"
+        "apply": "Complete the online arrival form (travelslu.govt.lc) before arrival; no visa"
       }
     },
     {
@@ -779,7 +779,7 @@
       "passport": "NZ",
       "destination": "Liberia",
       "fields": {
-        "apply": "Apply online before travel through Liberia's official visa-on-arrival system; Hop has no working official link at present",
+        "apply": "Pre-apply online before travel at https://visaonarrival.lis.gov.lr/ (Liberia Immigration Service portal), unless there is a Liberian embassy in your country, in which case apply there",
         "note": "Visa: There is no Liberian embassy in New Zealand, so New Zealanders use the official online visa-on-arrival system. Apply and pay online before flying, and the sticker is issued at the airport. It is not a walk-up visa.\nYellow fever: A vaccination certificate is required of every arriving traveller aged 9 months and over.",
         "cost": "USD 102.5, non-refundable",
         "stay": "Not verified — the airport officer sets the visa's validity (30 or 90 days); no permitted stay is published"
@@ -790,7 +790,7 @@
       "passport": "CA",
       "destination": "Liberia",
       "fields": {
-        "apply": "Apply online before travel through Liberia's official visa-on-arrival system (Hop has no working official link at present) — apply at least 7 days before travel; the visa is issued on arrival at Roberts International",
+        "apply": "Apply online before travel through Liberia's official visa-on-arrival system (https://visaonarrival.lis.gov.lr/, the Liberia Immigration Service portal; apply there unless there is a Liberian embassy in your country) — apply at least 7 days before travel; the visa is issued on arrival at Roberts International",
         "note": "Visa: the online pre-approved visa on arrival is the correct route for Canadians.\nWhy: Liberia's online portal excludes applicants whose country has a Liberian embassy. Liberia's own foreign ministry publishes its mission list, and no Liberian embassy or consulate in Canada is on it.\nApply: at least 7 days before your flight and no more than 3 months ahead. The approval is then valid 3 months.\nPassport: valid 6 months.\nYellow fever: vaccination certificate required of every arriving traveller aged 9 months and over."
       }
     },
@@ -798,7 +798,7 @@
       "passport": "KR",
       "destination": "Liberia",
       "fields": {
-        "apply": "Online through Liberia's official visa-on-arrival system (Hop has no working official link at present); show the approval PDF (QR code) at the airport's Visa on Arrival counter",
+        "apply": "Online through Liberia's official visa-on-arrival system (https://visaonarrival.lis.gov.lr/, the Liberia Immigration Service portal; apply there unless there is a Liberian embassy in your country); show the approval PDF (QR code) at the airport's Visa on Arrival counter",
         "note": "Passport: valid at least 6 months.\nApply: 7 days to 3 months before travel. Approval is valid 3 months for a single visit, only at Roberts International Airport (ROB), Monrovia.\nAt the airport: fingerprints and face are captured.\nEmbassy: there is no Liberian embassy in South Korea.\nYellow fever: vaccination certificate required of every arriving traveller aged 9 months and over.",
         "stay": "Not verified — the airport officer sets the visa's validity (30 or 90 days); no permitted stay is published"
       },
@@ -808,7 +808,7 @@
       "passport": "NL",
       "destination": "Liberia",
       "fields": {
-        "apply": "Apply for a visa at the embassy of Liberia in Brussels, Belgium.",
+        "apply": "Apply for a visa at the embassy of Liberia in Brussels, Belgium. The Liberia Immigration Service also runs an online pre-application portal for a visa on arrival, issued only at Roberts International Airport, at https://visaonarrival.lis.gov.lr/; its rule is to apply at the embassy instead if Liberia has one in your country.",
         "note": "Visa: there is no Liberian embassy in the Netherlands. Apply for a visa at the embassy of Liberia in Brussels, Belgium.\nChildren also need a valid passport and a visa for a trip to Liberia.\nPassport: valid at least 6 months.\nOn arrival: fingerprints and face captured.\nYellow fever: certificate required of every arriving traveller aged 9 months and over.",
         "visa": "vr",
         "cost": "EUR 100 (three months, single entry) or EUR 150 (six months, multiple entry, only after several entries to Liberia)"
@@ -848,7 +848,7 @@
       "destination": "Nigeria",
       "fields": {
         "apply": "Online at evisa.immigration.gov.ng",
-        "note": "Visa: get your Nigerian visa online before you travel. The Nigeria Immigration Service lists the Tourism Visa as an e-Visa class: single entry, 30 days.\nDocuments: return ticket, proof of accommodation and a bank statement.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.\nHealth form: complete the NCDC online Health Declaration Form before boarding, or on arrival if you cannot do it in advance.\nEntry form: foreign nationals must complete landing and departure cards before arriving and departing. You may be asked to show them at airports, including before boarding."
+        "note": "Visa: get your Nigerian visa online before you travel. The Nigeria Immigration Service lists the Tourism Visa as an e-Visa class: single entry, 30 days.\nDocuments: return ticket, proof of accommodation and a bank statement.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.\nHealth form: complete the NCDC online Health Declaration Form before boarding; there is no on-arrival option.\nEntry form: foreign nationals must complete landing and departure cards before arriving and departing; the landing card can only be created from 72 hours before arrival. You may be asked to show them at airports, including before boarding."
       },
       "checked": "2026-12-05"
     },
@@ -1287,10 +1287,17 @@
       "checked": "2026-12-05"
     },
     {
+      "passport": "CA",
+      "destination": "Nigeria",
+      "fields": {
+        "note": "Visa: tourism visa class F5A, applied for online before travel. No current immigration-service page offers a tourist visa on arrival.\nForms: two separate online forms are also mandatory.\nLanding and Exit Card: at lecard.immigration.gov.ng, completed before entering and before leaving; the landing card can only be created from 72 hours before arrival.\nHealth declaration: an online health declaration producing a QR code for the Port Health Officer on arrival.\nExtension: the tourism visa is not extendable.\nPassport: valid 6 months.\nDual citizens: dual Canadian-Nigerian citizens must enter and leave on the Nigerian passport.\nYellow fever: vaccination certificate required of every arriving traveller aged 9 months and over."
+      }
+    },
+    {
       "passport": "UK",
       "destination": "Nigeria",
       "fields": {
-        "note": "Visa: eVisa required (visa on arrival no longer available). Apply at evisa.immigration.gov.ng before travel.\nBefore you fly: complete the Nigeria Health Declaration Form online before boarding. Also complete the online landing card before entry.\nYellow fever: certificate required. Infants aged 8 months or younger and adults aged 61 or older are exempt."
+        "note": "Visa: eVisa required (visa on arrival no longer available). Apply at evisa.immigration.gov.ng before travel.\nBefore you fly: complete the Nigeria Health Declaration Form online before boarding. Also complete the online landing card before entry (it can only be created from 72 hours before arrival).\nYellow fever: certificate required. Infants aged 8 months or younger and adults aged 61 or older are exempt."
       },
       "checked": "2026-12-05"
     },
@@ -1302,6 +1309,14 @@
         "cost": "USD 40 single entry (Nigeria Immigration Service fee table)"
       },
       "checked": "2026-12-05"
+    },
+    {
+      "passport": "IN",
+      "destination": "Liberia",
+      "fields": {
+        "note": "Not verified — Liberia has a consulate in New Delhi, so Indian applicants may need to apply there rather than through the online Visa on Arrival portal. Passport must be valid at least 6 months. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "apply": "Not verified — Liberian Consulate, New Delhi"
+      }
     },
     {
       "passport": "AU",
@@ -1368,6 +1383,38 @@
         "cost": "10,000 Dalasi for a short-term visa of up to 30 days arranged through Korea's consular cooperator in the Gambia (7,000 Dalasi entry clearance stamp duty plus 3,000 Dalasi express fee)"
       },
       "checked": "2026-12-05"
+    },
+    {
+      "passport": "KR",
+      "destination": "Aruba",
+      "fields": {
+        "note": "Passport: valid for the whole stay and issued within the last 10 years.\nBring: an onward or return ticket, and proof of funds (USD 150-200/day in a hotel, USD 100/day with family).\nInsurance: travel insurance with at least USD 15,000 cover.\nFee: a mandatory USD 20 Sustainability Fee, paid via the online ED card.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "apply": "Online ED card at edcardaruba.aw, up to 6 days before your flight"
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Aruba",
+      "fields": {
+        "note": "Visa: visa-free.\nPassport: valid for the whole stay and issued within the last 10 years.\nBring: an onward or return ticket; proof of funds (USD 150-200 a day in a hotel, USD 100 a day with family); travel insurance of at least USD 15,000.\nFee: mandatory USD 20 Sustainability Fee via the online ED card.\nStay: elsewhere in the Caribbean Kingdom, 90 days per 180.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "apply": "Online ED card at edcardaruba.aw, up to 6 days before your flight"
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Aruba",
+      "fields": {
+        "note": "Passport: valid for the whole stay and issued within the last 10 years.\nBring: an onward or return ticket and your purpose of visit.\nFunds: USD 150-200/day (hotel) or USD 100/day (with family).\nInsurance: travel insurance of at least USD 15,000.\nFee: USD 20 Sustainability Fee, paid via the online ED card.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "apply": "Online ED card at edcardaruba.aw, up to 6 days before your flight"
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Aruba",
+      "fields": {
+        "note": "Visa: visa-free, 90 days per 180.\nPassport: valid for the stay and issued within the last 10 years.\nBring: an onward or return ticket; funds of USD 150-200 a day (hotel) or USD 100 a day (with family); travel insurance of at least USD 15,000.\nFee: USD 20 Sustainability Fee via the online ED card.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "apply": "Online ED card at edcardaruba.aw, up to 6 days before your flight"
+      }
     },
     {
       "passport": "AU",
@@ -1793,6 +1840,14 @@
         "note": "Visa: Peru's own consular table lists Canada as tourist-exempt up to 90 days. A business visit still requires a visa.\nEntry card: entry and exit are recorded on the Tarjeta Andina de Migración, now digital. Printed forms have been abolished at Jorge Chávez airport and the authorised seaports, so your passport may not be stamped.\nOverstay: overstaying carries a per-day fine payable on exit.",
         "stay": "90 days, extendable once by the same period, within 365 days of first entry",
         "extension": "Extendable once by the same period, within 365 days of first entry"
+      }
+    },
+    {
+      "passport": "CA",
+      "destination": "Saint Lucia",
+      "fields": {
+        "note": "Visa: Canada is named on the Department of External Affairs schedule as not requiring a visa.\nStay: 6 weeks, not three months. That is shorter than most of the Caribbean and easy to get wrong.\nBring: A return ticket is explicitly required of all visitors.\nBefore you fly: Complete the online customs and immigration form at travelslu.govt.lc. The official launch notice sets no time limit on early submission. Show the emailed receipt on arrival.",
+        "apply": "No visa. Complete the online immigration and customs form at travelslu.govt.lc before travel."
       }
     },
     {
@@ -4068,6 +4123,42 @@
         "note": "Dutch nationals are Kingdom nationals and not subject to Sint Maarten's visa regime; they may stay as tourists for up to 180 consecutive days in any 365-day period. An ED card is required by law; the official form is at entry.sx (completing it before travel is strongly encouraged but not yet mandatory).",
         "apply": "No visa application — the ED card is required by law; the official form is at entry.sx (completing it before travel is strongly encouraged but not yet mandatory)"
       }
+    },
+    {
+      "passport": "KR",
+      "destination": "Bonaire",
+      "fields": {
+        "note": "Visa-exempt. Bring proof of return or onward travel and a passport valid for the whole visit; border officers may shorten your stay. A USD 75 Tourist Entry Tax applies per person, per visit (USD 10 for children aged 12 and under)."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Bonaire",
+      "fields": {
+        "note": "Visa-exempt. Bring proof of return or onward travel and a passport valid for the whole visit; border officers may shorten your stay. A USD 75 Tourist Entry Tax applies per person, per visit (USD 10 for children aged 12 and under)."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Bonaire",
+      "fields": {
+        "note": "Visa-exempt. Bring proof of return or onward travel and a passport valid for the whole visit; border officers may shorten your stay. A USD 75 Tourist Entry Tax applies per person, per visit (USD 10 for children aged 12 and under)."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Bonaire",
+      "fields": {
+        "note": "Visa-exempt. Bring proof of return or onward travel and a passport valid for the whole visit; border officers may shorten your stay. A USD 75 Tourist Entry Tax applies per person, per visit (USD 10 for children aged 12 and under)."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Saint Lucia",
+      "fields": {
+        "note": "Visa-free 6 weeks on entry (reciprocates UK's 6-week grant to St Lucians). Complete immigration and customs form online before arrival (travelslu.govt.lc). Commonwealth / OECS member.",
+        "apply": "travelslu.govt.lc · gov.uk/foreign-travel-advice/st-lucia"
+      }
     }
   ],
   "destinations": [
@@ -4233,7 +4324,7 @@
     {
       "destination": "Nigeria",
       "fields": {
-        "blurb": "Visa on arrival was discontinued in May 2025, so entry must be arranged before you fly. All arrivals must also complete the online Landing Card and Health Declaration within 72 hours of departure. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over. Nigeria runs two official portals, so check you are on the government one. Other websites that offer to submit the application for you are not operated by the Government of Nigeria and may charge an additional fee."
+        "blurb": "Visa on arrival was discontinued in May 2025, so entry must be arranged before you fly. Foreign arrivals must also complete the online Landing Card (only from 72 hours before arrival; not needed on a Nigerian passport), and everyone the Health Declaration before boarding. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over. Nigeria runs two official portals, so check you are on the government one. Other websites that offer to submit the application for you are not operated by the Government of Nigeria and may charge an additional fee."
       },
       "checked": "2026-11-14"
     },
@@ -4275,7 +4366,7 @@
     {
       "destination": "Aruba",
       "fields": {
-        "blurb": "Aruba is part of the Kingdom of the Netherlands but sets its own entry rules. Every traveller, children included, must complete the online ED card within 7 days before travel and show it to the airline. Air arrivals pay a USD 20 sustainability fee. Use the official website, edcardaruba.aw. Other websites that offer to fill the ED card in for you are not operated by the Government of Aruba and may charge a fee. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+        "blurb": "Aruba is part of the Kingdom of the Netherlands but sets its own entry rules. Every traveller, children included, must complete the online ED card up to 6 days before your flight and show it to the airline. Air arrivals pay a USD 20 sustainability fee. Use the official website, edcardaruba.aw. Other websites that offer to fill the ED card in for you are not operated by the Government of Aruba and may charge a fee. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
       },
       "checked": "2026-11-14"
     },
@@ -4428,6 +4519,12 @@
       "destination": "Bahamas",
       "fields": {
         "blurb": "Customs form C17 is a baggage declaration; visitors travelling with only used personal belongings declare orally instead. If you are arriving from the United States, time spent in the Bahamas counts toward your US 90-day allowance rather than pausing it. Work is not permitted on a visitor entry."
+      }
+    },
+    {
+      "destination": "Bonaire",
+      "fields": {
+        "blurb": "Bonaire is part of the Caribbean Netherlands and sets its own entry rules, outside Schengen. You need proof of return and a passport valid for the whole visit, and officers can shorten your stay based on purpose and means. Every visitor also pays a Visitor Entry Tax (USD 10 for children aged 12 and under). It is a tax, not a visa."
       }
     }
   ]
