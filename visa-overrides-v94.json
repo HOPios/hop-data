@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T01:36:17Z",
+  "generated_at": "2026-12-09T02:05:30Z",
   "entries": [
     {
       "passport": "AU",
@@ -3617,7 +3617,8 @@
         "visa": "ev",
         "apply": "Online at https://evisa.gov.ly (official, unstable) with a registered Libyan tourism company as sponsor, or contact the Libyan Embassy in Washington, D.C.",
         "note": "Visa in advance only — there is no visa on arrival. An official e-visa portal now exists but is new and unstable, and Libyan missions issue visas only to residents of the country where the application is made. Passport valid 6 months; processing takes about 20 working days."
-      }
+      },
+      "checked": "2026-12-09"
     },
     {
       "passport": "DE",
