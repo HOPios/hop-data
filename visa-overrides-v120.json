@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T12:34:06Z",
+  "generated_at": "2026-12-09T12:34:31Z",
   "entries": [
     {
       "passport": "AU",
@@ -332,7 +332,7 @@
       "destination": "Burundi",
       "fields": {
         "stay": "30 days from your arrival date, or 3 days",
-        "note": "Visa required, issued only on arrival at Bujumbura airport. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.\nHealth form: fill it in online before or at entry. Its QR code is checked at Bujumbura airport; carry a screenshot of the QR code."
+        "note": "Visa required, issued only on arrival at Bujumbura airport. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.\nHealth form: Not verified — fill it in online before or at entry; its QR code is checked at Bujumbura airport (carry a screenshot of the QR code)."
       }
     },
     {
@@ -574,6 +574,15 @@
       }
     },
     {
+      "passport": "IE",
+      "destination": "Kazakhstan",
+      "fields": {
+        "visa": "vf",
+        "note": "Visa: not needed for stays up to 30 days. A stay over 30 days needs a visa.\nETA: whether an ETA via QazETA is mandatory is not confirmed.\nBring: your passport at all times. Not verified — whether you are given a white immigration card on entry that you must carry.\nPenalties: if you violate the conditions of a visa you could face a short term of imprisonment and/or an entry ban of up to 5 years. Not verified — whether overstaying the date on the immigration card carries similar penalties.",
+        "cost": "Free (no visa needed)"
+      }
+    },
+    {
       "passport": "AU",
       "destination": "Dominican Republic",
       "fields": {
@@ -607,6 +616,14 @@
       "fields": {
         "note": "Visa: get a visa on arrival, or apply online in advance at evisa.gov.zw (about 7 working days; apply at least 3 weeks ahead).\nMultiple entry: not issued at the port and must be pre-applied online.\nKAZA UniVisa: an e-visa valid 3 months from issue. It covers Zimbabwe and Zambia, plus Botswana day trips at Kazungula.",
         "stay": "30 days, single entry"
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Suriname",
+      "fields": {
+        "note": "Not on Suriname's visa-required list — use the online Entry Fee route, not an embassy. Entry Fee USD 50 or EUR 50 plus a USD 8 or EUR 8 service fee, paid at suriname.vfsevisa.com; the fee may already be in your airfare, so check with the airline. Passport valid 6+ months with a blank page.",
+        "cost": "Entry Fee USD 50 or EUR 50, plus USD 8 or EUR 8 service fee"
       }
     },
     {
@@ -898,7 +915,7 @@
       "passport": "AU",
       "destination": "Cote d'Ivoire",
       "fields": {
-        "note": "Via Port Bouet Airport. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.\nEbola: you may need to complete an online health declaration form before travelling.",
+        "note": "Via Port Bouet Airport. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.\nEbola: Not verified — you may need to complete an online health declaration form before travelling.",
         "stay": "Up to 3 months"
       },
       "checked": "2026-12-05"
@@ -1398,7 +1415,7 @@
       "passport": "AU",
       "destination": "Madagascar",
       "fields": {
-        "note": "Visa: on arrival at Ivato airport, or in advance from a Malagasy mission or the e-visa portal. Airport processing can be slow.\nBring: two blank passport pages and a return ticket.\nFree 15-day visa: For trips shorter than 15 days there's no visa fee, however you'll need to pay a 10 euro administration fee for border control formalities.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola: all travellers entering Madagascar must complete the Health Declaration Form, given out by airlines, shipping companies or on arrival.",
+        "note": "Visa: on arrival at Ivato airport, or in advance from a Malagasy mission or the e-visa portal. Airport processing can be slow.\nBring: two blank passport pages and a return ticket.\nFree 15-day visa: For trips shorter than 15 days there's no visa fee, however you'll need to pay a 10 euro administration fee for border control formalities.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola: Not verified — all travellers entering Madagascar must complete the Health Declaration Form, given out by airlines, shipping companies or on arrival.",
         "stay": "up to 60 days",
         "cost": "For trips shorter than 15 days there's no visa fee, however you'll need to pay a 10 euro administration fee for border control formalities; USD 41 or EUR 35 (16 days to 30 days); USD 47 or EUR 40 (31 days to 60 days); or USD 59 or EUR 50 (61 days to 90 days). Prices are the same whether paid online in advance or on arrival."
       },
@@ -1562,6 +1579,14 @@
       }
     },
     {
+      "passport": "UK",
+      "destination": "Sao Tome and Principe",
+      "fields": {
+        "note": "Visa: visa-free for 15 days for UK citizens (since 2019).\nBefore you fly: Not verified — whether you must complete an arrival form online before travel.\nGood to know: tiny Gulf of Guinea island nation, Portuguese-speaking, with virtually untouched tropical biodiversity.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk.",
+        "apply": "Entry form: Not verified · gov.uk/foreign-travel-advice/sao-tome-and-principe"
+      }
+    },
+    {
       "passport": "KR",
       "destination": "Sao Tome and Principe",
       "fields": {
@@ -1586,7 +1611,7 @@
       "passport": "DE",
       "destination": "Zambia",
       "fields": {
-        "note": "Visa: not needed.\nBring: air arrivals need a return ticket. Land and water arrivals need enough funds for the stay and departure.\nKAZA UniVisa: USD 50, also covers Zimbabwe and Botswana day trips. Germany is on its eligible list, but it isn't needed just to enter Zambia.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola: all travellers must submit an Ebola-prevention health declaration on entry; it can be filled in online in advance or handed in at the border."
+        "note": "Visa: not needed.\nBring: air arrivals need a return ticket. Land and water arrivals need enough funds for the stay and departure.\nKAZA UniVisa: USD 50, also covers Zimbabwe and Botswana day trips. Germany is on its eligible list, but it isn't needed just to enter Zambia.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nHealth self-check: Zambia's public health institute offers a free online self-check to complete on any phone before you travel, which gives a QR pass. Not verified — whether it is compulsory."
       },
       "checked": "2026-12-04"
     },
@@ -2776,7 +2801,7 @@
       "passport": "AU",
       "destination": "Uganda",
       "fields": {
-        "note": "East Africa visa option.\nEntry form: complete the online Passenger Locator Form before you arrive in or depart from Uganda."
+        "note": "East Africa visa option.\nEntry form: complete the online Passenger Locator Form before you arrive in Uganda. Not verified — whether it is also needed when you depart."
       },
       "checked": "2026-12-04"
     },
@@ -3840,6 +3865,13 @@
       "destination": "Timor-Leste",
       "fields": {
         "note": "Visa on arrival (US$30, single entry) for nationalities outside the waiver group. Complete and submit the official declaration online, up to 3 days before travel."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Bangladesh",
+      "fields": {
+        "note": "Visa required; visa on arrival is available depending on purpose of visit, but a visa in advance is recommended. An online Electronic Arrival Card is offered. Not verified — whether it is mandatory. Passport valid 6 months from entry."
       }
     }
   ],
