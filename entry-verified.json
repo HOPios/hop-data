@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T12:39:11.706Z",
+ "generated_at": "2026-12-09T13:02:48.201Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-09",
@@ -2702,11 +2702,8 @@
   }
  },
  "review": [
-  "AU|Nigeria",
-  "CA|Nigeria",
   "DE|Iraq",
-  "NL|Malawi",
-  "UK|Nigeria"
+  "NL|Malawi"
  ],
  "review_sentence": [],
  "stats": {
@@ -2715,14 +2712,14 @@
   "pages": 1259,
   "entries_checked": 2362,
   "fetches": 1380,
-  "fetch_failures": 19,
-  "failure_rate": 0.0138,
+  "fetch_failures": 18,
+  "failure_rate": 0.013,
   "unchanged": 2248,
-  "changed": 18,
+  "changed": 11,
   "held": 1,
   "unreachable_entries": 13,
   "manual_waiting": 55,
-  "dates_moved": 24,
+  "dates_moved": 0,
   "published": true
  }
 }
