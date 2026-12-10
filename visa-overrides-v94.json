@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T12:34:31Z",
+  "generated_at": "2026-12-10T05:39:01Z",
   "entries": [
     {
       "passport": "AU",
@@ -282,6 +282,14 @@
       "checked": "2026-12-04"
     },
     {
+      "passport": "CA",
+      "destination": "Saint Vincent and the Grenadines",
+      "fields": {
+        "stay": "Up to 3 months",
+        "note": "No visa needed. An immigration officer decides your stay on arrival. St Vincent's Ministry of National Security lists up to 3 months for nationalities including Canadians, but Canada's travel advice says 30 days and St Vincent's foreign ministry says most visitors get no more than 1 month. Check the date you are given and apply for an extension if you need longer."
+      }
+    },
+    {
       "passport": "NL",
       "destination": "Montserrat",
       "fields": {
@@ -394,6 +402,22 @@
       "checked": "2026-11-16"
     },
     {
+      "passport": "DE",
+      "destination": "Grenada",
+      "fields": {
+        "stay": "Set by the officer at entry, up to 365 days from your entry date",
+        "ext_cost": "XCD 75 per month"
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Lebanon",
+      "fields": {
+        "stay": "30 days from your arrival date, extendable to 90 days in total",
+        "note": "Free visa on arrival for tourism; no advance application. Give General Security your address in Lebanon and report any change. Entry is refused if you hold an Israeli visa or your passport shows any entry to or exit from Israel."
+      }
+    },
+    {
       "passport": "NL",
       "destination": "Lebanon",
       "fields": {
@@ -401,6 +425,14 @@
         "note": "Tourist visa on arrival at the airport — free, valid 1 month, extendable to 3. Passport must be valid at least 6 months from arrival. A previous stay in Israel can be a reason to refuse entry."
       },
       "checked": "2026-12-09"
+    },
+    {
+      "passport": "IE",
+      "destination": "Lebanon",
+      "fields": {
+        "stay": "30 days from your arrival date, extendable to 90 days in total",
+        "note": "Free visa on arrival for tourism, no advance application. Give General Security your address in Lebanon and report any change. Israeli stamps in your passport, or entry/exit stamps from Egypt's or Jordan's borders with Israel, will prevent your entry into Lebanon."
+      }
     },
     {
       "passport": "IN",
@@ -752,6 +784,16 @@
         "visa": "voa"
       },
       "checked": "2026-12-04"
+    },
+    {
+      "passport": "US",
+      "destination": "Grenada",
+      "fields": {
+        "stay": "Set by the immigration officer, up to 12 months",
+        "note": "'No Visa Required' on Grenada's official schedule. Grenada publishes no per-country stay period — the immigration officer sets the period in the permit, up to 12 months. Cruise passengers ashore for under 24 hours need no formalities.",
+        "ext_cost": "XCD 75 per month"
+      },
+      "checked": "2026-11-13"
     },
     {
       "passport": "US",
@@ -2699,7 +2741,8 @@
       "passport": "KR",
       "destination": "Grenada",
       "fields": {
-        "apply": "Complete the online arrival card (edcard.gov.gd) before arrival; no visa"
+        "apply": "Complete the online arrival card (edcard.gov.gd) before arrival; no visa",
+        "ext_cost": "XCD 75 per month"
       }
     },
     {
@@ -3836,7 +3879,8 @@
       "passport": "IE",
       "destination": "Grenada",
       "fields": {
-        "stay": "As granted on entry — for example 14, 30, 60 or 90 days, or 6 months"
+        "stay": "As granted on entry — for example 14, 30, 60 or 90 days, or 6 months",
+        "ext_cost": "XCD 75 per month"
       },
       "checked": "2026-12-05"
     },
@@ -4068,7 +4112,8 @@
       "destination": "Libya",
       "fields": {
         "visa": "ev",
-        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority; there is no individual route. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable."
+        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority; there is no individual route. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable.",
+        "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)"
       }
     },
     {
@@ -4283,6 +4328,35 @@
       "destination": "Bangladesh",
       "fields": {
         "note": "Visa required; visa on arrival is available depending on purpose of visit, but a visa in advance is recommended. An online Electronic Arrival Card is offered. Not verified — whether it is mandatory. Passport valid 6 months from entry."
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Grenada",
+      "fields": {
+        "stay": "Up to 12 months, as set by the immigration officer on your entry permit (Immigration Act, Cap 145)",
+        "ext_cost": "XCD 75 per month"
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Grenada",
+      "fields": {
+        "ext_cost": "XCD 75 per month"
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Grenada",
+      "fields": {
+        "ext_cost": "XCD 75 per month"
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Grenada",
+      "fields": {
+        "ext_cost": "XCD 75 per month"
       }
     }
   ],
