@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T05:39:01Z",
+  "generated_at": "2026-12-11T02:35:45Z",
   "entries": [
     {
       "passport": "AU",
@@ -244,7 +244,8 @@
       "passport": "NZ",
       "destination": "Grenada",
       "fields": {
-        "stay": "Officer sets at entry: 14, 30, 60, 90 or 180 days"
+        "stay": "Officer sets at entry: 14, 30, 60, 90 or 180 days",
+        "ext_cost": "XCD 75 per month"
       }
     },
     {
@@ -1349,7 +1350,8 @@
       "passport": "NZ",
       "destination": "Lebanon",
       "fields": {
-        "stay": "30 days from your arrival date, extendable to 90 days in total"
+        "stay": "30 days from your arrival date, extendable to 90 days in total",
+        "note": "A free visa is issued at the border to New Zealanders. It is not issued if your passport has an Israeli visa or seal, and a Lebanese visa becomes invalid if one is stamped on later. You must notify General Security of your address in Lebanon."
       }
     },
     {
@@ -6922,7 +6924,8 @@
       "passport": "CA",
       "destination": "Grenada",
       "fields": {
-        "note": "Visa: Canada is named on Grenada's official visa-requirements schedule under 'No Visa Required'.\nStay: Grenada does not publish a stay period per country. Its schedule says visitors are admitted for one of 14 days, 30 days, 60 days, 90 days or 6 months, without saying which applies to whom. Do not assume 90 days.\nCruise: passengers ashore for under 24 hours need no visa regardless of nationality."
+        "note": "Visa: Canada is named on Grenada's official visa-requirements schedule under 'No Visa Required'.\nStay: Grenada does not publish a stay period per country. Its schedule says visitors are admitted for one of 14 days, 30 days, 60 days, 90 days or 6 months, without saying which applies to whom. Do not assume 90 days.\nCruise: passengers ashore for under 24 hours need no visa regardless of nationality.",
+        "ext_cost": "XCD 75 per month"
       }
     },
     {

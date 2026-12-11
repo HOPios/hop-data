@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T05:39:01Z",
+  "generated_at": "2026-12-11T02:35:45Z",
   "entries": [
     {
       "passport": "AU",
@@ -170,6 +170,14 @@
       "destination": "Venezuela",
       "fields": {
         "note": "Entry on the tourist card for exempt nationalities — carry evidence of your return or onward travel ticket and funds. Consular help on the ground is minimal; check current entry conditions before booking."
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Grenada",
+      "fields": {
+        "stay": "Officer sets at entry: 14, 30, 60, 90 or 180 days",
+        "ext_cost": "XCD 75 per month"
       }
     },
     {
@@ -349,6 +357,14 @@
       "fields": {
         "stay": "Set by the officer at entry, up to 365 days from your entry date",
         "ext_cost": "XCD 75 per month"
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Lebanon",
+      "fields": {
+        "stay": "30 days from your arrival date, extendable to 90 days in total",
+        "note": "A free visa is issued at the border to New Zealanders. It is not issued if your passport has an Israeli visa or seal, and a Lebanese visa becomes invalid if one is stamped on later. You must notify General Security of your address in Lebanon."
       }
     },
     {
@@ -1699,6 +1715,14 @@
       "fields": {
         "note": "Visa: Canada is named on the Dominican Republic's own category C list. Entry is on a tourist card only, no visa.\nFee: the USD 10 tourist card is normally included in the price of air tickets issued outside the Dominican Republic (since 25 April 2018), so most Canadians pay nothing extra. Tickets bought inside the country do not include it, and private-boat arrivals pay on arrival.\nEntry form: the free E-Ticket form is mandatory for every passenger entering or leaving on a commercial flight, Dominican or foreign; cruise, ferry and private-flight passengers do not need it.",
         "apply": "No visa. On a commercial flight, complete the E-Ticket online at eticket.migracion.gob.do before travel — about 5 minutes, free. Not needed on cruise, ferry or private flights."
+      }
+    },
+    {
+      "passport": "CA",
+      "destination": "Grenada",
+      "fields": {
+        "note": "Visa: Canada is named on Grenada's official visa-requirements schedule under 'No Visa Required'.\nStay: Grenada does not publish a stay period per country. Its schedule says visitors are admitted for one of 14 days, 30 days, 60 days, 90 days or 6 months, without saying which applies to whom. Do not assume 90 days.\nCruise: passengers ashore for under 24 hours need no visa regardless of nationality.",
+        "ext_cost": "XCD 75 per month"
       }
     },
     {
