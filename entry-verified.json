@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T02:56:53.683Z",
+ "generated_at": "2026-12-11T11:07:58.095Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-11",
@@ -2724,18 +2724,19 @@
  "review_sentence": [],
  "stats": {
   "run_date": "2026-12-11",
-  "method": "page",
-  "pages": 1259,
-  "entries_checked": 2362,
-  "fetches": 1379,
-  "fetch_failures": 18,
-  "failure_rate": 0.0131,
-  "unchanged": 2224,
-  "changed": 42,
-  "held": 1,
-  "unreachable_entries": 7,
-  "manual_waiting": 55,
-  "dates_moved": 2034,
-  "published": true
+  "destinations_checked": 2,
+  "fetches": 6,
+  "fetch_failures": 0,
+  "failure_rate": 0,
+  "sentences_checked": 15,
+  "sentences_found": 15,
+  "entries_checked": 2,
+  "dates_moved": 0,
+  "published": true,
+  "pages_read": {
+   "plain": 5,
+   "pdf": 0,
+   "browser": 1
+  }
  }
 }
