@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T02:35:45Z",
+  "generated_at": "2026-12-12T17:59:06Z",
   "entries": [
     {
       "passport": "AU",
@@ -695,6 +695,41 @@
       "fields": {
         "stay": "90 days, extendable once for an equal period, within 365 days of first entry",
         "ext_cost": "~US$20 per month; extendable once by the same period"
+      }
+    },
+    {
+      "passport": "CA",
+      "destination": "Andorra",
+      "fields": {
+        "stay": "Up to 90 days within 365 days of entry (Andorra's own rule)"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Andorra",
+      "fields": {
+        "stay": "Up to 90 days within 365 days of entry (Andorra's own rule)"
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Andorra",
+      "fields": {
+        "stay": "Up to 90 days within 365 days of entry (Andorra's own rule)"
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Andorra",
+      "fields": {
+        "stay": "Up to 90 days within 365 days of entry (Andorra's own rule)"
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Andorra",
+      "fields": {
+        "stay": "Up to 90 days within 365 days of entry (Andorra's own rule)"
       }
     },
     {
