@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T11:57:55.911Z",
+ "generated_at": "2026-12-15T15:41:07.480Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-14",
@@ -752,7 +752,7 @@
    "Eritrea": "2026-12-14",
    "Estonia": "2026-12-14",
    "Eswatini": "2026-12-14",
-   "Ethiopia": "2026-12-14",
+   "Ethiopia": "2026-12-15",
    "Falkland Islands": "2026-12-14",
    "Faroe Islands": "2026-12-11",
    "Fiji": "2026-12-14",
@@ -1482,7 +1482,7 @@
    "Panama": "2026-12-14",
    "Papua New Guinea": "2026-12-14",
    "Paraguay": "2026-12-14",
-   "Peru": "2026-12-14",
+   "Peru": "2026-12-15",
    "Philippines": "2026-12-14",
    "Pitcairn Islands": "2026-12-14",
    "Poland": "2026-12-14",
@@ -2838,20 +2838,20 @@
  ],
  "review_sentence": [],
  "stats": {
-  "run_date": "2026-12-14",
+  "run_date": "2026-12-15",
   "destinations_checked": 2,
-  "fetches": 6,
+  "fetches": 4,
   "fetch_failures": 0,
   "failure_rate": 0,
-  "sentences_checked": 20,
-  "sentences_found": 20,
-  "entries_checked": 3,
-  "dates_moved": 0,
+  "sentences_checked": 21,
+  "sentences_found": 21,
+  "entries_checked": 2,
+  "dates_moved": 2,
   "published": true,
   "pages_read": {
-   "plain": 5,
+   "plain": 2,
    "pdf": 0,
-   "browser": 1
+   "browser": 2
   }
  }
 }
