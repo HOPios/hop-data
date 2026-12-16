@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T10:59:45Z",
+  "generated_at": "2026-12-16T11:04:42Z",
   "entries": [
     {
       "passport": "AU",
@@ -771,7 +771,7 @@
       "fields": {
         "visa": "voa",
         "cost": "Tourist card, usually included in the air ticket; private-boat arrivals pay on arrival",
-        "note": "Category C — a tourist card, valid 30 days. The US$10 tourist card is usually included in the air ticket; private-boat arrivals pay on arrival. The free E-Ticket form is mandatory for entry and exit on commercial flights; cruise, ferry and private-flight passengers do not need it.",
+        "note": "Category C — a tourist card, valid 30 days. The US$10 tourist card is usually included in the air ticket; private-boat arrivals pay on arrival. The free E-Ticket form is mandatory for every traveller entering or leaving, at airports and ports.",
         "apply": "No application; the tourist card is usually included in the air ticket and private-boat arrivals pay on arrival"
       }
     },
@@ -1911,8 +1911,8 @@
       "passport": "CA",
       "destination": "Dominican Republic",
       "fields": {
-        "note": "Visa: Canada is named on the Dominican Republic's own category C list. Entry is on a tourist card only, no visa.\nFee: the USD 10 tourist card is normally included in the price of air tickets issued outside the Dominican Republic (since 25 April 2018), so most Canadians pay nothing extra. Tickets bought inside the country do not include it, and private-boat arrivals pay on arrival.\nEntry form: the free E-Ticket form is mandatory for every passenger entering or leaving on a commercial flight, Dominican or foreign; cruise, ferry and private-flight passengers do not need it.",
-        "apply": "No visa. On a commercial flight, complete the E-Ticket online at eticket.migracion.gob.do before travel — about 5 minutes, free. Not needed on cruise, ferry or private flights."
+        "note": "Visa: Canada is named on the Dominican Republic's own category C list. Entry is on a tourist card only, no visa.\nFee: the USD 10 tourist card is normally included in the price of air tickets issued outside the Dominican Republic (since 25 April 2018), so most Canadians pay nothing extra. Tickets bought inside the country do not include it, and private-boat arrivals pay on arrival.\nEntry form: the free E-Ticket form is mandatory for every traveller entering or leaving, Dominican or foreign, at airports and ports.",
+        "apply": "No visa. Complete the E-Ticket online at eticket.migracion.gob.do before travel. It is free and mandatory for every traveller entering or leaving, at airports and ports."
       }
     },
     {
@@ -2180,9 +2180,9 @@
       "passport": "NZ",
       "destination": "Dominican Republic",
       "fields": {
-        "note": "Visa: Entry is on a Tourist Card, for tourism only. Business travel needs a consular visa.\nFee: The USD 10 card is normally included in air tickets issued outside the Dominican Republic (since 2018), so most travellers have already paid it; private-boat arrivals pay on arrival.\nBefore you fly: The free electronic entry/exit form (E-Ticket) is compulsory for every passenger on a commercial flight; cruise, ferry and private-flight passengers do not need it.",
+        "note": "Visa: Entry is on a Tourist Card, for tourism only. Business travel needs a consular visa.\nFee: The USD 10 card is normally included in air tickets issued outside the Dominican Republic (since 2018), so most travellers have already paid it; private-boat arrivals pay on arrival.\nBefore you fly: The free electronic entry/exit form (E-Ticket) is compulsory for every traveller entering or leaving, at airports and ports.",
         "ext_cost": "RD$2,500 (about US$50) for one additional month, paid on departure at the migration counter; the charge is proportional to the length of stay",
-        "apply": "Not required — but on a commercial flight complete the free E-Ticket at https://eticket.migracion.gob.do/ (not needed on cruise, ferry or private flights)"
+        "apply": "Not required — but complete the free E-Ticket at https://eticket.migracion.gob.do/ (mandatory for every traveller entering or leaving, at airports and ports)"
       },
       "checked": "2026-12-04"
     },
@@ -4018,7 +4018,7 @@
       "destination": "Dominican Republic",
       "fields": {
         "stay": "Up to 30 days as a tourist",
-        "note": "Visa required in advance, through the Dominican Embassy in New Delhi. Most visa types need a Police Clearance Certificate and Spanish translations of supporting documents. Every traveller entering or leaving the Dominican Republic on a commercial flight, foreign or Dominican, must complete the online E-Ticket (eticket.migracion.gob.do), once for arrival and once for departure, before passing immigration, and show its QR code. Cruise, ferry and private-flight passengers do not need it."
+        "note": "Visa required in advance, through the Dominican Embassy in New Delhi. Most visa types need a Police Clearance Certificate and Spanish translations of supporting documents. Every traveller entering or leaving the Dominican Republic, foreign or Dominican, must complete the free online E-Ticket (eticket.migracion.gob.do) and show its QR code at the airport or port."
       }
     },
     {
@@ -4235,7 +4235,7 @@
       "passport": "UK",
       "destination": "Dominican Republic",
       "fields": {
-        "note": "Visa-free 30 days — tourist card previously required but bilateral agreement allows UK passport-only entry (valid to 31 Dec 2026, rules may change after). Extendable to 120 days. Must show onward ticket. Every traveller entering or leaving the Dominican Republic on a commercial flight, foreign or Dominican, must complete the online E-Ticket (eticket.migracion.gob.do), once for arrival and once for departure, before passing immigration, and show its QR code. Cruise, ferry and private-flight passengers do not need it."
+        "note": "Visa-free 30 days — tourist card previously required but bilateral agreement allows UK passport-only entry (valid to 31 Dec 2026, rules may change after). Extendable to 120 days. Must show onward ticket. Every traveller entering or leaving the Dominican Republic, foreign or Dominican, must complete the free online E-Ticket (eticket.migracion.gob.do) and show its QR code at the airport or port."
       },
       "checked": "2026-12-09"
     },
@@ -4243,7 +4243,7 @@
       "passport": "US",
       "destination": "Dominican Republic",
       "fields": {
-        "note": "US$10 tourist card, usually included in the air ticket (private-boat arrivals pay on arrival). Every traveller entering or leaving the Dominican Republic on a commercial flight, foreign or Dominican, must complete the online E-Ticket (eticket.migracion.gob.do), once for arrival and once for departure, before passing immigration, and show its QR code. Cruise, ferry and private-flight passengers do not need it.",
+        "note": "US$10 tourist card, usually included in the air ticket (private-boat arrivals pay on arrival). Every traveller entering or leaving the Dominican Republic, foreign or Dominican, must complete the free online E-Ticket (eticket.migracion.gob.do) and show its QR code at the airport or port.",
         "apply": "No application; the US$10 tourist card is usually included in the air ticket"
       }
     },
@@ -4296,28 +4296,28 @@
       "passport": "KR",
       "destination": "Dominican Republic",
       "fields": {
-        "apply": "Not required — on a commercial flight, complete the free E-Ticket at eticket.migracion.gob.do before travel (not needed on cruise, ferry or private flights)"
+        "apply": "Not required — complete the free E-Ticket at eticket.migracion.gob.do before travel (mandatory for every traveller entering or leaving, at airports and ports)"
       }
     },
     {
       "passport": "DE",
       "destination": "Dominican Republic",
       "fields": {
-        "apply": "Not required — on a commercial flight, complete the free E-Ticket at eticket.migracion.gob.do before travel (not needed on cruise, ferry or private flights)"
+        "apply": "Not required — complete the free E-Ticket at eticket.migracion.gob.do before travel (mandatory for every traveller entering or leaving, at airports and ports)"
       }
     },
     {
       "passport": "NL",
       "destination": "Dominican Republic",
       "fields": {
-        "apply": "Not required — on a commercial flight, complete the free E-Ticket at eticket.migracion.gob.do before travel (not needed on cruise, ferry or private flights)"
+        "apply": "Not required — complete the free E-Ticket at eticket.migracion.gob.do before travel (mandatory for every traveller entering or leaving, at airports and ports)"
       }
     },
     {
       "passport": "IE",
       "destination": "Dominican Republic",
       "fields": {
-        "apply": "Not required — on a commercial flight, complete the free E-Ticket at eticket.migracion.gob.do before travel (not needed on cruise, ferry or private flights)"
+        "apply": "Not required — complete the free E-Ticket at eticket.migracion.gob.do before travel (mandatory for every traveller entering or leaving, at airports and ports)"
       }
     },
     {
@@ -4826,7 +4826,7 @@
     {
       "destination": "Dominican Republic",
       "fields": {
-        "blurb": "Entry is on a Tourist Card and covers tourism only; business travel needs a consular visa. The free electronic entry/exit form, the E-Ticket, is compulsory for passengers on commercial flights; cruise, ferry and private-flight passengers do not need it."
+        "blurb": "Entry is on a Tourist Card and covers tourism only; business travel needs a consular visa. The free electronic entry/exit form, the E-Ticket, is mandatory for every traveller entering or leaving, at airports and ports."
       }
     },
     {
