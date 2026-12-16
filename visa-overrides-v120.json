@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-14T11:46:16Z",
+  "generated_at": "2026-12-16T10:59:45Z",
   "entries": [
     {
       "passport": "AU",
@@ -1746,6 +1746,13 @@
     },
     {
       "passport": "CA",
+      "destination": "China",
+      "fields": {
+        "note": "Visa: Canada was added to China's trial visa-free scheme from 00:00 on 17 February 2026, for business, tourism, visiting family or friends, and transit.\nExpiry: the policy expires at 24:00 on 31 December 2028 (Beijing time). After that it lapses unless extended, so check before booking anything for 2029.\nNot covered: the waiver does not cover work, study or news coverage. Those still need a visa in advance.\nStay: staying beyond 30 days also needs a visa obtained before you travel.\nPublished only to 31 Dec 2028."
+      }
+    },
+    {
+      "passport": "CA",
       "destination": "Dominican Republic",
       "fields": {
         "note": "Visa: Canada is named on the Dominican Republic's own category C list. Entry is on a tourist card only, no visa.\nFee: the USD 10 tourist card is normally included in the price of air tickets issued outside the Dominican Republic (since 25 April 2018), so most Canadians pay nothing extra. Tickets bought inside the country do not include it, and private-boat arrivals pay on arrival.\nEntry form: the free E-Ticket form is mandatory for every passenger entering or leaving on a commercial flight, Dominican or foreign; cruise, ferry and private-flight passengers do not need it.",
@@ -1982,6 +1989,13 @@
       "destination": "Chad",
       "fields": {
         "note": "Visa: Since 2026 all Chad visa applications must be lodged online. New Zealand is not on Chad's visa-exemption list.\nApply: Apply at least 7 days before arrival and no more than 60 days ahead.\nYellow fever: A certificate is required.\nStay: The 30-day figure comes from an embassy page that predates the online-only change, so confirm when applying."
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "China",
+      "fields": {
+        "note": "Visa: New Zealand is on China's unilateral visa-free list for ordinary passports, covering tourism, business, visiting family or friends, exchange visits and transit.\nTrial policy: This is a trial policy that expires at 24:00 on 31 December 2028 and has to be re-checked before then.\nStay: Stays longer than 30 days still need a visa arranged in advance.\nTransit: The separate 240-hour visa-free transit scheme is a different thing and only applies if you are passing through to a third country.\nPublished only to 31 Dec 2028."
       }
     },
     {
@@ -2233,6 +2247,48 @@
         "cost": "The multiple entry e-visa fee is TTD800."
       },
       "checked": "2026-12-04"
+    },
+    {
+      "passport": "AU",
+      "destination": "China",
+      "fields": {
+        "note": "Visa-free until 31 Dec 2028.\nPublished only to 31 Dec 2028."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "China",
+      "fields": {
+        "note": "Visa-free for up to 30 days on a valid ordinary passport, at any seaport, land border or airport open to foreigners. The exemption is a trial policy running to 31 December 2028.\nPublished only to 31 Dec 2028."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "China",
+      "fields": {
+        "note": "Visa-free for up to 30 days at any open seaport, land border or airport, on an ordinary passport. The exemption is a trial running to 31 December 2028; re-check the end date before travel.\nPublished only to 31 Dec 2028."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "China",
+      "fields": {
+        "note": "Visa-free under China's unilateral exemption, valid to 31 December 2028: up to 30 days on an ordinary passport, entering at any seaport, land border or airport open to foreign nationals.\nPublished only to 31 Dec 2028."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "China",
+      "fields": {
+        "note": "Visa-free for up to 30 days at any open seaport, land border or airport, on a valid ordinary passport. This trial policy currently runs to 31 December 2028 — check the end date before travel.\nPublished only to 31 Dec 2028."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "China",
+      "fields": {
+        "note": "UK citizens visa-free through end 2028 (trial programme).\nPublished only to 31 Dec 2028."
+      }
     },
     {
       "passport": "UK",
