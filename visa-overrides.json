@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T11:04:42Z",
+  "generated_at": "2026-12-16T11:05:33Z",
   "entries": [
     {
       "passport": "AU",
@@ -1321,7 +1321,7 @@
       "passport": "CA",
       "destination": "Lebanon",
       "fields": {
-        "stay": "30 days from your arrival date, extendable to 90 days in total",
+        "stay": "1 month, extendable to 3 months in total",
         "note": "Visa: Lebanon's General Security directorate names Canada directly among the countries granted a cost-free one-month visa at any port of entry.\nEmergency passport: holders of a Canadian emergency passport get the same visa issued immediately on arrival.\nOverstay: if you overstay by less than one month, you can leave and pay a fine at departure. If you overstay by more than one month, you must contact General Security's bureau of Arabs and foreigners before you are allowed to leave."
       }
     },
@@ -1350,7 +1350,7 @@
       "passport": "NZ",
       "destination": "Lebanon",
       "fields": {
-        "stay": "30 days from your arrival date, extendable to 90 days in total",
+        "stay": "1 month, extendable to 3 months in total",
         "note": "A free visa is issued at the border to New Zealanders. It is not issued if your passport has an Israeli visa or seal, and a Lebanese visa becomes invalid if one is stamped on later. You must notify General Security of your address in Lebanon."
       }
     },
@@ -1358,7 +1358,7 @@
       "passport": "KR",
       "destination": "Lebanon",
       "fields": {
-        "stay": "30 days from your arrival date, extendable to 90 days in total",
+        "stay": "1 month, extendable to 3 months in total",
         "note": "Free visa on arrival for tourism; no advance application. Give General Security your address in Lebanon and report any change. Entry is refused if you hold an Israeli visa or your passport shows any entry to or exit from Israel."
       }
     },
@@ -1388,7 +1388,7 @@
       "passport": "NL",
       "destination": "Lebanon",
       "fields": {
-        "stay": "30 days from your arrival date, extendable to 90 days in total",
+        "stay": "1 month, extendable to 3 months in total",
         "note": "Tourist visa on arrival at the airport — free, valid 1 month, extendable to 3. Passport must be valid at least 6 months from arrival. A previous stay in Israel can be a reason to refuse entry."
       },
       "checked": "2026-12-09"
@@ -1404,7 +1404,7 @@
       "passport": "IE",
       "destination": "Lebanon",
       "fields": {
-        "stay": "30 days from your arrival date, extendable to 90 days in total",
+        "stay": "1 month, extendable to 3 months in total",
         "note": "Free visa on arrival for tourism, no advance application. Give General Security your address in Lebanon and report any change. Israeli stamps in your passport, or entry/exit stamps from Egypt's or Jordan's borders with Israel, will prevent your entry into Lebanon."
       }
     },
@@ -4633,7 +4633,8 @@
       "passport": "IN",
       "destination": "French Guiana",
       "fields": {
-        "note": "India is not Schengen-visa-exempt and not an EU nationality, so it falls under the general rule requiring a valid short-stay visa for French Guiana specifically, under the arrêté du 26 juillet 2011. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over."
+        "note": "India is not Schengen-visa-exempt and not an EU nationality, so it falls under the general rule requiring a valid short-stay visa for French Guiana specifically, under the arrêté du 26 juillet 2011. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over.",
+        "stay": "Up to 3 months in any 6 months"
       }
     },
     {
@@ -6322,7 +6323,8 @@
       "passport": "NZ",
       "destination": "New Caledonia",
       "fields": {
-        "note": "Schengen: New Caledonia is French but outside the Schengen area, so this 90 days is separate from any Schengen allowance.\nVisa: France's own visa portal names New Zealand passport holders for New Caledonia explicitly.\nLong stay: stays over three months need a long-stay visa arranged before travel. Local approval slows it down considerably.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "note": "Schengen: New Caledonia is French but outside the Schengen area, so this 90 days is separate from any Schengen allowance.\nVisa: France's own visa portal names New Zealand passport holders for New Caledonia explicitly.\nLong stay: stays over three months need a long-stay visa arranged before travel. Local approval slows it down considerably.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "stay": "Up to 3 months in any 6 months"
       }
     },
     {
@@ -7632,7 +7634,8 @@
       "passport": "DE",
       "destination": "Palestine",
       "fields": {
-        "note": "Visa: there is no separate Palestinian visa. Israel controls entry to the West Bank.\nBefore travel: get an approved ETA-IL. Israeli immigration issues an entry card at the crossing that governs access to Palestinian Authority areas.\nGaza: crossings are closed, Erez from Israel, and Rafah from Egypt since 6 May 2024."
+        "note": "Visa: there is no separate Palestinian visa. Israel controls entry to the West Bank.\nBefore travel: get an approved ETA-IL. Israeli immigration issues an entry card at the crossing that governs access to Palestinian Authority areas.\nGaza: crossings are closed, Erez from Israel, and Rafah from Egypt since 6 May 2024.",
+        "stay": "Up to 3 months"
       }
     },
     {
@@ -8592,7 +8595,8 @@
       "passport": "NZ",
       "destination": "Wallis and Futuna",
       "fields": {
-        "note": "Area: a French overseas collectivity outside the Schengen area, with its own entry regime.\nVisa: New Zealand is named on the territory's own short-stay exemption list, and the exemption covers all passport types.\nGood to know: France's central visa portal does not mention Wallis and Futuna on its New Zealand page. It covers only New Caledonia and French Polynesia, so the territory's own prefecture is the source that matters here."
+        "note": "Area: a French overseas collectivity outside the Schengen area, with its own entry regime.\nVisa: New Zealand is named on the territory's own short-stay exemption list, and the exemption covers all passport types.\nGood to know: France's central visa portal does not mention Wallis and Futuna on its New Zealand page. It covers only New Caledonia and French Polynesia, so the territory's own prefecture is the source that matters here.",
+        "stay": "Up to 3 months in any 6 months"
       }
     },
     {
@@ -10004,7 +10008,8 @@
       "passport": "AU",
       "destination": "British Virgin Islands",
       "fields": {
-        "note": "Visa-free. Proof of onward travel, accommodation and funds required. Often reached by ferry from St Thomas (USVI) — that routing needs US entry clearance too.\nBefore you fly: complete the online Immigration and Customs (ED) form at bviedcard.gov.vg, available 72 hours before arrival."
+        "note": "Visa-free. Proof of onward travel, accommodation and funds required. Often reached by ferry from St Thomas (USVI) — that routing needs US entry clearance too.\nBefore you fly: complete the online Immigration and Customs (ED) form at bviedcard.gov.vg, available 72 hours before arrival.",
+        "stay": "Up to 1 month"
       },
       "checked": "2026-12-04"
     },
@@ -10012,7 +10017,8 @@
       "passport": "US",
       "destination": "British Virgin Islands",
       "fields": {
-        "note": "Visa-free but passport required. Commonly reached by ferry from St Thomas (USVI). Proof of onward travel and accommodation required.\nBefore you fly: complete the online Immigration and Customs (ED) form at bviedcard.gov.vg, available 72 hours before arrival."
+        "note": "Visa-free but passport required. Commonly reached by ferry from St Thomas (USVI). Proof of onward travel and accommodation required.\nBefore you fly: complete the online Immigration and Customs (ED) form at bviedcard.gov.vg, available 72 hours before arrival.",
+        "stay": "Up to 1 month"
       },
       "checked": "2026-12-04"
     },
@@ -11122,6 +11128,34 @@
       "destination": "Grenada",
       "fields": {
         "ext_cost": "XCD 75 per month"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Cambodia",
+      "fields": {
+        "stay": "1 month"
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Israel",
+      "fields": {
+        "stay": "Up to 3 months"
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Fiji",
+      "fields": {
+        "stay": "Up to 120 days"
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Bangladesh",
+      "fields": {
+        "stay": "Up to 30 days, single entry"
       }
     }
   ],
