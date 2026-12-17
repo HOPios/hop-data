@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T07:58:10Z",
+  "generated_at": "2026-12-17T07:58:40Z",
   "entries": [
     {
       "passport": "AU",
@@ -253,14 +253,14 @@
       "passport": "CA",
       "destination": "Uganda",
       "fields": {
-        "note": "Visa: Canada is not on Uganda's visa-exempt list. Apply online. Biometrics are captured on arrival.\nYellow fever: A certificate is no longer mandatory for entry (Uganda notice, 2 October 2026).\nExtension: The East Africa Tourist Visa (USD 100, multiple entry, 90 days) covers Uganda, Kenya and Rwanda only. It cannot be extended once you are in the country.\nGood to know: Uganda's '90 days approval validity' is the window in which you must travel, not the stay."
+        "note": "Visa: Canada is not on Uganda's visa-exempt list. Apply online. Biometrics are captured on arrival.\nYellow fever: A certificate is no longer mandatory for entry (Uganda notice, 2 October 2026).\nExtension: The East Africa Tourist Visa (USD 100, multiple entry, 90 days) covers Uganda, Kenya and Rwanda only. It cannot be extended once you are in the country.\nGood to know: Uganda's '90 days approval validity' is the window in which you must travel, not the stay.\nEbola: anyone who has been in DR Congo may not transit Uganda. Every traveller must fill in the Passenger Locator Form before arrival and be screened by Port Health. Source: Uganda Ministry of Health statement of 25 October 2026."
       }
     },
     {
       "passport": "NZ",
       "destination": "Uganda",
       "fields": {
-        "note": "Visa: New Zealand is not on Uganda's exemption list, so apply online before travel.\nEast Africa Tourist Visa: if you are also visiting Kenya and Rwanda, it costs USD 100 and covers all three on multiple entries for 3 months. It is not extendable and does not stretch to Tanzania.\nYellow fever: a certificate is no longer mandatory for entry (Uganda notice, 2 October 2026)."
+        "note": "Visa: New Zealand is not on Uganda's exemption list, so apply online before travel.\nEast Africa Tourist Visa: if you are also visiting Kenya and Rwanda, it costs USD 100 and covers all three on multiple entries for 3 months. It is not extendable and does not stretch to Tanzania.\nYellow fever: a certificate is no longer mandatory for entry (Uganda notice, 2 October 2026).\nEbola: anyone who has been in DR Congo may not transit Uganda. Every traveller must fill in the Passenger Locator Form before arrival and be screened by Port Health. Source: Uganda Ministry of Health statement of 25 October 2026."
       }
     },
     {
@@ -299,7 +299,7 @@
       "passport": "US",
       "destination": "Uganda",
       "fields": {
-        "note": "Apply online before travel; biometrics are captured on arrival. All travelers to Uganda must have a valid yellow fever immunization card. The East Africa Tourist Visa (USD 100, multiple entry, 90 days) covers Uganda, Kenya and Rwanda only."
+        "note": "Apply online before travel; biometrics are captured on arrival. All travelers to Uganda must have a valid yellow fever immunization card. The East Africa Tourist Visa (USD 100, multiple entry, 90 days) covers Uganda, Kenya and Rwanda only.\nEbola: anyone who has been in DR Congo may not transit Uganda. Every traveller must fill in the Passenger Locator Form before arrival and be screened by Port Health. Source: Uganda Ministry of Health statement of 25 October 2026."
       }
     },
     {
@@ -3840,7 +3840,7 @@
       "destination": "Saudi Arabia",
       "fields": {
         "visa": "vr",
-        "note": "Visa on arrival: Indian nationals holding valid US, Schengen and UK visas (either Business or Tourist visa) and having travelled on such a visa at least once are eligible. The visa stamp should be clearly visible. A digital stamp will not be accepted.\nWithout one: apply for a conventional visa through a Saudi diplomatic mission."
+        "note": "Visa on arrival: Indian nationals holding valid US, Schengen and UK visas (either Business or Tourist visa) and having travelled on such a visa at least once are eligible. The visa stamp should be clearly visible. A digital stamp will not be accepted.\nWithout one: apply for a conventional visa through a Saudi diplomatic mission.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda and South Sudan, including anyone who stayed in one of them in the 21 days before arriving. The Ministry of Health announced this on 25 June 2026 and has given no end date."
       }
     },
     {
@@ -7265,7 +7265,7 @@
       "passport": "CA",
       "destination": "Saudi Arabia",
       "fields": {
-        "note": "Visa: Canada is on the eligible list for the Saudi eVisa. Apply online before you travel, or take the visa on arrival at Immigration Department visa offices.\nGood to know: It covers tourism, events, family visits and Umrah, but not Hajj and not study.\nPassport: Valid 6 months or more.\nGood to know: Overstaying attracts heavy fines and you will not be allowed to leave until they are paid."
+        "note": "Visa: Canada is on the eligible list for the Saudi eVisa. Apply online before you travel, or take the visa on arrival at Immigration Department visa offices.\nGood to know: It covers tourism, events, family visits and Umrah, but not Hajj and not study.\nPassport: Valid 6 months or more.\nGood to know: Overstaying attracts heavy fines and you will not be allowed to leave until they are paid.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda and South Sudan, including anyone who stayed in one of them in the 21 days before arriving. The Ministry of Health announced this on 25 June 2026 and has given no end date."
       }
     },
     {
@@ -7570,7 +7570,7 @@
       "passport": "DE",
       "destination": "Uganda",
       "fields": {
-        "note": "Visa: apply online before travel. Biometrics are taken at the point of entry.\nApproval: lapses 90 days after approval if unused.\nYellow fever: certificate is no longer mandatory for entry (Uganda notice, 2 October 2026).\nGood to know: the East Africa Tourist Visa (USD 100, multiple entry, 90 days) covers Uganda, Kenya and Rwanda."
+        "note": "Visa: apply online before travel. Biometrics are taken at the point of entry.\nApproval: lapses 90 days after approval if unused.\nYellow fever: certificate is no longer mandatory for entry (Uganda notice, 2 October 2026).\nGood to know: the East Africa Tourist Visa (USD 100, multiple entry, 90 days) covers Uganda, Kenya and Rwanda.\nEbola: anyone who has been in DR Congo may not transit Uganda. Every traveller must fill in the Passenger Locator Form before arrival and be screened by Port Health. Source: Uganda Ministry of Health statement of 25 October 2026."
       }
     },
     {
@@ -7608,7 +7608,7 @@
       "passport": "IE",
       "destination": "Saudi Arabia",
       "fields": {
-        "note": "Visa: the multiple-entry, 1-year tourist eVisa allows 90 days in total, non-renewable. Apply online in preference to visa on arrival (credit card or MADA only).\nPassport: valid at least 6 months from entry. Passport cards are not accepted.\nGood to know: non-Muslims may not enter the Holy Mosque in Makkah or the Prophet's Mosque in Madinah."
+        "note": "Visa: the multiple-entry, 1-year tourist eVisa allows 90 days in total, non-renewable. Apply online in preference to visa on arrival (credit card or MADA only).\nPassport: valid at least 6 months from entry. Passport cards are not accepted.\nGood to know: non-Muslims may not enter the Holy Mosque in Makkah or the Prophet's Mosque in Madinah.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda and South Sudan, including anyone who stayed in one of them in the 21 days before arriving. The Ministry of Health announced this on 25 June 2026 and has given no end date."
       }
     },
     {
@@ -7732,7 +7732,7 @@
       "passport": "KR",
       "destination": "Uganda",
       "fields": {
-        "note": "Visa: apply online before travel. Biometrics are taken at the chosen point of entry.\nYellow fever: a certificate is no longer mandatory for entry (Uganda notice, 2 October 2026).\nValidity: an approved visa lapses 90 days after approval if unused.\nGood to know: the East Africa Tourist Visa (USD 100, multiple entry, 90 days) covers Uganda, Kenya and Rwanda."
+        "note": "Visa: apply online before travel. Biometrics are taken at the chosen point of entry.\nYellow fever: a certificate is no longer mandatory for entry (Uganda notice, 2 October 2026).\nValidity: an approved visa lapses 90 days after approval if unused.\nGood to know: the East Africa Tourist Visa (USD 100, multiple entry, 90 days) covers Uganda, Kenya and Rwanda.\nEbola: anyone who has been in DR Congo may not transit Uganda. Every traveller must fill in the Passenger Locator Form before arrival and be screened by Port Health. Source: Uganda Ministry of Health statement of 25 October 2026."
       }
     },
     {
@@ -7777,7 +7777,7 @@
       "passport": "NL",
       "destination": "Saudi Arabia",
       "fields": {
-        "note": "Visa: apply for the eVisa online or buy a visa on arrival.\nPassport: must be valid at least 6 months from departure.\nHajj and Umrah: need separate visas via Nusuk.\nOverstay: overstaying the 90 days brings fines and possible exit restrictions until paid.\nGood to know: non-Muslims may not enter the Holy Mosque in Makkah or the Prophet's Mosque in Madinah.",
+        "note": "Visa: apply for the eVisa online or buy a visa on arrival.\nPassport: must be valid at least 6 months from departure.\nHajj and Umrah: need separate visas via Nusuk.\nOverstay: overstaying the 90 days brings fines and possible exit restrictions until paid.\nGood to know: non-Muslims may not enter the Holy Mosque in Makkah or the Prophet's Mosque in Madinah.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda and South Sudan, including anyone who stayed in one of them in the 21 days before arriving. The Ministry of Health announced this on 25 June 2026 and has given no end date.",
         "stay": "90 days in a period of 1 year"
       }
     },
@@ -7817,7 +7817,7 @@
       "passport": "NL",
       "destination": "Uganda",
       "fields": {
-        "note": "Visa: apply online before travel. Biometrics are taken at the point of entry.\nYellow fever: certificate no longer mandatory for entry (Uganda notice, 2 October 2026).\nApproval: lapses 90 days after issue if unused.\nGood to know: the East Africa Tourist Visa (USD 100, multiple entry, 90 days) covers Uganda, Kenya and Rwanda."
+        "note": "Visa: apply online before travel. Biometrics are taken at the point of entry.\nYellow fever: certificate no longer mandatory for entry (Uganda notice, 2 October 2026).\nApproval: lapses 90 days after issue if unused.\nGood to know: the East Africa Tourist Visa (USD 100, multiple entry, 90 days) covers Uganda, Kenya and Rwanda.\nEbola: anyone who has been in DR Congo may not transit Uganda. Every traveller must fill in the Passenger Locator Form before arrival and be screened by Port Health. Source: Uganda Ministry of Health statement of 25 October 2026."
       }
     },
     {
@@ -9323,7 +9323,7 @@
       "passport": "UK",
       "destination": "Saudi Arabia",
       "fields": {
-        "note": "eVisa easy to obtain."
+        "note": "eVisa easy to obtain.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda and South Sudan, including anyone who stayed in one of them in the 21 days before arriving. The Ministry of Health announced this on 25 June 2026 and has given no end date."
       }
     },
     {
@@ -9966,7 +9966,7 @@
       "passport": "AU",
       "destination": "Uganda",
       "fields": {
-        "note": "East Africa visa option.\nEntry form: complete the online Passenger Locator Form before you arrive in Uganda. Not verified — whether it is also needed when you depart."
+        "note": "East Africa visa option.\nEntry form: complete the online Passenger Locator Form before you arrive in Uganda. Not verified — whether it is also needed when you depart.\nEbola: anyone who has been in DR Congo may not transit Uganda. Every traveller must fill in the Passenger Locator Form before arrival and be screened by Port Health. Source: Uganda Ministry of Health statement of 25 October 2026."
       },
       "checked": "2026-12-04"
     },
@@ -10654,7 +10654,8 @@
       "passport": "IE",
       "destination": "Uganda",
       "fields": {
-        "stay": "Officials may give up to three months for tourism; recent practice has been one month"
+        "stay": "Officials may give up to three months for tourism; recent practice has been one month",
+        "note": "Visa-free entry — no application is needed. A yellow fever certificate is no longer mandatory for entry (Uganda notice, 2 October 2026). The East Africa Tourist Visa (USD 100, multiple entry, 90 days) covers Uganda, Kenya and Rwanda.\nEbola: anyone who has been in DR Congo may not transit Uganda. Every traveller must fill in the Passenger Locator Form before arrival and be screened by Port Health. Source: Uganda Ministry of Health statement of 25 October 2026."
       },
       "checked": "2026-12-05"
     },
@@ -10693,7 +10694,8 @@
       "passport": "US",
       "destination": "Saudi Arabia",
       "fields": {
-        "stay": "90 days per visit (1 year validity)"
+        "stay": "90 days per visit (1 year validity)",
+        "note": "eVisa available for US citizens.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda and South Sudan, including anyone who stayed in one of them in the 21 days before arriving. The Ministry of Health announced this on 25 June 2026 and has given no end date."
       }
     },
     {
@@ -11737,6 +11739,41 @@
       "destination": "Taiwan",
       "fields": {
         "note": "TWAC required.\nEbola: if you were in DR Congo in the 21 days before arrival, report to the airport quarantine station on arrival and monitor your own health for 21 days (this is not quarantine). Visas for DR Congo residents are suspended. These measures run until 26 February 2027."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Saudi Arabia",
+      "fields": {
+        "note": "Apply for the tourist eVisa online before travel, or get a visa on arrival. Passport must be valid at least 6 months at entry or when applying; temporary passports are not accepted. Non-Muslims may not enter the Holy Mosque in Makkah or the Prophet's Mosque in Madinah.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda and South Sudan, including anyone who stayed in one of them in the 21 days before arriving. The Ministry of Health announced this on 25 June 2026 and has given no end date."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Saudi Arabia",
+      "fields": {
+        "note": "The 90-day stay is a one-time total for the eVisa's 1-year validity and does not reset on re-entry. Overstaying is fined SAR 100 per day. Tourism only — business or work needs a different visa. Non-Muslims may not enter the Holy Mosque in Makkah or the Prophet's Mosque in Madinah.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda and South Sudan, including anyone who stayed in one of them in the 21 days before arriving. The Ministry of Health announced this on 25 June 2026 and has given no end date."
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Saudi Arabia",
+      "fields": {
+        "note": "New Zealand is on the eligible list for the tourist e-visa. Saudi Arabia also says eligible tourists may obtain the visa on arrival, but the e-visa is the route to plan on rather than counting on the counter. The visa covers tourism, events, family visits, leisure and Umrah, but not Hajj.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda and South Sudan, including anyone who stayed in one of them in the 21 days before arriving. The Ministry of Health announced this on 25 June 2026 and has given no end date."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Uganda",
+      "fields": {
+        "note": "Apply online before travel. A yellow fever certificate is no longer mandatory for entry (Uganda notice, 2 October 2026). The approval lapses 90 days after it is granted if unused. The East Africa Tourist Visa (USD 100, multiple entry, 90 days) covers Uganda, Kenya and Rwanda.\nEbola: anyone who has been in DR Congo may not transit Uganda. Every traveller must fill in the Passenger Locator Form before arrival and be screened by Port Health. Source: Uganda Ministry of Health statement of 25 October 2026."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Uganda",
+      "fields": {
+        "note": "eVisa required (no visa-on-arrival for UK) — apply at visas.immigration.go.ug. East Africa Tourist Visa (USD 100, 90 days multi-entry across Kenya/Rwanda/Uganda) is great value if touring the region.\nEbola: anyone who has been in DR Congo may not transit Uganda. Every traveller must fill in the Passenger Locator Form before arrival and be screened by Port Health. Source: Uganda Ministry of Health statement of 25 October 2026."
       }
     }
   ],
