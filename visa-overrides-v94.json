@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T02:09:47Z",
+  "generated_at": "2026-12-17T02:10:26Z",
   "entries": [
     {
       "passport": "AU",
@@ -495,6 +495,146 @@
       "fields": {
         "stay": "1 month, extendable to 3 months in total",
         "note": "Free visa on arrival for tourism, no advance application. Give General Security your address in Lebanon and report any change. Israeli stamps in your passport, or entry/exit stamps from Egypt's or Jordan's borders with Israel, will prevent your entry into Lebanon."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Austria",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Belgium",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Bulgaria",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Croatia",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Cyprus",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Czech Republic",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Denmark",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Austria",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Belgium",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Bulgaria",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Croatia",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Cyprus",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Czech Republic",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Austria",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Belgium",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Bulgaria",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Croatia",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Cyprus",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Czech Republic",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Denmark",
+      "fields": {
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
