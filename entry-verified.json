@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T03:50:53.500Z",
+ "generated_at": "2026-12-17T03:52:14.347Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -1174,7 +1174,7 @@
    "Guadeloupe": "2026-12-17",
    "Guam": "2026-12-17",
    "Guatemala": "2026-12-10",
-   "Guernsey": "2026-12-14",
+   "Guernsey": "2026-12-17",
    "Guinea-Bissau": "2026-12-17",
    "Guyana": "2026-12-17",
    "Haiti": "2026-12-17",
@@ -2815,7 +2815,6 @@
   "KR|Cook Islands",
   "KR|Costa Rica",
   "KR|Guatemala",
-  "KR|Guernsey",
   "KR|India",
   "KR|Mauritius",
   "KR|Nicaragua",
