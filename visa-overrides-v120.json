@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T09:38:08Z",
+  "generated_at": "2026-12-17T10:11:52Z",
   "entries": [
     {
       "passport": "AU",
@@ -3062,6 +3062,13 @@
     },
     {
       "passport": "CA",
+      "destination": "Georgia",
+      "fields": {
+        "note": "Visa: Canadians may enter and stay visa-free for one full year. Canada is entry 40 on the list annexed to Government Ordinance No. 255 of 5 June 2015.\nStay: this is a genuine 365-day permission granted by the ordinance itself, not a 90-day stamp. It is one of the most generous allowances any country gives a Canadian passport.\nSince 1 January 2026 all tourists entering Georgia need health and accident insurance with cover of at least GEL 30,000 for the whole stay."
+      }
+    },
+    {
+      "passport": "CA",
       "destination": "Grenada",
       "fields": {
         "note": "Visa: Canada is named on Grenada's official visa-requirements schedule under 'No Visa Required'.\nStay: Grenada does not publish a stay period per country. Its schedule says visitors are admitted for one of 14 days, 30 days, 60 days, 90 days or 6 months, without saying which applies to whom. Do not assume 90 days.\nCruise: passengers ashore for under 24 hours need no visa regardless of nationality.",
@@ -3083,6 +3090,13 @@
         "note": "Visa: Canadians are not visa-exempt for Indonesia. You use the visa on arrival, which can be bought online in advance as an e-VOA or at the counter at an approved entry point. It is eligible for conversion into another type of stay permit through a bridging visa mechanism.\nGood to know: the visa on arrival is Indonesia's B1 Tourism Visitor Visa, at IDR 500,000 for 30 days.\nCustoms: an electronic customs declaration is also required of all international arrivals."
       },
       "checked": "2026-12-04"
+    },
+    {
+      "passport": "CA",
+      "destination": "Iran",
+      "fields": {
+        "note": "Visa: required, applied for in advance through Iran's foreign ministry e-visa portal.\nConsular help: there is no Government of Canada office in Iran, so no consular help is available.\nDual citizens: dual Canadian-Iranian citizens may be required to travel on an Iranian passport and may be prevented from leaving.\nEntry refusal: entry has been refused where a passport shows an Israeli visa or stamp, or an Egyptian or Jordanian stamp from a border office adjoining Israel.\nYellow fever: certificate needed only if you are over 9 months old and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nYou may need a polio vaccine if you are coming from a polio-affected country."
+      }
     },
     {
       "passport": "CA",
@@ -3116,7 +3130,7 @@
       "passport": "CA",
       "destination": "Mauritius",
       "fields": {
-        "note": "Visa: no visa for Canadians. Mauritius states plainly that visas and extensions of stay are issued free of charge.\nStay: the total tourist stay is capped at six months in a calendar year, granted case by case.\nBring: a valid return ticket, adequate funds and a confirmed hotel booking or sponsorship for accommodation.\nTravel form: the online Mauritius All-in-One Travel Digital Form is a legal requirement, not optional. Refusal or false information can mean a fine of up to MUR 500,000 and imprisonment of up to five years.\nYellow fever: proof is not required.\nOverstay: overstaying is a criminal offence prosecuted in court.\nEbola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
+        "note": "Visa: no visa for Canadians. Mauritius states plainly that visas and extensions of stay are issued free of charge.\nStay: the total tourist stay is capped at six months in a calendar year, granted case by case.\nBring: a valid return ticket, adequate funds and a confirmed hotel booking or sponsorship for accommodation.\nTravel form: the online Mauritius All-in-One Travel Digital Form is a legal requirement, not optional. Refusal or false information can mean a fine of up to MUR 500,000 and imprisonment of up to five years.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nOverstay: overstaying is a criminal offence prosecuted in court.\nEbola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
       }
     },
     {
@@ -3255,6 +3269,13 @@
     },
     {
       "passport": "DE",
+      "destination": "Pitcairn Islands",
+      "fields": {
+        "note": "Visa: no advance application needed for a visit of 14 days or less on the same vessel. A short-term visitor visa is granted on arrival via a combined immigration and biosecurity declaration form.\nGetting there: there is no airport. All travel is by the Government's vessel from Mangareva (French Polynesia), at least two nights each way.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nInsurance: All visitors need comprehensive travel insurance that includes medical evacuation cover."
+      }
+    },
+    {
+      "passport": "DE",
       "destination": "Uganda",
       "fields": {
         "note": "Visa: apply online before travel. Biometrics are taken at the point of entry.\nApproval: lapses 90 days after approval if unused.\nYellow fever: certificate is no longer mandatory for entry (Uganda notice, 2 October 2026).\nGood to know: the East Africa Tourist Visa (USD 100, multiple entry, 90 days) covers Uganda, Kenya and Rwanda.\nEbola: anyone who has been in DR Congo may not transit Uganda. Every traveller must fill in the Passenger Locator Form before arrival and be screened by Port Health. Source: Uganda Ministry of Health statement of 25 October 2026."
@@ -3321,6 +3342,13 @@
       "destination": "Nauru",
       "fields": {
         "note": "Visa: a Visitor's Visa is required before travel. There is no visa-free or on-arrival option. No sponsorship letter is needed.\nDocuments: certified passport ID-page copies, a passport photo, a police clearance covering the last 12 months' residence, and a medical fitness certificate.\nPassport: must not expire within 3 months of applying.\nTravellers arriving from Fiji must undergo mandatory HIV testing; arranging a test before travelling can minimise disruption when boarding your flight."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Iran",
+      "fields": {
+        "note": "Visa: approval is normally arranged by a travel agency in Iran. Otherwise register at evisa.mfa.ir with a hotel booking, flight ticket and vaccination certificate.\nPassport: valid more than 6 months.\nInsurance: travel insurance is mandatory for visitors entering Iran.\nGood to know: passports showing travel to Israel are refused.\nYellow fever: certificate needed only if you are over 9 months old and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nYou may need a polio vaccine if you are coming from a polio-affected country."
       }
     },
     {
@@ -3911,11 +3939,34 @@
       "checked": "2026-12-04"
     },
     {
+      "passport": "AU",
+      "destination": "Iran",
+      "fields": {
+        "extension": "Not verified",
+        "note": "Visa required before travel — DFAT directs Australians to the nearest Iranian embassy; applications are lodged through Iran's e-visa system but issuance runs via the mission. An Israeli stamp in your passport means refusal. Yellow fever: certificate needed only if you are over 9 months old and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. You may need a polio vaccine if you are coming from a polio-affected country."
+      }
+    },
+    {
       "passport": "UK",
       "destination": "Azerbaijan",
       "fields": {
         "note": "ASAN eVisa system.",
         "cost": "USD 20 (standard e-visa, 3 working days); urgent 3-hour service also offered"
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Georgia",
+      "fields": {
+        "note": "Exceptional 365-day visa-free. Since 1 January 2026 all tourists entering Georgia need health and accident insurance with cover of at least GEL 30,000 for the whole stay."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Iran",
+      "fields": {
+        "extension": "Not verified",
+        "note": "Visa required in advance via the Iranian Embassy in London; tourist grants for UK passports are rare. An Israeli stamp or visa in your passport means refusal, and dual UK-Iranian nationals must travel on their Iranian passport. Yellow fever: certificate needed only if you are over 9 months old and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. You may need a polio vaccine if you are coming from a polio-affected country."
       }
     },
     {
@@ -3966,7 +4017,7 @@
       "fields": {
         "apply": "Not verified",
         "cost": "USD 75 tourist visa (USD 113 expedited), plus a USD 13 insurance fee per application and USD 40 processing/postage per package, by money order",
-        "note": "Visa required in advance: US passports must apply only through travel agencies or their host in Iran, via evisa.mfa.ir. There are no US-Iran diplomatic relations and no US consular help inside Iran. An Israeli stamp or visa in your passport means refusal.",
+        "note": "Visa required in advance: US passports must apply only through travel agencies or their host in Iran, via evisa.mfa.ir. There are no US-Iran diplomatic relations and no US consular help inside Iran. An Israeli stamp or visa in your passport means refusal. Yellow fever: certificate needed only if you are over 9 months old and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. You may need a polio vaccine if you are coming from a polio-affected country.",
         "stay": "The period indicated on your visa, starting from arrival (if a visa is issued)"
       },
       "checked": "2026-12-05"
@@ -4832,7 +4883,7 @@
         "visa": "voa",
         "cost": "EUR 75 (visa on arrival at the airport), plus EUR 10 travel insurance; pay in cash",
         "apply": "Register in the electronic visa system at evisa.mfa.ir, choosing an international airport in Iran as the place to get the visa",
-        "note": "Passport must be valid more than 6 months. Travel insurance has been mandatory since 21 May 2024 and is issued with the visa. Entry is refused if the passport shows travel to Israel. No Irish embassy in Iran; Iran's Embassy in Dublin handles applications."
+        "note": "Passport must be valid more than 6 months. Travel insurance is mandatory for visitors entering Iran. Entry is refused if the passport shows travel to Israel. No Irish embassy in Iran; Iran's Embassy in Dublin handles applications. Yellow fever: certificate needed only if you are over 9 months old and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. You may need a polio vaccine if you are coming from a polio-affected country."
       },
       "checked": "2026-12-04"
     },
@@ -4895,7 +4946,7 @@
         "visa": "voa",
         "cost": "EUR 50 (visa on arrival at the airport), plus EUR 10 travel insurance; pay in cash",
         "apply": "Register in the electronic visa system at evisa.mfa.ir, choosing an international airport in Iran as the place to get the visa",
-        "note": "India's Ministry of External Affairs does not list Iran in its e-visa, visa-free or visa-on-arrival tables. Iran's own airport visa page, however, offers Indian passport holders an on-arrival visa at the airport after registering at evisa.mfa.ir. Foreign bank cards are not used in Iran, so bring cash for the visa and insurance."
+        "note": "India's Ministry of External Affairs does not list Iran in its e-visa, visa-free or visa-on-arrival tables. Iran's own airport visa page, however, offers Indian passport holders an on-arrival visa at the airport after registering at evisa.mfa.ir. Foreign bank cards are not used in Iran, so bring cash for the visa and insurance. Yellow fever: certificate needed only if you are over 9 months old and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. You may need a polio vaccine if you are coming from a polio-affected country."
       },
       "checked": "2026-12-04"
     },
@@ -4933,7 +4984,7 @@
       "destination": "Iran",
       "fields": {
         "cost": "EUR 150 (visa on arrival at the airport), plus EUR 10 travel insurance issued with the visa",
-        "note": "New Zealand passport holders can obtain a visa on arrival at the airport, per the Iranian Embassy in Wellington. Iran's airport visa price list sets the fee at EUR 150, plus EUR 10 travel insurance.",
+        "note": "New Zealand passport holders can obtain a visa on arrival at the airport, per the Iranian Embassy in Wellington. Iran's airport visa price list sets the fee at EUR 150, plus EUR 10 travel insurance. Yellow fever: certificate needed only if you are over 9 months old and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. You may need a polio vaccine if you are coming from a polio-affected country.",
         "stay": "Up to 30 days (you can choose a stay of 1 to 30 days)"
       },
       "checked": "2026-12-05"
@@ -6430,6 +6481,62 @@
       "destination": "United Arab Emirates",
       "fields": {
         "note": "Free visa on arrival for UK citizens.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Georgia",
+      "fields": {
+        "note": "Visa-free for a full year under Government Ordinance No. 255 — a genuine 365-day permission granted by the ordinance itself, not a 90-day stamp. Since 1 January 2026 all tourists entering Georgia need health and accident insurance with cover of at least GEL 30,000 for the whole stay."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Georgia",
+      "fields": {
+        "note": "Ordinary passport holders may stay visa-free for up to 365 days per entry. No visa is issued on arrival. Minors under 18 travelling without a parent, or without an adult guardian carrying the parents' written consent, may be refused entry. Unpaid fines must be settled before departure. Since 1 January 2026 all tourists entering Georgia need health and accident insurance with cover of at least GEL 30,000 for the whole stay."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Georgia",
+      "fields": {
+        "note": "Share a copy of your passport or ID card with family before travelling. Dutch driving licences are valid in Georgia. Some prescription medicines are controlled under Georgia's Opium Law — carry them in original packaging with a doctor's statement. Since 1 January 2026 all tourists entering Georgia need health and accident insurance with cover of at least GEL 30,000 for the whole stay."
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Georgia",
+      "fields": {
+        "note": "Georgia grants New Zealanders a full year visa-free on arrival — unusually generous. The entitlement sits in a government ordinance rather than a treaty and the country list has been amended before, so re-check before planning a long stay. Since 1 January 2026 all tourists entering Georgia need health and accident insurance with cover of at least GEL 30,000 for the whole stay."
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Georgia",
+      "fields": {
+        "note": "Visa-free for a full year under Government Ordinance No. 255 — a genuine 365-day permission granted by the ordinance itself, not a 90-day stamp. Since 1 January 2026 all tourists entering Georgia need health and accident insurance with cover of at least GEL 30,000 for the whole stay."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Iran",
+      "fields": {
+        "note": "Not verified — no Germany-specific entry note found. Yellow fever: certificate needed only if you are over 9 months old and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. You may need a polio vaccine if you are coming from a polio-affected country."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Iran",
+      "fields": {
+        "note": "Visa required — apply via Iran's embassy in The Hague. Passport must be valid at least 6 months from arrival. Dutch-Iranian dual nationals must enter and leave Iran on their Iranian passport. Yellow fever: certificate needed only if you are over 9 months old and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. You may need a polio vaccine if you are coming from a polio-affected country."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Pitcairn Islands",
+      "fields": {
+        "note": "No advance visa needed for 14 days or less on the same vessel: the immigration officer grants a short-term visitor visa on arrival via a combined immigration and biosecurity form. No airport — travel is by the Government's vessel from Mangareva (French Polynesia), at least two nights each way. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk. Insurance: All visitors need comprehensive travel insurance that includes medical evacuation cover."
       }
     }
   ],
