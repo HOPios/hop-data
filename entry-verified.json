@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T03:57:37.347Z",
+ "generated_at": "2026-12-17T03:58:42.171Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -1127,7 +1127,7 @@
    "Cameroon": "2026-12-17",
    "Canada": "2026-12-17",
    "Cayman Islands": "2026-12-17",
-   "Central African Republic": "2026-12-10",
+   "Central African Republic": "2026-12-17",
    "Chile": "2026-12-17",
    "China": "2026-12-17",
    "Christmas Island": "2026-11-15",
@@ -2807,7 +2807,6 @@
   "IN|Zambia",
   "IN|Zimbabwe",
   "KR|Australia",
-  "KR|Central African Republic",
   "KR|Christmas Island",
   "KR|Cocos (Keeling) Islands",
   "KR|Cook Islands",
