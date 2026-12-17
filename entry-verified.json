@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T03:38:12.180Z",
+ "generated_at": "2026-12-17T03:39:30.948Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -607,7 +607,7 @@
    "Oman": "2026-12-17",
    "Pakistan": "2026-12-17",
    "Palau": "2026-12-17",
-   "Palestine": "2026-12-11",
+   "Palestine": "2026-12-17",
    "Panama": "2026-12-17",
    "Papua New Guinea": "2026-12-17",
    "Paraguay": "2026-12-17",
@@ -2744,7 +2744,6 @@
   "DE|Israel",
   "DE|Kuwait",
   "DE|Norfolk Island",
-  "DE|Palestine",
   "IE|Christmas Island",
   "IE|Cocos (Keeling) Islands",
   "IE|Cook Islands",
