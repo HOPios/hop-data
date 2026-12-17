@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T02:13:04Z",
+  "generated_at": "2026-12-17T02:13:43Z",
   "entries": [
     {
       "passport": "AU",
@@ -266,7 +266,8 @@
       "passport": "US",
       "destination": "Dominica",
       "fields": {
-        "note": "No visa is required for stays less than 6 months if you have an onward or return ticket, confirmation of accommodation, and can produce evidence of your ability to maintain yourself."
+        "note": "No visa is required for stays less than 6 months if you have an onward or return ticket, confirmation of accommodation, and can produce evidence of your ability to maintain yourself.",
+        "stay": "Up to 6 months"
       }
     },
     {
@@ -549,7 +550,7 @@
       "passport": "US",
       "destination": "Guernsey",
       "fields": {
-        "stay": "Up to 180 days"
+        "stay": "Up to 6 months per visit"
       }
     },
     {
@@ -809,7 +810,7 @@
       "passport": "UK",
       "destination": "Saint Vincent and the Grenadines",
       "fields": {
-        "stay": "180 days from your arrival date"
+        "stay": "6 months from your arrival date"
       }
     },
     {
@@ -876,7 +877,7 @@
       "passport": "IE",
       "destination": "Dominica",
       "fields": {
-        "stay": "90 days from your arrival date"
+        "stay": "Up to 3 months"
       }
     },
     {
@@ -1089,7 +1090,7 @@
       "passport": "CA",
       "destination": "Falkland Islands",
       "fields": {
-        "stay": "Up to 30 days on arrival, up to 180 days if applied in advance; maximum 270 days in any year",
+        "stay": "Up to 1 month on arrival, up to 6 months if applied in advance; maximum 9 months in any 12",
         "note": "Visa: no visa, but every visitor needs a Visitor Permit, normally a free stamp on arrival.\nInsurance: you must hold medical cover for aero-medical evacuation to a minimum of USD 2,000,000 for the whole stay. This is the condition that catches people out.\nBring: proof of onward travel or funds for a ticket, pre-booked accommodation and sufficient funds."
       }
     },
@@ -1105,7 +1106,7 @@
       "passport": "AU",
       "destination": "Falkland Islands",
       "fields": {
-        "stay": "Up to 30 days on arrival, up to 180 days if applied in advance"
+        "stay": "Up to 1 month on arrival, up to 6 months if applied in advance"
       }
     },
     {
@@ -1120,7 +1121,7 @@
       "passport": "US",
       "destination": "Falkland Islands",
       "fields": {
-        "stay": "Up to 30 days on arrival, up to 180 days if applied in advance"
+        "stay": "Up to 1 month on arrival, up to 6 months if applied in advance"
       }
     },
     {
@@ -1135,14 +1136,14 @@
       "passport": "UK",
       "destination": "Falkland Islands",
       "fields": {
-        "stay": "Up to 30 days on arrival, up to 180 days if applied in advance"
+        "stay": "Up to 1 month on arrival, up to 6 months if applied in advance"
       }
     },
     {
       "passport": "NZ",
       "destination": "Falkland Islands",
       "fields": {
-        "stay": "Up to 30 days on arrival, up to 180 days if applied in advance; maximum 270 days in any year",
+        "stay": "Up to 1 month on arrival, up to 6 months if applied in advance; maximum 9 months in any 12",
         "note": "Visa: No visa, but everyone needs a visitor permit, normally stamped in on arrival and free.\nRequired: A return ticket, pre-booked accommodation, sufficient funds and medical insurance covering aero-medical evacuation to at least USD 2,000,000. That insurance requirement is unusual and is enforced.\nETA: No UK ETA is needed.\nDeparture tax: GBP 40 applies from 1 January 2026."
       }
     },
@@ -1158,7 +1159,7 @@
       "passport": "KR",
       "destination": "Falkland Islands",
       "fields": {
-        "stay": "Up to 30 days on arrival"
+        "stay": "Up to 1 month on arrival"
       }
     },
     {
@@ -1173,7 +1174,7 @@
       "passport": "DE",
       "destination": "Falkland Islands",
       "fields": {
-        "stay": "Up to 30 days on arrival"
+        "stay": "Up to 1 month on arrival"
       }
     },
     {
@@ -1188,7 +1189,7 @@
       "passport": "NL",
       "destination": "Falkland Islands",
       "fields": {
-        "stay": "Up to 30 days on arrival"
+        "stay": "Up to 1 month on arrival"
       }
     },
     {
@@ -1203,7 +1204,7 @@
       "passport": "IE",
       "destination": "Falkland Islands",
       "fields": {
-        "stay": "Up to 30 days on arrival"
+        "stay": "Up to 1 month on arrival"
       }
     },
     {
@@ -1226,21 +1227,21 @@
       "passport": "AU",
       "destination": "Barbados",
       "fields": {
-        "stay": "180 days from your arrival date"
+        "stay": "Up to 6 months"
       }
     },
     {
       "passport": "US",
       "destination": "Barbados",
       "fields": {
-        "stay": "180 days from your arrival date"
+        "stay": "Up to 6 months"
       }
     },
     {
       "passport": "NZ",
       "destination": "Barbados",
       "fields": {
-        "stay": "180 days from your arrival date"
+        "stay": "Up to 6 months"
       }
     },
     {
@@ -1294,7 +1295,7 @@
       "passport": "IE",
       "destination": "Barbados",
       "fields": {
-        "stay": "180 days from your arrival date"
+        "stay": "Up to 6 months"
       }
     },
     {
@@ -1369,7 +1370,7 @@
       "passport": "UK",
       "destination": "New Zealand",
       "fields": {
-        "stay": "180 days from your arrival date"
+        "stay": "Up to 6 months"
       }
     },
     {
@@ -4839,7 +4840,8 @@
       "passport": "AU",
       "destination": "Sierra Leone",
       "fields": {
-        "note": "Visa: apply on the official e-visa portal (evisa.sl) before travel. Once approved, the visa itself is issued on arrival at the airport or border.\nGood to know: the pre-approved route is the reliable one. Sierra Leonean missions do not advertise an on-arrival alternative.\nYellow fever: certificate required for every arriving traveller."
+        "note": "Visa: apply on the official e-visa portal (evisa.sl) before travel. Once approved, the visa itself is issued on arrival at the airport or border.\nGood to know: the pre-approved route is the reliable one. Sierra Leonean missions do not advertise an on-arrival alternative.\nYellow fever: certificate required for every arriving traveller.",
+        "stay": "Up to 30 days per visit; single-entry visa valid 3 months from issue, multiple-entry 6 months or one year"
       }
     },
     {
@@ -4861,7 +4863,8 @@
       "passport": "US",
       "destination": "Sierra Leone",
       "fields": {
-        "note": "Visa: apply on the official e-visa portal (evisa.sl) before travel. Once approved, the visa itself is issued on arrival at the airport or border.\nGood to know: the pre-approved route is the reliable one. Sierra Leonean missions do not advertise an on-arrival alternative.\nYellow fever: certificate required for every arriving traveller."
+        "note": "Visa: apply on the official e-visa portal (evisa.sl) before travel. Once approved, the visa itself is issued on arrival at the airport or border.\nGood to know: the pre-approved route is the reliable one. Sierra Leonean missions do not advertise an on-arrival alternative.\nYellow fever: certificate required for every arriving traveller.",
+        "stay": "Up to 30 days per visit; single-entry visa valid 3 months from issue, multiple-entry 6 months or one year"
       }
     },
     {

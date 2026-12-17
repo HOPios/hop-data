@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T02:13:04Z",
+  "generated_at": "2026-12-17T02:13:43Z",
   "entries": [
     {
       "passport": "AU",
@@ -184,7 +184,8 @@
       "passport": "US",
       "destination": "Dominica",
       "fields": {
-        "note": "No visa is required for stays less than 6 months if you have an onward or return ticket, confirmation of accommodation, and can produce evidence of your ability to maintain yourself."
+        "note": "No visa is required for stays less than 6 months if you have an onward or return ticket, confirmation of accommodation, and can produce evidence of your ability to maintain yourself.",
+        "stay": "Up to 6 months"
       }
     },
     {
@@ -255,6 +256,13 @@
     },
     {
       "passport": "US",
+      "destination": "Guernsey",
+      "fields": {
+        "stay": "Up to 6 months per visit"
+      }
+    },
+    {
+      "passport": "US",
       "destination": "Aruba",
       "fields": {
         "stay": "30 days on arrival; US nationals may stay up to 90 days without requesting an extension; up to 180 days on request if you own property in Aruba (a house, condominium, timeshare, apartment or a 14 m+ moored yacht) or have a declaration of guarantee from a resident of Aruba; at most 180 days in a calendar year",
@@ -298,6 +306,13 @@
       "checked": "2026-12-09"
     },
     {
+      "passport": "UK",
+      "destination": "Saint Vincent and the Grenadines",
+      "fields": {
+        "stay": "6 months from your arrival date"
+      }
+    },
+    {
       "passport": "NZ",
       "destination": "Saint Vincent and the Grenadines",
       "fields": {
@@ -327,6 +342,13 @@
       "destination": "Antigua and Barbuda",
       "fields": {
         "stay": "Up to 6 months"
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Dominica",
+      "fields": {
+        "stay": "Up to 3 months"
       }
     },
     {
@@ -399,10 +421,25 @@
     },
     {
       "passport": "CA",
+      "destination": "Falkland Islands",
+      "fields": {
+        "stay": "Up to 1 month on arrival, up to 6 months if applied in advance; maximum 9 months in any 12",
+        "note": "Visa: no visa, but every visitor needs a Visitor Permit, normally a free stamp on arrival.\nInsurance: you must hold medical cover for aero-medical evacuation to a minimum of USD 2,000,000 for the whole stay. This is the condition that catches people out.\nBring: proof of onward travel or funds for a ticket, pre-booked accommodation and sufficient funds."
+      }
+    },
+    {
+      "passport": "CA",
       "destination": "Seychelles",
       "fields": {
         "stay": "Up to 90 days, extendable to 12 months in total",
         "note": "Visa: Seychelles issues no visa at all. A Visitor's Permit is granted on arrival.\nBefore you fly: Every traveller must hold a paid pre-arrival Travel Authorisation before departing, so this is not visa-free in practice.\nBring: An airline booking, an accommodation booking for each location you will stay at, and proof of funds.\nFee: The permit itself is free for the first three months.\nYellow fever: A certificate is needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Falkland Islands",
+      "fields": {
+        "stay": "Up to 1 month on arrival, up to 6 months if applied in advance"
       }
     },
     {
@@ -415,10 +452,32 @@
     },
     {
       "passport": "US",
+      "destination": "Falkland Islands",
+      "fields": {
+        "stay": "Up to 1 month on arrival, up to 6 months if applied in advance"
+      }
+    },
+    {
+      "passport": "US",
       "destination": "Seychelles",
       "fields": {
         "stay": "Up to 3 months",
         "note": "Online ETA €10. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Falkland Islands",
+      "fields": {
+        "stay": "Up to 1 month on arrival, up to 6 months if applied in advance"
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Falkland Islands",
+      "fields": {
+        "stay": "Up to 1 month on arrival, up to 6 months if applied in advance; maximum 9 months in any 12",
+        "note": "Visa: No visa, but everyone needs a visitor permit, normally stamped in on arrival and free.\nRequired: A return ticket, pre-booked accommodation, sufficient funds and medical insurance covering aero-medical evacuation to at least USD 2,000,000. That insurance requirement is unusual and is enforced.\nETA: No UK ETA is needed.\nDeparture tax: GBP 40 applies from 1 January 2026."
       }
     },
     {
@@ -427,6 +486,20 @@
       "fields": {
         "stay": "Up to 3 months",
         "note": "Visa: often described as visa-free, and technically it is. But a pre-arrival Travel Authorisation is compulsory for everyone, and there is a penalty if you arrive without one.\nTiming: applications open 10 days before the flight.\nBring: a confirmed return ticket, confirmed accommodation and funds of at least USD 150 a day.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Falkland Islands",
+      "fields": {
+        "stay": "Up to 1 month on arrival"
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Falkland Islands",
+      "fields": {
+        "stay": "Up to 1 month on arrival"
       }
     },
     {
@@ -439,10 +512,24 @@
     },
     {
       "passport": "NL",
+      "destination": "Falkland Islands",
+      "fields": {
+        "stay": "Up to 1 month on arrival"
+      }
+    },
+    {
+      "passport": "NL",
       "destination": "Seychelles",
       "fields": {
         "stay": "Up to 3 months",
         "note": "Visa: Seychelles issues no visas at all. Every visitor, regardless of nationality, must obtain a paid Travel Authorisation online before departure, then is granted a Visitor's Permit on arrival.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Falkland Islands",
+      "fields": {
+        "stay": "Up to 1 month on arrival"
       }
     },
     {
@@ -459,6 +546,27 @@
       "fields": {
         "stay": "1 month, extendable to 3 months in total",
         "note": "Visa: Lebanon's General Security directorate names Canada directly among the countries granted a cost-free one-month visa at any port of entry.\nEmergency passport: holders of a Canadian emergency passport get the same visa issued immediately on arrival.\nOverstay: if you overstay by less than one month, you can leave and pay a fine at departure. If you overstay by more than one month, you must contact General Security's bureau of Arabs and foreigners before you are allowed to leave."
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Barbados",
+      "fields": {
+        "stay": "Up to 6 months"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Barbados",
+      "fields": {
+        "stay": "Up to 6 months"
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Barbados",
+      "fields": {
+        "stay": "Up to 6 months"
       }
     },
     {
@@ -493,6 +601,13 @@
         "note": "Tourist visa on arrival at the airport — free, valid 1 month, extendable to 3. Passport must be valid at least 6 months from arrival. A previous stay in Israel can be a reason to refuse entry."
       },
       "checked": "2026-12-09"
+    },
+    {
+      "passport": "IE",
+      "destination": "Barbados",
+      "fields": {
+        "stay": "Up to 6 months"
+      }
     },
     {
       "passport": "IE",
@@ -550,6 +665,13 @@
     {
       "passport": "US",
       "destination": "United Kingdom",
+      "fields": {
+        "stay": "Up to 6 months"
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "New Zealand",
       "fields": {
         "stay": "Up to 6 months"
       }
@@ -1942,12 +2064,28 @@
       }
     },
     {
+      "passport": "AU",
+      "destination": "Sierra Leone",
+      "fields": {
+        "note": "Visa: apply on the official e-visa portal (evisa.sl) before travel. Once approved, the visa itself is issued on arrival at the airport or border.\nGood to know: the pre-approved route is the reliable one. Sierra Leonean missions do not advertise an on-arrival alternative.\nYellow fever: certificate required for every arriving traveller.",
+        "stay": "Up to 30 days per visit; single-entry visa valid 3 months from issue, multiple-entry 6 months or one year"
+      }
+    },
+    {
       "passport": "CA",
       "destination": "Sierra Leone",
       "fields": {
         "note": "Visa: Apply on the official e-visa portal before travel. Once approved, the visa is issued to you on arrival at the airport or border.\nGood to know: Sierra Leone's Ministry of Foreign Affairs says tourists can now obtain visas on arrival, and the Government of Canada also lists visa on arrival. Sierra Leone's embassy in Washington, which handles applicants from Canada, says a visa must be obtained before arriving. The pre-approved e-visa is the reliable route.\nFee: A separate airport security fee is payable before arrival or departure, at the airport or online.\nYellow fever: A vaccination certificate is required of every arriving traveller.\nHealth form: You must complete a health declaration form online within 72 hours before you travel, to enter and to leave Sierra Leone. Keep your confirmation QR code or reference number to show customs and immigration."
       },
       "checked": "2026-12-05"
+    },
+    {
+      "passport": "US",
+      "destination": "Sierra Leone",
+      "fields": {
+        "note": "Visa: apply on the official e-visa portal (evisa.sl) before travel. Once approved, the visa itself is issued on arrival at the airport or border.\nGood to know: the pre-approved route is the reliable one. Sierra Leonean missions do not advertise an on-arrival alternative.\nYellow fever: certificate required for every arriving traveller.",
+        "stay": "Up to 30 days per visit; single-entry visa valid 3 months from issue, multiple-entry 6 months or one year"
+      }
     },
     {
       "passport": "US",
