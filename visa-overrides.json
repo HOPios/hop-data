@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T02:11:37Z",
+  "generated_at": "2026-12-17T02:12:13Z",
   "entries": [
     {
       "passport": "AU",
@@ -1507,7 +1507,7 @@
       "passport": "DE",
       "destination": "Åland Islands",
       "fields": {
-        "stay": "Up to 90 days freely; longer if you have grounds to reside (EU free movement)"
+        "stay": "Up to 3 months freely; longer if you have grounds to reside (EU free movement)"
       }
     },
     {
@@ -1598,7 +1598,7 @@
       "passport": "DE",
       "destination": "Ireland",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
@@ -1640,7 +1640,7 @@
       "passport": "DE",
       "destination": "Netherlands",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
@@ -1675,21 +1675,21 @@
       "passport": "DE",
       "destination": "Slovenia",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
       "passport": "DE",
       "destination": "Spain",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
       "passport": "DE",
       "destination": "Sweden",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
@@ -1703,7 +1703,7 @@
       "passport": "NL",
       "destination": "Åland Islands",
       "fields": {
-        "stay": "Up to 90 days freely; longer if you have grounds to reside (EU free movement)"
+        "stay": "Up to 3 months freely; longer if you have grounds to reside (EU free movement)"
       }
     },
     {
@@ -1780,7 +1780,7 @@
       "passport": "NL",
       "destination": "Germany",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
@@ -1801,7 +1801,7 @@
       "passport": "NL",
       "destination": "Ireland",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
@@ -1871,21 +1871,21 @@
       "passport": "NL",
       "destination": "Slovenia",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
       "passport": "NL",
       "destination": "Spain",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
       "passport": "NL",
       "destination": "Sweden",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
@@ -1899,7 +1899,7 @@
       "passport": "IE",
       "destination": "Åland Islands",
       "fields": {
-        "stay": "Up to 90 days freely; longer if you have grounds to reside (EU free movement)"
+        "stay": "Up to 3 months freely; longer if you have grounds to reside (EU free movement)"
       }
     },
     {
@@ -1976,7 +1976,7 @@
       "passport": "IE",
       "destination": "Germany",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
@@ -2032,7 +2032,7 @@
       "passport": "IE",
       "destination": "Netherlands",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
@@ -2067,21 +2067,21 @@
       "passport": "IE",
       "destination": "Slovenia",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
       "passport": "IE",
       "destination": "Spain",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
       "passport": "IE",
       "destination": "Sweden",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
@@ -11293,6 +11293,20 @@
       "destination": "French Polynesia",
       "fields": {
         "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Wallis and Futuna",
+      "fields": {
+        "stay": "3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Wallis and Futuna",
+      "fields": {
+        "stay": "3 months in any 6 months"
       }
     }
   ],
