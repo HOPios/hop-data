@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T05:43:09Z",
+  "generated_at": "2026-12-17T05:44:37Z",
   "entries": [
     {
       "passport": "AU",
@@ -3501,7 +3501,8 @@
       "destination": "Australia",
       "fields": {
         "cost": "Free (eVisitor)",
-        "note": "eVisitor (subclass 651): free, multiple entry, valid 12 months from grant, up to 3 months per entry."
+        "note": "eVisitor (subclass 651): free, multiple entry, valid 12 months from grant, up to 3 months per entry.",
+        "extension": "Not permitted — apply for visa 600 from outside Australia. An ETA or eVisitor applied for from 28 November 2026 carries condition 8503 (No Further Stay), and a Visitor 600 can carry it too: you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
       }
     },
     {
@@ -6685,7 +6686,8 @@
       "destination": "Australia",
       "fields": {
         "cost": "Free (eVisitor)",
-        "note": "eVisitor (subclass 651): free, multiple entry, valid 12 months from grant, up to 3 months per entry."
+        "note": "eVisitor (subclass 651): free, multiple entry, valid 12 months from grant, up to 3 months per entry.",
+        "extension": "Not permitted — apply for visa 600 from outside Australia. An ETA or eVisitor applied for from 28 November 2026 carries condition 8503 (No Further Stay), and a Visitor 600 can carry it too: you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
       }
     },
     {
@@ -9103,7 +9105,8 @@
       "passport": "NL",
       "destination": "Australia",
       "fields": {
-        "note": "Apply for the eVisitor (subclass 651): multiple entry, valid 12 months from grant, up to 3 months per entry."
+        "note": "Apply for the eVisitor (subclass 651): multiple entry, valid 12 months from grant, up to 3 months per entry.",
+        "extension": "Not permitted — apply for visa 600 from outside Australia. An ETA or eVisitor applied for from 28 November 2026 carries condition 8503 (No Further Stay), and a Visitor 600 can carry it too: you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
       }
     },
     {
@@ -11581,6 +11584,20 @@
       "destination": "Norfolk Island",
       "fields": {
         "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Australia",
+      "fields": {
+        "extension": "Not permitted — apply for visa 600 from outside Australia. An ETA or eVisitor applied for from 28 November 2026 carries condition 8503 (No Further Stay), and a Visitor 600 can carry it too: you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Australia",
+      "fields": {
+        "extension": "Must apply for a new visa (such as Visitor 600) from outside Australia. An ETA or eVisitor applied for from 28 November 2026 carries condition 8503 (No Further Stay), and a Visitor 600 can carry it too: you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
       }
     }
   ],
