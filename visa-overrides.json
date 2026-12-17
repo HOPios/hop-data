@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T00:00:00Z",
+  "generated_at": "2026-12-17T04:12:09Z",
   "entries": [
     {
       "passport": "AU",
@@ -4593,7 +4593,7 @@
       "passport": "AU",
       "destination": "French Guiana",
       "fields": {
-        "note": "Schengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: its own allowance of 90 days per 180 days, separate from the Schengen 90/180 count, set by the arrêté du 26 juillet 2011 (as amended).\nHealth: malaria prophylaxis advised for interior travel.\nGood to know: home to the Kourou space centre.\nYellow fever: certificate required for every arriving traveller aged 1 and over.",
+        "note": "Schengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count, set by the arrêté du 26 juillet 2011 (as amended).\nHealth: malaria prophylaxis advised for interior travel.\nGood to know: home to the Kourou space centre.\nYellow fever: certificate required for every arriving traveller aged 1 and over.",
         "stay": "Up to 3 months in any 6 months"
       }
     },
@@ -4623,7 +4623,7 @@
       "passport": "US",
       "destination": "French Guiana",
       "fields": {
-        "note": "Schengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets its own 90-day-per-180-day allowance separate from the Schengen 90/180 count.\nHealth: malaria prophylaxis advised for interior travel.\nGood to know: home to the Kourou space centre.\nYellow fever: certificate required for every arriving traveller aged 1 year and over.",
+        "note": "Schengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count.\nHealth: malaria prophylaxis advised for interior travel.\nGood to know: home to the Kourou space centre.\nYellow fever: certificate required for every arriving traveller aged 1 year and over.",
         "stay": "Up to 3 months in any 6 months"
       }
     },
@@ -7108,7 +7108,7 @@
       "passport": "CA",
       "destination": "Kuwait",
       "fields": {
-        "note": "Visa: Kuwait's own foreign ministry lists Canada among the nationalities that may either take the visa on arrival or apply through the eVisa portal. The eVisa portal is live.\nPassport: valid 6+ months. The eVisa route wants a return ticket and proof of accommodation.\nEntry refusal: entry is refused if the passport holds Israeli visas or stamps, or Egyptian or Jordanian stamps from an office bordering Israel.\nFee: not published anywhere Hop could read without creating an account. Confirm with your airline.",
+        "note": "Visa: Kuwait's own foreign ministry lists Canada among the nationalities that may either take the visa on arrival or apply through the eVisa portal. The eVisa portal is live.\nPassport: valid 6+ months. The eVisa route wants a return ticket and proof of accommodation.\nEntry refusal: entry is refused if the passport holds Israeli visas or stamps, or Egyptian or Jordanian stamps from an office bordering Israel.\nFee: not published anywhere Hop could read without creating an account. Confirm with your airline.\nEbola restriction since early December 2026: entry is refused, whatever your nationality, if you arrive from DR Congo, Guinea, South Sudan or Uganda, or were there in the 21 days before arrival. This includes transit or indirect connections.",
         "stay": "Up to 90 days from entry"
       },
       "checked": "2026-12-05"
@@ -7411,8 +7411,9 @@
       "passport": "CA",
       "destination": "Solomon Islands",
       "fields": {
-        "note": "Visa: Visitor visas must be applied for in advance through the e-visa portal.\nBring: A passport valid 6 months, a return or onward air ticket and proof of funds.\nGood to know: Work is prohibited on a visitor visa.\nGood to know: Canada is not named on any published list that can be checked. The Immigration Division's concessional-entry list is a scanned image with no text layer. Verify before travelling.",
-        "stay": "3 months stay, single entry"
+        "note": "Visa: Visitor visas must be applied for in advance. The eVisa portal is currently down, so lodge manual applications by email.\nBring: A passport valid 6 months, a return or onward air ticket and proof of funds.\nGood to know: Work is prohibited on a visitor visa.\nGood to know: Canada is not named on any published list that can be checked. The Immigration Division's concessional-entry list is a scanned image with no text layer. Verify before travelling.",
+        "stay": "3 months stay, single entry",
+        "apply": "In advance by email: send a manual application form to immigration.visas@immigration.gov.sb while the eVisa portal is down; pay when in Solomon Islands through the Ministry of Finance"
       },
       "checked": "2026-12-04"
     },
@@ -7895,8 +7896,9 @@
       "passport": "NL",
       "destination": "Solomon Islands",
       "fields": {
-        "note": "Visa: EU passports (official, diplomatic and ordinary) are covered by Solomon Islands' mutual visa arrangement with the EU. Visa fee exempted, maximum stay 90 days, single entry, work prohibited.\nApply: online through the e-visa portal from outside Solomon Islands, with a sponsor support letter, your passport biopage, a return ticket and a cover letter giving the purpose of travel.\nGrant letter: emailed to you. You must present a copy when you enter.\nPassport: you may not be allowed in if your passport validity is less than 6 months.",
-        "stay": "90 days, single entry"
+        "note": "Visa: EU passports (official, diplomatic and ordinary) are covered by Solomon Islands' mutual visa arrangement with the EU. Visa fee exempted, maximum stay 90 days, single entry, work prohibited.\nApply: from outside Solomon Islands, by email to immigration.visas@immigration.gov.sb using the manual application form while the eVisa portal is down, with a sponsor support letter, your passport biopage, a return ticket and a cover letter giving the purpose of travel.\nGrant letter: emailed to you. You must present a copy when you enter.\nPassport: you may not be allowed in if your passport validity is less than 6 months.",
+        "stay": "90 days, single entry",
+        "apply": "In advance by email (immigration.visas@immigration.gov.sb) using the manual application forms while the eVisa portal at immigration.gov.sb is down, lodged from outside Solomon Islands"
       },
       "checked": "2026-12-04"
     },
@@ -8189,7 +8191,7 @@
       "passport": "NZ",
       "destination": "Kuwait",
       "fields": {
-        "note": "Visa: New Zealand is on Kuwait's official list of nationalities that may get a visa at the border or online.\nStay: Official pages differ: the e-visa portal gives a tourist visa up to 90 days from entry; the embassy page gives airport visas one month.\nNot verified — the current fee. Check the portal before you fly.",
+        "note": "Visa: New Zealand is on Kuwait's official list of nationalities that may get a visa at the border or online.\nStay: Official pages differ: the e-visa portal gives a tourist visa up to 90 days from entry; the embassy page gives airport visas one month.\nNot verified — the current fee. Check the portal before you fly.\nEbola restriction since early December 2026: entry is refused, whatever your nationality, if you arrive from DR Congo, Guinea, South Sudan or Uganda, or were there in the 21 days before arrival. This includes transit or indirect connections.",
         "stay": "Official pages differ: the e-visa portal gives a tourist visa up to 90 days from entry; the embassy page gives airport visas one month"
       },
       "checked": "2026-12-05"
@@ -8992,7 +8994,7 @@
       "passport": "AU",
       "destination": "Guadeloupe",
       "fields": {
-        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: its own allowance of 90 days per 180 days, separate from the Schengen 90/180 count, set by the arrêté du 26 juillet 2011 (as amended).\nWeather: hurricane season June to November.",
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count, set by the arrêté du 26 juillet 2011 (as amended).\nWeather: hurricane season June to November.",
         "stay": "Up to 3 months in any 6 months"
       }
     },
@@ -9759,7 +9761,7 @@
       "destination": "Kuwait",
       "fields": {
         "visa": "ev",
-        "note": "Passport must be valid at least 6 months from date of entry. A recent passport-standard photo, a confirmed round-trip flight ticket and proof of accommodation in Kuwait are required for the e-visa application.",
+        "note": "Passport must be valid at least 6 months from date of entry. A recent passport-standard photo, a confirmed round-trip flight ticket and proof of accommodation in Kuwait are required for the e-visa application. Ebola restriction since early December 2026: entry is refused, whatever your nationality, if you arrive from DR Congo, Guinea, South Sudan or Uganda, or were there in the 21 days before arrival. This includes transit or indirect connections.",
         "apply": "Online e-visa at kuwaitvisa.moi.gov.kw",
         "stay": "Up to 90 days from entry"
       },
@@ -9958,7 +9960,9 @@
       "passport": "NZ",
       "destination": "Solomon Islands",
       "fields": {
-        "stay": "3 months stay, single entry"
+        "stay": "3 months stay, single entry",
+        "apply": "In advance by email: send a manual application form to immigration.visas@immigration.gov.sb while the eVisa portal is down; pay when in Solomon Islands through the Ministry of Finance",
+        "note": "Visitor visas must be applied for in advance. The eVisa portal is currently down, so lodge manual applications by email. Show a return or onward ticket and sufficient funds, with a passport valid 6 months. Work is not permitted."
       },
       "checked": "2026-12-04"
     },
@@ -9966,7 +9970,9 @@
       "passport": "UK",
       "destination": "Solomon Islands",
       "fields": {
-        "stay": "3 months stay, single entry"
+        "stay": "3 months stay, single entry",
+        "apply": "In advance by email: send a manual application form to immigration.visas@immigration.gov.sb while the eVisa portal is down; pay when in Solomon Islands through the Ministry of Finance",
+        "note": "Visitor visas must be applied for in advance. The eVisa portal is currently down, so lodge manual applications by email. Show a return or onward ticket and sufficient funds, with a passport valid 6 months. Work is not permitted."
       },
       "checked": "2026-12-04"
     },
@@ -9974,7 +9980,9 @@
       "passport": "US",
       "destination": "Solomon Islands",
       "fields": {
-        "stay": "3 months stay, single entry"
+        "stay": "3 months stay, single entry",
+        "apply": "In advance by email: send a manual application form to immigration.visas@immigration.gov.sb while the eVisa portal is down; pay when in Solomon Islands through the Ministry of Finance",
+        "note": "Visitor visas must be applied for in advance and carry an official fee. The eVisa portal is currently down, so lodge manual applications by email. Have sufficient funds to support yourself. Work is not permitted."
       },
       "checked": "2026-12-04"
     },
@@ -10169,7 +10177,9 @@
       "passport": "IE",
       "destination": "Solomon Islands",
       "fields": {
-        "stay": "3 months, single entry (visa valid for 3 months)"
+        "stay": "3 months, single entry (visa valid for 3 months)",
+        "apply": "By email to immigration.visas@immigration.gov.sb (manual form) while the eVisa portal is down",
+        "note": "The EU mutual-visa agreement text on the immigration site covers all EU member states except Ireland, so Irish passport holders apply for the visitor visa in advance. The eVisa portal is currently down, so lodge manual applications by email. Show a return or onward ticket and sufficient funds. Work is not permitted."
       }
     },
     {
@@ -10608,7 +10618,8 @@
         "stay": "Up to 90 days from entry",
         "apply": "kuwaitvisa.moi.gov.kw (official) · gov.uk/foreign-travel-advice/kuwait",
         "extension": "Not verified",
-        "ext_cost": "Not verified"
+        "ext_cost": "Not verified",
+        "note": "Visa on arrival or online via the Ministry of Interior portal. An Israeli stamp in your passport can mean refusal of entry. Ebola restriction since early December 2026: entry is refused, whatever your nationality, if you arrive from DR Congo, Guinea, South Sudan or Uganda, or were there in the 21 days before arrival. This includes transit or indirect connections."
       }
     },
     {
@@ -10697,7 +10708,8 @@
       "passport": "IE",
       "destination": "Kuwait",
       "fields": {
-        "stay": "Official pages differ: the e-visa portal gives a tourist visa up to 90 days from entry; the embassy page gives airport visas one month"
+        "stay": "Official pages differ: the e-visa portal gives a tourist visa up to 90 days from entry; the embassy page gives airport visas one month",
+        "note": "Passport must be valid at least 6 months from date of entry. A recent passport-standard photo, a confirmed round-trip flight ticket and proof of accommodation in Kuwait are required for the e-visa application. Ebola restriction since early December 2026: entry is refused, whatever your nationality, if you arrive from DR Congo, Guinea, South Sudan or Uganda, or were there in the 21 days before arrival. This includes transit or indirect connections."
       }
     },
     {
@@ -11372,6 +11384,49 @@
         "apply": "Online at https://esta.cbp.dhs.gov/ (ESTA, up to 90 days) — or obtain G-CNMI ETA approval before travel for the 45-day Guam-CNMI route"
       },
       "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Kuwait",
+      "fields": {
+        "note": "Visa on arrival at Kuwaiti ports of entry, or apply online in advance via the Ministry of Interior portal (DFAT recommends the e-visa). Entry can involve additional checks based on place of birth. Ebola restriction since early December 2026: entry is refused, whatever your nationality, if you arrive from DR Congo, Guinea, South Sudan or Uganda, or were there in the 21 days before arrival. This includes transit or indirect connections."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Kuwait",
+      "fields": {
+        "note": "No e-Visa, visa-free or visa-on-arrival facility is listed, so a visa is likely needed in advance. Ebola restriction since early December 2026: entry is refused, whatever your nationality, if you arrive from DR Congo, Guinea, South Sudan or Uganda, or were there in the 21 days before arrival. This includes transit or indirect connections."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Kuwait",
+      "fields": {
+        "note": "Apply for the e-visa at least 3 business days before arrival with a passport copy and photo; the result is emailed. Show the approval at the e-visa desk at immigration. Passport must be valid 6+ months. Eligible travellers can instead get a visa on arrival at Kuwait International Airport. Ebola restriction since early December 2026: entry is refused, whatever your nationality, if you arrive from DR Congo, Guinea, South Sudan or Uganda, or were there in the 21 days before arrival. This includes transit or indirect connections."
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Kuwait",
+      "fields": {
+        "note": "Visa on arrival at Kuwaiti ports of entry (KWD 10, stays under 90 days), or apply online in advance via the Ministry of Interior portal. Passport valid 6+ months; entry is refused if your passport holds Israeli stamps. Ebola restriction since early December 2026: entry is refused, whatever your nationality, if you arrive from DR Congo, Guinea, South Sudan or Uganda, or were there in the 21 days before arrival. This includes transit or indirect connections."
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Solomon Islands",
+      "fields": {
+        "apply": "In advance by email: send a manual application form to immigration.visas@immigration.gov.sb while the eVisa portal is down; pay when in Solomon Islands through the Ministry of Finance",
+        "note": "Visitor visas must be applied for in advance and carry an official fee. The eVisa portal is currently down, so lodge manual applications by email. Have sufficient funds to support yourself. Work is not permitted."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Solomon Islands",
+      "fields": {
+        "apply": "In advance by email (immigration.visas@immigration.gov.sb) using the manual application forms while the eVisa portal at immigration.gov.sb is down, lodged from outside Solomon Islands"
+      }
     }
   ],
   "destinations": [
