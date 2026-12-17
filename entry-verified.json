@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T03:40:35.629Z",
+ "generated_at": "2026-12-17T03:41:49.232Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -1433,7 +1433,7 @@
    "Kosovo": "2026-12-17",
    "Kuwait": "2026-12-17",
    "Kyrgyzstan": "2026-12-17",
-   "Laos": "2026-12-11",
+   "Laos": "2026-12-17",
    "Latvia": "2026-12-17",
    "Lebanon": "2026-12-17",
    "Lesotho": "2026-12-17",
@@ -2834,7 +2834,6 @@
   "NL|Guernsey",
   "NL|Guinea-Bissau",
   "NL|India",
-  "NL|Laos",
   "NL|Malawi",
   "NL|Norfolk Island",
   "NL|Solomon Islands",
