@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T02:12:13Z",
+  "generated_at": "2026-12-17T02:13:04Z",
   "entries": [
     {
       "passport": "AU",
@@ -247,6 +247,13 @@
       }
     },
     {
+      "passport": "AU",
+      "destination": "Guernsey",
+      "fields": {
+        "stay": "Up to 6 months per visit"
+      }
+    },
+    {
       "passport": "US",
       "destination": "Aruba",
       "fields": {
@@ -392,6 +399,62 @@
     },
     {
       "passport": "CA",
+      "destination": "Seychelles",
+      "fields": {
+        "stay": "Up to 90 days, extendable to 12 months in total",
+        "note": "Visa: Seychelles issues no visa at all. A Visitor's Permit is granted on arrival.\nBefore you fly: Every traveller must hold a paid pre-arrival Travel Authorisation before departing, so this is not visa-free in practice.\nBring: An airline booking, an accommodation booking for each location you will stay at, and proof of funds.\nFee: The permit itself is free for the first three months.\nYellow fever: A certificate is needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Seychelles",
+      "fields": {
+        "stay": "Up to 3 months",
+        "note": "Visa: Seychelles issues no visas at all. A Visitor's Permit is granted on arrival.\nBefore you fly: every traveller must hold the paid pre-arrival Travel Authorisation (€10) before departure.\nBring: your airline booking, accommodation for every stop and proof of funds.\nYellow fever: certificate needed only if you are aged 1 or over and arrive from, or transit through, a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Seychelles",
+      "fields": {
+        "stay": "Up to 3 months",
+        "note": "Online ETA €10. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Seychelles",
+      "fields": {
+        "stay": "Up to 3 months",
+        "note": "Visa: often described as visa-free, and technically it is. But a pre-arrival Travel Authorisation is compulsory for everyone, and there is a penalty if you arrive without one.\nTiming: applications open 10 days before the flight.\nBring: a confirmed return ticket, confirmed accommodation and funds of at least USD 150 a day.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Seychelles",
+      "fields": {
+        "stay": "Up to 3 months",
+        "note": "Visa: Seychelles issues no visas at all. Every visitor, regardless of nationality, must obtain a paid Travel Authorisation online before departure, then is granted a Visitor's Permit on arrival.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Seychelles",
+      "fields": {
+        "stay": "Up to 3 months",
+        "note": "Visa: Seychelles issues no visas at all. Every visitor, regardless of nationality, must obtain a paid Travel Authorisation online before departure, then is granted a Visitor's Permit on arrival.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Seychelles",
+      "fields": {
+        "stay": "Up to 3 months",
+        "note": "Visa: Seychelles issues no visas at all. Every visitor, regardless of nationality, must obtain a paid Travel Authorisation online before departure, then is granted a Visitor's Permit on arrival.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "CA",
       "destination": "Lebanon",
       "fields": {
         "stay": "1 month, extendable to 3 months in total",
@@ -437,6 +500,79 @@
       "fields": {
         "stay": "1 month, extendable to 3 months in total",
         "note": "Free visa on arrival for tourism, no advance application. Give General Security your address in Lebanon and report any change. Israeli stamps in your passport, or entry/exit stamps from Egypt's or Jordan's borders with Israel, will prevent your entry into Lebanon."
+      }
+    },
+    {
+      "passport": "CA",
+      "destination": "Guernsey",
+      "fields": {
+        "stay": "Up to 6 months per visit",
+        "note": "Good to know: Guernsey is in the Common Travel Area, not the UK.\nETA: since 23 April 2026 a Canadian arriving in the Bailiwick from outside the CTA needs an ETA. There is no separate Guernsey application. The UK ETA is used and is recognised across the whole CTA.\nArriving from the CTA: no ETA is needed if you arrive from elsewhere in the CTA, but you still need photo ID."
+      }
+    },
+    {
+      "passport": "CA",
+      "destination": "Jersey",
+      "fields": {
+        "stay": "Up to 6 months per visit",
+        "note": "ETA: Jersey is in the Common Travel Area, not the UK. Since 23 April 2026 a Canadian visiting Jersey from outside the CTA needs an ETA.\nWhere it works: the UK runs the process on Jersey's behalf and the same ETA covers the UK, Guernsey and the Isle of Man.\nApply: at least 3 working days before you travel. It takes about 10 minutes."
+      }
+    },
+    {
+      "passport": "CA",
+      "destination": "United Kingdom",
+      "fields": {
+        "stay": "Up to 6 months",
+        "note": "Before you fly: Canadians need a UK Electronic Travel Authorisation before travelling. It is digital, linked to your passport and allows multiple journeys. It lasts 2 years or until the passport expires, whichever comes first.\nGood to know: The same ETA also covers Jersey, Guernsey and the Isle of Man. It does not cover Gibraltar.\nGood to know: It does not guarantee entry. A Border Force officer still decides at the border."
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Jersey",
+      "fields": {
+        "stay": "Up to 6 months per visit"
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "United Kingdom",
+      "fields": {
+        "stay": "Up to 6 months"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Jersey",
+      "fields": {
+        "stay": "Up to 6 months per visit"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "United Kingdom",
+      "fields": {
+        "stay": "Up to 6 months"
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "United Kingdom",
+      "fields": {
+        "stay": "Up to 6 months"
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "United Kingdom",
+      "fields": {
+        "stay": "Up to 6 months"
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "United Kingdom",
+      "fields": {
+        "stay": "Up to 6 months"
       }
     },
     {
@@ -2404,6 +2540,14 @@
         "note": "Visa: India doesn't qualify for São Tomé's 15-day visa exemption.\nApply: request the Autorização de Entrada online via eVisaST (no consulate in India). Decision in 7 working days, pay at the border on arrival.\nPassport: valid 3+ months beyond the stay. A return or onward ticket is mandatory.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk.",
         "cost": "Tourist visa. (Single Entry Fees 20 Euro)",
         "stay": "30 days"
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Seychelles",
+      "fields": {
+        "note": "Visa: Seychelles Electronic Travel Authorization (ETA) required since 2024. Apply at seychelles.govtas.com 72h+ before travel. Technically 'visa-free', but the ETA is mandatory.\nBring: proof of accommodation, return ticket and funds.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk.",
+        "stay": "Up to 3 months"
       }
     },
     {
@@ -5037,6 +5181,13 @@
       "destination": "Wallis and Futuna",
       "fields": {
         "stay": "3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "French Polynesia",
+      "fields": {
+        "stay": "90 days in any 6 months"
       }
     }
   ],
