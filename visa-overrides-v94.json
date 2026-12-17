@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T05:49:58Z",
+  "generated_at": "2026-12-17T05:51:20Z",
   "entries": [
     {
       "passport": "AU",
@@ -89,7 +89,7 @@
       "destination": "Mauritius",
       "fields": {
         "visa": "vf",
-        "note": "Visa-free. The Mauritius passport office's visa requirements list says \"No visa required.\" for India."
+        "note": "Visa-free. The Mauritius passport office's visa requirements list says \"No visa required.\" for India. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
       }
     },
     {
@@ -125,7 +125,8 @@
       "passport": "KR",
       "destination": "Mauritius",
       "fields": {
-        "stay": "90 days"
+        "stay": "90 days",
+        "note": "Visa not required. Bring a return ticket, adequate funds and confirmed accommodation, and complete the Mauritius All-in-One Travel Digital Form before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
       }
     },
     {
@@ -3102,6 +3103,13 @@
     },
     {
       "passport": "CA",
+      "destination": "Mauritius",
+      "fields": {
+        "note": "Visa: no visa for Canadians. Mauritius states plainly that visas and extensions of stay are issued free of charge.\nStay: the total tourist stay is capped at six months in a calendar year, granted case by case.\nBring: a valid return ticket, adequate funds and a confirmed hotel booking or sponsorship for accommodation.\nTravel form: the online Mauritius All-in-One Travel Digital Form is a legal requirement, not optional. Refusal or false information can mean a fine of up to MUR 500,000 and imprisonment of up to five years.\nYellow fever: proof is not required.\nOverstay: overstaying is a criminal offence prosecuted in court.\nEbola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
+      }
+    },
+    {
+      "passport": "CA",
       "destination": "Norfolk Island",
       "fields": {
         "note": "Visa: Norfolk Island no longer runs its own immigration system. The administering department states plainly that its visa requirements are the same as Australia's.\nArriving directly: you need the subclass 601 ETA.\nFrom the mainland: arriving from the Australian mainland needs no passport or visa, but photo ID is required.",
@@ -3406,6 +3414,13 @@
       "fields": {
         "note": "Visa: free 30-day visa on arrival, for all nationalities.\nDeclaration: submit the IMUGA Traveller Declaration online within 96 hours before arrival, and again before departure. Both are compulsory.\nBring: a confirmed onward ticket, a prepaid booking at a registered property or sufficient funds, and a passport valid at least a month.",
         "stay": "Up to 30 days"
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Mauritius",
+      "fields": {
+        "note": "No visa required — New Zealand is named in the immigration office's own country table. It publishes no permitted stay for visa-free nationals anywhere. Entry conditions are a return ticket, adequate funds and confirmed accommodation. The All-in-One Travel Digital Form is a legal requirement, not optional — refusal or false information can mean a fine of up to MUR 500,000 and imprisonment of up to five years. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
       }
     },
     {
@@ -5804,7 +5819,8 @@
       "passport": "UK",
       "destination": "Mauritius",
       "fields": {
-        "stay": "Up to 60 days"
+        "stay": "Up to 60 days",
+        "note": "Visa-free 60 days for tourism, 90 for business. Commonwealth member. Extendable up to 180 days per year. Must fill Mauritius All-In-One travel form online before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
       }
     },
     {
@@ -6232,6 +6248,34 @@
       "destination": "Chile",
       "fields": {
         "note": "Visa-free 90 days. Keep tarjeta de turismo for departure. Complete SAG agricultural form online before arrival. Ebola entry ban: if you do not live in Chile, entry is refused when you were in DR Congo in the 21 days before arrival."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Mauritius",
+      "fields": {
+        "note": "No visa required — European Union member states are named directly on Mauritius' official exempt list. Bring a return ticket, adequate funds and confirmed accommodation, and complete the Mauritius All-in-One Travel Digital Form before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Mauritius",
+      "fields": {
+        "note": "No visa required — European Union member states are named directly on Mauritius' official exempt list. Bring a return ticket, adequate funds and confirmed accommodation, and complete the Mauritius All-in-One Travel Digital Form before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Mauritius",
+      "fields": {
+        "note": "No visa required — European Union member states are named directly on Mauritius' official exempt list. Bring a return ticket, adequate funds and confirmed accommodation, and complete the Mauritius All-in-One Travel Digital Form before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Mauritius",
+      "fields": {
+        "note": "No visa — Mauritius issues visas and extensions of stay free of charge. Tourist time caps at six months in a calendar year, granted case by case. Bring a return ticket, adequate funds and a confirmed accommodation booking, and complete the online arrival form. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
       }
     }
   ],
