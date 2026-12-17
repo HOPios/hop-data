@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T04:13:04Z",
+  "generated_at": "2026-12-17T05:42:29Z",
   "entries": [
     {
       "passport": "AU",
@@ -6675,7 +6675,8 @@
       "passport": "UK",
       "destination": "Australia",
       "fields": {
-        "stay": "Up to 3 months per visit"
+        "stay": "Up to 3 months per visit",
+        "extension": "Apply for new visa from outside Australia. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
       },
       "checked": "2026-11-14"
     },
@@ -6732,7 +6733,8 @@
       "passport": "CA",
       "destination": "Australia",
       "fields": {
-        "stay": "Up to 3 months per entry; valid for 12 months or until your passport expires, whichever is shorter"
+        "stay": "Up to 3 months per entry; valid for 12 months or until your passport expires, whichever is shorter",
+        "extension": "Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
       },
       "checked": "2026-11-15"
     },
@@ -6844,14 +6846,16 @@
       "passport": "CA",
       "destination": "Christmas Island",
       "fields": {
-        "note": "Good to know: an Australian external territory inside Australia's migration zone, so Australian visa rules simply apply.\nVisa: arriving from outside Australia you need the same subclass 601 ETA as for the mainland. Canada is a listed eligible passport.\nDomestic flight: arriving on a domestic flight from the Australian mainland needs no passport or visa, but photo ID must be produced for every passenger including children."
+        "note": "Good to know: an Australian external territory inside Australia's migration zone, so Australian visa rules simply apply.\nVisa: arriving from outside Australia you need the same subclass 601 ETA as for the mainland. Canada is a listed eligible passport.\nDomestic flight: arriving on a domestic flight from the Australian mainland needs no passport or visa, but photo ID must be produced for every passenger including children.",
+        "extension": "Not permitted — apply for a different visa to stay beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
       }
     },
     {
       "passport": "CA",
       "destination": "Cocos (Keeling) Islands",
       "fields": {
-        "note": "Good to know: an Australian external territory inside Australia's migration zone, so Australian visa rules apply.\nVisa: the subclass 601 ETA, same as the mainland.\nDomestic flight: arriving on a domestic flight from the Australian mainland needs no passport or visa, but photo ID is required for every passenger for Customs and Immigration clearance."
+        "note": "Good to know: an Australian external territory inside Australia's migration zone, so Australian visa rules apply.\nVisa: the subclass 601 ETA, same as the mainland.\nDomestic flight: arriving on a domestic flight from the Australian mainland needs no passport or visa, but photo ID is required for every passenger for Customs and Immigration clearance.",
+        "extension": "Not permitted — apply for a different visa to stay beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
       }
     },
     {
@@ -7247,7 +7251,8 @@
       "passport": "CA",
       "destination": "Norfolk Island",
       "fields": {
-        "note": "Visa: Norfolk Island no longer runs its own immigration system. The administering department states plainly that its visa requirements are the same as Australia's.\nArriving directly: you need the subclass 601 ETA.\nFrom the mainland: arriving from the Australian mainland needs no passport or visa, but photo ID is required."
+        "note": "Visa: Norfolk Island no longer runs its own immigration system. The administering department states plainly that its visa requirements are the same as Australia's.\nArriving directly: you need the subclass 601 ETA.\nFrom the mainland: arriving from the Australian mainland needs no passport or visa, but photo ID is required.",
+        "extension": "Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
       }
     },
     {
@@ -10537,7 +10542,8 @@
       "destination": "Australia",
       "fields": {
         "stay": "Generally up to 3 months; up to 12 months in certain circumstances",
-        "note": "India is absent from both the ETA (601) and eVisitor (651) eligible-passport lists. Indian nationals must obtain a Visitor visa (subclass 600) Tourist stream in advance, not an instant electronic authority."
+        "note": "India is absent from both the ETA (601) and eVisitor (651) eligible-passport lists. Indian nationals must obtain a Visitor visa (subclass 600) Tourist stream in advance, not an instant electronic authority.",
+        "extension": "Not permitted. A Visitor 600 applied for from 28 November 2026 can carry condition 8503 (No Further Stay), which stops you applying for another visa in Australia unless it is waived in limited circumstances."
       }
     },
     {
@@ -11428,6 +11434,104 @@
       "destination": "Solomon Islands",
       "fields": {
         "apply": "In advance by email (immigration.visas@immigration.gov.sb) using the manual application forms while the eVisa portal at immigration.gov.sb is down, lodged from outside Solomon Islands"
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Christmas Island",
+      "fields": {
+        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Christmas Island",
+      "fields": {
+        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Christmas Island",
+      "fields": {
+        "extension": "Not permitted. A Visitor 600 applied for from 28 November 2026 can carry condition 8503 (No Further Stay), which stops you applying for another visa in Australia unless it is waived in limited circumstances."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Christmas Island",
+      "fields": {
+        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Christmas Island",
+      "fields": {
+        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Christmas Island",
+      "fields": {
+        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Christmas Island",
+      "fields": {
+        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Cocos (Keeling) Islands",
+      "fields": {
+        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Cocos (Keeling) Islands",
+      "fields": {
+        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Cocos (Keeling) Islands",
+      "fields": {
+        "extension": "Not permitted. A Visitor 600 applied for from 28 November 2026 can carry condition 8503 (No Further Stay), which stops you applying for another visa in Australia unless it is waived in limited circumstances."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Cocos (Keeling) Islands",
+      "fields": {
+        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Cocos (Keeling) Islands",
+      "fields": {
+        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Cocos (Keeling) Islands",
+      "fields": {
+        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Cocos (Keeling) Islands",
+      "fields": {
+        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
       }
     }
   ],
