@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-12T00:00:00Z",
+  "generated_at": "2026-12-17T00:00:00Z",
   "entries": [
     {
       "passport": "AU",
@@ -10392,9 +10392,10 @@
       "passport": "DE",
       "destination": "Kuwait",
       "fields": {
-        "stay": "Up to 90 days from entry"
+        "stay": "Up to 90 days from entry",
+        "note": "Visa required: get it in advance from a Kuwaiti mission, online, or on arrival by land or at Kuwait International Airport. Give a reference address in Kuwait (hotel or resident host). The application offers only 'male' or 'female' as gender. No transit visa for pure airport transit. Ebola restriction since early December 2026: entry is refused, whatever your nationality, if you arrive from DR Congo, Guinea, South Sudan or Uganda, or were there in the 21 days before arrival. This includes transit or indirect connections."
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
