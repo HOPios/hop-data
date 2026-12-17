@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T02:07:26Z",
+  "generated_at": "2026-12-17T02:08:07Z",
   "entries": [
     {
       "passport": "AU",
@@ -6082,7 +6082,8 @@
       "passport": "UK",
       "destination": "Mayotte",
       "fields": {
-        "note": "Schengen: part of the EU but not in Schengen. A Schengen visa is not valid here and ETIAS will not apply.\nStay: entry is governed by the arrêté du 4 février 2015, which sets its own 90-day-per-180-day allowance separate from the Schengen 90/180 count.\nGood to know: still recovering from Cyclone Chido (Dec 2024). Infrastructure, water supply and accommodation remain patchy in places. Elevated crime and periodic civil unrest.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+        "note": "Schengen: part of the EU but not in Schengen. A Schengen visa is not valid here and ETIAS will not apply.\nStay: entry is governed by the arrêté du 4 février 2015, which sets its own 90-day-per-180-day allowance separate from the Schengen 90/180 count.\nGood to know: still recovering from Cyclone Chido (Dec 2024). Infrastructure, water supply and accommodation remain patchy in places. Elevated crime and periodic civil unrest.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "stay": "Up to 3 months in any 6 months"
       }
     },
     {
@@ -8546,7 +8547,8 @@
       "passport": "UK",
       "destination": "Guadeloupe",
       "fields": {
-        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid here and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets its own 90-day-per-180-day allowance separate from the Schengen 90/180 count.\nGood to know: euro currency. Hurricane season runs June to November."
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid here and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets its own 90-day-per-180-day allowance separate from the Schengen 90/180 count.\nGood to know: euro currency. Hurricane season runs June to November.",
+        "stay": "Up to 3 months in any 6 months"
       }
     },
     {
@@ -8577,7 +8579,8 @@
       "passport": "UK",
       "destination": "Martinique",
       "fields": {
-        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid here and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets its own 90-day-per-180-day allowance separate from the Schengen 90/180 count.\nGood to know: Mount Pelée is an active volcano. Hurricane season runs June to November."
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid here and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets its own 90-day-per-180-day allowance separate from the Schengen 90/180 count.\nGood to know: Mount Pelée is an active volcano. Hurricane season runs June to November.",
+        "stay": "Up to 3 months in any 6 months"
       }
     },
     {
@@ -8598,7 +8601,8 @@
       "passport": "UK",
       "destination": "Réunion",
       "fields": {
-        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid here and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended, the same instrument covering Guadeloupe, French Guiana, Martinique and Saint-Pierre-et-Miquelon), which sets its own 90-day-per-180-day allowance separate from the Schengen 90/180 count.\nGood to know: Piton de la Fournaise is one of the world's most active volcanoes.\nSharks: swimming and surfing are banned or heavily restricted on much of the west coast because of shark attacks. Swim only in the protected lagoons."
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid here and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended, the same instrument covering Guadeloupe, French Guiana, Martinique and Saint-Pierre-et-Miquelon), which sets its own 90-day-per-180-day allowance separate from the Schengen 90/180 count.\nGood to know: Piton de la Fournaise is one of the world's most active volcanoes.\nSharks: swimming and surfing are banned or heavily restricted on much of the west coast because of shark attacks. Swim only in the protected lagoons.",
+        "stay": "Up to 3 months in any 6 months"
       }
     },
     {
