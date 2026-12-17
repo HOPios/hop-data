@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T04:07:03.872Z",
+ "generated_at": "2026-12-17T04:08:14.963Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -1244,7 +1244,7 @@
    "Norfolk Island": "2026-11-15",
    "North Korea": "2026-12-17",
    "North Macedonia": "2026-12-17",
-   "Northern Mariana Islands": "2026-12-10",
+   "Northern Mariana Islands": "2026-12-17",
    "Norway": "2026-12-17",
    "Oman": "2026-12-17",
    "Pakistan": "2026-12-05",
@@ -2810,7 +2810,6 @@
   "KR|Cook Islands",
   "KR|India",
   "KR|Norfolk Island",
-  "KR|Northern Mariana Islands",
   "KR|Solomon Islands",
   "NL|Australia",
   "NL|Christmas Island",

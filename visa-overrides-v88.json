@@ -11241,6 +11241,14 @@
       "fields": {
         "stay": "Up to 6 months"
       }
+    },
+    {
+      "passport": "KR",
+      "destination": "Northern Mariana Islands",
+      "fields": {
+        "apply": "Online at https://esta.cbp.dhs.gov/ (ESTA, up to 90 days) — or obtain G-CNMI ETA approval before travel for the 45-day Guam-CNMI route"
+      },
+      "checked": "2026-12-17"
     }
   ],
   "destinations": [
