@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T08:01:15Z",
+  "generated_at": "2026-12-17T08:35:24Z",
   "entries": [
     {
       "passport": "AU",
@@ -255,6 +255,16 @@
     },
     {
       "passport": "UK",
+      "destination": "Chad",
+      "fields": {
+        "apply": "Online, through Chad's official e-visa portal (https://evisa.td) · gov.uk/foreign-travel-advice/chad",
+        "stay": "Not verified — Chad's e-Visa site gives no stay length",
+        "cost": "Not verified — the fee is not stated on Chad's e-Visa site",
+        "note": "All visa applications are online-only via evisa.td (Décret 2299/2025 — visas issued off-platform are invalid). Register with the police within 72 hours of arrival. Yellow fever certificate required for all arriving travellers."
+      }
+    },
+    {
+      "passport": "UK",
       "destination": "Philippines",
       "fields": {
         "ext_cost": "PHP 3,030 for the 29-day extension",
@@ -364,13 +374,29 @@
       }
     },
     {
+      "passport": "AU",
+      "destination": "Aruba",
+      "fields": {
+        "stay": "30 days on arrival; extension on request up to 90 days, depending on your funds or a local guarantee; up to 180 days if you own a home, timeshare or a 14 m+ moored yacht in Aruba, or if you are the spouse or child of a home or timeshare owner who has given a guarantee; at most 180 days in a calendar year",
+        "note": "Visa: visa-free, but the online ED card is mandatory before arrival.\nFee: USD 20 sustainability fee on air arrivals.\nBring: proof of accommodation (or enough funds) and an onward ticket.\nGood to know: outside the hurricane belt.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nMedical insurance of at least USD 15,000 (hospital care, emergency treatment, repatriation) is required."
+      }
+    },
+    {
       "passport": "US",
       "destination": "Aruba",
       "fields": {
         "stay": "30 days on arrival; US nationals may stay up to 90 days without requesting an extension; up to 180 days on request if you own property in Aruba (a house, condominium, timeshare, apartment or a 14 m+ moored yacht) or have a declaration of guarantee from a resident of Aruba; at most 180 days in a calendar year",
-        "note": "Visa: visa-free, but the online ED card is still mandatory.\nFee: USD 20 sustainability fee applies.\nGood to know: Aruba has US pre-clearance, so you arrive home as a domestic passenger.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+        "note": "Visa: visa-free, but the online ED card is still mandatory.\nFee: USD 20 sustainability fee applies.\nGood to know: Aruba has US pre-clearance, so you arrive home as a domestic passenger.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nMedical insurance of at least USD 15,000 (hospital care, emergency treatment, repatriation) is required."
       },
       "checked": "2026-12-04"
+    },
+    {
+      "passport": "UK",
+      "destination": "Aruba",
+      "fields": {
+        "stay": "30 days on arrival; extension on request up to 90 days, depending on your funds or a local guarantee; up to 180 days if you own a home, timeshare or a 14 m+ moored yacht in Aruba, or if you are the spouse or child of a home or timeshare owner who has given a guarantee; at most 180 days in a calendar year",
+        "note": "Visa: visa-free, but the online ED (Embarkation/Disembarkation) card is mandatory before arrival.\nFee: USD 20 sustainability fee on air arrivals. It is handled on the same portal as the ED card.\nBring: proof of accommodation (or enough funds) and an onward ticket.\nGood to know: outside the hurricane belt, so year-round travel works.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nMedical insurance of at least USD 15,000 (hospital care, emergency treatment, repatriation) is required."
+      }
     },
     {
       "passport": "CA",
@@ -1718,6 +1744,14 @@
       }
     },
     {
+      "passport": "NZ",
+      "destination": "Aruba",
+      "fields": {
+        "note": "Good to know: Aruba's entry rules are separate from Schengen.\nBefore you fly: Complete the online Embarkation/Disembarkation card before arrival.\nRequired: A return or onward ticket plus hotel accommodation in Aruba (or enough funds). A guarantee from a person or company in Aruba can replace the accommodation or funds.\nYellow fever: A certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nMedical insurance of at least USD 15,000 (hospital care, emergency treatment, repatriation) is required.",
+        "stay": "30 days on arrival; extension on request up to 90 days, depending on your funds or a local guarantee; up to 180 days if you own a home, timeshare or a 14 m+ moored yacht in Aruba, or if you are the spouse or child of a home or timeshare owner who has given a guarantee; at most 180 days in a calendar year"
+      }
+    },
+    {
       "passport": "AU",
       "destination": "Belarus",
       "fields": {
@@ -1741,7 +1775,7 @@
       "passport": "CA",
       "destination": "Togo",
       "fields": {
-        "note": "Visa: Togo no longer issues visa on arrival. Under the new law on the policing of foreigners, all visa applications are made online before arrival.\nGood to know: Visa exemption covers 55 African countries. Canada is on the visa-required list.\nBefore you fly: Apply at least 6 working days before arrival. Processing takes up to 5 working days.\nYellow fever: A certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEntry form: The immigration procedures you must complete to enter or leave Togo are done online on the Togo Voyage platform (voyage.gouv.tg)."
+        "note": "Visa: Togo no longer issues visa on arrival. Under the new law on the policing of foreigners, all visa applications are made online before arrival.\nGood to know: Visa exemption covers 55 African countries. Canada is on the visa-required list.\nBefore you fly: Apply at least 6 working days before arrival. Processing takes up to 5 working days.\nYellow fever certificate required for all arriving travellers aged 9 months or over.\nEntry form: The immigration procedures you must complete to enter or leave Togo are done online on the Togo Voyage platform (voyage.gouv.tg)."
       },
       "checked": "2026-12-05"
     },
@@ -1751,7 +1785,7 @@
       "fields": {
         "stay": "1 to 90 days, as applied for",
         "extension": "With the online visa there is no need to go to the national documentation office (DGDN) seven days after arrival to extend it",
-        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Pay online by bank card or TMoney/Flooz.\nEntry form: All travellers entering or leaving Togo by air must complete the online immigration form. Show the airline the registration certificate when flying in, and the exit form certificate when flying out."
+        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. Yellow fever certificate required for all arriving travellers aged 9 months or over. Pay online by bank card or TMoney/Flooz.\nEntry form: All travellers entering or leaving Togo by air must complete the online immigration form. Show the airline the registration certificate when flying in, and the exit form certificate when flying out."
       },
       "checked": "2026-12-05"
     },
@@ -1948,6 +1982,61 @@
         "note": "Visa: get your Nigerian visa online before you travel. The Nigeria Immigration Service lists the Tourism Visa as an e-Visa class: single entry, 30 days.\nDocuments: return ticket, proof of accommodation and a bank statement.\nYellow fever: certificate required for every arriving traveller aged 9 months and over.\nHealth form: complete the NCDC online Health Declaration Form before boarding; there is no on-arrival option.\nEntry form: foreign nationals must complete landing and departure cards before arriving and departing; the landing card can only be created from 72 hours before arrival. You may be asked to show them at airports, including before boarding."
       },
       "checked": "2026-12-05"
+    },
+    {
+      "passport": "AU",
+      "destination": "Chad",
+      "fields": {
+        "stay": "Not verified — Chad's e-Visa site gives no stay length",
+        "cost": "Not verified — the fee is not stated on Chad's e-Visa site",
+        "note": "All visa applications are online-only via evisa.td (since 11 May 2026; visas issued off-platform are invalid). Apply at least 7 days before entry; passport valid 6 months, onward ticket required. Register with the police within 72 hours of arrival. Yellow fever certificate required for all arriving travellers."
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Chad",
+      "fields": {
+        "stay": "Not verified — Chad's e-Visa site gives no stay length",
+        "cost": "Not verified — the fee is not stated on Chad's e-Visa site",
+        "note": "All visa applications are online-only via evisa.td (since 11 May 2026; visas issued off-platform are invalid). Apply at least 7 days before entry; passport valid 6 months, onward ticket required. Register with the police within 72 hours of arrival. Yellow fever certificate required for all arriving travellers."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Chad",
+      "fields": {
+        "stay": "Not verified — Chad's e-Visa site gives no stay length",
+        "cost": "Not verified — the fee is not stated on Chad's e-Visa site",
+        "note": "E-visa required; Korean passports have no exemption of any kind. Yellow fever certificate required for all arriving travellers."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Chad",
+      "fields": {
+        "stay": "Not verified — Chad's e-Visa site gives no stay length",
+        "cost": "Not verified — the fee is not stated on Chad's e-Visa site",
+        "note": "Visa required — apply online at least seven days before travel, together with the travel authorisation ('autorisation de circuler') needed for all provinces. At an unstaffed land border, get an entry stamp at the nearest prefecture immediately. Yellow fever certificate required for all arriving travellers."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Chad",
+      "fields": {
+        "stay": "Not verified — Chad's e-Visa site gives no stay length",
+        "cost": "Not verified — the fee is not stated on Chad's e-Visa site",
+        "note": "India, like Algeria, does not appear in any of MEA’s three visa-facility tables — consistent with Chad’s decree (11 May 2026) that all visa applications, for every nationality, must now go through evisa.td; MEA’s page may not yet reflect this change. Yellow fever certificate required for all arriving travellers."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Chad",
+      "fields": {
+        "stay": "Not verified — Chad's e-Visa site gives no stay length",
+        "cost": "Not verified — the fee is not stated on Chad's e-Visa site",
+        "apply": "evisa.td",
+        "note": "All visa applications are online-only via evisa.td (since 11 May 2026; visas issued off-platform are invalid). Apply at least 7 days before entry; passport valid 6 months, onward ticket required. Register with the police within 72 hours of arrival. Yellow fever certificate required for all arriving travellers."
+      }
     },
     {
       "passport": "AU",
@@ -2354,7 +2443,7 @@
       "passport": "AU",
       "destination": "Togo",
       "fields": {
-        "note": "Visa: apply online at voyage.gouv.tg ideally at least six business days before arrival. Togo no longer issues visas on arrival.\nExemption: nationals of all African countries are exempt from visa requirements. Australia is not.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEntry form: all travellers entering or leaving Togo by air must complete the online immigration form on voyage.gouv.tg.",
+        "note": "Visa: apply online at voyage.gouv.tg ideally at least six business days before arrival. Togo no longer issues visas on arrival.\nExemption: nationals of all African countries are exempt from visa requirements. Australia is not.\nYellow fever certificate required for all arriving travellers aged 9 months or over.\nEntry form: all travellers entering or leaving Togo by air must complete the online immigration form on voyage.gouv.tg.",
         "stay": "1 to 15 days Single 25 000 Fr CFA 1 to 15 days Multiple 35 000 Fr CFA 16 to 30 days Multiple 45 000 Fr CFA 31 to 90 days Multiple 65 000 Fr CFA"
       },
       "checked": "2026-12-05"
@@ -2363,15 +2452,22 @@
       "passport": "NZ",
       "destination": "Togo",
       "fields": {
-        "note": "Togo no longer issues visas on arrival — get the e-visa before you fly. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEntry form: All travellers entering or leaving Togo by air must complete the online immigration form. Show the airline the registration certificate when flying in, and the exit form certificate when flying out."
+        "note": "Togo no longer issues visas on arrival — get the e-visa before you fly. Yellow fever certificate required for all arriving travellers aged 9 months or over.\nEntry form: All travellers entering or leaving Togo by air must complete the online immigration form. Show the airline the registration certificate when flying in, and the exit form certificate when flying out."
       },
       "checked": "2026-12-05"
+    },
+    {
+      "passport": "UK",
+      "destination": "Togo",
+      "fields": {
+        "note": "Visa: e-Visa only. Togo no longer issues visas on arrival. Apply at voyage.gouv.tg at least 6 days before you plan to arrive.\nRegistration: the online registration certificate is also required before arrival and departure.\nYellow fever certificate required for all arriving travellers aged 9 months or over."
+      }
     },
     {
       "passport": "DE",
       "destination": "Togo",
       "fields": {
-        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Pay online by bank card or TMoney/Flooz.\nEntry form: Register online in advance; you receive a confirmation with a QR code. It must be shown at passport control on arrival, so carry a printout.",
+        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. Yellow fever certificate required for all arriving travellers aged 9 months or over. Pay online by bank card or TMoney/Flooz.\nEntry form: Register online in advance; you receive a confirmation with a QR code. It must be shown at passport control on arrival, so carry a printout.",
         "stay": "1 to 15 days, 16 to 30 days or 31 to 90 days, as applied for"
       },
       "checked": "2026-12-05"
@@ -2380,7 +2476,7 @@
       "passport": "IN",
       "destination": "Togo",
       "fields": {
-        "note": "Register on voyage.gouv.tg, preferably at least 7 working days before your flight. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Online payment by bank card or TMoney/Flooz only.\nEntry form: All travellers entering or leaving Togo by air must complete the online immigration form. Show the airline the registration certificate when flying in, and the exit form certificate when flying out.",
+        "note": "Register on voyage.gouv.tg, preferably at least 7 working days before your flight. Yellow fever certificate required for all arriving travellers aged 9 months or over. Online payment by bank card or TMoney/Flooz only.\nEntry form: All travellers entering or leaving Togo by air must complete the online immigration form. Show the airline the registration certificate when flying in, and the exit form certificate when flying out.",
         "stay": "1 to 15 days, 16 to 30 days or 31 to 90 days, as applied for"
       },
       "checked": "2026-12-05"
@@ -2398,7 +2494,7 @@
       "passport": "IE",
       "destination": "Togo",
       "fields": {
-        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Pay online by bank card or TMoney/Flooz.\nEntry form: The immigration procedures you must complete to enter or leave Togo are done online on the Togo Voyage platform.",
+        "note": "No visa on arrival — apply online at voyage.gouv.tg, 5 working days. Yellow fever certificate required for all arriving travellers aged 9 months or over. Pay online by bank card or TMoney/Flooz.\nEntry form: The immigration procedures you must complete to enter or leave Togo are done online on the Togo Voyage platform.",
         "stay": "1 to 15 days, 16 to 30 days or 31 to 90 days, as applied for"
       },
       "checked": "2026-12-05"
@@ -6628,6 +6724,13 @@
       "destination": "Thailand",
       "fields": {
         "note": "The Netherlands is on Thailand's 30-day tourist visa-exemption list, which covers 54 countries and territories from 15 September 2026, after the 60-day scheme was revoked. TDAC (free, mandatory) is separate from the visa exemption.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced this on 27 May 2026 and has given no end date; the page does not say whether Uganda is still covered."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Falkland Islands",
+      "fields": {
+        "note": "Indian passports need a visa for the Falkland Islands; AU, US, UK, KR, DE, NL and IE passports need only a visitor permit. Medical insurance covering aero-medical evacuation, at least USD 2,000,000, is required for the whole stay."
       }
     }
   ],
