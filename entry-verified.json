@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T04:05:52.768Z",
+ "generated_at": "2026-12-17T04:07:03.872Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -1900,7 +1900,7 @@
    "Mozambique": "2026-12-17",
    "Myanmar": "2026-12-17",
    "Namibia": "2026-12-17",
-   "Nauru": "2026-12-14",
+   "Nauru": "2026-12-17",
    "Nepal": "2026-12-17",
    "Netherlands": "2026-12-17",
    "New Caledonia": "2026-12-17",
@@ -2834,7 +2834,6 @@
   "UK|Cocos (Keeling) Islands",
   "UK|Cook Islands",
   "UK|India",
-  "UK|Nauru",
   "UK|Norfolk Island",
   "UK|Rwanda",
   "UK|Solomon Islands",

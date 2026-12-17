@@ -10144,8 +10144,10 @@
       "passport": "UK",
       "destination": "Nauru",
       "fields": {
-        "stay": "Up to 3 months (if granted), single entry"
-      }
+        "stay": "Up to 3 months (if granted), single entry",
+        "note": "Visa required — apply by email to Nauru Immigration (pio@naurugov.nr) BEFORE travel, with sponsor/hotel booking. Travellers arriving from Fiji must undergo mandatory HIV testing; arranging a test before travel avoids boarding disruption. Tiny isolated Pacific island."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
