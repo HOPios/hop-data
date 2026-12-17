@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T03:46:29.991Z",
+ "generated_at": "2026-12-17T03:47:38.943Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -386,7 +386,7 @@
    "Qatar": "2026-12-09",
    "Romania": "2026-12-17",
    "Russia": "2026-12-17",
-   "Rwanda": "2026-12-11",
+   "Rwanda": "2026-12-17",
    "Réunion": "2026-12-17",
    "Saint Barthélemy": "2026-12-17",
    "Saint Helena": "2026-12-17",
@@ -2733,7 +2733,6 @@
   "CA|Lithuania",
   "CA|Norfolk Island",
   "CA|Qatar",
-  "CA|Rwanda",
   "CA|Solomon Islands",
   "DE|Antarctica",
   "DE|Chile",
