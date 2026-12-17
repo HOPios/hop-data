@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T04:02:03.396Z",
+ "generated_at": "2026-12-17T04:03:09.575Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -1136,7 +1136,7 @@
    "Comoros": "2026-12-17",
    "Congo": "2026-12-17",
    "Cook Islands": "2026-12-04",
-   "Costa Rica": "2026-12-10",
+   "Costa Rica": "2026-12-17",
    "Cote d'Ivoire": "2026-12-17",
    "Croatia": "2026-12-17",
    "Cuba": "2026-12-17",
@@ -2810,7 +2810,6 @@
   "KR|Christmas Island",
   "KR|Cocos (Keeling) Islands",
   "KR|Cook Islands",
-  "KR|Costa Rica",
   "KR|India",
   "KR|Norfolk Island",
   "KR|Northern Mariana Islands",
