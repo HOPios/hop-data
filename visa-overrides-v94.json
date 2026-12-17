@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T05:44:37Z",
+  "generated_at": "2026-12-17T05:45:43Z",
   "entries": [
     {
       "passport": "AU",
@@ -5994,7 +5994,8 @@
       "passport": "DE",
       "destination": "Cocos (Keeling) Islands",
       "fields": {
-        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances.",
+        "note": "Entry follows Australia's standard visitor-visa system. Germany is on both the ETA and the eVisitor (subclass 651) eligible-passport lists; the eVisitor is a free electronic authority with the same 3-month-per-entry, 12-month-validity structure."
       }
     },
     {
@@ -6043,7 +6044,8 @@
       "passport": "DE",
       "destination": "Norfolk Island",
       "fields": {
-        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances.",
+        "note": "Entry follows Australia's standard visitor-visa system. Germany is on both the ETA and the eVisitor (subclass 651) eligible-passport lists; the eVisitor is a free electronic authority with the same 3-month-per-entry, 12-month-validity structure."
       }
     },
     {
