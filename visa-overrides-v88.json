@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T08:35:24Z",
+  "generated_at": "2026-12-17T08:36:14Z",
   "entries": [
     {
       "passport": "AU",
@@ -2597,7 +2597,7 @@
       "passport": "US",
       "destination": "Togo",
       "fields": {
-        "note": "Visa: Togo no longer issues visas on arrival. Apply online at voyage.gouv.tg at least five business days before your flight.\nGood to know: African passport holders are exempt for stays of up to 30 days. The United States is not.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "note": "Visa: Togo no longer issues visas on arrival. Apply online at voyage.gouv.tg at least five business days before your flight.\nGood to know: African passport holders are exempt for stays of up to 30 days. The United States is not.\nYellow fever certificate required for all arriving travellers aged 9 months or over.",
         "stay": "Up to 90 days (the e-visa is bought for 1-15, 16-30 or 31-90 days)"
       }
     },
@@ -4434,7 +4434,7 @@
       "passport": "UK",
       "destination": "Democratic Republic of the Congo",
       "fields": {
-        "note": "Visa: DRC's e-visa portal (evisa.gouv.cd) is confirmed. It grants a 7-day, extendable Visa Aéroportuaire (VAP) for US$90 payable at the port of entry, or a full eVisa for US$300, valid 3 months from issue.\nAlternative: a visa arranged in advance at the DRC Embassy in London (allow 2 to 3 weeks).\nPolio: a polio certificate is required.\nYellow fever: certificate required for every arriving traveller aged 9 months and over."
+        "note": "Visa: DRC's e-visa portal (evisa.gouv.cd) is confirmed. It grants a 7-day, extendable Visa Aéroportuaire (VAP) for US$90 payable at the port of entry, or a full eVisa for US$300, valid 3 months from issue.\nAlternative: a visa arranged in advance at the DRC Embassy in London (allow 2 to 3 weeks).\nPolio: a certificate may be needed in some circumstances.\nYellow fever: certificate required for every arriving traveller aged 9 months and over."
       }
     },
     {
