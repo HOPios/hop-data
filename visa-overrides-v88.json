@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T07:49:50Z",
+  "generated_at": "2026-12-17T07:50:44Z",
   "entries": [
     {
       "passport": "AU",
@@ -7136,7 +7136,7 @@
       "destination": "Norfolk Island",
       "fields": {
         "note": "Visa: Norfolk Island no longer runs its own immigration system. The administering department states plainly that its visa requirements are the same as Australia's.\nArriving directly: you need the subclass 601 ETA.\nFrom the mainland: arriving from the Australian mainland needs no passport or visa, but photo ID is required.",
-        "extension": "Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
@@ -11391,49 +11391,49 @@
       "passport": "IE",
       "destination": "Cocos (Keeling) Islands",
       "fields": {
-        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "IN",
       "destination": "Cocos (Keeling) Islands",
       "fields": {
-        "extension": "Not permitted. A Visitor 600 applied for from 28 November 2026 can carry condition 8503 (No Further Stay), which stops you applying for another visa in Australia unless it is waived in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "KR",
       "destination": "Cocos (Keeling) Islands",
       "fields": {
-        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "NL",
       "destination": "Cocos (Keeling) Islands",
       "fields": {
-        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "UK",
       "destination": "Cocos (Keeling) Islands",
       "fields": {
-        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "US",
       "destination": "Cocos (Keeling) Islands",
       "fields": {
-        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "DE",
       "destination": "Norfolk Island",
       "fields": {
-        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances.",
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia.",
         "note": "Entry follows Australia's standard visitor-visa system. Germany is on both the ETA and the eVisitor (subclass 651) eligible-passport lists; the eVisitor is a free electronic authority with the same 3-month-per-entry, 12-month-validity structure."
       }
     },
@@ -11441,42 +11441,42 @@
       "passport": "IE",
       "destination": "Norfolk Island",
       "fields": {
-        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "IN",
       "destination": "Norfolk Island",
       "fields": {
-        "extension": "Not permitted. A Visitor 600 applied for from 28 November 2026 can carry condition 8503 (No Further Stay), which stops you applying for another visa in Australia unless it is waived in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "KR",
       "destination": "Norfolk Island",
       "fields": {
-        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "NL",
       "destination": "Norfolk Island",
       "fields": {
-        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "UK",
       "destination": "Norfolk Island",
       "fields": {
-        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "US",
       "destination": "Norfolk Island",
       "fields": {
-        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
