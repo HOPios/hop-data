@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T03:54:25.880Z",
+ "generated_at": "2026-12-17T03:55:28.731Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -2153,7 +2153,7 @@
    "Qatar": "2026-12-17",
    "Romania": "2026-12-17",
    "Russia": "2026-12-17",
-   "Rwanda": "2026-12-11",
+   "Rwanda": "2026-12-17",
    "Réunion": "2026-12-17",
    "Saint Barthélemy": "2026-12-17",
    "Saint Helena": "2026-12-17",
@@ -2852,7 +2852,6 @@
   "US|Cook Islands",
   "US|India",
   "US|Norfolk Island",
-  "US|Rwanda",
   "US|Solomon Islands"
  ],
  "review_sentence": [],
