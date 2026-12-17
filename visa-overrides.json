@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T02:10:26Z",
+  "generated_at": "2026-12-17T02:11:02Z",
   "entries": [
     {
       "passport": "AU",
@@ -1563,28 +1563,28 @@
       "passport": "DE",
       "destination": "Estonia",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
       "passport": "DE",
       "destination": "Finland",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
       "passport": "DE",
       "destination": "France",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
       "passport": "DE",
       "destination": "Greece",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
@@ -1605,21 +1605,21 @@
       "passport": "DE",
       "destination": "Italy",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
       "passport": "DE",
       "destination": "Latvia",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
       "passport": "DE",
       "destination": "Lithuania",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
@@ -1752,28 +1752,28 @@
       "passport": "NL",
       "destination": "Denmark",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
       "passport": "NL",
       "destination": "Estonia",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
       "passport": "NL",
       "destination": "Finland",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
       "passport": "NL",
       "destination": "France",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
@@ -1787,7 +1787,7 @@
       "passport": "NL",
       "destination": "Greece",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
@@ -1808,14 +1808,14 @@
       "passport": "NL",
       "destination": "Italy",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
       "passport": "NL",
       "destination": "Latvia",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
@@ -1955,21 +1955,21 @@
       "passport": "IE",
       "destination": "Estonia",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
       "passport": "IE",
       "destination": "Finland",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
       "passport": "IE",
       "destination": "France",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
@@ -1983,7 +1983,7 @@
       "passport": "IE",
       "destination": "Greece",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
@@ -1997,14 +1997,14 @@
       "passport": "IE",
       "destination": "Italy",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
       "passport": "IE",
       "destination": "Latvia",
       "fields": {
-        "stay": "Up to 90 days freely; longer if working, studying or self-funded (EU free movement)"
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
       }
     },
     {
