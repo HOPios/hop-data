@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T03:45:08.552Z",
+ "generated_at": "2026-12-17T03:46:29.991Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -1031,7 +1031,7 @@
    "Panama": "2026-12-14",
    "Papua New Guinea": "2026-12-17",
    "Paraguay": "2026-12-17",
-   "Peru": "2026-12-14",
+   "Peru": "2026-12-17",
    "Philippines": "2026-12-06",
    "Pitcairn Islands": "2026-12-17",
    "Poland": "2026-12-17",
@@ -2791,7 +2791,6 @@
   "IN|Niue",
   "IN|Norfolk Island",
   "IN|Oman",
-  "IN|Peru",
   "IN|Philippines",
   "IN|Qatar",
   "IN|Rwanda",
