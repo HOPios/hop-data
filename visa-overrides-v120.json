@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T07:50:44Z",
+  "generated_at": "2026-12-17T07:54:26Z",
   "entries": [
     {
       "passport": "AU",
@@ -3045,7 +3045,7 @@
       "passport": "CA",
       "destination": "United States",
       "fields": {
-        "note": "Visa: Canadians need no US visa and are not Visa Waiver Program travellers, so ESTA does not apply.\nGood to know: Since 11 April 2025, and under a final rule effective 29 June 2026, any foreign national aged 14 or over who stays 30 days or longer must be registered and fingerprinted. DHS named Canadians specifically as the gap. Many are admitted at land borders with no I-94, so they were never registered.\nForm G-325R: if you did not get an I-94 or an admission stamp, file Form G-325R with USCIS before day 30. Snowbirds driving south for the winter are squarely inside this.\nBring: Registered travellers 18 and over must carry their evidence of registration at all times. Wilful failure to register is punishable by a fine of up to USD 5,000 or six months' imprisonment.\nGood to know: This is about citizenship. Canadian permanent residents who are not citizens do need a visa.",
+        "note": "Visa: Canadians need no US visa and are not Visa Waiver Program travellers, so ESTA does not apply.\nGood to know: Since 11 April 2025, and under a final rule effective 29 June 2026, any foreign national aged 14 or over who stays 30 days or longer must be registered and fingerprinted. DHS named Canadians specifically as the gap. Many are admitted at land borders with no I-94, so they were never registered.\nForm G-325R: if you did not get an I-94 or an admission stamp, file Form G-325R with USCIS before day 30. Snowbirds driving south for the winter are squarely inside this.\nBring: Registered travellers 18 and over must carry their evidence of registration at all times. Wilful failure to register is punishable by a fine of up to USD 5,000 or six months' imprisonment.\nGood to know: This is about citizenship. Canadian permanent residents who are not citizens do need a visa.\nEbola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight.",
         "stay": "Set by the CBP officer on admission; 6 months"
       }
     },
@@ -3369,6 +3369,13 @@
         "note": "Visa: one of the hardest anywhere. You cannot get one without a letter of invitation certified by the State Migration Service, valid only 3 months from certification.\nTourists: those with no personal host must go through a Turkmen travel agency.\nAirport: a visa can be collected at Ashgabat airport, but only if you already hold the certified invitation. That is not visa on arrival in any useful sense.",
         "stay": "Per visa issued — 10 days to 6 months",
         "cost": "Regular fees: USD 35 (single entry, up to 10 days) to USD 385 (single entry, up to 12 months); multiple entry up to USD 515. Express service costs more"
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "United States",
+      "fields": {
+        "note": "Visa: New Zealand is in the Visa Waiver Program, so you need an approved ESTA before boarding and an e-passport with an electronic chip.\nESTA: approval lasts 2 years or until your passport expires.\nStay: Visa Waiver admission cannot be extended and you cannot change status inside the US.\nFee: inflation-adjusted every US financial year, so re-check it after 1 October.\nEbola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
       }
     },
     {
@@ -5951,6 +5958,55 @@
       "destination": "Nauru",
       "fields": {
         "note": "A Visitor's Visa is required before travel — no visa-free or on-arrival option. Documents: certified passport ID-page copies, a passport photo, a police clearance covering the previous 12 months' residence, and a medical fitness certificate. Passport must not expire within 3 months of applying. Travellers arriving from Fiji must undergo mandatory HIV testing; arranging a test before travelling can minimise disruption when boarding your flight."
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "United States",
+      "fields": {
+        "note": "ESTA required.\nEbola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "United States",
+      "fields": {
+        "note": "Same ESTA mechanics as other VWP passports.\nEbola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "United States",
+      "fields": {
+        "note": "Same ESTA mechanics as other VWP passports.\nEbola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "United States",
+      "fields": {
+        "note": "India is not in the Visa Waiver Program, so a B-1/B-2 visa is required. Since 3 August 2026 some applicants from named countries must post a USD 10,000-20,000 visa bond; check whether India is on the list before travel.\nEbola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "United States",
+      "fields": {
+        "note": "South Korea has been a full VWP member since 2008 — same ESTA mechanics, fee and Visa Bond Program exclusion as other VWP passports.\nEbola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "United States",
+      "fields": {
+        "note": "Same ESTA mechanics as other VWP passports.\nEbola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "United States",
+      "fields": {
+        "note": "ESTA required (fee USD 40.62).\nEbola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
       }
     }
   ],
