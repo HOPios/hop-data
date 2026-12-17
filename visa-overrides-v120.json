@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T02:13:43Z",
+  "generated_at": "2026-12-17T02:14:35Z",
   "entries": [
     {
       "passport": "AU",
@@ -245,6 +245,15 @@
         "apply": "Online at evisamada.gov.mg, 1 week to 6 months ahead, or on arrival at the eVisa counters",
         "cost": "EUR 30 (1–15 days), EUR 35 (16–30), EUR 40 (31–60) or EUR 50 (61–90), on arrival",
         "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola: if you have been in or transited through the DR Congo in the last 21 days, you will be refused entry, with few exceptions. If you have been in or transited through Kenya or Nigeria in the last 21 days, you must fill in and sign a health declaration and are monitored by phone after arrival."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Madagascar",
+      "fields": {
+        "apply": "Online at evisamada.gov.mg, 1 week to 6 months ahead, or on arrival at the eVisa counters",
+        "stay": "2 months, extendable by 1 month",
+        "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
       }
     },
     {
@@ -2340,6 +2349,14 @@
       }
     },
     {
+      "passport": "UK",
+      "destination": "Bolivia",
+      "fields": {
+        "note": "Visa-free 90 days/year. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "stay": "90 days in a one-year period"
+      }
+    },
+    {
       "passport": "IN",
       "destination": "Bolivia",
       "fields": {
@@ -2689,6 +2706,14 @@
       }
     },
     {
+      "passport": "UK",
+      "destination": "Zambia",
+      "fields": {
+        "note": "Visa: visa-free for UK (since 2022). Max 90 days total in any 12-month period.\nFee: departure tax USD 25 (usually in airfare).\nGood to know: the KAZA UniVisa (USD 50, 30 days) is good if visiting Zimbabwe and Zambia plus Botswana day trips.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "stay": "90 days in any 12 months"
+      }
+    },
+    {
       "passport": "DE",
       "destination": "Zambia",
       "fields": {
@@ -2946,6 +2971,14 @@
         "stay": "As requested at application, up to 90 days in a calendar year"
       },
       "checked": "2026-12-05"
+    },
+    {
+      "passport": "NL",
+      "destination": "Saudi Arabia",
+      "fields": {
+        "note": "Visa: apply for the eVisa online or buy a visa on arrival.\nPassport: must be valid at least 6 months from departure.\nHajj and Umrah: need separate visas via Nusuk.\nOverstay: overstaying the 90 days brings fines and possible exit restrictions until paid.\nGood to know: non-Muslims may not enter the Holy Mosque in Makkah or the Prophet's Mosque in Madinah.",
+        "stay": "90 days in a period of 1 year"
+      }
     },
     {
       "passport": "NL",
@@ -3459,6 +3492,14 @@
       "fields": {
         "note": "ASAN eVisa system.",
         "cost": "USD 20 (standard e-visa, 3 working days); urgent 3-hour service also offered"
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Moldova",
+      "fields": {
+        "note": "90-day visa-free.",
+        "stay": "90 days in six months from first entry"
       }
     },
     {
@@ -5326,6 +5367,41 @@
       "destination": "French Polynesia",
       "fields": {
         "stay": "90 days in any 6 months"
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Ecuador",
+      "fields": {
+        "stay": "90 days in a one-year period from first entry"
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Ecuador",
+      "fields": {
+        "stay": "90 days in a one-year period from first entry"
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Peru",
+      "fields": {
+        "stay": "Set by the officer at entry, up to 90 days per half-year"
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Bosnia and Herzegovina",
+      "fields": {
+        "stay": "90 days in any six months from first entry"
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Macau",
+      "fields": {
+        "stay": "Up to 6 months"
       }
     }
   ],
