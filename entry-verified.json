@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T03:59:43.835Z",
+ "generated_at": "2026-12-17T04:00:56.449Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -1237,7 +1237,7 @@
    "Netherlands": "2026-12-17",
    "New Caledonia": "2026-12-17",
    "New Zealand": "2026-12-17",
-   "Nicaragua": "2026-12-10",
+   "Nicaragua": "2026-12-17",
    "Niger": "2026-12-17",
    "Nigeria": "2026-12-11",
    "Niue": "2026-12-17",
@@ -2813,7 +2813,6 @@
   "KR|Costa Rica",
   "KR|Guatemala",
   "KR|India",
-  "KR|Nicaragua",
   "KR|Norfolk Island",
   "KR|Northern Mariana Islands",
   "KR|Solomon Islands",
