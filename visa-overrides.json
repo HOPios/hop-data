@@ -9948,9 +9948,11 @@
       "passport": "KR",
       "destination": "Solomon Islands",
       "fields": {
-        "stay": "3 months stay, single entry"
+        "stay": "3 months stay, single entry",
+        "apply": "By email to immigration.visas@immigration.gov.sb (manual form) while the eVisa portal is down; pay in Solomon Islands via the Ministry of Finance",
+        "note": "Visitor visas must be applied for in advance. The eVisa portal is currently down, so lodge manual application forms by email. Have sufficient funds to support yourself. Work is not permitted."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",

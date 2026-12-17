@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T04:09:29.282Z",
+ "generated_at": "2026-12-17T04:10:50.883Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -1284,7 +1284,7 @@
    "Sint Maarten": "2026-12-17",
    "Slovakia": "2026-12-17",
    "Slovenia": "2026-12-17",
-   "Solomon Islands": "2026-12-09",
+   "Solomon Islands": "2026-12-17",
    "South Africa": "2026-12-17",
    "South Georgia and the South Sandwich Islands": "2026-12-10",
    "Spain": "2026-12-17",
@@ -2810,7 +2810,6 @@
   "KR|Cook Islands",
   "KR|India",
   "KR|Norfolk Island",
-  "KR|Solomon Islands",
   "NL|Australia",
   "NL|Christmas Island",
   "NL|Cocos (Keeling) Islands",
