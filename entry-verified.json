@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T03:56:38.955Z",
+ "generated_at": "2026-12-17T03:57:37.347Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -331,7 +331,7 @@
    "Lebanon": "2026-12-17",
    "Lesotho": "2026-12-17",
    "Liechtenstein": "2026-12-17",
-   "Lithuania": "2026-12-14",
+   "Lithuania": "2026-12-17",
    "Luxembourg": "2026-12-17",
    "Macau": "2026-12-17",
    "Madagascar": "2026-12-17",
@@ -2730,7 +2730,6 @@
   "CA|Cook Islands",
   "CA|India",
   "CA|Libya",
-  "CA|Lithuania",
   "CA|Norfolk Island",
   "CA|Qatar",
   "CA|Solomon Islands",
