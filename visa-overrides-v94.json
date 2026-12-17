@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T07:58:40Z",
+  "generated_at": "2026-12-17T08:01:15Z",
   "entries": [
     {
       "passport": "AU",
@@ -118,7 +118,7 @@
         "visa": "vf",
         "stay": "30 days",
         "apply": "Visa Exemption — enter under the 30-day visa exemption scheme for Indian passport holders entering Thailand for tourism purposes (effective from 15 September 2026); TDAC registration (free) is also required separately, before arrival.",
-        "note": "The 30-day visa exemption scheme for Indian passport holders entering Thailand for tourism purposes officially takes effect on 15 September 2026. TDAC (free) is mandatory and separate from the visa exemption."
+        "note": "The 30-day visa exemption scheme for Indian passport holders entering Thailand for tourism purposes officially takes effect on 15 September 2026. TDAC (free) is mandatory and separate from the visa exemption.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced this on 27 May 2026 and has given no end date; the page does not say whether Uganda is still covered."
       }
     },
     {
@@ -1710,6 +1710,14 @@
       }
     },
     {
+      "passport": "NZ",
+      "destination": "Thailand",
+      "fields": {
+        "stay": "30 days",
+        "note": "Stay: the Thai Cabinet's cut of the exemption from 60 to 30 days for most countries (Royal Gazette, 31 August 2026) took effect 15 September 2026.\nBring: a passport valid 6 months, a confirmed ticket out within 30 days, and funds of at least NZD 2,000.\nLand borders: entries are capped at twice per calendar year under the new 30-day exemption.\nArrival card: the Thailand Digital Arrival Card is compulsory for all non-Thais, free, and must be submitted within 3 days before arrival.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced this on 27 May 2026 and has given no end date; the page does not say whether Uganda is still covered."
+      }
+    },
+    {
       "passport": "AU",
       "destination": "Belarus",
       "fields": {
@@ -3219,6 +3227,13 @@
     },
     {
       "passport": "CA",
+      "destination": "Thailand",
+      "fields": {
+        "note": "Stay: Thailand's 60-day visa exemption was revoked by Cabinet on 19 May 2026 and the tourism exemption reverts to 30 days. It takes effect 15 days after Royal Gazette publication. Canada is on the 30-day exemption table.\nBefore you fly: The Thailand Digital Arrival Card is required of all non-Thai nationals. It is free. File it within the 3 days before arrival, including the arrival date, and only at tdac.immigration.go.th.\nScam warning: Other websites that offer to fill it in for you are not operated by the Government of Thailand and may charge a fee.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced this on 27 May 2026 and has given no end date; the page does not say whether Uganda is still covered."
+      }
+    },
+    {
+      "passport": "CA",
       "destination": "Timor-Leste",
       "fields": {
         "note": "Visa: A visa on arrival is available to travellers of any nationality except those covered by a visa-waiver agreement. Canada is not in that waiver group.\nGood to know: It is single entry, except for travellers to Oecussi, who may receive multiple entries.\nBefore you travel: complete and submit the official declaration online, up to 3 days before travel."
@@ -4148,7 +4163,7 @@
       "passport": "UK",
       "destination": "Thailand",
       "fields": {
-        "note": "Visa-exempt stay cut from 60 to 30 days for tourism, effective 15 September 2026. TDAC digital arrival card required (free). A proposed entry fee, now 450 THB, has not been confirmed in force — check before you fly.",
+        "note": "Visa-exempt stay cut from 60 to 30 days for tourism, effective 15 September 2026. TDAC digital arrival card required (free). A proposed entry fee, now 450 THB, has not been confirmed in force — check before you fly.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced this on 27 May 2026 and has given no end date; the page does not say whether Uganda is still covered.",
         "cost": "Free (visa-exempt) — proposed 450 THB entry fee not yet in force"
       }
     },
@@ -5831,7 +5846,7 @@
       "passport": "AU",
       "destination": "Thailand",
       "fields": {
-        "note": "Visa-exempt stay cut from 60 to 30 days for tourism, effective 15 September 2026. TDAC digital arrival card required (free). A proposed entry fee, now 450 THB, has not been confirmed in force — check before you fly.",
+        "note": "Visa-exempt stay cut from 60 to 30 days for tourism, effective 15 September 2026. TDAC digital arrival card required (free). A proposed entry fee, now 450 THB, has not been confirmed in force — check before you fly.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced this on 27 May 2026 and has given no end date; the page does not say whether Uganda is still covered.",
         "cost": "Free (visa-exempt) — proposed 450 THB entry fee not yet in force"
       }
     },
@@ -5839,7 +5854,7 @@
       "passport": "US",
       "destination": "Thailand",
       "fields": {
-        "note": "Visa-exempt stay cut from 60 to 30 days for tourism, effective 15 September 2026. TDAC digital arrival card required (free). A proposed entry fee, now 450 THB, has not been confirmed in force — check before you fly.",
+        "note": "Visa-exempt stay cut from 60 to 30 days for tourism, effective 15 September 2026. TDAC digital arrival card required (free). A proposed entry fee, now 450 THB, has not been confirmed in force — check before you fly.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced this on 27 May 2026 and has given no end date; the page does not say whether Uganda is still covered.",
         "cost": "Free (visa-exempt) — proposed 450 THB entry fee not yet in force"
       }
     },
@@ -6585,6 +6600,34 @@
       "destination": "Uganda",
       "fields": {
         "note": "eVisa required (no visa-on-arrival for UK) — apply at visas.immigration.go.ug. East Africa Tourist Visa (USD 100, 90 days multi-entry across Kenya/Rwanda/Uganda) is great value if touring the region.\nEbola: anyone who has been in DR Congo may not transit Uganda. Every traveller must fill in the Passenger Locator Form before arrival and be screened by Port Health. Source: Uganda Ministry of Health statement of 25 October 2026."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Thailand",
+      "fields": {
+        "note": "Germany is on Thailand's 30-day tourist visa-exemption list, which covers 54 countries and territories from 15 September 2026, after the 60-day scheme was revoked. TDAC (free, mandatory) is separate from the visa exemption.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced this on 27 May 2026 and has given no end date; the page does not say whether Uganda is still covered."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Thailand",
+      "fields": {
+        "note": "Ireland is on Thailand's 30-day tourist visa-exemption list, which covers 54 countries and territories from 15 September 2026, after the 60-day scheme was revoked. TDAC (free, mandatory) is separate from the visa exemption.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced this on 27 May 2026 and has given no end date; the page does not say whether Uganda is still covered."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Thailand",
+      "fields": {
+        "note": "South Korea (\"Korea (ROK)\") has its own bilateral visa-exemption agreement with Thailand for up to 90 days, separate from the general exemption lists (whose old 93-country, 60-day version was in any case revoked). TDAC (free, mandatory) is separate from the visa exemption.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced this on 27 May 2026 and has given no end date; the page does not say whether Uganda is still covered."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Thailand",
+      "fields": {
+        "note": "The Netherlands is on Thailand's 30-day tourist visa-exemption list, which covers 54 countries and territories from 15 September 2026, after the 60-day scheme was revoked. TDAC (free, mandatory) is separate from the visa exemption.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced this on 27 May 2026 and has given no end date; the page does not say whether Uganda is still covered."
       }
     }
   ],
