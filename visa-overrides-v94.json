@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T09:33:50Z",
+  "generated_at": "2026-12-17T09:36:06Z",
   "entries": [
     {
       "passport": "AU",
@@ -46,7 +46,8 @@
       "passport": "AU",
       "destination": "United Arab Emirates",
       "fields": {
-        "stay": "30-day visit visa"
+        "stay": "30-day visit visa",
+        "note": "Free visa on arrival for Australians, 30 days. Regional tensions elevated since Feb 2026 — check Smartraveller before booking, especially for transit through Dubai or Abu Dhabi.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
       }
     },
     {
@@ -144,7 +145,7 @@
       "fields": {
         "visa": "vf",
         "stay": "30-day visit visa free of charge",
-        "note": "Simply disembark your flight at Dubai International airport and proceed to immigration, where your passport will be stamped with a 30-day visit visa free of charge. Passport must be valid at least six months from arrival."
+        "note": "Simply disembark your flight at Dubai International airport and proceed to immigration, where your passport will be stamped with a 30-day visit visa free of charge. Passport must be valid at least six months from arrival.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
       }
     },
     {
@@ -284,7 +285,7 @@
       "destination": "Madagascar",
       "fields": {
         "apply": "https://evisamada.gov.mg/",
-        "note": "Visa: All nationalities are eligible and the visa can also be obtained on arrival at the e-visa counters, so in practice it is e-visa or visa on arrival.\nOfficial site: Apply through the official website of the Government of Madagascar.\nScam warning: Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: A certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is refused, with few exceptions, if you were in or passed through DR Congo in the 21 days before arrival. Exceptions include holders of certain Malagasy residence permits, who must quarantine for 21 days."
+        "note": "Visa: All nationalities are eligible and the visa can also be obtained on arrival at the e-visa counters, so in practice it is e-visa or visa on arrival.\nOfficial site: Apply through the official website of the Government of Madagascar.\nScam warning: Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: A certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is temporarily refused to foreign nationals arriving from, or who passed through, DR Congo in the 21 days before arrival. Malagasy nationals, foreign residents and holders of certain visas arriving from DR Congo may enter but must quarantine for 21 days. If you are arriving from, or passed through, Kenya or Nigeria, you must fill in and sign a commitment letter given out on arrival, and you will be monitored by phone."
       }
     },
     {
@@ -293,7 +294,7 @@
       "fields": {
         "apply": "evisamada.gov.mg · gov.uk/foreign-travel-advice/madagascar",
         "stay": "30 or 60 days (visa on arrival), extendable in Madagascar to 90 days in total",
-        "note": "Visa: visa on arrival or eVisa (evisamada.gov.mg). Applied for at the airport and paid on the spot.\nFee: 30 days USD 37, 60 days USD 45, 90 days USD 55.\nGood to know: unique wildlife destination, but the 2nd-poorest country globally. Petty theft is common in cities.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is refused, with few exceptions, if you were in or passed through DR Congo in the 21 days before arrival. Exceptions include holders of certain Malagasy residence permits, who must quarantine for 21 days."
+        "note": "Visa: visa on arrival or eVisa (evisamada.gov.mg). Applied for at the airport and paid on the spot.\nFee: 30 days USD 37, 60 days USD 45, 90 days USD 55.\nGood to know: unique wildlife destination, but the 2nd-poorest country globally. Petty theft is common in cities.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is temporarily refused to foreign nationals arriving from, or who passed through, DR Congo in the 21 days before arrival. Malagasy nationals, foreign residents and holders of certain visas arriving from DR Congo may enter but must quarantine for 21 days. If you are arriving from, or passed through, Kenya or Nigeria, you must fill in and sign a commitment letter given out on arrival, and you will be monitored by phone."
       }
     },
     {
@@ -302,7 +303,7 @@
       "fields": {
         "apply": "Online at evisamada.gov.mg, 1 week to 6 months ahead, or on arrival at the eVisa counters",
         "stay": "Up to 60 days",
-        "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is refused, with few exceptions, if you were in or passed through DR Congo in the 21 days before arrival. Exceptions include holders of certain Malagasy residence permits, who must quarantine for 21 days."
+        "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is temporarily refused to foreign nationals arriving from, or who passed through, DR Congo in the 21 days before arrival. Malagasy nationals, foreign residents and holders of certain visas arriving from DR Congo may enter but must quarantine for 21 days. If you are arriving from, or passed through, Kenya or Nigeria, you must fill in and sign a commitment letter given out on arrival, and you will be monitored by phone."
       }
     },
     {
@@ -311,7 +312,7 @@
       "fields": {
         "apply": "Online at evisamada.gov.mg, 1 week to 6 months ahead, or on arrival at the eVisa counters",
         "cost": "EUR 30 (1–15 days), EUR 35 (16–30), EUR 40 (31–60) or EUR 50 (61–90), on arrival",
-        "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola: if you have been in or transited through the DR Congo in the last 21 days, you will be refused entry, with few exceptions. If you have been in or transited through Kenya or Nigeria in the last 21 days, you must fill in and sign a health declaration and are monitored by phone after arrival."
+        "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is temporarily refused to foreign nationals arriving from, or who passed through, DR Congo in the 21 days before arrival. Malagasy nationals, foreign residents and holders of certain visas arriving from DR Congo may enter but must quarantine for 21 days. If you are arriving from, or passed through, Kenya or Nigeria, you must fill in and sign a commitment letter given out on arrival, and you will be monitored by phone."
       }
     },
     {
@@ -321,7 +322,7 @@
         "apply": "Online at evisamada.gov.mg, 1 week to 6 months ahead, or on arrival at the eVisa counters",
         "stay": "Up to 60 days",
         "cost": "USD 37 for up to 60 days; same price online or on arrival",
-        "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is refused, with few exceptions, if you were in or passed through DR Congo in the 21 days before arrival. Exceptions include holders of certain Malagasy residence permits, who must quarantine for 21 days."
+        "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is temporarily refused to foreign nationals arriving from, or who passed through, DR Congo in the 21 days before arrival. Malagasy nationals, foreign residents and holders of certain visas arriving from DR Congo may enter but must quarantine for 21 days. If you are arriving from, or passed through, Kenya or Nigeria, you must fill in and sign a commitment letter given out on arrival, and you will be monitored by phone."
       }
     },
     {
@@ -330,7 +331,7 @@
       "fields": {
         "apply": "Online at evisamada.gov.mg, 1 week to 6 months ahead, or on arrival at the eVisa counters",
         "stay": "2 months, extendable by 1 month",
-        "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is refused, with few exceptions, if you were in or passed through DR Congo in the 21 days before arrival. Exceptions include holders of certain Malagasy residence permits, who must quarantine for 21 days."
+        "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is temporarily refused to foreign nationals arriving from, or who passed through, DR Congo in the 21 days before arrival. Malagasy nationals, foreign residents and holders of certain visas arriving from DR Congo may enter but must quarantine for 21 days. If you are arriving from, or passed through, Kenya or Nigeria, you must fill in and sign a commitment letter given out on arrival, and you will be monitored by phone."
       }
     },
     {
@@ -338,7 +339,7 @@
       "destination": "Madagascar",
       "fields": {
         "apply": "Online at evisamada.gov.mg, 1 week to 6 months ahead, or on arrival at the eVisa counters",
-        "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is refused, with few exceptions, if you were in or passed through DR Congo in the 21 days before arrival. Exceptions include holders of certain Malagasy residence permits, who must quarantine for 21 days."
+        "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is temporarily refused to foreign nationals arriving from, or who passed through, DR Congo in the 21 days before arrival. Malagasy nationals, foreign residents and holders of certain visas arriving from DR Congo may enter but must quarantine for 21 days. If you are arriving from, or passed through, Kenya or Nigeria, you must fill in and sign a commitment letter given out on arrival, and you will be monitored by phone."
       }
     },
     {
@@ -396,6 +397,14 @@
       "fields": {
         "stay": "30 days on arrival; extension on request up to 90 days, depending on your funds or a local guarantee; up to 180 days if you own a home, timeshare or a 14 m+ moored yacht in Aruba, or if you are the spouse or child of a home or timeshare owner who has given a guarantee; at most 180 days in a calendar year",
         "note": "Visa: visa-free, but the online ED (Embarkation/Disembarkation) card is mandatory before arrival.\nFee: USD 20 sustainability fee on air arrivals. It is handled on the same portal as the ED card.\nBring: proof of accommodation (or enough funds) and an onward ticket.\nGood to know: outside the hurricane belt, so year-round travel works.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nMedical insurance of at least USD 15,000 (hospital care, emergency treatment, repatriation) is required."
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "United Arab Emirates",
+      "fields": {
+        "stay": "30 days (free visitor visa on arrival); longer stays need an extension, at immigration's discretion",
+        "note": "Visa on arrival free for US citizens.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
       }
     },
     {
@@ -2829,7 +2838,7 @@
       "passport": "AU",
       "destination": "Madagascar",
       "fields": {
-        "note": "Visa: on arrival at Ivato airport, or in advance from a Malagasy mission or the e-visa portal. Airport processing can be slow.\nBring: two blank passport pages and a return ticket.\nFree 15-day visa: For trips shorter than 15 days there's no visa fee, however you'll need to pay a 10 euro administration fee for border control formalities.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola: Not verified — all travellers entering Madagascar must complete the Health Declaration Form, given out by airlines, shipping companies or on arrival.",
+        "note": "Visa: on arrival at Ivato airport, or in advance from a Malagasy mission or the e-visa portal. Airport processing can be slow.\nBring: two blank passport pages and a return ticket.\nFree 15-day visa: For trips shorter than 15 days there's no visa fee, however you'll need to pay a 10 euro administration fee for border control formalities.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is temporarily refused to foreign nationals arriving from, or who passed through, DR Congo in the 21 days before arrival. Malagasy nationals, foreign residents and holders of certain visas arriving from DR Congo may enter but must quarantine for 21 days. If you are arriving from, or passed through, Kenya or Nigeria, you must fill in and sign a commitment letter given out on arrival, and you will be monitored by phone. Not verified: all travellers entering Madagascar must also complete the Health Declaration Form, given out by airlines, shipping companies or on arrival.",
         "stay": "up to 60 days",
         "cost": "For trips shorter than 15 days there's no visa fee, however you'll need to pay a 10 euro administration fee for border control formalities; USD 41 or EUR 35 (16 days to 30 days); USD 47 or EUR 40 (31 days to 60 days); or USD 59 or EUR 50 (61 days to 90 days). Prices are the same whether paid online in advance or on arrival."
       },
@@ -2839,14 +2848,14 @@
       "passport": "CA",
       "destination": "Madagascar",
       "fields": {
-        "note": "Visa: issued on arrival at Antananarivo (Ivato) airport by the immigration police, or in advance at a Malagasy mission or through the e-visa portal.\nPassport: needs at least two blank pages. A return ticket is required.\nProcessing: at the airport can be slow.\nFee: no official fee figure was found. Payment is in cash, in USD, euro or ariary. The 'free 15-day tier' could not be confirmed from any Malagasy source.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee. Do not enter card details on any site you reached from a search result.\nEbola entry ban: entry is refused, with few exceptions, if you were in or passed through DR Congo in the 21 days before arrival. Exceptions include holders of certain Malagasy residence permits, who must quarantine for 21 days."
+        "note": "Visa: issued on arrival at Antananarivo (Ivato) airport by the immigration police, or in advance at a Malagasy mission or through the e-visa portal.\nPassport: needs at least two blank pages. A return ticket is required.\nProcessing: at the airport can be slow.\nFee: no official fee figure was found. Payment is in cash, in USD, euro or ariary. The 'free 15-day tier' could not be confirmed from any Malagasy source.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee. Do not enter card details on any site you reached from a search result.\nEbola entry ban: entry is temporarily refused to foreign nationals arriving from, or who passed through, DR Congo in the 21 days before arrival. Malagasy nationals, foreign residents and holders of certain visas arriving from DR Congo may enter but must quarantine for 21 days. If you are arriving from, or passed through, Kenya or Nigeria, you must fill in and sign a commitment letter given out on arrival, and you will be monitored by phone."
       }
     },
     {
       "passport": "US",
       "destination": "Madagascar",
       "fields": {
-        "note": "eVisa or VOA. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Ebola entry ban: entry is refused, with few exceptions, if you were in or passed through DR Congo in the 21 days before arrival. Exceptions include holders of certain Malagasy residence permits, who must quarantine for 21 days.",
+        "note": "eVisa or VOA. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Ebola entry ban: entry is temporarily refused to foreign nationals arriving from, or who passed through, DR Congo in the 21 days before arrival. Malagasy nationals, foreign residents and holders of certain visas arriving from DR Congo may enter but must quarantine for 21 days. If you are arriving from, or passed through, Kenya or Nigeria, you must fill in and sign a commitment letter given out on arrival, and you will be monitored by phone.",
         "stay": "Less than 3 months with a visa on arrival"
       }
     },
@@ -3358,6 +3367,13 @@
         "ext_cost": "Not verified — no extension fee published"
       },
       "checked": "2026-12-03"
+    },
+    {
+      "passport": "CA",
+      "destination": "United Arab Emirates",
+      "fields": {
+        "note": "Visa: Free visa on arrival, stamped at the port of entry. The UAE's residency directorate names Canada on its visa-on-arrival list.\nStay: The 90-day figure comes from the Government of Canada. The UAE's own portal publishes separate 30-day and 90-day categories but does not make the country lists readable. Confirm with your airline if you plan a long stay.\nPassport: Valid 6 months or more. Leave on the same passport you entered on.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
+      }
     },
     {
       "passport": "CA",
@@ -4414,7 +4430,7 @@
         "apply": "Apply online through ICP Smart Services. Ordinary passport holders and their family members only, with a valid visa, residence permit or US Green Card issued by the US, EU or UK, or a valid residence permit issued by Japan, South Korea, Australia, Canada, Singapore or New Zealand. The UAE government also calls this a visa on arrival.",
         "cost": "Issuance fee AED 100 (14 days) or AED 250 (60 days); the ICP service pages list a separate AED 100 smart-services fee for each",
         "ext_cost": "Not verified",
-        "note": "Only for ordinary passport holders and their family members who hold a valid visa, residence permit or US Green Card issued by the US, EU or UK, or a valid residence permit issued by Japan, South Korea, Australia, Canada, Singapore or New Zealand. Not a general visa-free allowance. Passport must be valid at least six months on entry."
+        "note": "Only for ordinary passport holders and their family members who hold a valid visa, residence permit or US Green Card issued by the US, EU or UK, or a valid residence permit issued by Japan, South Korea, Australia, Canada, Singapore or New Zealand. Not a general visa-free allowance. Passport must be valid at least six months on entry.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
       }
     },
     {
@@ -6746,6 +6762,41 @@
       "destination": "Falkland Islands",
       "fields": {
         "note": "Indian passports need a visa for the Falkland Islands; AU, US, UK, KR, DE, NL and IE passports need only a visitor permit. Medical insurance covering aero-medical evacuation, at least USD 2,000,000, is required for the whole stay."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "United Arab Emirates",
+      "fields": {
+        "note": "Visa-free for tourism, business or visits with a valid biometric passport. No work, paid or unpaid. The UAE only admits passports recording sex as 'M' or 'F', with a complete birth date and both a first and last name.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "United Arab Emirates",
+      "fields": {
+        "note": "Passport must be valid at least 6 months (3 months if you hold a UAE residence permit). Non-resident Irish temporary passports are not valid for entry. Overstay, unpaid debt or an active legal matter can prevent departure.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "United Arab Emirates",
+      "fields": {
+        "note": "Visa-free for 90 days under a Korea–UAE agreement. The 90-in-180 rule is strictly enforced — short trips to neighbouring countries no longer reset the clock. For a longer stay, get a purpose-matched visa in advance.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "United Arab Emirates",
+      "fields": {
+        "note": "Dutch passport holders don't need a visa for the UAE — a free visa stamp valid for 90 days is applied on arrival. The UAE will refuse entry if the passport records sex as 'X', has an incomplete birth date, or lists only a first or last name (not both).\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "United Arab Emirates",
+      "fields": {
+        "note": "Free visa on arrival for UK citizens.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
       }
     }
   ],
