@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T03:44:05.481Z",
+ "generated_at": "2026-12-17T03:45:08.552Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -2137,7 +2137,7 @@
    "Norfolk Island": "2026-11-15",
    "North Macedonia": "2026-12-17",
    "Northern Mariana Islands": "2026-12-17",
-   "Norway": "2026-12-14",
+   "Norway": "2026-12-17",
    "Oman": "2026-12-17",
    "Pakistan": "2026-12-05",
    "Palau": "2026-12-17",
@@ -2860,7 +2860,6 @@
   "US|Cook Islands",
   "US|India",
   "US|Norfolk Island",
-  "US|Norway",
   "US|Rwanda",
   "US|Solomon Islands"
  ],
