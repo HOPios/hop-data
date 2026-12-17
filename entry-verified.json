@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T03:58:42.171Z",
+ "generated_at": "2026-12-17T03:59:43.835Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -1219,7 +1219,7 @@
    "Marshall Islands": "2026-12-16",
    "Martinique": "2026-12-17",
    "Mauritania": "2026-12-17",
-   "Mauritius": "2026-12-10",
+   "Mauritius": "2026-12-17",
    "Mayotte": "2026-12-17",
    "Mexico": "2026-12-17",
    "Micronesia": "2026-12-17",
@@ -2813,7 +2813,6 @@
   "KR|Costa Rica",
   "KR|Guatemala",
   "KR|India",
-  "KR|Mauritius",
   "KR|Nicaragua",
   "KR|Norfolk Island",
   "KR|Northern Mariana Islands",
