@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T10:11:52Z",
+  "generated_at": "2026-12-17T10:12:18Z",
   "entries": [
     {
       "passport": "AU",
@@ -254,7 +254,7 @@
       "passport": "CA",
       "destination": "Qatar",
       "fields": {
-        "note": "Stay: 30 days. Qatar publishes two waiver lists and Canada is on the 30-day one, not the 90-day one that covers most of Europe.\nFee: Free at the port of entry.\nPassport: Valid for 6 months. You also need a return or onward ticket.\nInsurance: Health insurance recognised by Qatar's Ministry of Public Health is required to enter.\nGood to know: Entry may be refused if the passport shows Israeli visas or stamps, or Egyptian or Jordanian stamps from an office bordering Israel."
+        "note": "Stay: 30 days. Qatar publishes two waiver lists and Canada is on the 30-day one, not the 90-day one that covers most of Europe.\nFee: Free at the port of entry.\nPassport: Valid for 6 months. You also need a return or onward ticket.\nInsurance: if you plan to stay more than 30 days, you must have health insurance recognised by Qatar's Ministry of Public Health to enter.\nGood to know: Entry may be refused if the passport shows Israeli visas or stamps, or Egyptian or Jordanian stamps from an office bordering Israel.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
       }
     },
     {
@@ -5445,21 +5445,21 @@
       "passport": "AU",
       "destination": "Mauritania",
       "fields": {
-        "note": "The e-visa allows entry via all international ports of entry. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over."
+        "note": "The e-visa allows entry via all international ports of entry. Yellow fever: vaccination is compulsory if you arrive from an area where yellow fever is endemic, and strongly recommended for everyone else."
       }
     },
     {
       "passport": "CA",
       "destination": "Mauritania",
       "fields": {
-        "note": "Visa: the e-visa must be held before arrival. Canadian travel advice is explicit on this. Canada is not on Mauritania's exemption list.\nAt the border: biometrics are captured at the border crossing to complete entry. That is a biometric step, not a visa issued on arrival.\nConsular help: there is no permanent Canadian office in Mauritania. There is an honorary consul in Nouakchott, with the Embassy of Canada in Rabat accredited.\nFee: the old 'EUR 55 at the airport' figure now matches the online 30-day fee, which is probably where the confusion comes from.\nYellow fever: vaccination certificate required of every arriving traveller aged 1 year and over."
+        "note": "Visa: the e-visa must be held before arrival. Canadian travel advice is explicit on this. Canada is not on Mauritania's exemption list.\nAt the border: biometrics are captured at the border crossing to complete entry. That is a biometric step, not a visa issued on arrival.\nConsular help: there is no permanent Canadian office in Mauritania. There is an honorary consul in Nouakchott, with the Embassy of Canada in Rabat accredited.\nFee: the old 'EUR 55 at the airport' figure now matches the online 30-day fee, which is probably where the confusion comes from.\nYellow fever: vaccination is compulsory if you arrive from an area where yellow fever is endemic, and strongly recommended for everyone else."
       }
     },
     {
       "passport": "NZ",
       "destination": "Mauritania",
       "fields": {
-        "note": "Visa: since 5 January 2025 the e-visa must be held before boarding. It is no longer issued at the border.\nBiometrics: captured on arrival.\nFee: New Zealand is not on Mauritania's published list of visa-waiver agreements, so it pays the rest-of-world e-visa fee.\nYellow fever: certificate required for every arriving traveller aged 1 year and over."
+        "note": "Visa: since 5 January 2025 the e-visa must be held before boarding. It is no longer issued at the border.\nBiometrics: captured on arrival.\nFee: New Zealand is not on Mauritania's published list of visa-waiver agreements, so it pays the rest-of-world e-visa fee.\nYellow fever: vaccination is compulsory if you arrive from an area where yellow fever is endemic, and strongly recommended for everyone else."
       }
     },
     {
@@ -5474,14 +5474,14 @@
       "passport": "US",
       "destination": "Mauritania",
       "fields": {
-        "note": "The e-visa must be held BEFORE arrival — apply via the ANRPTS portal. Biometrics captured at the border complete your entry; that step is not a visa on arrival. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over."
+        "note": "The e-visa must be held BEFORE arrival — apply via the ANRPTS portal. Biometrics captured at the border complete your entry; that step is not a visa on arrival. Yellow fever: vaccination is compulsory if you arrive from an area where yellow fever is endemic, and strongly recommended for everyone else."
       }
     },
     {
       "passport": "KR",
       "destination": "Mauritania",
       "fields": {
-        "note": "South Korea is not on Mauritania's published list of visa-waiver agreements, so an e-visa is needed. The e-visa portal offers 30-, 90- and 360-day packages. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over."
+        "note": "South Korea is not on Mauritania's published list of visa-waiver agreements, so an e-visa is needed. The e-visa portal offers 30-, 90- and 360-day packages. Yellow fever: vaccination is compulsory if you arrive from an area where yellow fever is endemic, and strongly recommended for everyone else."
       }
     },
     {
@@ -5497,21 +5497,21 @@
       "passport": "IN",
       "destination": "Mauritania",
       "fields": {
-        "note": "E-visa open to Indian passports since 5 January 2025. The portal offers 30-, 90- and 360-day packages. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over."
+        "note": "E-visa open to Indian passports since 5 January 2025. The portal offers 30-, 90- and 360-day packages. Yellow fever: vaccination is compulsory if you arrive from an area where yellow fever is endemic, and strongly recommended for everyone else."
       }
     },
     {
       "passport": "NL",
       "destination": "Mauritania",
       "fields": {
-        "note": "The Netherlands is not on Mauritania's published list of visa-waiver agreements, so an e-visa is needed. The e-visa portal offers 30-, 90- and 360-day packages. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over."
+        "note": "The Netherlands is not on Mauritania's published list of visa-waiver agreements, so an e-visa is needed. The e-visa portal offers 30-, 90- and 360-day packages. Yellow fever: vaccination is compulsory if you arrive from an area where yellow fever is endemic, and strongly recommended for everyone else."
       }
     },
     {
       "passport": "IE",
       "destination": "Mauritania",
       "fields": {
-        "note": "Ireland is not on Mauritania's published list of visa-waiver agreements, so an e-visa is needed. The e-visa portal offers 30-, 90- and 360-day packages. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over."
+        "note": "Ireland is not on Mauritania's published list of visa-waiver agreements, so an e-visa is needed. The e-visa portal offers 30-, 90- and 360-day packages. Yellow fever: vaccination is compulsory if you arrive from an area where yellow fever is endemic, and strongly recommended for everyone else."
       }
     },
     {
@@ -6537,7 +6537,7 @@
       "passport": "NL",
       "destination": "Rwanda",
       "fields": {
-        "note": "Visa: the Netherlands is not a member of the African Union, the Commonwealth or La Francophonie. Dutch citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nApply: no prior application is required.\nYellow fever: certificate required.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
+        "note": "Visa: the Netherlands is not a member of the African Union, the Commonwealth or La Francophonie. Dutch citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nApply: no prior application is required.\nYellow fever: certificate not needed if you arrive from a country where yellow fever is not endemic and there is no active outbreak.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
       },
       "checked": "2026-12-09"
     },
@@ -7324,7 +7324,7 @@
       "passport": "CA",
       "destination": "Pitcairn Islands",
       "fields": {
-        "note": "Visa: A short-term visitor visa is granted on arrival, via a combined immigration and biosecurity declaration form, for stays of up to 14 days on the same vessel.\nStay: Longer stays (15 days-6 months) need advance Entry Clearance. Apply to admin@pitcairn.gov.pn at least 3 months ahead, with a medical exam, chest X-ray and police certificates.\nFee: NZ$150 (non-refundable) for the Long-Term Visitor Visa. No fee for short visits.\nInsurance: Mandatory travel/medical insurance with at least US$500,000 medevac cover for all visitors."
+        "note": "Visa: A short-term visitor visa is granted on arrival, via a combined immigration and biosecurity declaration form, for stays of up to 14 days on the same vessel.\nStay: Longer stays (15 days-6 months) need advance Entry Clearance. Apply to admin@pitcairn.gov.pn at least 3 months ahead, with a medical exam, chest X-ray and police certificates.\nFee: NZ$150 (non-refundable) for the Long-Term Visitor Visa. No fee for short visits.\nInsurance: All visitors need comprehensive travel insurance that includes medical evacuation cover.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
       }
     },
     {
@@ -7812,7 +7812,7 @@
       "passport": "IN",
       "destination": "Pitcairn Islands",
       "fields": {
-        "note": "Visa: no advance application for a visit of 14 days or less on the same vessel. The immigration officer grants a short-term visitor visa on arrival via a combined immigration and biosecurity declaration form.\nGetting there: there is no airport. Travel is by the Government vessel from Mangareva (French Polynesia), at least two nights each way."
+        "note": "Visa: no advance application for a visit of 14 days or less on the same vessel. The immigration officer grants a short-term visitor visa on arrival via a combined immigration and biosecurity declaration form.\nGetting there: there is no airport. Travel is by the Government vessel from Mangareva (French Polynesia), at least two nights each way.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nInsurance: All visitors need comprehensive travel insurance that includes medical evacuation cover."
       }
     },
     {
@@ -8392,7 +8392,7 @@
       "passport": "NZ",
       "destination": "Pitcairn Islands",
       "fields": {
-        "note": "Short stay: a short-term visitor visa is granted on arrival, via a combined immigration and biosecurity declaration form, for stays of up to 14 days on the same vessel. No fee for short visits.\nLonger stay: 15 days–6 months needs advance Entry Clearance, applied for to admin@pitcairn.gov.pn at least 3 months ahead, with a medical exam, chest X-ray and police certificates.\nFee: NZ$150 (non-refundable) for the Long-Term Visitor Visa.\nInsurance: mandatory travel/medical insurance with at least US$500,000 medevac cover for all visitors."
+        "note": "Short stay: a short-term visitor visa is granted on arrival, via a combined immigration and biosecurity declaration form, for stays of up to 14 days on the same vessel. No fee for short visits.\nLonger stay: 15 days–6 months needs advance Entry Clearance, applied for to admin@pitcairn.gov.pn at least 3 months ahead, with a medical exam, chest X-ray and police certificates.\nFee: NZ$150 (non-refundable) for the Long-Term Visitor Visa.\nInsurance: All visitors need comprehensive travel insurance that includes medical evacuation cover.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
       }
     },
     {
@@ -8748,7 +8748,7 @@
       "passport": "UK",
       "destination": "Pitcairn Islands",
       "fields": {
-        "note": "Visa: a short-term visitor visa is granted on arrival, via a combined immigration and biosecurity declaration form, for stays of up to 14 days on the same vessel.\nLonger stays: 15 days–6 months need advance Entry Clearance, applied for to admin@pitcairn.gov.pn at least 3 months ahead, with a medical exam, chest X-ray and police certificates.\nFee: NZ$150 (non-refundable) for the Long-Term Visitor Visa. No fee for short visits.\nInsurance: mandatory travel/medical insurance with at least US$500,000 medevac cover for all visitors.\nSupport: the FCDO says no travel can be guaranteed safe and there is no British Embassy on Pitcairn (support via the local Pitcairn government).\nImport restrictions: apply to alcohol without a licence, honey and used beekeeping equipment, and restricted plant/animal products."
+        "note": "Visa: a short-term visitor visa is granted on arrival, via a combined immigration and biosecurity declaration form, for stays of up to 14 days on the same vessel.\nLonger stays: 15 days–6 months need advance Entry Clearance, applied for to admin@pitcairn.gov.pn at least 3 months ahead, with a medical exam, chest X-ray and police certificates.\nFee: NZ$150 (non-refundable) for the Long-Term Visitor Visa. No fee for short visits.\nInsurance: All visitors need comprehensive travel insurance that includes medical evacuation cover.\nSupport: the FCDO says no travel can be guaranteed safe and there is no British Embassy on Pitcairn (support via the local Pitcairn government).\nImport restrictions: apply to alcohol without a licence, honey and used beekeeping equipment, and restricted plant/animal products.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
       }
     },
     {
@@ -8912,7 +8912,7 @@
       "passport": "US",
       "destination": "Pitcairn Islands",
       "fields": {
-        "note": "Visa: a short-term visitor visa is granted on arrival, via a combined immigration and biosecurity declaration form, for stays of up to 14 days on the same vessel.\nLonger stays: 15 days-6 months need advance Entry Clearance, applied for to admin@pitcairn.gov.pn at least 3 months ahead, with a medical exam, chest X-ray and police certificates.\nFee: NZ$150 (non-refundable) for the Long-Term Visitor Visa. No fee for short visits.\nInsurance: mandatory travel/medical insurance with at least US$500,000 medevac cover for all visitors."
+        "note": "Visa: a short-term visitor visa is granted on arrival, via a combined immigration and biosecurity declaration form, for stays of up to 14 days on the same vessel.\nLonger stays: 15 days-6 months need advance Entry Clearance, applied for to admin@pitcairn.gov.pn at least 3 months ahead, with a medical exam, chest X-ray and police certificates.\nFee: NZ$150 (non-refundable) for the Long-Term Visitor Visa. No fee for short visits.\nInsurance: All visitors need comprehensive travel insurance that includes medical evacuation cover.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
       }
     },
     {
@@ -9029,7 +9029,7 @@
       "passport": "AU",
       "destination": "Pitcairn Islands",
       "fields": {
-        "note": "Short visits: a short-term visitor visa is granted on arrival, through a combined immigration and biosecurity declaration form, for stays of up to 14 days on the same vessel. No fee.\nLonger stays (15 days–6 months): need advance Entry Clearance. Apply to admin@pitcairn.gov.pn at least 3 months ahead, with a medical exam, chest X-ray and police certificates. NZ$150 (non-refundable) for the Long-Term Visitor Visa.\nInsurance: mandatory travel/medical insurance with at least US$500,000 medevac cover for all visitors."
+        "note": "Short visits: a short-term visitor visa is granted on arrival, through a combined immigration and biosecurity declaration form, for stays of up to 14 days on the same vessel. No fee.\nLonger stays (15 days–6 months): need advance Entry Clearance. Apply to admin@pitcairn.gov.pn at least 3 months ahead, with a medical exam, chest X-ray and police certificates. NZ$150 (non-refundable) for the Long-Term Visitor Visa.\nInsurance: All visitors need comprehensive travel insurance that includes medical evacuation cover.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
       }
     },
     {
@@ -10763,7 +10763,8 @@
       "passport": "IN",
       "destination": "Georgia",
       "fields": {
-        "stay": "Varies by passport — select your passport on the e-Visa application page to check the days allowed"
+        "stay": "Varies by passport — select your passport on the e-Visa application page to check the days allowed",
+        "note": "Apply on Georgia's e-Visa portal with a photo, passport scan and supporting documents (return ticket, hotel booking, insurance or bank statement, by purpose). Since 1 January 2026 all tourists entering Georgia need health and accident insurance with cover of at least GEL 30,000 for the whole stay. Show your policy on arrival. Complete a DuVerify identity check (USD 15) within 24 hours of applying."
       }
     },
     {
@@ -12035,6 +12036,34 @@
       "destination": "Pitcairn Islands",
       "fields": {
         "note": "No advance visa needed for 14 days or less on the same vessel: the immigration officer grants a short-term visitor visa on arrival via a combined immigration and biosecurity form. No airport — travel is by the Government's vessel from Mangareva (French Polynesia), at least two nights each way. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk. Insurance: All visitors need comprehensive travel insurance that includes medical evacuation cover."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Pitcairn Islands",
+      "fields": {
+        "note": "No advance application for a visit of 14 days or less on the same vessel — the officer grants a short-term visitor visa on arrival via a combined immigration and biosecurity form. No airport: all travel is by the Government vessel from Mangareva (French Polynesia), at least two nights each way. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk. Insurance: All visitors need comprehensive travel insurance that includes medical evacuation cover."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Pitcairn Islands",
+      "fields": {
+        "note": "No advance application for visits of 14 days or less on the same vessel: a short-term visitor visa is granted on arrival via an immigration and biosecurity declaration. No airport — travel is by government vessel from Mangareva (French Polynesia), at least two nights each way. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk. Insurance: All visitors need comprehensive travel insurance that includes medical evacuation cover."
+      }
+    },
+    {
+      "passport": "CA",
+      "destination": "Algeria",
+      "fields": {
+        "note": "No general visa on arrival. Applications from Ontario, the Outaouais and western provinces go to the Embassy in Ottawa; Quebec (outside the Outaouais) and eastern provinces go to the Consulate General in Montreal. Passport valid 6+ months, accommodation proof and travel insurance required. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Qatar",
+      "fields": {
+        "note": "A free visa waiver is stamped in on arrival — no application. Passport valid 6+ months and a return or onward ticket required. If you stay longer than 30 days, you must buy health insurance from a Qatari Ministry of Public Health-approved provider. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
       }
     }
   ],
