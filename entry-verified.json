@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T03:53:14.248Z",
+ "generated_at": "2026-12-17T03:54:25.880Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -955,7 +955,7 @@
    "Democratic Republic of the Congo": "2026-12-17",
    "Denmark": "2026-12-11",
    "Dominica": "2026-12-17",
-   "Ecuador": "2026-12-14",
+   "Ecuador": "2026-12-17",
    "Eritrea": "2026-12-17",
    "Estonia": "2026-12-17",
    "Ethiopia": "2026-12-17",
@@ -2763,7 +2763,6 @@
   "IN|Comoros",
   "IN|Cook Islands",
   "IN|Cote d'Ivoire",
-  "IN|Ecuador",
   "IN|Equatorial Guinea",
   "IN|Gabon",
   "IN|Grenada",
