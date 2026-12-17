@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T11:05:33Z",
+  "generated_at": "2026-12-17T02:07:26Z",
   "entries": [
     {
       "passport": "AU",
@@ -316,10 +316,17 @@
       "checked": "2026-12-09"
     },
     {
+      "passport": "NL",
+      "destination": "Antigua and Barbuda",
+      "fields": {
+        "stay": "Up to 6 months"
+      }
+    },
+    {
       "passport": "UK",
       "destination": "Bahamas",
       "fields": {
-        "stay": "240 days from your arrival date (subject to proof of means of support; at the immigration officer's discretion)",
+        "stay": "Up to 30 days, extendable to a maximum of 8 months",
         "note": "Visa-free entry for up to 8 months, subject to proof of means of support and at the immigration officer's discretion. Customs form C17 is a baggage declaration; visitors with only used personal belongings declare orally. If arriving from USA, Bahamas time counts toward your ESTA 90 days.",
         "apply": "No visa. Customs form C17 is a baggage declaration; visitors with only used personal belongings declare orally · gov.uk/foreign-travel-advice/bahamas"
       }
@@ -333,6 +340,14 @@
         "visa": "vr",
         "cost": "CAD 90 for each month of stay",
         "apply": "Before travel: at the Burundian Embassy in Ottawa, or online for a visa certificate at https://migration.gov.bi/Apply/"
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Burundi",
+      "fields": {
+        "stay": "1 month from your arrival date",
+        "note": "Visa: apply online before travel (migration.gov.bi) for a validation certificate. The visa is then issued on arrival.\nYellow fever: certificate required for every arriving traveller aged 9 months and over."
       }
     },
     {
@@ -352,11 +367,27 @@
       }
     },
     {
+      "passport": "IE",
+      "destination": "Burundi",
+      "fields": {
+        "stay": "1 month from your arrival date, or 3 days",
+        "note": "Irish Embassy: Ireland has no resident Embassy in Burundi. Queries go to the Burundi Embassy in London, or the Burundian Embassy in Kigali if travelling from Rwanda.\nEmergency passport: help is routed via the Irish Embassy in Tanzania.\nYellow fever: vaccination certificate required for every arriving traveller aged 9 months and over."
+      }
+    },
+    {
       "passport": "DE",
       "destination": "Grenada",
       "fields": {
         "stay": "Set by the officer at entry, up to 365 days from your entry date",
         "ext_cost": "XCD 75 per month"
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Cayman Islands",
+      "fields": {
+        "stay": "Set by the officer at entry, up to 6 months (30 days if visa-exempt)",
+        "note": "Visa: required, unless you hold a valid US, Canadian or UK visa and arrive directly from the issuing country. Then no visa is needed, but the stay is no more than 30 days.\nApply: otherwise apply online in advance with a passport valid 6+ months, a photo, a bank statement, proof of employment or studies, and a police clearance under 6 months old."
       }
     },
     {
@@ -384,6 +415,14 @@
       }
     },
     {
+      "passport": "DE",
+      "destination": "Lebanon",
+      "fields": {
+        "stay": "1 month, extendable to 3 months in total",
+        "note": "Visa: on arrival at the airport for tourist stays up to 1 month, or in advance from a Lebanese mission. Tourist visas are free.\nPassport: valid 6+ months at entry.\nIsrael stamps: entry is regularly refused if the passport shows a prior stay in Israel, including Israeli stamps or Jordanian/Egyptian exit stamps to Israel."
+      }
+    },
+    {
       "passport": "NL",
       "destination": "Lebanon",
       "fields": {
@@ -399,6 +438,23 @@
         "stay": "1 month, extendable to 3 months in total",
         "note": "Free visa on arrival for tourism, no advance application. Give General Security your address in Lebanon and report any change. Israeli stamps in your passport, or entry/exit stamps from Egypt's or Jordan's borders with Israel, will prevent your entry into Lebanon."
       }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Eritrea",
+      "fields": {
+        "stay_days": 30,
+        "note": "Visa: There is no national portal. The page linked here belongs to the Washington mission, not Asmara, and its fees and forms apply there only. The application goes to an Eritrean embassy or consulate, which forwards it to the Immigration Office in Asmara.\nTiming: Allow up to four weeks.\nExit visas: Eritrea requires exit visas of its own nationals. Whether that reaches foreign tourists is not stated on any official page, so ask when you apply.\nYellow fever: A certificate is needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.",
+        "stay": "Typically 1 month, extendable in Asmara; visa valid 3 months from issue for entry"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Bahamas",
+      "fields": {
+        "stay": "Up to 90 days"
+      },
+      "checked": "2026-11-13"
     },
     {
       "passport": "IN",
@@ -1367,6 +1423,14 @@
       "checked": "2026-12-05"
     },
     {
+      "passport": "UK",
+      "destination": "Gambia",
+      "fields": {
+        "note": "Visa: visa-free. 28 days on arrival, extendable twice by 28 days in Banjul.\nFee: Airport Security Fee of USD 20, payable on arrival and again on departure.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nGood to know: popular winter beach destination.",
+        "stay": "28 days on arrival, two extensions of 28 days; longer stays need a residence permit"
+      }
+    },
+    {
       "passport": "KR",
       "destination": "Gambia",
       "fields": {
@@ -1500,6 +1564,22 @@
       "checked": "2026-12-04"
     },
     {
+      "passport": "AU",
+      "destination": "Eritrea",
+      "fields": {
+        "note": "Visa: from an Eritrean mission before travel. Processing is slow, so apply well ahead. Valid three months from issue.\nBorders: land borders with Ethiopia and Djibouti are closed.\nTravel permit: a separate internal permit is required for all travel beyond 25 km from Asmara, which catches nearly every tourist itinerary.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.",
+        "stay": "Typically 1 month, extendable in Asmara; visa valid 3 months from issue for entry"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Eritrea",
+      "fields": {
+        "note": "Visa: from an Eritrean mission before travel. Processing is slow, so apply well ahead. Valid three months from issue.\nBorders: land borders with Ethiopia and Djibouti are closed.\nTravel permit: a separate internal travel permit is required for all travel beyond 25 km from Asmara, which catches nearly every tourist itinerary.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.",
+        "stay": "Typically 1 month, extendable in Asmara; visa valid 3 months from issue for entry"
+      }
+    },
+    {
       "passport": "DE",
       "destination": "Eswatini",
       "fields": {
@@ -1529,6 +1609,14 @@
         "cost": "For trips shorter than 15 days there's no visa fee, however you'll need to pay a 10 euro administration fee for border control formalities; USD 41 or EUR 35 (16 days to 30 days); USD 47 or EUR 40 (31 days to 60 days); or USD 59 or EUR 50 (61 days to 90 days). Prices are the same whether paid online in advance or on arrival."
       },
       "checked": "2026-12-05"
+    },
+    {
+      "passport": "US",
+      "destination": "Madagascar",
+      "fields": {
+        "note": "eVisa or VOA. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "stay": "Less than 3 months with a visa on arrival"
+      }
     },
     {
       "passport": "AU",
@@ -2214,7 +2302,8 @@
       "fields": {
         "note": "Visa: one-month visa issued free at the port of entry under General Security's nationality rules.\nOverstay: if you overstay by less than one month, you can leave and pay a fine at departure. If you overstay by more than one month, you must contact General Security's bureau of Arabs and foreigners before you are allowed to leave.",
         "cost": "Free (VOA)",
-        "apply": "At the port of entry (visa on arrival) — no advance application required."
+        "apply": "At the port of entry (visa on arrival) — no advance application required.",
+        "stay": "1 month, extendable to 3 months in total"
       }
     },
     {
@@ -4131,6 +4220,42 @@
       "destination": "Bangladesh",
       "fields": {
         "stay": "Up to 30 days, single entry"
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Mauritius",
+      "fields": {
+        "stay": "Up to 60 days"
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Tuvalu",
+      "fields": {
+        "stay": "Up to 1 month (extension from Immigration in Funafuti)"
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Cayman Islands",
+      "fields": {
+        "stay": "Up to 6 months, officer's discretion"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Cayman Islands",
+      "fields": {
+        "stay": "Up to 6 months, officer's discretion"
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Morocco",
+      "fields": {
+        "stay": "Less than 90 days",
+        "stay_days": 89
       }
     }
   ],
