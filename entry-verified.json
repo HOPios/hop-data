@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T04:03:09.575Z",
+ "generated_at": "2026-12-17T04:04:22.406Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -492,7 +492,7 @@
    "Cayman Islands": "2026-12-17",
    "Central African Republic": "2026-12-17",
    "Chad": "2026-12-17",
-   "Chile": "2026-12-10",
+   "Chile": "2026-12-17",
    "China": "2026-12-17",
    "Christmas Island": "2026-12-17",
    "Cocos (Keeling) Islands": "2026-11-15",
@@ -2734,7 +2734,6 @@
   "CA|Qatar",
   "CA|Solomon Islands",
   "DE|Antarctica",
-  "DE|Chile",
   "DE|Cocos (Keeling) Islands",
   "DE|Cook Islands",
   "DE|India",
