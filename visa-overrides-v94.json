@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T05:54:31Z",
+  "generated_at": "2026-12-17T07:49:50Z",
   "entries": [
     {
       "passport": "AU",
@@ -528,7 +528,8 @@
       "destination": "Grenada",
       "fields": {
         "stay": "Set by the officer at entry, up to 365 days from your entry date",
-        "ext_cost": "XCD 75 per month"
+        "ext_cost": "XCD 75 per month",
+        "note": "'No Visa required' on Grenada's official visa list. Germany's Federal Foreign Office says German citizens need no visa for a stay of up to one year, that on entry you usually get a permit for four weeks, and that you can ask the immigration authority for an extension."
       }
     },
     {
@@ -1682,7 +1683,7 @@
       "fields": {
         "cost": "Free (eVisitor)",
         "note": "eVisitor (subclass 651): free, multiple entry, valid 12 months from grant, up to 3 months per entry.",
-        "extension": "Not permitted — apply for visa 600 from outside Australia. An ETA or eVisitor applied for from 28 November 2026 carries condition 8503 (No Further Stay), and a Visitor 600 can carry it too: you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
@@ -2868,7 +2869,7 @@
       "passport": "NL",
       "destination": "Rwanda",
       "fields": {
-        "note": "Visa: the Netherlands is not a member of the African Union, the Commonwealth or La Francophonie. Dutch citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nApply: no prior application is required.\nYellow fever: certificate required.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you may be refused entry. Foreign residents of Rwanda may face different rules."
+        "note": "Visa: the Netherlands is not a member of the African Union, the Commonwealth or La Francophonie. Dutch citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nApply: no prior application is required.\nYellow fever: certificate required.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
       },
       "checked": "2026-12-09"
     },
@@ -2963,7 +2964,7 @@
       "destination": "Australia",
       "fields": {
         "stay": "Up to 3 months per visit",
-        "extension": "Apply for new visa from outside Australia. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       },
       "checked": "2026-11-14"
     },
@@ -2973,7 +2974,7 @@
       "fields": {
         "cost": "Free (eVisitor)",
         "note": "eVisitor (subclass 651): free, multiple entry, valid 12 months from grant, up to 3 months per entry.",
-        "extension": "Not permitted — apply for visa 600 from outside Australia. An ETA or eVisitor applied for from 28 November 2026 carries condition 8503 (No Further Stay), and a Visitor 600 can carry it too: you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
@@ -3008,7 +3009,7 @@
       "destination": "Australia",
       "fields": {
         "stay": "Up to 3 months per entry; valid for 12 months or until your passport expires, whichever is shorter",
-        "extension": "Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       },
       "checked": "2026-11-15"
     },
@@ -3031,7 +3032,7 @@
       "destination": "Christmas Island",
       "fields": {
         "note": "Good to know: an Australian external territory inside Australia's migration zone, so Australian visa rules simply apply.\nVisa: arriving from outside Australia you need the same subclass 601 ETA as for the mainland. Canada is a listed eligible passport.\nDomestic flight: arriving on a domestic flight from the Australian mainland needs no passport or visa, but photo ID must be produced for every passenger including children.",
-        "extension": "Not permitted — apply for a different visa to stay beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
@@ -3039,7 +3040,7 @@
       "destination": "Cocos (Keeling) Islands",
       "fields": {
         "note": "Good to know: an Australian external territory inside Australia's migration zone, so Australian visa rules apply.\nVisa: the subclass 601 ETA, same as the mainland.\nDomestic flight: arriving on a domestic flight from the Australian mainland needs no passport or visa, but photo ID is required for every passenger for Customs and Immigration clearance.",
-        "extension": "Not permitted — apply for a different visa to stay beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
@@ -3755,7 +3756,7 @@
       "destination": "Australia",
       "fields": {
         "note": "Apply for the eVisitor (subclass 651): multiple entry, valid 12 months from grant, up to 3 months per entry.",
-        "extension": "Not permitted — apply for visa 600 from outside Australia. An ETA or eVisitor applied for from 28 November 2026 carries condition 8503 (No Further Stay), and a Visitor 600 can carry it too: you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
@@ -5175,7 +5176,7 @@
       "fields": {
         "stay": "Generally up to 3 months; up to 12 months in certain circumstances",
         "note": "India is absent from both the ETA (601) and eVisitor (651) eligible-passport lists. Indian nationals must obtain a Visitor visa (subclass 600) Tourist stream in advance, not an instant electronic authority.",
-        "extension": "Not permitted. A Visitor 600 applied for from 28 November 2026 can carry condition 8503 (No Further Stay), which stops you applying for another visa in Australia unless it is waived in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
@@ -6073,56 +6074,56 @@
       "passport": "DE",
       "destination": "Christmas Island",
       "fields": {
-        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "IE",
       "destination": "Christmas Island",
       "fields": {
-        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "IN",
       "destination": "Christmas Island",
       "fields": {
-        "extension": "Not permitted. A Visitor 600 applied for from 28 November 2026 can carry condition 8503 (No Further Stay), which stops you applying for another visa in Australia unless it is waived in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "KR",
       "destination": "Christmas Island",
       "fields": {
-        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "NL",
       "destination": "Christmas Island",
       "fields": {
-        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "UK",
       "destination": "Christmas Island",
       "fields": {
-        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "US",
       "destination": "Christmas Island",
       "fields": {
-        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "DE",
       "destination": "Cocos (Keeling) Islands",
       "fields": {
-        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances.",
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia.",
         "note": "Entry follows Australia's standard visitor-visa system. Germany is on both the ETA and the eVisitor (subclass 651) eligible-passport lists; the eVisitor is a free electronic authority with the same 3-month-per-entry, 12-month-validity structure."
       }
     },
@@ -6222,14 +6223,14 @@
       "passport": "KR",
       "destination": "Australia",
       "fields": {
-        "extension": "Not permitted — apply for visa 600 from outside Australia. An ETA or eVisitor applied for from 28 November 2026 carries condition 8503 (No Further Stay), and a Visitor 600 can carry it too: you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
       "passport": "US",
       "destination": "Australia",
       "fields": {
-        "extension": "Must apply for a new visa (such as Visitor 600) from outside Australia. An ETA or eVisitor applied for from 28 November 2026 carries condition 8503 (No Further Stay), and a Visitor 600 can carry it too: you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
     {
