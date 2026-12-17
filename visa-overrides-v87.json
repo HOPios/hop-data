@@ -7627,9 +7627,10 @@
       "passport": "IN",
       "destination": "Armenia",
       "fields": {
-        "note": "Visa: required for ordinary passports. Use the e-visa, or get a visa on arrival if you hold a valid visa or residence permit from the EU/Schengen states, the USA, Australia, New Zealand, South Korea, the UK, Canada, Russia or Japan, or a UAE, Saudi, Kuwait, Qatar, Bahrain or Oman residence permit.\nBring: without one of those, bring travel insurance, a return air ticket, an invitation letter and proof of funds.\nInsurance: travel/medical insurance is mandatory for the e-visa.",
+        "note": "Visa: required for ordinary passports. Use the e-visa, or get a visa on arrival if you hold a valid visa or residence permit from the EU/Schengen states, the USA, Australia, New Zealand, South Korea, the UK, Canada, Russia or Japan, or a UAE, Saudi, Kuwait or Qatar residence permit.\nBring: without one of those, bring travel insurance, a return air ticket, an invitation letter and proof of funds.\nInsurance: travel/medical insurance is mandatory for the e-visa.",
         "stay": "Up to 21 days or up to 120 days, by visa option"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",

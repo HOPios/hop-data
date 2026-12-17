@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T04:08:14.963Z",
+ "generated_at": "2026-12-17T04:09:29.282Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -1086,7 +1086,8 @@
    "Wallis and Futuna": "2026-12-17",
    "Zambia": "2026-12-11",
    "Zimbabwe": "2026-12-06",
-   "Bhutan": "2026-12-17"
+   "Bhutan": "2026-12-17",
+   "Armenia": "2026-12-17"
   },
   "KR": {
    "Albania": "2026-12-17",
@@ -2747,7 +2748,6 @@
   "IE|Norfolk Island",
   "IN|Albania",
   "IN|Angola",
-  "IN|Armenia",
   "IN|Azerbaijan",
   "IN|Benin",
   "IN|Burkina Faso",
