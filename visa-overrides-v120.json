@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T09:36:36Z",
+  "generated_at": "2026-12-17T09:38:08Z",
   "entries": [
     {
       "passport": "AU",
@@ -2972,7 +2972,8 @@
       "destination": "Australia",
       "fields": {
         "stay": "Up to 3 months per visit",
-        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia.",
+        "ext_cost": "From AUD 250 for a Visitor 600 (Tourist stream), applied for outside Australia"
       },
       "checked": "2026-11-14"
     },
@@ -5933,7 +5934,8 @@
       "passport": "IN",
       "destination": "Christmas Island",
       "fields": {
-        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia.",
+        "ext_cost": "From AUD 250 for a Visitor 600 (Tourist stream), applied for outside Australia"
       }
     },
     {
@@ -5983,7 +5985,8 @@
       "passport": "IN",
       "destination": "Cocos (Keeling) Islands",
       "fields": {
-        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia.",
+        "ext_cost": "From AUD 250 for a Visitor 600 (Tourist stream), applied for outside Australia"
       }
     },
     {
@@ -6033,7 +6036,8 @@
       "passport": "IN",
       "destination": "Norfolk Island",
       "fields": {
-        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia.",
+        "ext_cost": "From AUD 250 for a Visitor 600 (Tourist stream), applied for outside Australia"
       }
     },
     {
