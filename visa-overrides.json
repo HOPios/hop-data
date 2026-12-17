@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T05:51:20Z",
+  "generated_at": "2026-12-17T05:54:31Z",
   "entries": [
     {
       "passport": "AU",
@@ -883,7 +883,7 @@
       "destination": "Nauru",
       "fields": {
         "stay": "30 days (tourist visa)",
-        "note": "Visa: get a Visitor's Visa before travelling. There is no visa-free or on-arrival option. No sponsorship letter needed.\nDocuments: certified passport ID-page copies, a passport photo, a police clearance covering the last 12 months' residence, and a medical fitness certificate.\nPassport: must not expire within 3 months of applying."
+        "note": "Visa: get a Visitor's Visa before travelling. There is no visa-free or on-arrival option. No sponsorship letter needed.\nDocuments: certified passport ID-page copies, a passport photo, a police clearance covering the last 12 months' residence, and a medical fitness certificate.\nPassport: must not expire within 3 months of applying.\nTravellers arriving from Fiji must undergo mandatory HIV testing; arranging a test before travelling can minimise disruption when boarding your flight."
       }
     },
     {
@@ -7219,7 +7219,7 @@
       "passport": "CA",
       "destination": "Nauru",
       "fields": {
-        "note": "Visa: a visitor visa must be obtained before travel. The application is lodged with the immigration office through a representative in person or online, not at the border.\nDocuments: the supporting documents are unusually heavy: certified passport pages, a 45x35mm photograph, a police certificate covering the previous 12 months, and a medical fitness certificate including a chest x-ray and blood tests.\nFee: ignore the AUD 8,000 figure that circulates. That is the media visa, on the same fee table."
+        "note": "Visa: a visitor visa must be obtained before travel. The application is lodged with the immigration office through a representative in person or online, not at the border.\nDocuments: the supporting documents are unusually heavy: certified passport pages, a 45x35mm photograph, a police certificate covering the previous 12 months, and a medical fitness certificate including a chest x-ray and blood tests.\nFee: ignore the AUD 8,000 figure that circulates. That is the media visa, on the same fee table.\nTravellers arriving from Fiji must undergo mandatory HIV testing; arranging a test before travelling can minimise disruption when boarding your flight."
       }
     },
     {
@@ -7787,7 +7787,7 @@
       "passport": "IN",
       "destination": "Nauru",
       "fields": {
-        "note": "Visa: a Visitor's Visa is required before travel. There is no visa-free or on-arrival option. No sponsorship letter is needed.\nDocuments: certified passport ID-page copies, a passport photo, a police clearance covering the last 12 months' residence, and a medical fitness certificate.\nPassport: must not expire within 3 months of applying."
+        "note": "Visa: a Visitor's Visa is required before travel. There is no visa-free or on-arrival option. No sponsorship letter is needed.\nDocuments: certified passport ID-page copies, a passport photo, a police clearance covering the last 12 months' residence, and a medical fitness certificate.\nPassport: must not expire within 3 months of applying.\nTravellers arriving from Fiji must undergo mandatory HIV testing; arranging a test before travelling can minimise disruption when boarding your flight."
       }
     },
     {
@@ -8292,7 +8292,7 @@
       "passport": "NZ",
       "destination": "Nauru",
       "fields": {
-        "note": "Visa: get the visitor visa before you travel. Nauru has confirmed that Australians and New Zealanders need one.\nApply: on Form 7 to the Immigration Division of the Department of Justice and Border Control, in person through a representative or online.\nOn arrival: immigration officers keep your passport and return it later that day or the next morning. This surprises people."
+        "note": "Visa: get the visitor visa before you travel. Nauru has confirmed that Australians and New Zealanders need one.\nApply: on Form 7 to the Immigration Division of the Department of Justice and Border Control, in person through a representative or online.\nOn arrival: immigration officers keep your passport and return it later that day or the next morning. This surprises people.\nTravellers arriving from Fiji must undergo mandatory HIV testing; arranging a test before travelling can minimise disruption when boarding your flight."
       }
     },
     {
@@ -10126,7 +10126,8 @@
       "passport": "AU",
       "destination": "Nauru",
       "fields": {
-        "stay": "Up to 3 months (if granted), single entry"
+        "stay": "Up to 3 months (if granted), single entry",
+        "note": "Visitor visa BEFORE travel, lodged with the immigration office in person or online — not at the border. Heavy paperwork: certified passport pages, a 45×35mm photo, a police certificate covering the previous 12 months and a medical fitness certificate. Travellers arriving from Fiji must undergo mandatory HIV testing; arranging a test before travelling can minimise disruption when boarding your flight."
       }
     },
     {
@@ -10293,7 +10294,7 @@
       "destination": "Nauru",
       "fields": {
         "stay": "Up to 3 months (if granted), single entry",
-        "note": "Visa required — apply by email to Nauru Immigration (pio@naurugov.nr) BEFORE travel, with sponsor/hotel booking. Travellers arriving from Fiji must undergo mandatory HIV testing; arranging a test before travel avoids boarding disruption. Tiny isolated Pacific island."
+        "note": "Visa required — apply by email to Nauru Immigration (pio@naurugov.nr) BEFORE travel, with sponsor/hotel booking. Travellers arriving from Fiji must undergo mandatory HIV testing; arranging a test before travel can minimise disruption when boarding your flight. Tiny isolated Pacific island."
       },
       "checked": "2026-12-17"
     },
@@ -10318,7 +10319,8 @@
       "passport": "US",
       "destination": "Nauru",
       "fields": {
-        "stay": "Up to 3 months (if granted), single entry"
+        "stay": "Up to 3 months (if granted), single entry",
+        "note": "Visitor visa BEFORE travel, lodged with the immigration office in person or online — not at the border. Heavy paperwork: certified passport pages, a 45×35mm photo, a police certificate covering the previous 12 months and a medical fitness certificate. Travellers arriving from Fiji must undergo mandatory HIV testing; arranging a test before travelling can minimise disruption when boarding your flight."
       }
     },
     {
@@ -11685,6 +11687,27 @@
       "destination": "Mauritius",
       "fields": {
         "note": "No visa — Mauritius issues visas and extensions of stay free of charge. Tourist time caps at six months in a calendar year, granted case by case. Bring a return ticket, adequate funds and a confirmed accommodation booking, and complete the online arrival form. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Nauru",
+      "fields": {
+        "note": "Visitor's Visa required before travel — no visa-free or on-arrival option. No sponsorship letter needed. Documents: certified passport ID-page copies, a photo, a police certificate covering the last 12 months' residence and a medical certificate. Passport must not expire within 3 months of applying. Travellers arriving from Fiji must undergo mandatory HIV testing; arranging a test before travelling can minimise disruption when boarding your flight."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Nauru",
+      "fields": {
+        "note": "Visitor's Visa required before travel. Documents: certified passport ID-page copies, a passport photo, a police clearance covering the previous 12 months' residence, and a medical fitness certificate. Passport must not expire within 3 months of applying. Travellers arriving from Fiji must undergo mandatory HIV testing; arranging a test before travelling can minimise disruption when boarding your flight."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Nauru",
+      "fields": {
+        "note": "A Visitor's Visa is required before travel — no visa-free or on-arrival option. Documents: certified passport ID-page copies, a passport photo, a police clearance covering the previous 12 months' residence, and a medical fitness certificate. Passport must not expire within 3 months of applying. Travellers arriving from Fiji must undergo mandatory HIV testing; arranging a test before travelling can minimise disruption when boarding your flight."
       }
     }
   ],
