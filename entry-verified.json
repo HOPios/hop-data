@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T03:49:46.574Z",
+ "generated_at": "2026-12-17T03:50:53.500Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -536,7 +536,7 @@
    "Guadeloupe": "2026-12-17",
    "Guam": "2026-12-17",
    "Guatemala": "2026-12-17",
-   "Guernsey": "2026-12-14",
+   "Guernsey": "2026-12-17",
    "Guinea-Bissau": "2026-12-17",
    "Guyana": "2026-12-17",
    "Haiti": "2026-12-17",
@@ -2738,7 +2738,6 @@
   "DE|Chile",
   "DE|Cocos (Keeling) Islands",
   "DE|Cook Islands",
-  "DE|Guernsey",
   "DE|India",
   "DE|Iraq",
   "DE|Kuwait",
