@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T03:33:17.944Z",
+ "generated_at": "2026-12-17T03:34:29.402Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -1608,7 +1608,7 @@
    "Dominican Republic": "2026-12-17",
    "Ecuador": "2026-12-14",
    "Egypt": "2026-12-17",
-   "Equatorial Guinea": "2026-12-14",
+   "Equatorial Guinea": "2026-12-17",
    "Eritrea": "2026-12-17",
    "Estonia": "2026-12-17",
    "Ethiopia": "2026-12-17",
@@ -2846,7 +2846,6 @@
   "NZ|Congo",
   "NZ|Cook Islands",
   "NZ|Ecuador",
-  "NZ|Equatorial Guinea",
   "NZ|Guernsey",
   "NZ|India",
   "NZ|Iraq",
