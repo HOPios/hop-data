@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T03:39:30.948Z",
+ "generated_at": "2026-12-17T03:40:35.629Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -550,7 +550,7 @@
    "Iraq": "2026-11-27",
    "Ireland": "2026-12-17",
    "Isle of Man": "2026-12-17",
-   "Israel": "2026-12-14",
+   "Israel": "2026-12-17",
    "Italy": "2026-12-17",
    "Jamaica": "2026-12-17",
    "Japan": "2026-12-17",
@@ -2741,7 +2741,6 @@
   "DE|Guernsey",
   "DE|India",
   "DE|Iraq",
-  "DE|Israel",
   "DE|Kuwait",
   "DE|Norfolk Island",
   "IE|Christmas Island",
