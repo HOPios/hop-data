@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T02:08:07Z",
+  "generated_at": "2026-12-17T02:08:58Z",
   "entries": [
     {
       "passport": "AU",
@@ -1257,6 +1257,30 @@
         "stay": "Up to 3 months"
       },
       "checked": "2026-12-05"
+    },
+    {
+      "passport": "AU",
+      "destination": "French Guiana",
+      "fields": {
+        "note": "Schengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: its own allowance of 90 days per 180 days, separate from the Schengen 90/180 count, set by the arrêté du 26 juillet 2011 (as amended).\nHealth: malaria prophylaxis advised for interior travel.\nGood to know: home to the Kourou space centre.\nYellow fever: certificate required for every arriving traveller aged 1 and over.",
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "French Guiana",
+      "fields": {
+        "note": "Schengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets its own 90-day-per-180-day allowance separate from the Schengen 90/180 count.\nHealth: malaria prophylaxis advised for interior travel.\nGood to know: home to the Kourou space centre.\nYellow fever: certificate required for every arriving traveller aged 1 year and over.",
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "French Guiana",
+      "fields": {
+        "note": "Visa: South Korea is Schengen-visa-exempt and is treated as visa-exempt in French Guiana under the arrêté du 26 juillet 2011. Whether Korea is specifically named on that list has not been directly confirmed.\nYellow fever: vaccination certificate required of every arriving traveller aged 1 year and over.",
+        "stay": "Up to 3 months in any 6 months"
+      }
     },
     {
       "passport": "IN",
@@ -2559,6 +2583,38 @@
     },
     {
       "passport": "US",
+      "destination": "Guadeloupe",
+      "fields": {
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets its own 90-day-per-180-day allowance separate from the Schengen 90/180 count.\nGood to know: hurricane season is June to November.",
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Martinique",
+      "fields": {
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets its own 90-day-per-180-day allowance separate from the Schengen 90/180 count.\nGood to know: Mount Pelée is an active volcano. Hurricane season is June to November.",
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Réunion",
+      "fields": {
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended, the same instrument covering Guadeloupe, French Guiana, Martinique and Saint-Pierre-et-Miquelon), which sets its own 90-day-per-180-day allowance separate from the Schengen 90/180 count.\nGood to know: Piton de la Fournaise is highly active.\nSea safety: swimming and surfing are banned or restricted on much of the west coast because of shark attacks. Stick to the protected lagoons.",
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Saint Pierre and Miquelon",
+      "fields": {
+        "note": "Visa: visa-free.\nGood to know: a small French archipelago off Newfoundland. Not in Schengen.\nGetting there: access is via Canada (ferry from Fortune, Newfoundland, or flights from Montreal and Halifax), so you must also meet Canada's entry rules.\nSummer flight: a seasonal direct flight from Paris CDG also operates in summer (weekly, roughly late June to early September, run by Air Saint-Pierre with ASL Airlines France). Check current dates before relying on it.",
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "US",
       "destination": "Sint Maarten",
       "fields": {
         "note": "Visa: visa-free with a generous 180-day allowance, helped by the 1956 Friendship Treaty giving US citizens broadly Dutch-national treatment.\nArrival card: an ED card is required by law, including for transit passengers. The official form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory.\nScam warning: the official ED card is free. Other websites that offer to fill it in for you are not operated by the Government of Sint Maarten and may charge a fee."
@@ -2570,6 +2626,38 @@
       "fields": {
         "note": "Visa: tourist entry now runs through Yemen's e-visa portal (yemenevisa.org) via a Yemen-accredited travel agency. This means a group of 10 or more, or an agency-requested urgent visa. There is no independent visa on arrival.\nRegistration: register your passport if staying more than 14 days.",
         "stay": "30 days from arrival (Yemen's 1994 entry regulation; some nationalities may differ on a reciprocity basis)"
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Guadeloupe",
+      "fields": {
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: its own allowance of 90 days per 180 days, separate from the Schengen 90/180 count, set by the arrêté du 26 juillet 2011 (as amended).\nWeather: hurricane season June to November.",
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Martinique",
+      "fields": {
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: its own allowance of 90 days per 180 days, separate from the Schengen 90/180 count, set by the arrêté du 26 juillet 2011 (as amended).\nGood to know: Mount Pelée is an active volcano. Hurricane season June to November.",
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Réunion",
+      "fields": {
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: its own allowance of 90 days per 180 days, separate from the Schengen 90/180 count, set by the arrêté du 26 juillet 2011 (as amended, the same instrument covering Guadeloupe, French Guiana, Martinique and Saint-Pierre-et-Miquelon).\nVolcano: Piton de la Fournaise is highly active.\nSharks: swimming and surfing are banned or restricted on much of the west coast because of shark attacks. Stick to the protected lagoons.",
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Saint Pierre and Miquelon",
+      "fields": {
+        "note": "Visa: visa-free. Not in Schengen.\nWhere: a small French archipelago off Newfoundland.\nGetting there: access is via Canada (ferry from Fortune, Newfoundland, or flights from Montreal and Halifax), so you must also meet Canada's entry rules, including an eTA.\nSummer flight: a seasonal direct flight from Paris CDG also operates in summer (weekly, roughly late June to early September, run by Air Saint-Pierre with ASL Airlines France). Check current dates before relying on it.",
+        "stay": "Up to 3 months in any 6 months"
       }
     },
     {
@@ -4699,6 +4787,69 @@
       "fields": {
         "stay": "Less than 90 days",
         "stay_days": 89
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Saint Barthélemy",
+      "fields": {
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Saint Barthélemy",
+      "fields": {
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Saint Barthélemy",
+      "fields": {
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Saint Martin",
+      "fields": {
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Saint Martin",
+      "fields": {
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Saint Martin",
+      "fields": {
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Martinique",
+      "fields": {
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Réunion",
+      "fields": {
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Saint Pierre and Miquelon",
+      "fields": {
+        "stay": "Up to 3 months in any 6 months"
       }
     }
   ],
