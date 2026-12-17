@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T03:52:14.347Z",
+ "generated_at": "2026-12-17T03:53:14.248Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -1632,7 +1632,7 @@
    "Grenada": "2026-12-17",
    "Guadeloupe": "2026-12-17",
    "Guam": "2026-12-17",
-   "Guernsey": "2026-12-14",
+   "Guernsey": "2026-12-17",
    "Guyana": "2026-12-17",
    "Haiti": "2026-12-17",
    "Holy See": "2026-12-17",
@@ -2836,7 +2836,6 @@
   "NZ|Congo",
   "NZ|Cook Islands",
   "NZ|Ecuador",
-  "NZ|Guernsey",
   "NZ|India",
   "NZ|Norfolk Island",
   "NZ|Rwanda",
