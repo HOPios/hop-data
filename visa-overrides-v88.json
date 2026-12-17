@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T07:54:26Z",
+  "generated_at": "2026-12-17T07:58:10Z",
   "entries": [
     {
       "passport": "AU",
@@ -2181,7 +2181,7 @@
       "destination": "Taiwan",
       "fields": {
         "stay": "14 days on a TAC, starting from the day after arrival; on a visitor visa, 14, 30, 60 or 90 days",
-        "note": "Visa: not visa-exempt.\nTravel Authorization Certificate (TAC): if you hold a valid visa or residence card from the US, UK, Canada, Australia, New Zealand, Japan, Korea or an EU/Schengen country (or one that expired under 10 years ago), or an ROC visa from the past 10 years, you can apply online. It permits a stay of 14 days, starting from the day after arrival, is valid 90 days with multiple entries, and allows at most six entries a calendar year.\nOtherwise: apply for a visitor visa at the Taipei Economic and Cultural Center in India.\neVisa: exists only for group tours with a Tourism Administration-designated agency, or business visits recommended by the Taiwan External Trade Development Council."
+        "note": "Visa: not visa-exempt.\nTravel Authorization Certificate (TAC): if you hold a valid visa or residence card from the US, UK, Canada, Australia, New Zealand, Japan, Korea or an EU/Schengen country (or one that expired under 10 years ago), or an ROC visa from the past 10 years, you can apply online. It permits a stay of 14 days, starting from the day after arrival, is valid 90 days with multiple entries, and allows at most six entries a calendar year.\nOtherwise: apply for a visitor visa at the Taipei Economic and Cultural Center in India.\neVisa: exists only for group tours with a Tourism Administration-designated agency, or business visits recommended by the Taiwan External Trade Development Council.\nEbola: if you were in DR Congo in the 21 days before arrival, report to the airport quarantine station on arrival and monitor your own health for 21 days (this is not quarantine). Visas for DR Congo residents are suspended. These measures run until 26 February 2027."
       },
       "checked": "2026-12-05"
     },
@@ -3881,7 +3881,7 @@
       "passport": "AU",
       "destination": "Saudi Arabia",
       "fields": {
-        "note": "You can apply for a tourist visa online or on arrival."
+        "note": "You can apply for a tourist visa online or on arrival.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda and South Sudan, including anyone who stayed in one of them in the 21 days before arriving. The Ministry of Health announced this on 25 June 2026 and has given no end date."
       }
     },
     {
@@ -7381,7 +7381,7 @@
       "passport": "CA",
       "destination": "Taiwan",
       "fields": {
-        "note": "Visa: Canada is named on Taiwan's visa-exempt list. Canadian and UK passport holders get an extension right most nationalities don't have.\nPassport: Valid at least six months. You need a confirmed return or onward ticket.\nBefore you fly: The free Taiwan Arrival Card is for foreign nationals without an Alien Resident Certificate, Resident Visa or Diplomatic ID card.\nScam warning: Other websites that offer to submit the application for you are not operated by the Government of Taiwan and may charge an additional fee."
+        "note": "Visa: Canada is named on Taiwan's visa-exempt list. Canadian and UK passport holders get an extension right most nationalities don't have.\nPassport: Valid at least six months. You need a confirmed return or onward ticket.\nBefore you fly: The free Taiwan Arrival Card is for foreign nationals without an Alien Resident Certificate, Resident Visa or Diplomatic ID card.\nScam warning: Other websites that offer to submit the application for you are not operated by the Government of Taiwan and may charge an additional fee.\nEbola: if you were in DR Congo in the 21 days before arrival, report to the airport quarantine station on arrival and monitor your own health for 21 days (this is not quarantine). Visas for DR Congo residents are suspended. These measures run until 26 February 2027."
       }
     },
     {
@@ -8419,7 +8419,7 @@
       "passport": "NZ",
       "destination": "Taiwan",
       "fields": {
-        "note": "Visa: visa-exempt for 90 days, counted from the day after arrival. It cannot be extended for New Zealanders. Only Canadian and British passport holders can extend.\nPassport: must have 6 months validity.\nBring: a confirmed onward ticket.\nArrival card: the free Taiwan Arrival Card is for foreign nationals without an Alien Resident Certificate, Resident Visa or Diplomatic ID card."
+        "note": "Visa: visa-exempt for 90 days, counted from the day after arrival. It cannot be extended for New Zealanders. Only Canadian and British passport holders can extend.\nPassport: must have 6 months validity.\nBring: a confirmed onward ticket.\nArrival card: the free Taiwan Arrival Card is for foreign nationals without an Alien Resident Certificate, Resident Visa or Diplomatic ID card.\nEbola: if you were in DR Congo in the 21 days before arrival, report to the airport quarantine station on arrival and monitor your own health for 21 days (this is not quarantine). Visas for DR Congo residents are suspended. These measures run until 26 February 2027."
       }
     },
     {
@@ -9707,7 +9707,8 @@
       "passport": "US",
       "destination": "Canada",
       "fields": {
-        "stay": "Less than 180 days"
+        "stay": "Less than 180 days",
+        "note": "US citizens are exempt from the eTA requirement entirely, by air or by land — IRCC states the exemption without a mode-of-entry limit.\nEbola entry ban: foreign nationals who were in DR Congo in the past 21 days cannot enter Canada, board a flight to it or transit through it. If you were in Uganda or South Sudan in the past 21 days you may enter but must quarantine for 21 days on arrival, unless exempt. The measures last until 25 February 2027."
       },
       "checked": "2026-11-25"
     },
@@ -9789,7 +9790,7 @@
       "passport": "NZ",
       "destination": "Canada",
       "fields": {
-        "note": "No visa, but you need an eTA to board a flight to or through Canada. It is linked to your passport and lasts up to 5 years or until the passport expires. No eTA is needed if you arrive by car, bus, train or boat (except by sea from Saint-Pierre-et-Miquelon, other than cruise ships). A border officer may grant more or less than 6 months."
+        "note": "No visa, but you need an eTA to board a flight to or through Canada. It is linked to your passport and lasts up to 5 years or until the passport expires. No eTA is needed if you arrive by car, bus, train or boat (except by sea from Saint-Pierre-et-Miquelon, other than cruise ships). A border officer may grant more or less than 6 months.\nEbola entry ban: foreign nationals who were in DR Congo in the past 21 days cannot enter Canada, board a flight to it or transit through it. If you were in Uganda or South Sudan in the past 21 days you may enter but must quarantine for 21 days on arrival, unless exempt. The measures last until 25 February 2027."
       },
       "checked": "2026-11-27"
     },
@@ -11638,6 +11639,104 @@
       "destination": "United States",
       "fields": {
         "note": "ESTA required (fee USD 40.62).\nEbola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Canada",
+      "fields": {
+        "note": "eTA if flying.\nEbola entry ban: foreign nationals who were in DR Congo in the past 21 days cannot enter Canada, board a flight to it or transit through it. If you were in Uganda or South Sudan in the past 21 days you may enter but must quarantine for 21 days on arrival, unless exempt. The measures last until 25 February 2027."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Canada",
+      "fields": {
+        "note": "An eTA is needed only to fly to Canada; not by land or sea (car, bus, train, boat or cruise ship), except by boat from Saint-Pierre-et-Miquelon. The eTA is linked to your passport; a new passport needs a new eTA.\nEbola entry ban: foreign nationals who were in DR Congo in the past 21 days cannot enter Canada, board a flight to it or transit through it. If you were in Uganda or South Sudan in the past 21 days you may enter but must quarantine for 21 days on arrival, unless exempt. The measures last until 25 February 2027."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Canada",
+      "fields": {
+        "note": "An eTA is needed only to fly to Canada; not by land or sea (car, bus, train, boat or cruise ship), except by boat from Saint-Pierre-et-Miquelon. The eTA is linked to your passport; a new passport needs a new eTA.\nEbola entry ban: foreign nationals who were in DR Congo in the past 21 days cannot enter Canada, board a flight to it or transit through it. If you were in Uganda or South Sudan in the past 21 days you may enter but must quarantine for 21 days on arrival, unless exempt. The measures last until 25 February 2027."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Canada",
+      "fields": {
+        "note": "Full visitor visa (temporary resident visa) required for all travel, including by air — Indian nationals are not eTA-eligible.\nEbola entry ban: foreign nationals who were in DR Congo in the past 21 days cannot enter Canada, board a flight to it or transit through it. If you were in Uganda or South Sudan in the past 21 days you may enter but must quarantine for 21 days on arrival, unless exempt. The measures last until 25 February 2027."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Canada",
+      "fields": {
+        "note": "An eTA is needed only to fly to Canada; not by land or sea (car, bus, train, boat or cruise ship), except by boat from Saint-Pierre-et-Miquelon. The eTA is linked to your passport; a new passport needs a new eTA.\nEbola entry ban: foreign nationals who were in DR Congo in the past 21 days cannot enter Canada, board a flight to it or transit through it. If you were in Uganda or South Sudan in the past 21 days you may enter but must quarantine for 21 days on arrival, unless exempt. The measures last until 25 February 2027."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Canada",
+      "fields": {
+        "note": "An eTA is needed only to fly to Canada; not by land or sea (car, bus, train, boat or cruise ship), except by boat from Saint-Pierre-et-Miquelon. The eTA is linked to your passport; a new passport needs a new eTA.\nEbola entry ban: foreign nationals who were in DR Congo in the past 21 days cannot enter Canada, board a flight to it or transit through it. If you were in Uganda or South Sudan in the past 21 days you may enter but must quarantine for 21 days on arrival, unless exempt. The measures last until 25 February 2027."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Canada",
+      "fields": {
+        "note": "eTA required for air travel.\nEbola entry ban: foreign nationals who were in DR Congo in the past 21 days cannot enter Canada, board a flight to it or transit through it. If you were in Uganda or South Sudan in the past 21 days you may enter but must quarantine for 21 days on arrival, unless exempt. The measures last until 25 February 2027."
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Taiwan",
+      "fields": {
+        "note": "TWAC needed.\nEbola: if you were in DR Congo in the 21 days before arrival, report to the airport quarantine station on arrival and monitor your own health for 21 days (this is not quarantine). Visas for DR Congo residents are suspended. These measures run until 26 February 2027."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Taiwan",
+      "fields": {
+        "note": "Visa-exempt for 90 days, not extendable. Passport must be valid at least 6 months from entry, with a confirmed return or onward ticket.\nEbola: if you were in DR Congo in the 21 days before arrival, report to the airport quarantine station on arrival and monitor your own health for 21 days (this is not quarantine). Visas for DR Congo residents are suspended. These measures run until 26 February 2027."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Taiwan",
+      "fields": {
+        "note": "Visa-exempt for 90 days, not extendable. Passport valid at least 6 months from entry, with a confirmed return or onward ticket.\nEbola: if you were in DR Congo in the 21 days before arrival, report to the airport quarantine station on arrival and monitor your own health for 21 days (this is not quarantine). Visas for DR Congo residents are suspended. These measures run until 26 February 2027."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Taiwan",
+      "fields": {
+        "note": "Visa-free for 90 days, not extendable. Passport must be valid at least 6 months from entry, with a confirmed return or onward ticket.\nEbola: if you were in DR Congo in the 21 days before arrival, report to the airport quarantine station on arrival and monitor your own health for 21 days (this is not quarantine). Visas for DR Congo residents are suspended. These measures run until 26 February 2027."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Taiwan",
+      "fields": {
+        "note": "Passport must be valid at least 6 months from entry, with a confirmed return or onward ticket. The 90 days cannot be extended.\nEbola: if you were in DR Congo in the 21 days before arrival, report to the airport quarantine station on arrival and monitor your own health for 21 days (this is not quarantine). Visas for DR Congo residents are suspended. These measures run until 26 February 2027."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Taiwan",
+      "fields": {
+        "note": "Generous 90-day visa-free.\nEbola: if you were in DR Congo in the 21 days before arrival, report to the airport quarantine station on arrival and monitor your own health for 21 days (this is not quarantine). Visas for DR Congo residents are suspended. These measures run until 26 February 2027."
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Taiwan",
+      "fields": {
+        "note": "TWAC required.\nEbola: if you were in DR Congo in the 21 days before arrival, report to the airport quarantine station on arrival and monitor your own health for 21 days (this is not quarantine). Visas for DR Congo residents are suspended. These measures run until 26 February 2027."
       }
     }
   ],
