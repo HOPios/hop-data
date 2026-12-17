@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T02:08:58Z",
+  "generated_at": "2026-12-17T02:09:47Z",
   "entries": [
     {
       "passport": "AU",
@@ -4494,7 +4494,8 @@
       "passport": "UK",
       "destination": "French Guiana",
       "fields": {
-        "note": "Yellow fever: certificate required for every arriving traveller aged 1 year and over.\nSchengen: French Guiana is part of the EU but not in Schengen. A Schengen visa is not valid here and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets its own 90-day-per-180-day allowance separate from the Schengen 90/180 count.\nHealth: dense Amazon rainforest. Malaria prophylaxis advised for interior travel.\nGood to know: home to the Kourou space centre."
+        "note": "Yellow fever: certificate required for every arriving traveller aged 1 year and over.\nSchengen: French Guiana is part of the EU but not in Schengen. A Schengen visa is not valid here and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets its own 90-day-per-180-day allowance separate from the Schengen 90/180 count.\nHealth: dense Amazon rainforest. Malaria prophylaxis advised for interior travel.\nGood to know: home to the Kourou space centre.",
+        "stay": "Up to 3 months in any 6 months"
       }
     },
     {
@@ -6100,7 +6101,8 @@
       "passport": "KR",
       "destination": "Mayotte",
       "fields": {
-        "note": "Visa: visa-free status is inferred, not confirmed on Mayotte's own exemption decree. South Korea holds the same Schengen short-stay waiver as Australia, the US, UK, Canada and New Zealand, all on Mayotte's exemption list.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+        "note": "Visa: visa-free status is inferred, not confirmed on Mayotte's own exemption decree. South Korea holds the same Schengen short-stay waiver as Australia, the US, UK, Canada and New Zealand, all on Mayotte's exemption list.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "stay": "Up to 3 months in any 6 months"
       }
     },
     {
@@ -8612,7 +8614,8 @@
       "passport": "UK",
       "destination": "Saint Barthélemy",
       "fields": {
-        "note": "Visa: visa-free. French overseas collectivity, outside both Schengen and the EU customs area, with its own visa rules.\nGetting there: almost all arrivals connect through Sint Maarten (SXM) by small plane or ferry, so check that territory's rules too.\nStay: entry is governed by the arrêté du 18 avril 2012 (the same instrument covering Saint-Martin), which sets its own 90-day-per-180-day allowance separate from the Schengen 90/180 count.\nSchengen: Saint Barthélemy is not in the Schengen area."
+        "note": "Visa: visa-free. French overseas collectivity, outside both Schengen and the EU customs area, with its own visa rules.\nGetting there: almost all arrivals connect through Sint Maarten (SXM) by small plane or ferry, so check that territory's rules too.\nStay: entry is governed by the arrêté du 18 avril 2012 (the same instrument covering Saint-Martin), which sets its own 90-day-per-180-day allowance separate from the Schengen 90/180 count.\nSchengen: Saint Barthélemy is not in the Schengen area.",
+        "stay": "Up to 3 months in any 6 months"
       }
     },
     {
@@ -11154,6 +11157,20 @@
     {
       "passport": "KR",
       "destination": "Saint Pierre and Miquelon",
+      "fields": {
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Saint Martin",
+      "fields": {
+        "stay": "Up to 3 months in any 6 months"
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "French Polynesia",
       "fields": {
         "stay": "Up to 3 months in any 6 months"
       }
