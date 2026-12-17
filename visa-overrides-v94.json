@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T05:49:29Z",
+  "generated_at": "2026-12-17T05:49:58Z",
   "entries": [
     {
       "passport": "AU",
@@ -255,6 +255,32 @@
       }
     },
     {
+      "passport": "NZ",
+      "destination": "Madagascar",
+      "fields": {
+        "apply": "https://evisamada.gov.mg/",
+        "note": "Visa: All nationalities are eligible and the visa can also be obtained on arrival at the e-visa counters, so in practice it is e-visa or visa on arrival.\nOfficial site: Apply through the official website of the Government of Madagascar.\nScam warning: Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: A certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is refused, with few exceptions, if you were in or passed through DR Congo in the 21 days before arrival. Exceptions include holders of certain Malagasy residence permits, who must quarantine for 21 days."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Madagascar",
+      "fields": {
+        "apply": "evisamada.gov.mg · gov.uk/foreign-travel-advice/madagascar",
+        "stay": "30 or 60 days (visa on arrival), extendable in Madagascar to 90 days in total",
+        "note": "Visa: visa on arrival or eVisa (evisamada.gov.mg). Applied for at the airport and paid on the spot.\nFee: 30 days USD 37, 60 days USD 45, 90 days USD 55.\nGood to know: unique wildlife destination, but the 2nd-poorest country globally. Petty theft is common in cities.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is refused, with few exceptions, if you were in or passed through DR Congo in the 21 days before arrival. Exceptions include holders of certain Malagasy residence permits, who must quarantine for 21 days."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Madagascar",
+      "fields": {
+        "apply": "Online at evisamada.gov.mg, 1 week to 6 months ahead, or on arrival at the eVisa counters",
+        "stay": "Up to 60 days",
+        "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is refused, with few exceptions, if you were in or passed through DR Congo in the 21 days before arrival. Exceptions include holders of certain Malagasy residence permits, who must quarantine for 21 days."
+      }
+    },
+    {
       "passport": "DE",
       "destination": "Madagascar",
       "fields": {
@@ -264,12 +290,30 @@
       }
     },
     {
+      "passport": "IN",
+      "destination": "Madagascar",
+      "fields": {
+        "apply": "Online at evisamada.gov.mg, 1 week to 6 months ahead, or on arrival at the eVisa counters",
+        "stay": "Up to 60 days",
+        "cost": "USD 37 for up to 60 days; same price online or on arrival",
+        "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is refused, with few exceptions, if you were in or passed through DR Congo in the 21 days before arrival. Exceptions include holders of certain Malagasy residence permits, who must quarantine for 21 days."
+      }
+    },
+    {
       "passport": "NL",
       "destination": "Madagascar",
       "fields": {
         "apply": "Online at evisamada.gov.mg, 1 week to 6 months ahead, or on arrival at the eVisa counters",
         "stay": "2 months, extendable by 1 month",
-        "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+        "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is refused, with few exceptions, if you were in or passed through DR Congo in the 21 days before arrival. Exceptions include holders of certain Malagasy residence permits, who must quarantine for 21 days."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Madagascar",
+      "fields": {
+        "apply": "Online at evisamada.gov.mg, 1 week to 6 months ahead, or on arrival at the eVisa counters",
+        "note": "Apply: 1 week to 6 months before departure. Approval comes within 72 hours and must be shown on arrival, printed or on a phone.\nOn arrival: the same visa is sold at the eVisa counters at the same price.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEbola entry ban: entry is refused, with few exceptions, if you were in or passed through DR Congo in the 21 days before arrival. Exceptions include holders of certain Malagasy residence permits, who must quarantine for 21 days."
       }
     },
     {
@@ -2634,10 +2678,17 @@
       "checked": "2026-12-05"
     },
     {
+      "passport": "CA",
+      "destination": "Madagascar",
+      "fields": {
+        "note": "Visa: issued on arrival at Antananarivo (Ivato) airport by the immigration police, or in advance at a Malagasy mission or through the e-visa portal.\nPassport: needs at least two blank pages. A return ticket is required.\nProcessing: at the airport can be slow.\nFee: no official fee figure was found. Payment is in cash, in USD, euro or ariary. The 'free 15-day tier' could not be confirmed from any Malagasy source.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nScam warning: apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee. Do not enter card details on any site you reached from a search result.\nEbola entry ban: entry is refused, with few exceptions, if you were in or passed through DR Congo in the 21 days before arrival. Exceptions include holders of certain Malagasy residence permits, who must quarantine for 21 days."
+      }
+    },
+    {
       "passport": "US",
       "destination": "Madagascar",
       "fields": {
-        "note": "eVisa or VOA. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "note": "eVisa or VOA. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Ebola entry ban: entry is refused, with few exceptions, if you were in or passed through DR Congo in the 21 days before arrival. Exceptions include holders of certain Malagasy residence permits, who must quarantine for 21 days.",
         "stay": "Less than 3 months with a visa on arrival"
       }
     },
