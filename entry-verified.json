@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T03:47:38.943Z",
+ "generated_at": "2026-12-17T03:48:48.433Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -1411,7 +1411,7 @@
    "Guam": "2026-12-17",
    "Guatemala": "2026-12-16",
    "Guernsey": "2026-12-14",
-   "Guinea-Bissau": "2026-12-14",
+   "Guinea-Bissau": "2026-12-17",
    "Haiti": "2026-12-17",
    "Honduras": "2026-12-17",
    "Hong Kong": "2026-12-17",
@@ -2829,7 +2829,6 @@
   "NL|Cook Islands",
   "NL|Gambia",
   "NL|Guernsey",
-  "NL|Guinea-Bissau",
   "NL|India",
   "NL|Malawi",
   "NL|Norfolk Island",
