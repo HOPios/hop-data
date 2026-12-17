@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T05:45:43Z",
+  "generated_at": "2026-12-17T05:49:29Z",
   "entries": [
     {
       "passport": "AU",
@@ -3976,7 +3976,7 @@
         "visa": "ev",
         "stay": "2 weeks, 1 month or 90 days, depending on the visa you choose",
         "apply": "Online at evisa.gov.bh (\"Apply now\" on the official eligibility form); a visa on arrival is also listed (see the note)",
-        "note": "Online visas: the official eligibility form for Indian passports (general visit) lists these Visit Visas: 2 weeks single entry (stay 2 weeks), 3 months multiple entry (stay 1 month) and one year multiple entry (stay 90 days).\nVisa on arrival: also listed, with conditions that apply to every visa: 2 weeks single entry at the arrival counter, or 3 months multiple entry (stay 1 month) through Bahrain.bh.\nWho qualifies: India's foreign ministry says visa on arrival is for Indian nationals holding a valid UAE, UK, US, Saudi (not Hajj/Umrah) or Schengen visit visa, or a US Green Card."
+        "note": "Online visas: the official eligibility form for Indian passports (general visit) lists these Visit Visas: 2 weeks single entry (stay 2 weeks), 3 months multiple entry (stay 1 month) and one year multiple entry (stay 90 days).\nVisa on arrival: also listed, with conditions that apply to every visa: 2 weeks single entry at the arrival counter, or 3 months multiple entry (stay 1 month) through Bahrain.bh.\nWho qualifies: India's foreign ministry says visa on arrival is for Indian nationals holding a valid UAE, UK, US, Saudi (not Hajj/Umrah) or Schengen visit visa, or a US Green Card.\nEbola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda)."
       }
     },
     {
@@ -6834,7 +6834,7 @@
       "passport": "CA",
       "destination": "Chile",
       "fields": {
-        "note": "Visa: no visa and no reciprocity fee. Chile's own visa-and-fee table lists Canada at US$0.\nStay: a Permanencia Transitoria permit of up to 90 continuous days is granted at the border.\nDeclaration: everyone must complete the free SAG sworn declaration for food, plant and animal products. Declare everything, the fines are real."
+        "note": "Visa: no visa and no reciprocity fee. Chile's own visa-and-fee table lists Canada at US$0.\nStay: a Permanencia Transitoria permit of up to 90 continuous days is granted at the border.\nDeclaration: everyone must complete the free SAG sworn declaration for food, plant and animal products. Declare everything, the fines are real.\nEbola entry ban: if you do not live in Chile, entry is refused when you were in DR Congo in the 21 days before arrival."
       }
     },
     {
@@ -7764,7 +7764,7 @@
       "passport": "IN",
       "destination": "Chile",
       "fields": {
-        "note": "Visa: required, unless you hold a valid US visa (not C transit) or US Green Card with 6+ months' validity. Then you are visa-free for up to 90 days with proof of sufficient funds.\nApply: otherwise apply via SAC Ciudadanos to the Chilean Embassy in New Delhi or Consulate General in Mumbai.\nGood to know: no visa on arrival; processing can take up to 6 months."
+        "note": "Visa: required, unless you hold a valid US visa (not C transit) or US Green Card with 6+ months' validity. Then you are visa-free for up to 90 days with proof of sufficient funds.\nApply: otherwise apply via SAC Ciudadanos to the Chilean Embassy in New Delhi or Consulate General in Mumbai.\nGood to know: no visa on arrival; processing can take up to 6 months.\nEbola entry ban: if you do not live in Chile, entry is refused when you were in DR Congo in the 21 days before arrival."
       }
     },
     {
@@ -7971,7 +7971,7 @@
       "passport": "NZ",
       "destination": "Bahrain",
       "fields": {
-        "note": "Visa: Bahrain's own eligibility engine (evisa.gov.bh) shows two visas for a New Zealand passport on a general tourist visit, both obtainable at the Arrival Counter: Visit Visa 2 Weeks Single Entry (2-week stay) and Visit Visa Three Months Multiple Entry (1 month per entry).\nOnline: The same nationality also qualifies for four visas online, including One Year and 5 Year multiple-entry options allowing 90 days per visit. Applying in advance buys a longer stay than turning up does.\nCountry lists: Ignore Bahrain's published country lists as a guide to eligibility. They name all 204 countries and mark every one “conditions apply”.\nFee: The fees shown are Bahrain’s published eVisa fees. That fee list does not cover the Arrival Counter, so check the counter fee when you arrive.",
+        "note": "Visa: Bahrain's own eligibility engine (evisa.gov.bh) shows two visas for a New Zealand passport on a general tourist visit, both obtainable at the Arrival Counter: Visit Visa 2 Weeks Single Entry (2-week stay) and Visit Visa Three Months Multiple Entry (1 month per entry).\nOnline: The same nationality also qualifies for four visas online, including One Year and 5 Year multiple-entry options allowing 90 days per visit. Applying in advance buys a longer stay than turning up does.\nCountry lists: Ignore Bahrain's published country lists as a guide to eligibility. They name all 204 countries and mark every one “conditions apply”.\nFee: The fees shown are Bahrain’s published eVisa fees. That fee list does not cover the Arrival Counter, so check the counter fee when you arrive.\nEbola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda).",
         "ext_cost": "Not verified"
       }
     },
@@ -8645,7 +8645,7 @@
       "passport": "UK",
       "destination": "Bahrain",
       "fields": {
-        "note": "Good to know: Bahrain's published country lists are no use as a guide. They name all 204 countries and mark every one \"conditions apply\".\nSource: the figures below come from Bahrain's own eligibility engine, queried for this nationality.\nVisa: applying online buys a longer stay than turning up does. UK passports get the widest on-arrival range of the four, including a 6-month multiple-entry visa issued at the counter.",
+        "note": "Good to know: Bahrain's published country lists are no use as a guide. They name all 204 countries and mark every one \"conditions apply\".\nSource: the figures below come from Bahrain's own eligibility engine, queried for this nationality.\nVisa: applying online buys a longer stay than turning up does. UK passports get the widest on-arrival range of the four, including a 6-month multiple-entry visa issued at the counter.\nEbola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda).",
         "extension": "Not verified",
         "ext_cost": "Not verified"
       }
@@ -8841,7 +8841,7 @@
       "passport": "US",
       "destination": "Bahrain",
       "fields": {
-        "note": "Good to know: Bahrain's published country lists are no guide. They name all 204 countries and mark every one \"conditions apply\".\nSource: the figures below come from Bahrain's own eligibility engine, queried for this nationality.\nStay: applying online buys a longer stay than turning up does.\nVisa: US passports are offered a 10 Year multiple-entry visa that other nationalities are not.",
+        "note": "Good to know: Bahrain's published country lists are no guide. They name all 204 countries and mark every one \"conditions apply\".\nSource: the figures below come from Bahrain's own eligibility engine, queried for this nationality.\nStay: applying online buys a longer stay than turning up does.\nVisa: US passports are offered a 10 Year multiple-entry visa that other nationalities are not.\nEbola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda).",
         "extension": "Not verified"
       }
     },
@@ -9226,7 +9226,7 @@
       "passport": "KR",
       "destination": "Bahrain",
       "fields": {
-        "note": "Not visa-free for ordinary passports. Get an e-Visa before travel or a visa on arrival. Fees are card-only, no cash. Stay per entry: up to 30 days on the 90-day multiple-entry e-Visa; up to 90 days on the 1-year and 5-year multiple-entry e-Visas.",
+        "note": "Not visa-free for ordinary passports. Get an e-Visa before travel or a visa on arrival. Fees are card-only, no cash. Stay per entry: up to 30 days on the 90-day multiple-entry e-Visa; up to 90 days on the 1-year and 5-year multiple-entry e-Visas. Ebola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda).",
         "cost": "On arrival: BHD 5 (single entry, 2 weeks) or BHD 12 (multiple entry, valid 90 days). e-Visa: BHD 9 (single entry, 2 weeks), BHD 17 (multiple entry, valid 90 days), BHD 45 (1 year), BHD 65 (5 years). Card only, no cash",
         "extension": "Not verified",
         "ext_cost": "Not verified"
@@ -9529,7 +9529,8 @@
       "destination": "Bahrain",
       "fields": {
         "extension": "Not verified",
-        "ext_cost": "Not verified"
+        "ext_cost": "Not verified",
+        "note": "On-arrival fees are payable by credit card only. Visa applications accept only 'M' or 'F' as a sex marker. Dual German/Bahraini nationals must travel on a Bahraini passport. Ebola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda)."
       }
     },
     {
@@ -9537,7 +9538,8 @@
       "destination": "Bahrain",
       "fields": {
         "extension": "Not verified",
-        "ext_cost": "Not verified"
+        "ext_cost": "Not verified",
+        "note": "The Netherlands is eligible for both Bahrain's eVisa and visa on arrival. Ebola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda)."
       }
     },
     {
@@ -9582,7 +9584,8 @@
       "passport": "US",
       "destination": "Chile",
       "fields": {
-        "apply": "Not required"
+        "apply": "Not required",
+        "note": "Reciprocity fee waived for US since 2014. Ebola entry ban: if you do not live in Chile, entry is refused when you were in DR Congo in the 21 days before arrival."
       }
     },
     {
@@ -9600,7 +9603,8 @@
       "destination": "Bahrain",
       "fields": {
         "extension": "Not verified",
-        "ext_cost": "Not verified"
+        "ext_cost": "Not verified",
+        "note": "Bahrain International Airport states that all non-GCC visitors need a visa in some form, but no Bahraini source could be obtained that says which route — visa on arrival, e-visa or prior visa — is open to a Canadian, or on what terms. Check evisa.gov.bh before you travel. Ebola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda)."
       }
     },
     {
@@ -9608,7 +9612,8 @@
       "destination": "Bahrain",
       "fields": {
         "extension": "Not verified",
-        "ext_cost": "Not verified"
+        "ext_cost": "Not verified",
+        "note": "Bahrain's published country lists are useless as a guide — they name all 204 countries and mark every one “conditions apply”. The figures below come from Bahrain's own eligibility engine, queried for this nationality. Applying online buys a longer stay than turning up does. Ebola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda)."
       }
     },
     {
@@ -9617,7 +9622,8 @@
       "fields": {
         "extension": "Not verified",
         "ext_cost": "Not verified",
-        "cost": "BHD 25 (3-month eVisa for Irish citizens)"
+        "cost": "BHD 25 (3-month eVisa for Irish citizens)",
+        "note": "Passport valid 6 months from entry. Carry photo ID at all times (BHD 300 fine if you cannot produce it). Unpaid debt, an active legal matter or an unextended residency can block departure. Ebola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda)."
       },
       "checked": "2026-12-04"
     },
@@ -11600,6 +11606,55 @@
       "destination": "Australia",
       "fields": {
         "extension": "Must apply for a new visa (such as Visitor 600) from outside Australia. An ETA or eVisitor applied for from 28 November 2026 carries condition 8503 (No Further Stay), and a Visitor 600 can carry it too: you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Chile",
+      "fields": {
+        "note": "Visa-free Sept 2025. Ebola entry ban: if you do not live in Chile, entry is refused when you were in DR Congo in the 21 days before arrival."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Chile",
+      "fields": {
+        "note": "German nationals do not need a visa for entry and a stay of up to 90 days; a free Tarjeta Única Migratoria is issued on arrival as proof of entry. For an intended stay of more than 90 days, a visa must be applied for online via SERMIG before entering. Ebola entry ban: if you do not live in Chile, entry is refused when you were in DR Congo in the 21 days before arrival."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Chile",
+      "fields": {
+        "note": "Irish citizens can travel to Chile without a visa if their stay does not exceed 90 days. Passports must be valid for a minimum of 6 months from the date of entry and have at least one completely blank page. Ebola entry ban: if you do not live in Chile, entry is refused when you were in DR Congo in the 21 days before arrival."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Chile",
+      "fields": {
+        "note": "South Korean nationals can enter Chile visa-free for a single tourism or business trip of up to 90 days. For employment, study, cohabitation or other stays exceeding 90 days, a visa must be obtained before entering. Ebola entry ban: if you do not live in Chile, entry is refused when you were in DR Congo in the 21 days before arrival."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Chile",
+      "fields": {
+        "note": "Dutch passport holders can stay in Chile for up to 90 days without a visa. A visa may be required for a longer stay; contact the Chilean embassy in The Hague or the Chilean consulate in Amsterdam. Ebola entry ban: if you do not live in Chile, entry is refused when you were in DR Congo in the 21 days before arrival."
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Chile",
+      "fields": {
+        "note": "Entry is as a temporary visitor and 90 days is the maximum — the border officer may grant less. No reciprocity fee applies to New Zealanders. Ebola entry ban: if you do not live in Chile, entry is refused when you were in DR Congo in the 21 days before arrival."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Chile",
+      "fields": {
+        "note": "Visa-free 90 days. Keep tarjeta de turismo for departure. Complete SAG agricultural form online before arrival. Ebola entry ban: if you do not live in Chile, entry is refused when you were in DR Congo in the 21 days before arrival."
       }
     }
   ],
