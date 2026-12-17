@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T05:42:29Z",
+  "generated_at": "2026-12-17T05:43:09Z",
   "entries": [
     {
       "passport": "AU",
@@ -6009,6 +6009,55 @@
     {
       "passport": "US",
       "destination": "Cocos (Keeling) Islands",
+      "fields": {
+        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Norfolk Island",
+      "fields": {
+        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Norfolk Island",
+      "fields": {
+        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Norfolk Island",
+      "fields": {
+        "extension": "Not permitted. A Visitor 600 applied for from 28 November 2026 can carry condition 8503 (No Further Stay), which stops you applying for another visa in Australia unless it is waived in limited circumstances."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Norfolk Island",
+      "fields": {
+        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Norfolk Island",
+      "fields": {
+        "extension": "Not permitted — apply for a different visa beyond 3 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Norfolk Island",
+      "fields": {
+        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Norfolk Island",
       "fields": {
         "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 carry condition 8503 (No Further Stay): you cannot apply for another visa while in Australia unless it is waived, which happens only in limited circumstances."
       }
