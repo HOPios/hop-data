@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T07:37:50.990Z",
+ "generated_at": "2026-12-18T00:59:09.810Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -1099,7 +1099,7 @@
    "Armenia": "2026-12-17",
    "Aruba": "2026-12-17",
    "Australia": "2026-12-17",
-   "Austria": "2026-12-17",
+   "Austria": "2026-12-18",
    "Azerbaijan": "2026-11-16",
    "Bahamas": "2026-12-17",
    "Bahrain": "2026-12-17",
@@ -1653,7 +1653,7 @@
    "Kosovo": "2026-12-17",
    "Kuwait": "2026-12-17",
    "Laos": "2026-12-17",
-   "Latvia": "2026-12-17",
+   "Latvia": "2026-12-18",
    "Lebanon": "2026-12-17",
    "Lesotho": "2026-12-17",
    "Liberia": "2026-12-17",
@@ -2724,16 +2724,13 @@
   "AU|Norway",
   "AU|Sudan",
   "CA|Cook Islands",
-  "CA|India",
   "CA|Libya",
   "CA|Qatar",
   "DE|Antarctica",
   "DE|Cook Islands",
-  "DE|India",
   "DE|Iraq",
   "IE|Cook Islands",
   "IE|Guernsey",
-  "IE|India",
   "IN|Albania",
   "IN|Angola",
   "IN|Azerbaijan",
@@ -2790,38 +2787,33 @@
   "IN|Zambia",
   "IN|Zimbabwe",
   "KR|Cook Islands",
-  "KR|India",
   "NL|Cook Islands",
   "NL|Gambia",
-  "NL|India",
   "NL|Malawi",
   "NL|South Korea",
   "NZ|Congo",
   "NZ|Cook Islands",
   "NZ|Ecuador",
-  "NZ|India",
   "UK|Cook Islands",
-  "UK|India",
   "UK|Rwanda",
-  "US|Cook Islands",
-  "US|India"
+  "US|Cook Islands"
  ],
  "review_sentence": [],
  "stats": {
-  "run_date": "2026-12-17",
+  "run_date": "2026-12-18",
   "destinations_checked": 2,
-  "fetches": 5,
+  "fetches": 6,
   "fetch_failures": 0,
   "failure_rate": 0,
-  "sentences_checked": 21,
-  "sentences_found": 21,
+  "sentences_checked": 15,
+  "sentences_found": 15,
   "entries_checked": 2,
-  "dates_moved": 0,
+  "dates_moved": 2,
   "published": true,
   "pages_read": {
    "plain": 5,
    "pdf": 0,
-   "browser": 0
+   "browser": 1
   }
  }
 }
