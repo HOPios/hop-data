@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T11:20:44Z",
+  "generated_at": "2026-12-19T11:24:15Z",
   "entries": [
     {
       "passport": "AU",
@@ -8427,7 +8427,7 @@
       "passport": "NZ",
       "destination": "Libya",
       "fields": {
-        "note": "Visa: Libya's official e-visa portal lists the tourist visa as open for online application with a registered Libyan tourism company as sponsor, but it is new and unstable.\nSources: Be careful what you read elsewhere. Every Libyan embassy on Libya's own official mission register still publishes nothing about visas. The site most often cited for Libyan visa fees is not on that register at all and contradicts itself, so it is not used here.\nIn practice: Entry runs through an in-country sponsor or tour operator, tourist visas are not reliably issued, and you should not book on the assumption of getting one.",
+        "note": "Visa: Libya's official e-visa portal offers an online application for tourist visas with a registered Libyan tourism company as sponsor, but it is new and unstable.\nSources: Be careful what you read elsewhere. Every Libyan embassy on Libya's own official mission register still publishes nothing about visas. The site most often cited for Libyan visa fees is not on that register at all and contradicts itself, so it is not used here.\nIn practice: Entry runs through an in-country sponsor or tour operator, tourist visas are not reliably issued, and you should not book on the assumption of getting one.",
         "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)",
         "visa": "ev",
         "apply": "Online through Libya's E-Visa system with a registered Libyan tourism company as sponsor"
@@ -14953,7 +14953,7 @@
     {
       "destination": "Malawi",
       "fields": {
-        "blurb": "Since 24 February 2026 a visa on arrival is available at all designated ports to the nationalities that qualify, though applying online beforehand is recommended and speeds up entry. Malawi's own sources disagree on the single-entry fee, quoting both USD 50 and USD 75. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+        "blurb": "Since 24 February 2026 a visa on arrival is available at all designated ports to the nationalities that qualify, though applying online beforehand is strongly encouraged. Malawi's own sources disagree on the single-entry fee, quoting both USD 50 and USD 75. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
       },
       "checked": "2026-11-14"
     },
