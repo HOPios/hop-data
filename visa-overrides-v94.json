@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:41:15Z",
+  "generated_at": "2026-12-19T09:41:55Z",
   "entries": [
     {
       "passport": "AU",
@@ -2235,6 +2235,34 @@
       "checked": "2026-12-17"
     },
     {
+      "passport": "NL",
+      "destination": "North Korea",
+      "fields": {
+        "stay": "Per visa granted",
+        "note": "Visa required. Passport must be valid at least 6 months from departure from North Korea. Tourists can normally only travel on an organised tour. Yellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "North Korea",
+      "fields": {
+        "stay": "Per visa granted",
+        "note": "Tourists can normally only travel to North Korea as part of an organised tour. Independent travellers will need a sponsor and permission from the Ministry for Foreign Affairs. North Korea publishes no traveller-facing portal. Yellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk.",
+        "apply": "Send visa applications and enquiries directly to the North Korean Embassy in the UK · gov.uk/foreign-travel-advice/north-korea"
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "North Korea",
+      "fields": {
+        "stay": "Per visa granted",
+        "note": "US passports are invalid for travel to, in or through North Korea unless specially validated by the State Department. The restriction runs to 31 Aug 2027 unless extended or revoked (Federal Register, 20 Jul 2026). Yellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
       "passport": "NZ",
       "destination": "Cote d'Ivoire",
       "fields": {
@@ -2258,10 +2286,10 @@
       "passport": "NZ",
       "destination": "Indonesia",
       "fields": {
-        "note": "Visa: New Zealand is on Indonesia's visa-on-arrival list. You can buy it at the airport counter or pre-apply for the e-VOA online.\nOfficial site: Only use the official immigration website.\nScam warning: Other websites that offer to submit the application for you are not operated by the Government of Indonesia and may charge an additional fee.",
+        "note": "Visa: New Zealand is on Indonesia's visa-on-arrival list. You can buy it at the airport counter or pre-apply for the e-VOA online.\nOfficial site: Only use the official immigration website.\nScam warning: Other websites that offer to submit the application for you are not operated by the Government of Indonesia and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.",
         "extension": "Possible — one extension of 30 days, for 60 days total: e-VOA holders online at evisa.imigrasi.go.id; counter VOA holders at the nearest immigration office from their domicile"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -2284,14 +2312,68 @@
       "checked": "2026-12-05"
     },
     {
+      "passport": "CA",
+      "destination": "Gambia",
+      "fields": {
+        "stay": "Up to 30 days, extendable by 30; a residence permit is needed from the 56th day",
+        "note": "Visa: Canada is named on the Gambia Immigration Department's exemption list.\nFee: a Securiport security fee of USD 20 (D1,000) is payable in cash on arrival and again on departure at Banjul. Carry US dollars or dalasi.\nYellow fever: Gambia's government website says all visitors need a yellow fever vaccination card. The same page also says a certificate is required if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-19"
+    },
+    {
+      "passport": "DE",
+      "destination": "Saint Lucia",
+      "fields": {
+        "stay": "Up to 90 days",
+        "note": "No visa required. Saint Lucia's own 2018 list allows up to 90 days in any 180-day period; other guidance gives 6 weeks. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Namibia",
+      "fields": {
+        "stay": "Up to 90 days",
+        "note": "Visa: the old visa-free position is gone. Since 1 April 2025 New Zealanders must buy a visa on arrival, NAD 1,600 (about USD 90), or apply for an e-visa.\nStay: you are granted the days you ask for, capped at 90 in a calendar year.\nOut-of-date page: Namibia's own High Commission in London still lists New Zealand as visa-exempt. That page is stale, and the ministry's fact sheet overrides it.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Colombia",
+      "fields": {
+        "apply": "Not required — permit issued on arrival; the free Check-Mig form beforehand is mandatory",
+        "note": "The officer sets the actual number of days at the border — 90 is the ceiling, not a guarantee. The 180-day cap is per CALENDAR YEAR, not a rolling 365 days. The free Check-Mig online form is mandatory before every entry and every exit, between 72 hours and 1 hour before boarding. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "cost": "Entry fee payable on arrival"
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Angola",
+      "fields": {
+        "apply": "Not needed for tourism up to 30 days; other purposes in person at an Angolan embassy (business visas also online at smevisa.gov.ao)",
+        "note": "Processing usually takes up to four weeks (for non-tourism visas applied at an Angolan embassy). A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Colombia",
+      "fields": {
+        "note": "Visa-free for short stays. Check-Mig pre-registration at apps.migracioncolombia.gov.co/pre-registro between 72 and 1 hour before travel. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "ext_cost": "Extensions carry a fee"
+      },
+      "checked": "2026-12-17"
+    },
+    {
       "passport": "DE",
       "destination": "Namibia",
       "fields": {
-        "note": "Visa: required since 1 April 2025. Available on arrival or as an e-visa.\nPassport: must be valid at least 6 months beyond the trip, with at least 3 blank pages.\nUnder 18: travellers need a full unabridged birth certificate showing both parents' details, or an affidavit of consent if not travelling with both parents or legal guardians.",
+        "note": "Visa: required since 1 April 2025. Available on arrival or as an e-visa.\nPassport: must be valid at least 6 months beyond the trip, with at least 3 blank pages.\nUnder 18: travellers need a full unabridged birth certificate showing both parents' details, or an affidavit of consent if not travelling with both parents or legal guardians.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek), up to 90 days in a calendar year in total",
         "stay": "As requested at application, up to 90 days in a calendar year"
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
@@ -2305,6 +2387,15 @@
         "visa": "ev",
         "apply": "Online through Libya's E-Visa system with a registered Libyan tourism company as sponsor, or Libyan Embassy London · gov.uk/foreign-travel-advice/libya"
       }
+    },
+    {
+      "passport": "IE",
+      "destination": "Jordan",
+      "fields": {
+        "stay": "One month",
+        "note": "Visa issued on arrival. Passport must be valid at least 6 months from arrival. A Jordan Pass bought online before arrival, for a stay of at least 2 nights (3 days), waives the JOD 40 visa fee. Yellow fever: certificate needed only if you arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
@@ -2336,18 +2427,72 @@
       "destination": "Montserrat",
       "fields": {
         "stay": "Set by the immigration officer on entry, up to 6 months",
-        "note": "Visa: Canada is named on the Government of Montserrat immigration portal's list of countries that do not require a visa.\nETA: Montserrat sets its own policy. The UK ETA does not apply here.\nStay: the Immigration Act lets an immigration officer grant a permit to remain in Montserrat for such period not exceeding six months as may be specified in the permit."
+        "note": "Visa: Canada is named on the Government of Montserrat immigration portal's list of countries that do not require a visa.\nETA: Montserrat sets its own policy. The UK ETA does not apply here.\nStay: the Immigration Act lets an immigration officer grant a permit to remain in Montserrat for such period not exceeding six months as may be specified in the permit.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-11-25"
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Montserrat",
+      "fields": {
+        "stay": "Set by the immigration officer on entry, up to 6 months",
+        "note": "Southern two-thirds of the island is a permanent Volcanic Exclusion Zone (Soufrière Hills) — entry prohibited without a permit. Access via Antigua by ferry or helicopter. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Montserrat",
+      "fields": {
+        "stay": "Set by the immigration officer on entry, up to 6 months",
+        "note": "Southern two-thirds of the island is a permanent Volcanic Exclusion Zone (Soufrière Hills) — entry prohibited without a permit. Access via Antigua. Passport required. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Montserrat",
+      "fields": {
+        "stay": "Set by the immigration officer on entry, up to 6 months",
+        "note": "Southern two-thirds of the island is a permanent Volcanic Exclusion Zone (Soufrière Hills) — entry prohibited without a permit. Access via ferry or helicopter from Antigua. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
       "destination": "Montserrat",
       "fields": {
         "stay": "Set by the immigration officer on entry, up to 6 months",
-        "note": "New Zealand is on Montserrat's own visa-not-required list. Separately, every traveller must complete the online Immigration and Customs Form, available 72 hours before travel, and present the receipt on arrival — that is a declaration, not a visa. Montserrat's Immigration Act lets an immigration officer grant a visitor a permit to remain in Montserrat for such period not exceeding six months as may be specified in the permit."
+        "note": "New Zealand is on Montserrat's own visa-not-required list. Separately, every traveller must complete the online Immigration and Customs Form, available 72 hours before travel, and present the receipt on arrival — that is a declaration, not a visa. Montserrat's Immigration Act lets an immigration officer grant a visitor a permit to remain in Montserrat for such period not exceeding six months as may be specified in the permit. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-11-25"
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Montserrat",
+      "fields": {
+        "stay": "Set by the immigration officer on entry, up to 6 months",
+        "note": "Visa-free. The southern two-thirds of the island is a Volcanic Exclusion Zone needing a permit. Access is via Antigua by ferry or helicopter. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Montserrat",
+      "fields": {
+        "stay": "Set by the immigration officer on entry, up to 6 months",
+        "note": "Germany is on Montserrat's own visa-exempt list. The southern two-thirds of the island is a permanent Volcanic Exclusion Zone that needs a permit. Access is via Antigua by ferry or helicopter. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Montserrat",
+      "fields": {
+        "stay": "Set by the immigration officer on entry, up to 6 months",
+        "note": "Visa-exempt. The southern two-thirds of the island is a permanent Volcanic Exclusion Zone needing a permit. Access is via Antigua by ferry or helicopter. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
@@ -2355,8 +2500,46 @@
       "fields": {
         "stay": "30 days from arrival on the 30-day e-Tourist Visa; 1- and 5-year versions: up to 180 days per calendar year",
         "extension": "Not permitted — the 30-day e-Tourist Visa is non-extendable and non-convertible",
-        "ext_cost": "Not applicable"
-      }
+        "ext_cost": "Not applicable",
+        "note": "e-Tourist Visa required. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "India",
+      "fields": {
+        "stay": "30 days from arrival on the 30-day e-Tourist Visa; 1- and 5-year versions: up to 180 days per calendar year",
+        "note": "Visa: e-Visa entry only through designated airports and seaports.\nScam warning: apply only at indianvisaonline.gov.in, the official website. Other websites that offer to submit the application for you are not operated by the Government of India and may charge an additional fee.\nGood to know: South Korean passport holders can also get a visa on arrival.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "India",
+      "fields": {
+        "stay": "30 days from arrival on the 30-day e-Tourist Visa; 1- and 5-year versions: up to 180 days per calendar year",
+        "note": "e-Visa entry only through designated airports and seaports. Apply only at indianvisaonline.gov.in, the official website. Other websites that offer to submit the application for you are not operated by the Government of India and may charge an additional fee. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "India",
+      "fields": {
+        "stay": "30 days from arrival on the 30-day e-Tourist Visa; 1- and 5-year versions: up to 180 days per calendar year",
+        "note": "e-Visa entry only through designated airports and seaports. Apply only at indianvisaonline.gov.in, the official website. Other websites that offer to submit the application for you are not operated by the Government of India and may charge an additional fee. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "India",
+      "fields": {
+        "stay": "30 days from arrival on the 30-day e-Tourist Visa; 1- and 5-year versions: up to 180 days per calendar year",
+        "note": "e-Visa entry only through designated airports and seaports. Apply only at indianvisaonline.gov.in, the official website. Other websites that offer to submit the application for you are not operated by the Government of India and may charge an additional fee. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
