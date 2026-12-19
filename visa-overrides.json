@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:49:29Z",
+  "generated_at": "2026-12-19T09:50:11Z",
   "entries": [
     {
       "passport": "AU",
@@ -11772,36 +11772,46 @@
       "passport": "AU",
       "destination": "Wallis and Futuna",
       "fields": {
-        "stay": "3 months in any 6 months"
-      }
+        "stay": "3 months in any 6 months",
+        "note": "Visa-free but genuinely remote — one of the least-visited places on earth. Not in Schengen. Air access is a limited service from Nouméa and occasionally Fiji, so those territories' rules matter too. Very limited medical facilities; evacuation insurance strongly advised. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
       "destination": "Wallis and Futuna",
       "fields": {
-        "stay": "3 months in any 6 months"
-      }
+        "stay": "3 months in any 6 months",
+        "note": "Visa-free but genuinely remote — one of the least-visited places on earth. Not in Schengen. Air access is a limited service from Nouméa and occasionally Fiji. Very limited medical facilities; evacuation insurance strongly advised. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
       "destination": "French Polynesia",
       "fields": {
-        "stay": "90 days in any 6 months"
-      }
+        "stay": "90 days in any 6 months",
+        "note": "Visa-free. NOT in Schengen and not in the EU — its own visa rules. Tahiti (PPT) is the gateway to Bora Bora and the Marquesas, with direct flights from Los Angeles. Currency is the CFP franc (XPF), pegged to the euro. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
       "destination": "Ecuador",
       "fields": {
-        "stay": "90 days in a one-year period from first entry"
-      }
+        "stay": "90 days in a one-year period from first entry",
+        "note": "Germany does not appear on Ecuador's official list of nationalities required to present a visa (cancilleria.gob.ec), so Germans receive Ecuador's T-3 tourist category automatically and free on arrival, on the same general terms as AU/US/UK. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
       "destination": "Ecuador",
       "fields": {
-        "stay": "90 days in a one-year period from first entry"
-      }
+        "stay": "90 days in a one-year period from first entry",
+        "note": "Ireland does not appear on Ecuador's official list of nationalities required to present a visa (cancilleria.gob.ec), so Irish nationals receive Ecuador's T-3 tourist category automatically and free on arrival, on the same general terms as AU/US/UK. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
@@ -11866,15 +11876,18 @@
       "destination": "Solomon Islands",
       "fields": {
         "apply": "In advance by email: send a manual application form to immigration.visas@immigration.gov.sb while the eVisa portal is down; pay when in Solomon Islands through the Ministry of Finance",
-        "note": "Visitor visas must be applied for in advance and carry an official fee. The eVisa portal is currently down, so lodge manual applications by email. Have sufficient funds to support yourself. Work is not permitted."
-      }
+        "note": "Visitor visas must be applied for in advance and carry an official fee. The eVisa portal is currently down, so lodge manual applications by email. Have sufficient funds to support yourself. Work is not permitted. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
       "destination": "Solomon Islands",
       "fields": {
-        "apply": "In advance by email (immigration.visas@immigration.gov.sb) using the manual application forms while the eVisa portal at immigration.gov.sb is down, lodged from outside Solomon Islands"
-      }
+        "apply": "In advance by email (immigration.visas@immigration.gov.sb) using the manual application forms while the eVisa portal at immigration.gov.sb is down, lodged from outside Solomon Islands",
+        "note": "The India–Solomon Islands mutual visa exemption covers Official, Diplomatic and Ordinary passports: no fee, up to 90 days, single entry, no work. Carry a sponsor support letter, passport biopage copy, return ticket copy and a cover letter explaining the purpose of travel. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
@@ -12095,29 +12108,33 @@
       "passport": "DE",
       "destination": "Mauritius",
       "fields": {
-        "note": "No visa required — European Union member states are named directly on Mauritius' official exempt list. Bring a return ticket, adequate funds and confirmed accommodation, and complete the Mauritius All-in-One Travel Digital Form before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
-      }
+        "note": "No visa required — European Union member states are named directly on Mauritius' official exempt list. Bring a return ticket, adequate funds and confirmed accommodation, and complete the Mauritius All-in-One Travel Digital Form before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
       "destination": "Mauritius",
       "fields": {
-        "note": "No visa required — European Union member states are named directly on Mauritius' official exempt list. Bring a return ticket, adequate funds and confirmed accommodation, and complete the Mauritius All-in-One Travel Digital Form before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
-      }
+        "note": "No visa required — European Union member states are named directly on Mauritius' official exempt list. Bring a return ticket, adequate funds and confirmed accommodation, and complete the Mauritius All-in-One Travel Digital Form before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
       "destination": "Mauritius",
       "fields": {
-        "note": "No visa required — European Union member states are named directly on Mauritius' official exempt list. Bring a return ticket, adequate funds and confirmed accommodation, and complete the Mauritius All-in-One Travel Digital Form before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
-      }
+        "note": "No visa required — European Union member states are named directly on Mauritius' official exempt list. Bring a return ticket, adequate funds and confirmed accommodation, and complete the Mauritius All-in-One Travel Digital Form before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
       "destination": "Mauritius",
       "fields": {
-        "note": "No visa — Mauritius issues visas and extensions of stay free of charge. Tourist time caps at six months in a calendar year, granted case by case. Bring a return ticket, adequate funds and a confirmed accommodation booking, and complete the online arrival form. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
-      }
+        "note": "No visa — Mauritius issues visas and extensions of stay free of charge. Tourist time caps at six months in a calendar year, granted case by case. Bring a return ticket, adequate funds and a confirmed accommodation booking, and complete the online arrival form. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
@@ -12291,22 +12308,25 @@
       "passport": "DE",
       "destination": "Saudi Arabia",
       "fields": {
-        "note": "Apply for the tourist eVisa online before travel, or get a visa on arrival. Passport must be valid at least 6 months at entry or when applying; temporary passports are not accepted. Non-Muslims may not enter the Holy Mosque in Makkah or the Prophet's Mosque in Madinah.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda, South Sudan and Kenya, including anyone who stayed in one of them in the 21 days before arriving. Entry is also barred for anyone who stayed in any other country with an active Ebola outbreak in those 21 days. The Ministry of Health announced the DR Congo, Uganda and South Sudan measures on 25 June 2026 and the state news agency SPA reported the Kenya measures on 30 October 2026. No end date has been given."
-      }
+        "note": "Apply for the tourist eVisa online before travel, or get a visa on arrival. Passport must be valid at least 6 months at entry or when applying; temporary passports are not accepted. Non-Muslims may not enter the Holy Mosque in Makkah or the Prophet's Mosque in Madinah. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. Hajj and Umrah pilgrims and seasonal workers need a meningococcal (quadrivalent) vaccination certificate to enter Saudi Arabia.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda, South Sudan and Kenya, including anyone who stayed in one of them in the 21 days before arriving. Entry is also barred for anyone who stayed in any other country with an active Ebola outbreak in those 21 days. The Ministry of Health announced the DR Congo, Uganda and South Sudan measures on 25 June 2026 and the state news agency SPA reported the Kenya measures on 30 October 2026. No end date has been given."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
       "destination": "Saudi Arabia",
       "fields": {
-        "note": "The 90-day stay is a one-time total for the eVisa's 1-year validity and does not reset on re-entry. Overstaying is fined SAR 100 per day. Tourism only — business or work needs a different visa. Non-Muslims may not enter the Holy Mosque in Makkah or the Prophet's Mosque in Madinah.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda, South Sudan and Kenya, including anyone who stayed in one of them in the 21 days before arriving. Entry is also barred for anyone who stayed in any other country with an active Ebola outbreak in those 21 days. The Ministry of Health announced the DR Congo, Uganda and South Sudan measures on 25 June 2026 and the state news agency SPA reported the Kenya measures on 30 October 2026. No end date has been given."
-      }
+        "note": "The 90-day stay is a one-time total for the eVisa's 1-year validity and does not reset on re-entry. Overstaying is fined SAR 100 per day. Tourism only — business or work needs a different visa. Non-Muslims may not enter the Holy Mosque in Makkah or the Prophet's Mosque in Madinah. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. Hajj and Umrah pilgrims and seasonal workers need a meningococcal (quadrivalent) vaccination certificate to enter Saudi Arabia.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda, South Sudan and Kenya, including anyone who stayed in one of them in the 21 days before arriving. Entry is also barred for anyone who stayed in any other country with an active Ebola outbreak in those 21 days. The Ministry of Health announced the DR Congo, Uganda and South Sudan measures on 25 June 2026 and the state news agency SPA reported the Kenya measures on 30 October 2026. No end date has been given."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
       "destination": "Saudi Arabia",
       "fields": {
-        "note": "New Zealand is on the eligible list for the tourist e-visa. Saudi Arabia also says eligible tourists may obtain the visa on arrival, but the e-visa is the route to plan on rather than counting on the counter. The visa covers tourism, events, family visits, leisure and Umrah, but not Hajj.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda, South Sudan and Kenya, including anyone who stayed in one of them in the 21 days before arriving. Entry is also barred for anyone who stayed in any other country with an active Ebola outbreak in those 21 days. The Ministry of Health announced the DR Congo, Uganda and South Sudan measures on 25 June 2026 and the state news agency SPA reported the Kenya measures on 30 October 2026. No end date has been given."
-      }
+        "note": "New Zealand is on the eligible list for the tourist e-visa. Saudi Arabia also says eligible tourists may obtain the visa on arrival, but the e-visa is the route to plan on rather than counting on the counter. The visa covers tourism, events, family visits, leisure and Umrah, but not Hajj. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. Hajj and Umrah pilgrims and seasonal workers need a meningococcal (quadrivalent) vaccination certificate to enter Saudi Arabia.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda, South Sudan and Kenya, including anyone who stayed in one of them in the 21 days before arriving. Entry is also barred for anyone who stayed in any other country with an active Ebola outbreak in those 21 days. The Ministry of Health announced the DR Congo, Uganda and South Sudan measures on 25 June 2026 and the state news agency SPA reported the Kenya measures on 30 October 2026. No end date has been given."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
@@ -12326,29 +12346,33 @@
       "passport": "DE",
       "destination": "Thailand",
       "fields": {
-        "note": "Germany is on Thailand's 30-day tourist visa-exemption list, which covers 54 countries and territories from 15 September 2026, after the 60-day scheme was revoked. TDAC (free, mandatory) is separate from the visa exemption.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced the quarantine on 27 May 2026 and its guidelines of 29 May 2026 say these travellers must enter through Suvarnabhumi Airport only. No end date has been given, and we found no official notice lifting either country."
-      }
+        "note": "Germany is on Thailand's 30-day tourist visa-exemption list, which covers 54 countries and territories from 15 September 2026, after the 60-day scheme was revoked. TDAC (free, mandatory) is separate from the visa exemption. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced the quarantine on 27 May 2026 and its guidelines of 29 May 2026 say these travellers must enter through Suvarnabhumi Airport only. No end date has been given, and we found no official notice lifting either country."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
       "destination": "Thailand",
       "fields": {
-        "note": "Ireland is on Thailand's 30-day tourist visa-exemption list, which covers 54 countries and territories from 15 September 2026, after the 60-day scheme was revoked. TDAC (free, mandatory) is separate from the visa exemption.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced the quarantine on 27 May 2026 and its guidelines of 29 May 2026 say these travellers must enter through Suvarnabhumi Airport only. No end date has been given, and we found no official notice lifting either country."
-      }
+        "note": "Ireland is on Thailand's 30-day tourist visa-exemption list, which covers 54 countries and territories from 15 September 2026, after the 60-day scheme was revoked. TDAC (free, mandatory) is separate from the visa exemption. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced the quarantine on 27 May 2026 and its guidelines of 29 May 2026 say these travellers must enter through Suvarnabhumi Airport only. No end date has been given, and we found no official notice lifting either country."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
       "destination": "Thailand",
       "fields": {
-        "note": "South Korea (\"Korea (ROK)\") has its own bilateral visa-exemption agreement with Thailand for up to 90 days, separate from the general exemption lists (whose old 93-country, 60-day version was in any case revoked). TDAC (free, mandatory) is separate from the visa exemption.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced the quarantine on 27 May 2026 and its guidelines of 29 May 2026 say these travellers must enter through Suvarnabhumi Airport only. No end date has been given, and we found no official notice lifting either country."
-      }
+        "note": "South Korea (\"Korea (ROK)\") has its own bilateral visa-exemption agreement with Thailand for up to 90 days, separate from the general exemption lists (whose old 93-country, 60-day version was in any case revoked). TDAC (free, mandatory) is separate from the visa exemption. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced the quarantine on 27 May 2026 and its guidelines of 29 May 2026 say these travellers must enter through Suvarnabhumi Airport only. No end date has been given, and we found no official notice lifting either country."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
       "destination": "Thailand",
       "fields": {
-        "note": "The Netherlands is on Thailand's 30-day tourist visa-exemption list, which covers 54 countries and territories from 15 September 2026, after the 60-day scheme was revoked. TDAC (free, mandatory) is separate from the visa exemption.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced the quarantine on 27 May 2026 and its guidelines of 29 May 2026 say these travellers must enter through Suvarnabhumi Airport only. No end date has been given, and we found no official notice lifting either country."
-      }
+        "note": "The Netherlands is on Thailand's 30-day tourist visa-exemption list, which covers 54 countries and territories from 15 September 2026, after the 60-day scheme was revoked. TDAC (free, mandatory) is separate from the visa exemption. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced the quarantine on 27 May 2026 and its guidelines of 29 May 2026 say these travellers must enter through Suvarnabhumi Airport only. No end date has been given, and we found no official notice lifting either country."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
@@ -12361,36 +12385,41 @@
       "passport": "DE",
       "destination": "United Arab Emirates",
       "fields": {
-        "note": "Visa-free for tourism, business or visits with a valid biometric passport. No work, paid or unpaid. The UAE only admits passports recording sex as 'M' or 'F', with a complete birth date and both a first and last name.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
-      }
+        "note": "Visa-free for tourism, business or visits with a valid biometric passport. No work, paid or unpaid. The UAE only admits passports recording sex as 'M' or 'F', with a complete birth date and both a first and last name. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
       "destination": "United Arab Emirates",
       "fields": {
-        "note": "Passport must be valid at least 6 months (3 months if you hold a UAE residence permit). Non-resident Irish temporary passports are not valid for entry. Overstay, unpaid debt or an active legal matter can prevent departure.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
-      }
+        "note": "Passport must be valid at least 6 months (3 months if you hold a UAE residence permit). Non-resident Irish temporary passports are not valid for entry. Overstay, unpaid debt or an active legal matter can prevent departure. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
       "destination": "United Arab Emirates",
       "fields": {
-        "note": "Visa-free for 90 days under a Korea–UAE agreement. The 90-in-180 rule is strictly enforced — short trips to neighbouring countries no longer reset the clock. For a longer stay, get a purpose-matched visa in advance.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
-      }
+        "note": "Visa-free for 90 days under a Korea–UAE agreement. The 90-in-180 rule is strictly enforced — short trips to neighbouring countries no longer reset the clock. For a longer stay, get a purpose-matched visa in advance. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
       "destination": "United Arab Emirates",
       "fields": {
-        "note": "Dutch passport holders don't need a visa for the UAE — a free visa stamp valid for 90 days is applied on arrival. The UAE will refuse entry if the passport records sex as 'X', has an incomplete birth date, or lists only a first or last name (not both).\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
-      }
+        "note": "Dutch passport holders don't need a visa for the UAE — a free visa stamp valid for 90 days is applied on arrival. The UAE will refuse entry if the passport records sex as 'X', has an incomplete birth date, or lists only a first or last name (not both). Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
       "destination": "United Arab Emirates",
       "fields": {
-        "note": "Free visa on arrival for UK citizens.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
-      }
+        "note": "Free visa on arrival for UK citizens. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
@@ -12475,6 +12504,22 @@
       "fields": {
         "note": "A free visa waiver is stamped in on arrival — no application. Passport valid 6+ months and a return or onward ticket required. If you stay longer than 30 days, you must buy health insurance from a Qatari Ministry of Public Health-approved provider. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
       }
+    },
+    {
+      "passport": "CA",
+      "destination": "Albania",
+      "fields": {
+        "note": "Passport must be valid at least 3 months beyond departure and issued within the last 10 years. Staying beyond 90 days needs a residence permit. Yellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Albania",
+      "fields": {
+        "note": "Visa-free for up to 90 days. Longer stays need a long-stay visa before travel or a residence permit applied for within 30 days of arrival. Passport valid at least 3 months on entry. Yellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     }
   ],
   "destinations": [
