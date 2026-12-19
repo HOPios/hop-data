@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:47:26Z",
+  "generated_at": "2026-12-19T09:48:06Z",
   "entries": [
     {
       "passport": "AU",
@@ -10435,9 +10435,9 @@
       "destination": "Brunei",
       "fields": {
         "cost": "BND20.00 / BND30.00 (Single or Multiple Entry Visa)",
-        "note": "30-day visa issued on arrival — Brunei's own country table puts Australian passports in the visa-on-arrival category. A Brunei e-Arrival Card is offered online. Not verified — whether it is compulsory, and the 3-day window."
+        "note": "30-day visa issued on arrival — Brunei's own country table puts Australian passports in the visa-on-arrival category. A Brunei e-Arrival Card is offered online. Not verified — whether it is compulsory, and the 3-day window. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
@@ -10468,9 +10468,10 @@
       "destination": "Saint Kitts and Nevis",
       "fields": {
         "stay": "Set by Immigration on arrival; the maximum stay is initially one month (the eTA is valid for travel within 90 days of issue, not a stay grant)",
-        "note": "No visa needed, but not plain visa-free: the eTA launched 26 May 2025 applies to visa-free travellers — obtain it at knatravelform.kn before entry. It is valid 90 days from ISSUE, so don't apply too early.",
+        "note": "No visa needed, but not plain visa-free: the eTA launched 26 May 2025 applies to visa-free travellers — obtain it at knatravelform.kn before entry. It is valid 90 days from ISSUE, so don't apply too early. Yellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk.",
         "apply": "https://www.knatravelform.kn"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
@@ -10483,10 +10484,10 @@
       "passport": "DE",
       "destination": "Suriname",
       "fields": {
-        "note": "Tourists need the online Entry Fee; other purposes need an e-visa. Passport must be valid 6+ months. Print and carry the approval. The entry form can only be filed from 7 days before departure.",
+        "note": "Tourists need the online Entry Fee; other purposes need an e-visa. Passport must be valid 6+ months. Print and carry the approval. The entry form can only be filed from 7 days before departure. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "stay": "Up to 90 days"
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
@@ -10509,8 +10510,10 @@
       "passport": "IE",
       "destination": "North Korea",
       "fields": {
-        "stay": "Not verified — no stay length published. Irish visitors usually travel as part of an organised tour."
-      }
+        "stay": "Not verified — no stay length published. Irish visitors usually travel as part of an organised tour.",
+        "note": "Visa required. Tourists can normally only visit as part of an organised tour. Yellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
@@ -10528,23 +10531,27 @@
       "fields": {
         "stay": "3 months, single entry (visa valid for 3 months)",
         "apply": "By email to immigration.visas@immigration.gov.sb (manual form) while the eVisa portal is down",
-        "note": "The EU mutual-visa agreement text on the immigration site covers all EU member states except Ireland, so Irish passport holders apply for the visitor visa in advance. The eVisa portal is currently down, so lodge manual applications by email. Show a return or onward ticket and sufficient funds. Work is not permitted."
-      }
+        "note": "The EU mutual-visa agreement text on the immigration site covers all EU member states except Ireland, so Irish passport holders apply for the visitor visa in advance. The eVisa portal is currently down, so lodge manual applications by email. Show a return or onward ticket and sufficient funds. Work is not permitted. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
       "destination": "Bangladesh",
       "fields": {
-        "stay": "Multiple-entry tourist visa (valid up to 1 year): stay limited to 90 days in one stretch. Short-term visa: double entry, up to 3 months."
+        "stay": "Multiple-entry tourist visa (valid up to 1 year): stay limited to 90 days in one stretch. Short-term visa: double entry, up to 3 months.",
+        "note": "Visa required, handled by Bangladesh's missions in India under a separate bilateral arrangement, not the e-visa or on-arrival systems. No visa fee for Indian citizens. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
       "destination": "China",
       "fields": {
-        "cost": "Rs2900 (single entry), Rs4400 (double entry), Rs5900 (six-month multiple entry) or Rs8800 (12 months or above multiple entry)"
-      }
+        "cost": "Rs2900 (single entry), Rs4400 (double entry), Rs5900 (six-month multiple entry) or Rs8800 (12 months or above multiple entry)",
+        "note": "Regular visa required in advance, typically an L (tourist) visa; India is not on China's visa-exemption list. Length of stay is set case by case by the consulate. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
@@ -10576,8 +10583,10 @@
       "passport": "IN",
       "destination": "Suriname",
       "fields": {
-        "cost": "Not verified — no e-Visa fee is given on the official pages read; the USD 50 or EUR 50 (plus USD 8 or EUR 8) price is the Entry Fee, which Indian passports cannot use"
-      }
+        "cost": "Not verified — no e-Visa fee is given on the official pages read; the USD 50 or EUR 50 (plus USD 8 or EUR 8) price is the Entry Fee, which Indian passports cannot use",
+        "note": "India is on Suriname's visa-required list and cannot use the Entry Fee route. Apply for an e-Visa online via VFS Global; processing takes up to 72 hours, so apply well ahead. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
@@ -10586,8 +10595,9 @@
         "extension": "Possible — SAIME, with onward ticket; the 90-day stay can be extended by an equal period at the Interior Ministry's discretion",
         "stay": "Up to 90 days",
         "cost": "Not verified — the Barcelona consulate lists a €50 consular fee; none published for Indian applicants",
-        "note": "A Tourist Visa (T) is required in advance, with the standard nine-document checklist. The Barcelona consulate asks for a passport valid at least 6 months; not published for Indian applicants."
-      }
+        "note": "A Tourist Visa (T) is required in advance, with the standard nine-document checklist. The Barcelona consulate asks for a passport valid at least 6 months; not published for Indian applicants. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
@@ -10644,9 +10654,9 @@
       "fields": {
         "stay": "Tourist card: single entry, a trip of up to 90 days, extendable by 90 more days with immigration (DIIE)",
         "ext_cost": "Not verified — no official fee published for the 90-day extension",
-        "note": "US citizens need OFAC-compliant reason — no pure tourism allowed.\nEntry form: Complete the digital form at dviajeros.mitrans.gob.cu; you get a QR code to show on entry.\nInsurance: Cuba requires travel insurance with medical cover."
+        "note": "US citizens need OFAC-compliant reason — no pure tourism allowed.\nEntry form: Complete the digital form at dviajeros.mitrans.gob.cu; you get a QR code to show on entry.\nInsurance: Cuba requires travel insurance with medical cover.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
@@ -10660,9 +10670,9 @@
       "passport": "US",
       "destination": "Niue",
       "fields": {
-        "note": "Visa-free, but pre-booked accommodation is strictly enforced — you will not be allowed to board without it. Air New Zealand from Auckland is the only air link (twice weekly until 19 October 2026, then once a week), so you will transit New Zealand and need an NZeTA. Exceptional diving and whale watching."
+        "note": "Visa-free, but pre-booked accommodation is strictly enforced — you will not be allowed to board without it. Air New Zealand from Auckland is the only air link (twice weekly until 19 October 2026, then once a week), so you will transit New Zealand and need an NZeTA. Exceptional diving and whale watching. Yellow fever: certificate needed only if you are aged over 9 months and arrive from a country with yellow fever risk."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
@@ -10689,9 +10699,9 @@
       "fields": {
         "extension": "One 30-day extension after the 90 days, in justified cases, from the Instituto Nacional de Migración",
         "ext_cost": "$20 per month",
-        "note": "CA-4 zone — the officer writes the days granted into your stamp, and 90 is not guaranteed; in justified cases one 30-day extension can be granted after the 90 days, at $20 a month. Land entry costs USD 3 (or lempira equivalent); air entry is free."
+        "note": "CA-4 zone — the officer writes the days granted into your stamp, and 90 is not guaranteed; in justified cases one 30-day extension can be granted after the 90 days, at $20 a month. Land entry costs USD 3 (or lempira equivalent); air entry is free. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
@@ -10736,8 +10746,10 @@
       "passport": "IN",
       "destination": "Antigua and Barbuda",
       "fields": {
-        "extension": "Possible — further periods not exceeding six months, upon application to the Chief Immigration Officer"
-      }
+        "extension": "Possible — further periods not exceeding six months, upon application to the Chief Immigration Officer",
+        "note": "Electronic Entry Visa (EEV) required in advance. Holders of a valid US, Canadian, UK or Schengen visa or permanent-resident card can instead get a Visa on Arrival (USD 100, single entry, up to 30 days, not extendable). Passport valid at least 6 months from arrival. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
@@ -10752,9 +10764,10 @@
       "destination": "Honduras",
       "fields": {
         "cost": "$30 single entry; $60 multiple entry (valid 1 year, only after a single-entry visa)",
-        "stay": "Up to 90 days"
+        "stay": "Up to 90 days",
+        "note": "Consular visa required in advance. Passport must be valid at least 6 months from arrival. Diplomatic and official passports are visa-exempt; ordinary passports are not. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
@@ -10772,8 +10785,9 @@
       "destination": "Jordan",
       "fields": {
         "cost": "JOD 40 (waived with a Jordan Pass if you spend 3 or more consecutive nights in Jordan and qualify for a visa on arrival)",
-        "note": "Visa on arrival (JOD 40) or e-visa in advance. Indians get a visa on arrival only via a tour operator or with a valid GCC residency or Schengen, UK or US visa; otherwise get a visa before arrival. Passport valid 6+ months from arrival. If you qualify for a visa on arrival, the Jordan Pass waives the visa fee if you spend 3 or more consecutive nights in Jordan."
-      }
+        "note": "Visa on arrival (JOD 40) or e-visa in advance. Indians get a visa on arrival only via a tour operator or with a valid GCC residency or Schengen, UK or US visa; otherwise get a visa before arrival. Passport valid 6+ months from arrival. If you qualify for a visa on arrival, the Jordan Pass waives the visa fee if you spend 3 or more consecutive nights in Jordan. Yellow fever: certificate needed only if you arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
@@ -10791,10 +10805,10 @@
         "stay": "90 days",
         "extension": "One 30-day extension after the 90 days, in justified cases, from the Dirección General de Migración y Extranjería",
         "ext_cost": "$20 per month",
-        "note": "Visa: New Zealand ordinary passports are listed as exempt (Exento A), so no visa is needed to enter Honduras.\nStay: Tourists get 90 days, and one 30-day extension may be granted in justified cases.",
+        "note": "Visa: New Zealand ordinary passports are listed as exempt (Exento A), so no visa is needed to enter Honduras.\nStay: Tourists get 90 days, and one 30-day extension may be granted in justified cases.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "apply": "Not required — visa-free"
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -10810,8 +10824,9 @@
       "passport": "NZ",
       "destination": "Jordan",
       "fields": {
-        "note": "New Zealand is not on Jordan's restricted list, so a visa is issued at the airport or border. The Jordan Pass waives the visa fee if you're spending 3 or more consecutive nights in Jordan."
-      }
+        "note": "New Zealand is not on Jordan's restricted list, so a visa is issued at the airport or border. The Jordan Pass waives the visa fee if you're spending 3 or more consecutive nights in Jordan. Yellow fever: certificate needed only if you arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
@@ -10835,9 +10850,9 @@
       "passport": "AU",
       "destination": "Suriname",
       "fields": {
-        "note": "NOT plain visa-free: Australians must buy Suriname's Entry Fee voucher online before departure and show it at check-in — airlines have checked it before boarding since 15 January 2024. Australia is not on the 21-country visa-required list and not CARICOM-exempt.\nEntry form: Entry Fee travellers must also fill in the ICF form at icf.sr."
+        "note": "NOT plain visa-free: Australians must buy Suriname's Entry Fee voucher online before departure and show it at check-in — airlines have checked it before boarding since 15 January 2024. Australia is not on the 21-country visa-required list and not CARICOM-exempt.\nEntry form: Entry Fee travellers must also fill in the ICF form at icf.sr.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
@@ -10861,9 +10876,9 @@
       "passport": "NL",
       "destination": "Cambodia",
       "fields": {
-        "note": "Standard e-Visa (Visa T) route — the same online application and terms apply regardless of nationality.\nEntry form: If you fly to Cambodia, fill in the e-Arrival Card on the Cambodian government website before you travel. It cannot be filled in earlier than 7 days before arrival."
+        "note": "Standard e-Visa (Visa T) route — the same online application and terms apply regardless of nationality.\nEntry form: If you fly to Cambodia, fill in the e-Arrival Card on the Cambodian government website before you travel. It cannot be filled in earlier than 7 days before arrival.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -10904,9 +10919,9 @@
       "fields": {
         "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek), up to 90 days in a calendar year in total",
         "apply": "Online e-visa, obtained before travelling to Namibia",
-        "note": "E-visa required. Passport valid 6+ months beyond arrival with at least 3 blank pages. Travellers under 18 need a full birth certificate or affidavit of consent. Indian nationals cannot apply for a visa on arrival: get the e-visa before travelling."
+        "note": "E-visa required. Passport valid 6+ months beyond arrival with at least 3 blank pages. Travellers under 18 need a full birth certificate or affidavit of consent. Indian nationals cannot apply for a visa on arrival: get the e-visa before travelling. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
@@ -10919,8 +10934,9 @@
       "passport": "IN",
       "destination": "Saint Martin",
       "fields": {
-        "note": "Saint-Martin is outside Schengen, so Indian nationals need a separate French overseas short-stay visa. You do not need this visa if you have a residence permit or a valid D-type long-stay visa issued by a French authority or another Schengen country. Other exemptions cover diplomatic passports, holders of a French multi-entry visa valid 6 months to 5 years, and cruise passengers on a port call of 24 hours or less."
-      }
+        "note": "Saint-Martin is outside Schengen, so Indian nationals need a separate French overseas short-stay visa. You do not need this visa if you have a residence permit or a valid D-type long-stay visa issued by a French authority or another Schengen country. Other exemptions cover diplomatic passports, holders of a French multi-entry visa valid 6 months to 5 years, and cruise passengers on a port call of 24 hours or less. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
@@ -10942,9 +10958,10 @@
       "destination": "Namibia",
       "fields": {
         "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek), up to 90 days in a calendar year in total",
-        "stay": "As requested at application, up to 90 days in a calendar year"
+        "stay": "As requested at application, up to 90 days in a calendar year",
+        "note": "Visa required since 1 April 2025. Passport valid at least 6 months beyond arrival with at least 3 blank pages. Under-18s need a full, unabridged birth certificate showing both parents, or an affidavit of consent. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
@@ -10985,9 +11002,9 @@
       "passport": "KR",
       "destination": "Cambodia",
       "fields": {
-        "note": "Standard e-Visa (Visa T) route — the same online application and terms apply regardless of nationality.\nEntry form: All arrivals must complete Cambodia's e-Arrival declaration in advance, at arrival.gov.kh or the Cambodia e-Arrival app. It can be filed from 7 days before arrival. If the online form fails, it can be filed after landing."
+        "note": "Standard e-Visa (Visa T) route — the same online application and terms apply regardless of nationality.\nEntry form: All arrivals must complete Cambodia's e-Arrival declaration in advance, at arrival.gov.kh or the Cambodia e-Arrival app. It can be filed from 7 days before arrival. If the online form fails, it can be filed after landing.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -11051,9 +11068,10 @@
       "destination": "Grenada",
       "fields": {
         "stay": "As granted on entry — for example 14, 30, 60 or 90 days, or 6 months",
-        "ext_cost": "XCD 75 per month"
+        "ext_cost": "XCD 75 per month",
+        "note": "No visa required. Stay is set at officer discretion, 14 days to 6 months. Passport must be valid at least 6 months; passport cards cannot be used. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
@@ -11067,8 +11085,10 @@
       "passport": "IN",
       "destination": "Albania",
       "fields": {
-        "stay": "Up to 90 days in any 180-day period"
-      }
+        "stay": "Up to 90 days in any 180-day period",
+        "note": "E-visa required. Apply online at e-visa.al; paper applications go to the Albanian embassy in Beijing, Abu Dhabi or Istanbul (none in India). Passport valid at least 3 months beyond the visa, with 2 blank pages. Yellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
