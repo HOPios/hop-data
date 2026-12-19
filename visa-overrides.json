@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:42:32Z",
+  "generated_at": "2026-12-19T09:43:20Z",
   "entries": [
     {
       "passport": "AU",
@@ -4023,17 +4023,19 @@
       "passport": "NL",
       "destination": "Pakistan",
       "fields": {
-        "stay": "Three months validity and stay, double entry; extendable to a maximum of six months including the initial period"
+        "stay": "Three months validity and stay, double entry; extendable to a maximum of six months including the initial period",
+        "note": "Visa required — apply online at visa.nadra.gov.pk or through the Pakistani embassy in The Hague. Travel outside major cities needs a separate permit (NOC). Visa-free entry by bilateral agreement covers diplomatic passports only, not ordinary ones. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-11-13"
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
       "destination": "Pakistan",
       "fields": {
         "stay": "Up to three months, double entry; extendable to a maximum of six months including the initial period",
-        "note": "Apply online in advance. New Zealand also appears on Pakistan's visa-on-arrival list, but that route should not be relied on — the same official pages read inconsistently and there is unconfirmed reporting that an on-arrival scheme was suspended. There is no visa-free entry. Applicants from 175 countries would be able to apply E-Visa, which will be augmented with Electronic Travel Authorization (ETA)"
-      }
+        "note": "Apply online in advance. New Zealand also appears on Pakistan's visa-on-arrival list, but that route should not be relied on — the same official pages read inconsistently and there is unconfirmed reporting that an on-arrival scheme was suspended. There is no visa-free entry. Applicants from 175 countries would be able to apply E-Visa, which will be augmented with Electronic Travel Authorization (ETA)\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -4126,8 +4128,9 @@
       "destination": "Saudi Arabia",
       "fields": {
         "visa": "vr",
-        "note": "Visa on arrival: Indian nationals holding valid US, Schengen and UK visas (either Business or Tourist visa) and having travelled on such a visa at least once are eligible. The visa stamp should be clearly visible. A digital stamp will not be accepted.\nWithout one: apply for a conventional visa through a Saudi diplomatic mission.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda, South Sudan and Kenya, including anyone who stayed in one of them in the 21 days before arriving. Entry is also barred for anyone who stayed in any other country with an active Ebola outbreak in those 21 days. The Ministry of Health announced the DR Congo, Uganda and South Sudan measures on 25 June 2026 and the state news agency SPA reported the Kenya measures on 30 October 2026. No end date has been given."
-      }
+        "note": "Visa on arrival: Indian nationals holding valid US, Schengen and UK visas (either Business or Tourist visa) and having travelled on such a visa at least once are eligible. The visa stamp should be clearly visible. A digital stamp will not be accepted.\nWithout one: apply for a conventional visa through a Saudi diplomatic mission.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nHajj and Umrah pilgrims and seasonal workers need a meningococcal (quadrivalent) vaccination certificate to enter Saudi Arabia.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda, South Sudan and Kenya, including anyone who stayed in one of them in the 21 days before arriving. Entry is also barred for anyone who stayed in any other country with an active Ebola outbreak in those 21 days. The Ministry of Health announced the DR Congo, Uganda and South Sudan measures on 25 June 2026 and the state news agency SPA reported the Kenya measures on 30 October 2026. No end date has been given."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
@@ -4144,8 +4147,9 @@
         "visa": "ev",
         "stay": "2 weeks, 1 month or 90 days, depending on the visa you choose",
         "apply": "Online at evisa.gov.bh (\"Apply now\" on the official eligibility form); a visa on arrival is also listed (see the note)",
-        "note": "Online visas: the official eligibility form for Indian passports (general visit) lists these Visit Visas: 2 weeks single entry (stay 2 weeks), 3 months multiple entry (stay 1 month) and one year multiple entry (stay 90 days).\nVisa on arrival: also listed, with conditions that apply to every visa: 2 weeks single entry at the arrival counter, or 3 months multiple entry (stay 1 month) through Bahrain.bh.\nWho qualifies: India's foreign ministry says visa on arrival is for Indian nationals holding a valid UAE, UK, US, Saudi (not Hajj/Umrah) or Schengen visit visa, or a US Green Card.\nEbola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda)."
-      }
+        "note": "Online visas: the official eligibility form for Indian passports (general visit) lists these Visit Visas: 2 weeks single entry (stay 2 weeks), 3 months multiple entry (stay 1 month) and one year multiple entry (stay 90 days).\nVisa on arrival: also listed, with conditions that apply to every visa: 2 weeks single entry at the arrival counter, or 3 months multiple entry (stay 1 month) through Bahrain.bh.\nWho qualifies: India's foreign ministry says visa on arrival is for Indian nationals holding a valid UAE, UK, US, Saudi (not Hajj/Umrah) or Schengen visit visa, or a US Green Card.\nEbola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda).\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
@@ -4160,15 +4164,17 @@
       "passport": "AU",
       "destination": "Cambodia",
       "fields": {
-        "note": "Don't overstay. You can apply for an e-visa online or get a tourist visa on arrival. These are valid for 30 days."
-      }
+        "note": "Don't overstay. You can apply for an e-visa online or get a tourist visa on arrival. These are valid for 30 days. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
       "destination": "Saudi Arabia",
       "fields": {
-        "note": "You can apply for a tourist visa online or on arrival.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda, South Sudan and Kenya, including anyone who stayed in one of them in the 21 days before arriving. Entry is also barred for anyone who stayed in any other country with an active Ebola outbreak in those 21 days. The Ministry of Health announced the DR Congo, Uganda and South Sudan measures on 25 June 2026 and the state news agency SPA reported the Kenya measures on 30 October 2026. No end date has been given."
-      }
+        "note": "You can apply for a tourist visa online or on arrival. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. Hajj and Umrah pilgrims and seasonal workers need a meningococcal (quadrivalent) vaccination certificate to enter Saudi Arabia.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda, South Sudan and Kenya, including anyone who stayed in one of them in the 21 days before arriving. Entry is also barred for anyone who stayed in any other country with an active Ebola outbreak in those 21 days. The Ministry of Health announced the DR Congo, Uganda and South Sudan measures on 25 June 2026 and the state news agency SPA reported the Kenya measures on 30 October 2026. No end date has been given."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -5559,7 +5565,7 @@
       "passport": "UK",
       "destination": "Guinea",
       "fields": {
-        "note": "eVisa available (paf-guinee.com) — 90 days, ~€80. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over. Military junta in power since 2021. Protests and roadblocks possible. Ebola historic risk — current status check TravelHealthPro."
+        "note": "eVisa available (paf-guinee.com) — 90 days, ~€80. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over. Military junta in power since 2021. Protests and roadblocks possible. Historic Ebola risk — check TravelHealthPro for current status."
       }
     },
     {
@@ -5681,24 +5687,26 @@
       "passport": "AU",
       "destination": "Gambia",
       "fields": {
-        "note": "Visa: visa-free under the Immigration Department's exemption rules.\nFee: a Securiport security fee of USD 20 (D1,000), payable in cash on arrival and again on departure at Banjul. Carry dollars or dalasi.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
-      }
+        "note": "Visa: visa-free under the Immigration Department's exemption rules.\nFee: a Securiport security fee of USD 20 (D1,000), payable in cash on arrival and again on departure at Banjul. Carry dollars or dalasi.\nYellow fever: Gambia's government website says all visitors need a yellow fever vaccination card. The same page also says a certificate is required if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-19"
     },
     {
       "passport": "NZ",
       "destination": "Gambia",
       "fields": {
-        "note": "Visa: A visa is needed, obtainable on arrival, per the Gambia Immigration Department's own nationality list.\nFee: Every arriving and departing passenger pays a USD 20 (or D1000) Securiport airport fee. That is not a visa fee and is collected separately.\nYellow fever: A certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nEntry form: All passengers fill in a disembarkation card on arrival."
+        "note": "Visa: A visa is needed, obtainable on arrival, per the Gambia Immigration Department's own nationality list.\nFee: Every arriving and departing passenger pays a USD 20 (or D1000) Securiport airport fee. That is not a visa fee and is collected separately.\nYellow fever: Gambia's government website says all visitors need a yellow fever vaccination card. The same page also says a certificate is required if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nEntry form: All passengers fill in a disembarkation card on arrival."
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-19"
     },
     {
       "passport": "UK",
       "destination": "Gambia",
       "fields": {
-        "note": "Visa: visa-free. 28 days on arrival, extendable twice by 28 days in Banjul.\nFee: Airport Security Fee of USD 20, payable on arrival and again on departure.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.\nGood to know: popular winter beach destination.",
+        "note": "Visa: visa-free. 28 days on arrival, extendable twice by 28 days in Banjul.\nFee: Airport Security Fee of USD 20, payable on arrival and again on departure.\nYellow fever: Gambia's government website says all visitors need a yellow fever vaccination card. The same page also says a certificate is required if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nGood to know: popular winter beach destination.",
         "stay": "28 days on arrival, two extensions of 28 days; longer stays need a residence permit"
-      }
+      },
+      "checked": "2026-12-19"
     },
     {
       "passport": "KR",
@@ -5713,29 +5721,33 @@
       "passport": "DE",
       "destination": "Gambia",
       "fields": {
-        "note": "Fee: USD 20 airport security fee (or GMD 1,000, or the EUR/GBP equivalent), payable in cash at airport kiosks on arrival and departure. Infants 1 and under and transit passengers are exempt. It is not a visa fee.\nPassport: valid for the whole stay.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
-      }
+        "note": "Fee: USD 20 airport security fee (or GMD 1,000, or the EUR/GBP equivalent), payable in cash at airport kiosks on arrival and departure. Infants 1 and under and transit passengers are exempt. It is not a visa fee.\nPassport: valid for the whole stay.\nYellow fever: Gambia's government website says all visitors need a yellow fever vaccination card. The same page also says a certificate is required if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-19"
     },
     {
       "passport": "IN",
       "destination": "Gambia",
       "fields": {
-        "note": "Visa: both a visa and Entry Clearance are required. The visa comes from a Gambian mission or on arrival.\nEntry Clearance: a host or sponsor in the Gambia must get it (valid 30 days) and present the approved copy before you arrive.\nFee: a USD 20 airport security fee applies on arrival and departure.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
-      }
+        "note": "Visa: both a visa and Entry Clearance are required. The visa comes from a Gambian mission or on arrival.\nEntry Clearance: a host or sponsor in the Gambia must get it (valid 30 days) and present the approved copy before you arrive.\nFee: a USD 20 airport security fee applies on arrival and departure.\nYellow fever: Gambia's government website says all visitors need a yellow fever vaccination card. The same page also says a certificate is required if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-19"
     },
     {
       "passport": "NL",
       "destination": "Gambia",
       "fields": {
-        "note": "Fee: USD 20 airport security fee (or GMD 1,000, or the EUR/GBP equivalent), payable in cash at airport kiosks on arrival and departure. It is not a visa fee.\nExempt: infants 1 and under and transit passengers.\nPassport: valid for the whole stay.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
-      }
+        "note": "Fee: USD 20 airport security fee (or GMD 1,000, or the EUR/GBP equivalent), payable in cash at airport kiosks on arrival and departure. It is not a visa fee.\nExempt: infants 1 and under and transit passengers.\nPassport: valid for the whole stay.\nYellow fever: Gambia's government website says all visitors need a yellow fever vaccination card. The same page also says a certificate is required if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-19"
     },
     {
       "passport": "IE",
       "destination": "Gambia",
       "fields": {
-        "note": "Bring: funds, purpose of trip, an onward or return ticket within 90 days and proof of residence in Ireland. Confirm with the airline.\nPassport: valid 6 months from entry, with a blank page.\nFee: USD 20 Airport Security Fee on arrival and departure (infants 1 and under and transit passengers exempt).\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
-      }
+        "note": "Bring: funds, purpose of trip, an onward or return ticket within 90 days and proof of residence in Ireland. Confirm with the airline.\nPassport: valid 6 months from entry, with a blank page.\nFee: USD 20 Airport Security Fee on arrival and departure (infants 1 and under and transit passengers exempt).\nYellow fever: Gambia's government website says all visitors need a yellow fever vaccination card. The same page also says a certificate is required if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-19"
     },
     {
       "passport": "UK",
@@ -5748,8 +5760,9 @@
       "passport": "CA",
       "destination": "Somalia",
       "fields": {
-        "note": "Before you fly: An electronic travel authorisation has been mandatory for all foreign passport holders since 1 September 2025, and Canada is on no exemption list.\nGood to know: Somaliland is a separate regime. The federal Somali authorisation may not be recognised in Somaliland or Puntland. Somaliland runs its own immigration authority and its own e-visa, and it wants 6 months' passport validity.\nData breach: the Government of Canada notes Somalia's e-visa platform previously suffered a breach of travellers' personal data."
-      }
+        "note": "Before you fly: An electronic travel authorisation has been mandatory for all foreign passport holders since 1 September 2025, and Canada is on no exemption list.\nGood to know: Somaliland is a separate regime. The federal Somali authorisation may not be recognised in Somaliland or Puntland. Somaliland runs its own immigration authority and its own e-visa, and it wants 6 months' passport validity.\nData breach: the Government of Canada notes Somalia's e-visa platform previously suffered a breach of travellers' personal data.\nYellow fever: certificate needed only if you arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -6725,7 +6738,8 @@
       "destination": "Sao Tome and Principe",
       "fields": {
         "note": "Visa: there is no São Toméan consulate to apply to, so travellers must get an entry authorisation online before flying. Visa on arrival is explicitly refused for people coming from countries with no São Toméan post.\nTiming: allow 7 working days.\nBring: a passport valid 3 months beyond the stay, return tickets, proof of accommodation and funds of about EUR 100 per day.\nPayment: made at the border.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk.",
-        "cost": "Not verified for the entry authorisation — the SMF FAQ gives 490,000 STD for a temporary tourism visa; pay at the border"
+        "cost": "Not verified for the entry authorisation — the SMF FAQ gives 490,000 STD for a temporary tourism visa; pay at the border",
+        "apply": "Not verified (the e-visa site smf.st has an expired security certificate)"
       }
     },
     {
@@ -7016,8 +7030,9 @@
       "passport": "CA",
       "destination": "China",
       "fields": {
-        "note": "Visa: Canada was added to China's trial visa-free scheme from 00:00 on 17 February 2026, for business, tourism, visiting family or friends, and transit.\nExpiry: the policy expires at 24:00 on 31 December 2028 (Beijing time). After that it lapses unless extended, so check before booking anything for 2029.\nNot covered: the waiver does not cover work, study or news coverage. Those still need a visa in advance.\nStay: staying beyond 30 days also needs a visa obtained before you travel.\nPublished only to 31 Dec 2028."
-      }
+        "note": "Visa: Canada was added to China's trial visa-free scheme from 00:00 on 17 February 2026, for business, tourism, visiting family or friends, and transit.\nExpiry: the policy expires at 24:00 on 31 December 2028 (Beijing time). After that it lapses unless extended, so check before booking anything for 2029.\nNot covered: the waiver does not cover work, study or news coverage. Those still need a visa in advance.\nStay: staying beyond 30 days also needs a visa obtained before you travel.\nPublished only to 31 Dec 2028.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -7060,8 +7075,9 @@
       "passport": "CA",
       "destination": "Cuba",
       "fields": {
-        "note": "Visa: Canadians are not visa-free for Cuba. A tourist visa is required before boarding, and it is now issued electronically through the Cuban Foreign Ministry's own portal. Single entry.\nStay: Canadians get a better deal than most nationalities, with 90 days rather than 30, extendable by 90 rather than 30.\nInsurance: travel medical insurance with cover valid in Cuba is mandatory and must be bought before you leave. Arrive without it and you are made to buy Cuban insurance at the airport.\nForm: the D'Viajeros traveller information form is mandatory. Every person including children completes it online within 48 hours before check-in.\nMinors: need their own visa even if they appear in a parent's passport."
-      }
+        "note": "Visa: Canadians are not visa-free for Cuba. A tourist visa is required before boarding, and it is now issued electronically through the Cuban Foreign Ministry's own portal. Single entry.\nStay: Canadians get a better deal than most nationalities, with 90 days rather than 30, extendable by 90 rather than 30.\nInsurance: travel medical insurance with cover valid in Cuba is mandatory and must be bought before you leave. Arrive without it and you are made to buy Cuban insurance at the airport.\nForm: the D'Viajeros traveller information form is mandatory. Every person including children completes it online within 48 hours before check-in.\nMinors: need their own visa even if they appear in a parent's passport.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -7074,23 +7090,26 @@
       "passport": "CA",
       "destination": "Dominica",
       "fields": {
-        "note": "Visa: Dominica exempts Commonwealth citizens as a category for stays not exceeding six months. Unlike Trinidad and Tobago, it names no excluded Commonwealth states.\nCanada: covered by the category rather than named individually.\nOther exemption: a separate 21-day exemption exists for any bona fide tourist holding a return ticket."
-      }
+        "note": "Visa: Dominica exempts Commonwealth citizens as a category for stays not exceeding six months. Unlike Trinidad and Tobago, it names no excluded Commonwealth states.\nCanada: covered by the category rather than named individually.\nOther exemption: a separate 21-day exemption exists for any bona fide tourist holding a return ticket.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
       "destination": "Dominican Republic",
       "fields": {
-        "note": "Visa: Canada is named on the Dominican Republic's own category C list. Entry is on a tourist card only, no visa.\nFee: the USD 10 tourist card is normally included in the price of air tickets issued outside the Dominican Republic (since 25 April 2018), so most Canadians pay nothing extra. Tickets bought inside the country do not include it, and private-boat arrivals pay on arrival.\nEntry form: the free E-Ticket form is mandatory for every traveller entering or leaving, Dominican or foreign, at airports and ports.",
+        "note": "Visa: Canada is named on the Dominican Republic's own category C list. Entry is on a tourist card only, no visa.\nFee: the USD 10 tourist card is normally included in the price of air tickets issued outside the Dominican Republic (since 25 April 2018), so most Canadians pay nothing extra. Tickets bought inside the country do not include it, and private-boat arrivals pay on arrival.\nEntry form: the free E-Ticket form is mandatory for every traveller entering or leaving, Dominican or foreign, at airports and ports.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "apply": "No visa. Complete the E-Ticket online at eticket.migracion.gob.do before travel. It is free and mandatory for every traveller entering or leaving, at airports and ports."
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
       "destination": "Egypt",
       "fields": {
-        "note": "Visa: Canada is named on Egypt's own e-visa eligible-nationality list. Apply online at least 7 days before departure.\nVisa on arrival: a 30-day visa on arrival is also available, payable in cash in US dollars only.\nSinai exception: entering by land at Taba and staying inside the Sinai Peninsula (which includes Sharm el-Sheikh) gives a 14-day visa-free stamp. To travel beyond the Sinai you need the e-visa or a 30-day visa on arrival.\nGood to know: keep your entry stamp. Without it you cannot get an exit stamp."
-      }
+        "note": "Visa: Canada is named on Egypt's own e-visa eligible-nationality list. Apply online at least 7 days before departure.\nVisa on arrival: a 30-day visa on arrival is also available, payable in cash in US dollars only.\nSinai exception: entering by land at Taba and staying inside the Sinai Peninsula (which includes Sharm el-Sheikh) gives a 14-day visa-free stamp. To travel beyond the Sinai you need the e-visa or a 30-day visa on arrival.\nGood to know: keep your entry stamp. Without it you cannot get an exit stamp.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -7159,9 +7178,10 @@
       "passport": "CA",
       "destination": "Grenada",
       "fields": {
-        "note": "Visa: Canada is named on Grenada's official visa-requirements schedule under 'No Visa Required'.\nStay: Grenada does not publish a stay period per country. Its schedule says visitors are admitted for one of 14 days, 30 days, 60 days, 90 days or 6 months, without saying which applies to whom. Do not assume 90 days.\nCruise: passengers ashore for under 24 hours need no visa regardless of nationality.",
+        "note": "Visa: Canada is named on Grenada's official visa-requirements schedule under 'No Visa Required'.\nStay: Grenada does not publish a stay period per country. Its schedule says visitors are admitted for one of 14 days, 30 days, 60 days, 90 days or 6 months, without saying which applies to whom. Do not assume 90 days.\nCruise: passengers ashore for under 24 hours need no visa regardless of nationality.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "ext_cost": "XCD 75 per month"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -7174,23 +7194,26 @@
       "passport": "CA",
       "destination": "Guatemala",
       "fields": {
-        "note": "Stay: CA-4 zone. The 90 days is shared with El Salvador, Honduras and Nicaragua.\nEntry form: an electronic traveller declaration exists. Not verified — that it must be completed before arriving and again before leaving.\nGood to know: Guatemala's own government sites could not be reached, so this rests on the Government of Canada plus El Salvador's CA-4 harmonised table, which records no divergent treatment for Canada.",
+        "note": "Stay: CA-4 zone. The 90 days is shared with El Salvador, Honduras and Nicaragua.\nEntry form: an electronic traveller declaration exists. Not verified — that it must be completed before arriving and again before leaving.\nGood to know: Guatemala's own government sites could not be reached, so this rests on the Government of Canada plus El Salvador's CA-4 harmonised table, which records no divergent treatment for Canada.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "apply": "Not required. An electronic declaration exists (Not verified — whether it must be completed before arrival and before departure)"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
       "destination": "Guyana",
       "fields": {
-        "note": "Visa: Canada is listed on Guyana's official schedule of countries whose nationals do not require a visa, with no duration condition attached. Several other countries on the same list carry explicit 90-day, 30-day or 14-day qualifiers, and Canada carries none.\nStay: Guyana publishes no standard visa-free stay. The endorsed period is decided by the immigration officer at the port of entry. Canada's own travel advice says a tourist visa is not required for stays up to 90 days, but the period that counts is the one stamped in your passport at entry."
-      }
+        "note": "Visa: Canada is listed on Guyana's official schedule of countries whose nationals do not require a visa, with no duration condition attached. Several other countries on the same list carry explicit 90-day, 30-day or 14-day qualifiers, and Canada carries none.\nStay: Guyana publishes no standard visa-free stay. The endorsed period is decided by the immigration officer at the port of entry. Canada's own travel advice says a tourist visa is not required for stays up to 90 days, but the period that counts is the one stamped in your passport at entry.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
       "destination": "Haiti",
       "fields": {
-        "note": "Visa: no visa for Canadians for stays under 90 days. Formalities are completed on arrival.\nFee: a USD 10 tourist fee is payable at the airport by all foreign passport holders. It is a fee collected on arrival, not a visa, and cannot be bought in advance.\nVisa needed: only nationals of the Dominican Republic, Panama, Colombia, Cuba, Syria, Libya, Iran, Vietnam and Yemen need a visa in advance."
-      }
+        "note": "Visa: no visa for Canadians for stays under 90 days. Formalities are completed on arrival.\nFee: a USD 10 tourist fee is payable at the airport by all foreign passport holders. It is a fee collected on arrival, not a visa, and cannot be bought in advance.\nVisa needed: only nationals of the Dominican Republic, Panama, Colombia, Cuba, Syria, Libya, Iran, Vietnam and Yemen need a visa in advance.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
