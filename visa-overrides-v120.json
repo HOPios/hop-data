@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T11:24:15Z",
+  "generated_at": "2026-12-19T11:25:48Z",
   "entries": [
     {
       "passport": "AU",
@@ -898,6 +898,17 @@
       "fields": {
         "stay": "30 days from your arrival date, or 3 days",
         "note": "Visa required, issued only on arrival at Bujumbura airport. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.\nHealth form: Not verified — fill it in online before or at entry; its QR code is checked at Bujumbura airport (carry a screenshot of the QR code)."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Burundi",
+      "fields": {
+        "stay": "30 days from your arrival date, or 3 days",
+        "note": "Visa: apply for the e-visa online at migration.gov.bi before you travel; the visa fee is paid on arrival at the airport in Burundi (India's foreign ministry list). A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "visa": "ev",
+        "apply": "Online eVisa application at migration.gov.bi before you travel; the visa fee is paid on arrival at the airport in Burundi",
+        "cost": "USD 90 (1 month) or USD 40 (3 days), fee paid on arrival at the airport in Burundi"
       }
     },
     {
@@ -10249,7 +10260,9 @@
       "passport": "IN",
       "destination": "Philippines",
       "fields": {
-        "note": "Tourism only, at any air or sea port of entry. The 14-day route needs a passport valid 6+ months beyond the stay, a confirmed hotel booking, proof of funds and a return or onward ticket. Rules dated 19 May 2025. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Tourism only, at any air or sea port of entry. The 14-day route needs a passport valid 6+ months beyond the stay, a confirmed hotel booking, proof of funds and a return or onward ticket. Rules dated 19 May 2025. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "extension": "Not extendable (both visa-free stays are non-extendible)",
+        "ext_cost": "Not applicable (not extendable)"
       },
       "checked": "2026-12-17"
     },
@@ -10860,6 +10873,22 @@
       "destination": "Israel",
       "fields": {
         "note": "ETA-IL required before travel for visa-exempt nationals — NIS 25, valid 2 years, visits up to 90 days. An entry card is issued instead of a passport stamp; keep it until you leave.\nEntry: If you are not an Israeli citizen or resident and have been in the DR Congo, Uganda or South Sudan in the 21 days before you arrive, temporary entry restrictions apply."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Kyrgyzstan",
+      "fields": {
+        "cost": "Fees were revised in June 2026; check evisa.e-gov.kg before you pay"
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Trinidad and Tobago",
+      "fields": {
+        "cost": "Not required (visa-free)",
+        "apply": "Not required (visa-free)",
+        "note": "Visa-free for 90 days, as India's foreign ministry lists it. The ministry also lists an e-visa for employment and education."
       }
     }
   ],
