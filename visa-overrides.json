@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:51:31Z",
+  "generated_at": "2026-12-19T09:52:16Z",
   "entries": [
     {
       "passport": "AU",
@@ -12897,6 +12897,206 @@
       "destination": "Colombia",
       "fields": {
         "note": "Extendable to 180. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Cuba",
+      "fields": {
+        "note": "A tourist visa is required before boarding, now issued electronically through the Cuban Foreign Ministry's portal — single entry. Mandatory for everyone: travel medical insurance valid in Cuba and the D'Viajeros arrival form completed before travel. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Cuba",
+      "fields": {
+        "note": "Electronic tourist visa for stays up to 90 days, online only via eVisaCuba. Required: health insurance valid in Cuba (German statutory health insurance is not accepted), and the D'Viajeros online declaration within 48 hours before check-in. Passport valid 6+ months from entry. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Cuba",
+      "fields": {
+        "note": "Electronic tourist visa, single entry, from the eVisaCuba portal or a Cuban consulate. Mandatory: travel medical insurance valid in Cuba for the whole stay, and the D'Viajeros arrival declaration within 48 hours before check-in. Passport valid 6+ months. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Cuba",
+      "fields": {
+        "note": "Tourist e-visa via the eVisaCuba portal, single entry. Required: travel medical insurance valid in Cuba for the whole stay, and the D'Viajeros arrival declaration within 48 hours before check-in. Passport valid 6+ months. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Cuba",
+      "fields": {
+        "note": "Electronic tourist visa, single entry, from the eVisaCuba portal or a Cuban consulate. Mandatory: travel medical insurance valid in Cuba for the whole stay, and the D'Viajeros arrival declaration within 48 hours before check-in. Passport valid 6+ months. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Cuba",
+      "fields": {
+        "note": "Electronic tourist visa, single entry, from the eVisaCuba portal or a Cuban consulate. Mandatory: travel medical insurance valid in Cuba for the whole stay, and the D'Viajeros arrival declaration within 48 hours before check-in. Passport valid 6+ months. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Cuba",
+      "fields": {
+        "note": "e-Visa (replaced paper tourist card in July 2025) via eVisa-Cuba. Apply online, get 10-char code, enter via D'Viajeros platform 72h before travel. Travel insurance with $10,000 medical cover is MANDATORY. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Curaçao",
+      "fields": {
+        "note": "Visa-free, but the free Digital Immigration (DI) card is mandatory within 7 days before departure. The 90-day allowance is specific to Curaçao (immigrationcur.org) — it is not pooled with Aruba, Sint Maarten or the Caribbean Netherlands for visa-exempt visitors. Outside the hurricane belt. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Curaçao",
+      "fields": {
+        "note": "Visa-free for 90 days under Curaçao's own tier. The 180-day allowance for other Schengen nationals applies only in Aruba, not here. The free DI card is mandatory within 7 days before departure. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Curaçao",
+      "fields": {
+        "note": "Visa-free for 90 days. The free DI card is mandatory, completed within 7 days before departure. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Curaçao",
+      "fields": {
+        "note": "A Caribbean short-stay visa (90 days or less) must be obtained in advance. Visa-required nationals are admitted for 30 days; extension possible on application. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Curaçao",
+      "fields": {
+        "note": "Dutch nationals are not visa nationals and get Curaçao's longest allowance: 6 months per year. Staying longer needs a 'Declaration Van Rechtswege', not an ordinary extension. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Curaçao",
+      "fields": {
+        "note": "Visa-free, and under the 1956 Friendship Treaty US citizens get broadly the same treatment as Dutch nationals here. The free Digital Immigration (DI) card is still mandatory within 7 days before departure. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Dominica",
+      "fields": {
+        "note": "Commonwealth citizens are exempt as a category for stays of up to six months. A separate 21-day exemption covers any bona fide tourist holding a return ticket. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Dominica",
+      "fields": {
+        "note": "Visa-free as a Commonwealth member. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Dominica",
+      "fields": {
+        "note": "New Zealand is not named individually — the exemption comes through Commonwealth membership, which Dominica grants up to six months. Passport, return ticket, sufficient funds and a local address are required at the border, and the online EDcard declaration is completed before arrival. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Dominica",
+      "fields": {
+        "note": "Visa-free up to 6 months — OECS / Commonwealth member. Complete the online ED card (embarkation/disembarkation) at edcard.dominica.gov.dm no more than 3 days before travel. Popular nature island known as 'Nature Isle of the Caribbean'. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Ecuador",
+      "fields": {
+        "note": "Galápagos pre-reg. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Ecuador",
+      "fields": {
+        "note": "Canada is not on Ecuador's Régimen Especial list, so no advance visa. Extendable once by 90 further days, to 180 in the year. Travel to the Galápagos additionally needs a Transit Control Card (USD 20) plus an onward ticket — buy it before you fly to the islands. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Ecuador",
+      "fields": {
+        "note": "Visitante Temporal – Turista visa required in advance, online only via e-VISAS. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Ecuador",
+      "fields": {
+        "note": "South Korea does not appear on Ecuador's official list of nationalities required to present a visa (cancilleria.gob.ec), so South Koreans receive Ecuador's T-3 tourist category automatically and free on arrival, on the same general terms as AU/US/UK. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Ecuador",
+      "fields": {
+        "note": "The Netherlands does not appear on Ecuador's official list of nationalities required to present a visa (cancilleria.gob.ec), so Dutch nationals receive Ecuador's T-3 tourist category automatically and free on arrival, on the same general terms as AU/US/UK. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Ecuador",
+      "fields": {
+        "note": "The 90 days are counted across a rolling year from your first entry, not per visit. New Zealand is not on Ecuador's visa-required list. Passport must have at least 6 months validity. Travel insurance is not listed as an entry requirement on the official page. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Ecuador",
+      "fields": {
+        "note": "Galápagos pre-reg required. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Egypt",
+      "fields": {
+        "note": "Passport valid 6+ months from arrival with at least one blank page. For the sticker visa, the embassy in Berlin or consulate in Frankfurt needs a passport copy, 2 biometric photos and the application form. Overstaying more than 14 days risks a fine on exit. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     }
