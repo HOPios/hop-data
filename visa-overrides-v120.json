@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:55:08Z",
+  "generated_at": "2026-12-19T09:55:46Z",
   "entries": [
     {
       "passport": "AU",
@@ -9919,6 +9919,206 @@
       "destination": "Nicaragua",
       "fields": {
         "note": "CA-4 zone: the 90 days is shared with Guatemala, Honduras and El Salvador, extendable in-country to a 180-day regional ceiling. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Nicaragua",
+      "fields": {
+        "note": "CA-4 zone: the 90 days is shared with Guatemala, Honduras and El Salvador, extendable in-country to a 180-day regional ceiling. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Nicaragua",
+      "fields": {
+        "note": "Presumed Categoría C (\"Visa consultada\"), the stricter visa category. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Nicaragua",
+      "fields": {
+        "note": "CA-4 zone: the 90 days is shared with Guatemala, Honduras and El Salvador, extendable in-country to a 180-day regional ceiling. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Nicaragua",
+      "fields": {
+        "note": "CA-4 zone: the 90 days is shared with Guatemala, Honduras and El Salvador, extendable in-country to a 180-day regional ceiling. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Nicaragua",
+      "fields": {
+        "note": "Visa-exempt on the Libre Visado list (Disposición 002-2026, in force 16 Feb 2026). A USD 10 tourist card is payable on arrival under the General Tourism Law — carry small US dollars. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Niue",
+      "fields": {
+        "note": "Visa-free, but pre-booked accommodation is strictly enforced — you will not be allowed to board without it. Air New Zealand from Auckland is the only air link (twice weekly to end-Oct 2026, then weekly), so you will transit New Zealand and need an NZeTA. Exceptional diving and whale watching. Yellow fever: certificate needed only if you are aged over 9 months and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Niue",
+      "fields": {
+        "note": "Visa-free for 30 days. Yellow fever: certificate needed only if you are aged over 9 months and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Niue",
+      "fields": {
+        "note": "30 days visa-free with a return ticket. Yellow fever: certificate needed only if you are aged over 9 months and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Niue",
+      "fields": {
+        "note": "The Dutch government's own country page confirms that travellers on a Dutch passport staying on Niue for 30 days or less do not need a visa. Passport must remain valid at least 6 months from the arrival date. Yellow fever: certificate needed only if you are aged over 9 months and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "North Korea",
+      "fields": {
+        "note": "Regular visa required. Tourists can normally only travel as part of an organised tour. Yellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "North Korea",
+      "fields": {
+        "note": "Travel is approved by South Korea's Ministry of Unification, not a North Korean visa. Apply for visit approval at least 7 days before a first visit, carry the North Korea Visit Certificate, and file a visit-result report, normally within 10 days of return. Yellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Panama",
+      "fields": {
+        "note": "Visa-free for up to 90 days. Show a return or onward ticket and at least USD 1,000 in cash or an equivalent credit card. Officers may occasionally stamp as few as 15 days. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Panama",
+      "fields": {
+        "note": "Passport must be valid 6+ months with at least one unused page. Sea arrivals (except cruise ships) pay a USD 110 entry permit fee covering 3 months; private-craft navigators through the Canal should contact the Panama Canal Authority. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Panama",
+      "fields": {
+        "note": "90 days visa-free for ordinary passports. Carry at least USD 500 or an equivalent credit card. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Panama",
+      "fields": {
+        "note": "Dutch passport holders staying 90 days or fewer don't need a visa; longer stays may require a visa from the Panamanian embassy in The Hague. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Panama",
+      "fields": {
+        "note": "Visa-free 90 days. At the border you may need to show a return or onward ticket and prove you have at least USD 1,000 (or a credit card). Visa-runs are discouraged — if you leave and re-enter to extend your stay, officials may detain you. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Panama",
+      "fields": {
+        "note": "Resolución No. 22706 (10 Sep 2021) excepts US citizens from the general tourist rule — 180 days where most nationalities get 90. Be ready to show economic solvency of at least B/.500 and an onward ticket. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Paraguay",
+      "fields": {
+        "note": "Tourism entry without a visa for stays up to 90 days. Business and study travel still require a visa. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Paraguay",
+      "fields": {
+        "note": "THE WAIVER IS DATED. Paraguay's own migration authority records Canada under Ley N° 7314 of 13/08/2024, valid until 13/08/2027 — after that the waiver lapses unless extended again, and the published fallback is a USD 150 visa. Tourism only; business and study still require a visa. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Paraguay",
+      "fields": {
+        "note": "Visa-free for tourism. Paraguay also runs a free online Pre Registro Migratorio, done at least 48 hours before travel; it may not be compulsory at every entry point. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Paraguay",
+      "fields": {
+        "note": "Visa-exempt for tourism. Paraguay also runs a free online Pre Registro Migratorio, at least 48 hours before travel; it may not be compulsory at every port of entry. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Paraguay",
+      "fields": {
+        "note": "Visa-free stay is 30 days, not 90 as for other nationalities. A free online Pre Registro Migratorio at migraciones.gov.py, at least 48 hours before travel, may not be needed at every port. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Paraguay",
+      "fields": {
+        "note": "Visa-exempt for tourism under a 1960 bilateral agreement. A free online Pre Registro Migratorio is available at least 48 hours before travel; it may not be compulsory at every port of entry. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Paraguay",
+      "fields": {
+        "note": "New Zealand is on Paraguay's foreign ministry exemption list under Oceania with no passport-type restriction. On arrival you get an entry receipt which you must keep and present when you leave. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Paraguay",
+      "fields": {
+        "note": "Visa-free 90 days. No minimum passport validity beyond stay duration. Ensure entry stamp on arrival — fines apply at exit if missing. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     }
