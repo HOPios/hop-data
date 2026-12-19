@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:45:17Z",
+  "generated_at": "2026-12-19T09:46:03Z",
   "entries": [
     {
       "passport": "AU",
@@ -317,6 +317,15 @@
         "cost": "Not verified — the fee is not stated on Chad's e-Visa site",
         "note": "All visa applications are online-only via evisa.td (Décret 2299/2025 — visas issued off-platform are invalid). Register with the police within 72 hours of arrival. Yellow fever certificate required for all arriving travellers."
       }
+    },
+    {
+      "passport": "UK",
+      "destination": "Philippines",
+      "fields": {
+        "ext_cost": "PHP 3,030 for the 29-day extension",
+        "note": "eTravel required. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
@@ -5299,27 +5308,45 @@
       "passport": "UK",
       "destination": "Somalia",
       "fields": {
-        "note": "Visa: eTA mandatory for all foreign passports since 1 Sep 2025. Apply via the Immigration & Citizenship Agency before travel.\nSomaliland: a separate regime with its own immigration authority and e-visa. The federal authorisation may not be recognised there.\nData breach: there are reports of a data breach affecting Somalia's eVisa system. The UK government says it is ongoing and could expose any personal data you enter.",
+        "note": "Visa: eTA mandatory for all foreign passports since 1 Sep 2025. Apply via the Immigration & Citizenship Agency before travel.\nSomaliland: a separate regime with its own immigration authority and e-visa. The federal authorisation may not be recognised there.\nData breach: there are reports of a data breach affecting Somalia's eVisa system. The UK government says it is ongoing and could expose any personal data you enter.\nYellow fever: certificate needed only if you arrive from a country with yellow fever risk.",
         "ext_cost": "Not applicable",
         "apply": "etas.gov.so · gov.uk/foreign-travel-advice/somalia"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
       "destination": "Suriname",
       "fields": {
-        "note": "Visa: not plain visa-free. British travellers must buy Suriname's Entry Fee voucher online through VFS Global before departure and show it at check-in. Airlines have checked it since 15 January 2024. Apply at least 72 hours ahead.\nFee: single-entry by default. A multiple-entry voucher covering 5 entries in 3 months is sold separately. Children under 3 are exempt from the fee.\nPassport: needs 6 months validity and 1 blank page.\nEntry form: All travellers must complete an Immigration and Customs Form (ICF) up to three days before arrival and before departure.",
+        "note": "Visa: not plain visa-free. British travellers must buy Suriname's Entry Fee voucher online through VFS Global before departure and show it at check-in. Airlines have checked it since 15 January 2024. Apply at least 72 hours ahead.\nFee: single-entry by default. A multiple-entry voucher covering 5 entries in 3 months is sold separately. Children under 3 are exempt from the fee.\nPassport: needs 6 months validity and 1 blank page.\nEntry form: All travellers must complete an Immigration and Customs Form (ICF) up to three days before arrival and before departure.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "cost": "USD 50 or EUR 50, plus USD 8 or EUR 8 VFS service fee"
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Wallis and Futuna",
+      "fields": {
+        "note": "Visa: visa-free.\nGetting there: the only air access is a limited service from Nouméa (New Caledonia) and occasionally Fiji, so your itinerary depends on those territories' rules too.\nGood to know: genuinely remote, one of the least-visited places on earth. Not in Schengen. Very limited medical facilities, so evacuation insurance is strongly advised.\nYellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
       "destination": "Bahrain",
       "fields": {
-        "note": "Good to know: Bahrain's published country lists are no guide. They name all 204 countries and mark every one \"conditions apply\".\nSource: the figures below come from Bahrain's own eligibility engine, queried for this nationality.\nStay: applying online buys a longer stay than turning up does.\nVisa: US passports are offered a 10 Year multiple-entry visa that other nationalities are not.\nEbola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda).",
+        "note": "Good to know: Bahrain's published country lists are no guide. They name all 204 countries and mark every one \"conditions apply\".\nSource: the figures below come from Bahrain's own eligibility engine, queried for this nationality.\nStay: applying online buys a longer stay than turning up does.\nVisa: US passports are offered a 10 Year multiple-entry visa that other nationalities are not.\nEbola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda).\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "extension": "Not verified"
-      }
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Bonaire",
+      "fields": {
+        "note": "Visa: visa-exempt.\nBonaire Visitor Entry Tax: $75 (age 13+; $10 for 12 and under), payable online up to 7 days before arrival, or by card at the airport. It is not a visa fee.\nNature Fee: anyone diving, snorkelling, swimming, windsurfing or kitesurfing also pays a ~$40/yr STINAPA Nature Fee.\nStay: US citizens get the longer 180 days per 365 days, confirmed on Rijksdienst Caribisch Nederland's own tourist-stay page (rijksdienstcn.com). Other nationalities get 90 days per 180.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
@@ -5333,9 +5360,10 @@
       "passport": "US",
       "destination": "Martinique",
       "fields": {
-        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count.\nGood to know: Mount Pelée is an active volcano. Hurricane season is June to November.",
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count.\nGood to know: Mount Pelée is an active volcano. Hurricane season is June to November.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "stay": "Up to 3 months in any 6 months"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
@@ -5354,6 +5382,14 @@
     },
     {
       "passport": "US",
+      "destination": "Saint Kitts and Nevis",
+      "fields": {
+        "note": "Visa: not visa-free in practice. Since 26 May 2025 \"every visitor must present an approved eTA before departing their country of origin and on arrival\".\nFee: only nationals and residents of Saint Kitts and Nevis, the OECS and CARICOM are exempt from the charge.\nApply: at knatravelform.kn or via the Saint Kitts and Nevis e-Border app. App applicants get the fast-track biometric corridor.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
       "destination": "Saint Pierre and Miquelon",
       "fields": {
         "note": "Visa: visa-free.\nGood to know: a small French archipelago off Newfoundland. Not in Schengen.\nGetting there: access is via Canada (ferry from Fortune, Newfoundland, or flights from Montreal and Halifax), so you must also meet Canada's entry rules.\nSummer flight: a seasonal direct flight from Paris CDG also operates in summer (weekly, roughly late June to early September, run by Air Saint-Pierre with ASL Airlines France). Check current dates before relying on it.",
@@ -5362,10 +5398,27 @@
     },
     {
       "passport": "US",
+      "destination": "Singapore",
+      "fields": {
+        "note": "Stay: do not plan around a guaranteed 90 days. The State Department says \"no visa is required for 90 days or less\", but Singapore itself publishes no fixed visa-free period. ICA grants a visit pass at the checkpoint and its own warning is to \"not stay beyond your Visit Pass validity\". Check the pass you are actually given.\nArrival card: the SG Arrival Card with health declaration is compulsory and free, submitted within the 3 days before arrival including the arrival day. Sites charging for it are not official.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
       "destination": "Sint Maarten",
       "fields": {
-        "note": "Visa: visa-free with a generous 180-day allowance, helped by the 1956 Friendship Treaty giving US citizens broadly Dutch-national treatment.\nArrival card: an ED card is required by law, including for transit passengers. The official form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory.\nScam warning: the official ED card is free. Other websites that offer to fill it in for you are not operated by the Government of Sint Maarten and may charge a fee."
-      }
+        "note": "Visa: visa-free with a generous 180-day allowance, helped by the 1956 Friendship Treaty giving US citizens broadly Dutch-national treatment.\nArrival card: an ED card is required by law, including for transit passengers. The official form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory.\nScam warning: the official ED card is free. Other websites that offer to fill it in for you are not operated by the Government of Sint Maarten and may charge a fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Somalia",
+      "fields": {
+        "note": "Visa: eTA mandatory for all foreign passports (AIC A 10/2025, in force since 1 Sep 2025). Apply via the Immigration & Citizenship Agency before travel.\nGood to know: the federal eTA does not reliably cover Somaliland.\nData breach: Somalia's e-visa platform previously suffered a data breach affecting travellers' personal information (Nov 2025).\nYellow fever: certificate needed only if you arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
@@ -5374,6 +5427,22 @@
         "note": "Visa: tourist entry now runs through Yemen's e-visa portal (yemenevisa.org) via a Yemen-accredited travel agency. This means a group of 10 or more, or an agency-requested urgent visa. There is no independent visa on arrival.\nRegistration: register your passport if staying more than 14 days.",
         "stay": "30 days from arrival (Yemen's 1994 entry regulation; some nationalities may differ on a reciprocity basis)"
       }
+    },
+    {
+      "passport": "AU",
+      "destination": "Albania",
+      "fields": {
+        "note": "Visa: not needed for stays up to 90 days.\nPassport: valid at least 3 months beyond departure and issued within the last 10 years.\nExtension: only in exceptional cases (serious personal reasons, force majeure or humanitarian grounds), through the border and migration authority. Otherwise a longer stay needs a residence permit.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Bonaire",
+      "fields": {
+        "note": "Visa: visa-exempt.\nBonaire Visitor Entry Tax: $75 (age 13+; $10 for 12 and under), payable online up to 7 days before arrival, or by card at the airport. It is not a visa fee.\nNature Fee: anyone diving, snorkelling, swimming, windsurfing or kitesurfing also pays about $40 a year to STINAPA.\nAdvisory: Smartraveller carries no dedicated Bonaire advisory page.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
@@ -5387,9 +5456,10 @@
       "passport": "AU",
       "destination": "Martinique",
       "fields": {
-        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count, set by the arrêté du 26 juillet 2011 (as amended).\nGood to know: Mount Pelée is an active volcano. Hurricane season June to November.",
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count, set by the arrêté du 26 juillet 2011 (as amended).\nGood to know: Mount Pelée is an active volcano. Hurricane season June to November.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "stay": "Up to 3 months in any 6 months"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
@@ -5416,10 +5486,27 @@
     },
     {
       "passport": "AU",
+      "destination": "Singapore",
+      "fields": {
+        "note": "Stay: do not plan around a guaranteed 90 days. Smartraveller says Australians \"do not require a visa for stays up to 90 days\", but Singapore itself publishes no fixed visa-free period. ICA grants a visit pass at the checkpoint and warns you to \"not stay beyond your Visit Pass validity\". Check the pass you are actually given.\nSG Arrival Card: compulsory and free, with a health declaration. Submit it within the 3 days before arrival, including the arrival day. Sites charging for it are not official.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
       "destination": "Sint Maarten",
       "fields": {
-        "note": "Visa: visa-free.\nED card: required by law, including for passengers transiting to Anguilla, Saba, St Barths or St Kitts. The official form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory.\nScam warning: the official ED card is free. Other websites that offer to fill it in for you are not operated by the Government of Sint Maarten and may charge a fee.\nGood to know: the airport (SXM) also serves French Saint-Martin."
-      }
+        "note": "Visa: visa-free.\nED card: required by law, including for passengers transiting to Anguilla, Saba, St Barths or St Kitts. The official form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory.\nScam warning: the official ED card is free. Other websites that offer to fill it in for you are not operated by the Government of Sint Maarten and may charge a fee.\nGood to know: the airport (SXM) also serves French Saint-Martin.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Somalia",
+      "fields": {
+        "note": "eTA: mandatory for all foreign passports since 1 Sep 2025. Apply through the Immigration & Citizenship Agency before travel.\nSomaliland: a separate regime with its own immigration authority and e-visa. The federal authorisation may not be recognised there.\nData breach: Somalia's e-visa platform previously suffered a data breach affecting travellers' personal information (Nov 2025).\nYellow fever: certificate needed only if you arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
@@ -5449,43 +5536,49 @@
       "passport": "AU",
       "destination": "China",
       "fields": {
-        "note": "Visa-free until 31 Dec 2028.\nPublished only to 31 Dec 2028."
-      }
+        "note": "Visa-free until 31 Dec 2028.\nPublished only to 31 Dec 2028.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
       "destination": "China",
       "fields": {
-        "note": "Visa-free for up to 30 days on a valid ordinary passport, at any seaport, land border or airport open to foreigners. The exemption is a trial policy running to 31 December 2028.\nPublished only to 31 Dec 2028."
-      }
+        "note": "Visa-free for up to 30 days on a valid ordinary passport, at any seaport, land border or airport open to foreigners. The exemption is a trial policy running to 31 December 2028.\nPublished only to 31 Dec 2028.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
       "destination": "China",
       "fields": {
-        "note": "Visa-free for up to 30 days at any open seaport, land border or airport, on an ordinary passport. The exemption is a trial running to 31 December 2028; re-check the end date before travel.\nPublished only to 31 Dec 2028."
-      }
+        "note": "Visa-free for up to 30 days at any open seaport, land border or airport, on an ordinary passport. The exemption is a trial running to 31 December 2028; re-check the end date before travel.\nPublished only to 31 Dec 2028.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
       "destination": "China",
       "fields": {
-        "note": "Visa-free under China's unilateral exemption, valid to 31 December 2028: up to 30 days on an ordinary passport, entering at any seaport, land border or airport open to foreign nationals.\nPublished only to 31 Dec 2028."
-      }
+        "note": "Visa-free under China's unilateral exemption, valid to 31 December 2028: up to 30 days on an ordinary passport, entering at any seaport, land border or airport open to foreign nationals.\nPublished only to 31 Dec 2028.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
       "destination": "China",
       "fields": {
-        "note": "Visa-free for up to 30 days at any open seaport, land border or airport, on a valid ordinary passport. This trial policy currently runs to 31 December 2028 — check the end date before travel.\nPublished only to 31 Dec 2028."
-      }
+        "note": "Visa-free for up to 30 days at any open seaport, land border or airport, on a valid ordinary passport. This trial policy currently runs to 31 December 2028 — check the end date before travel.\nPublished only to 31 Dec 2028.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
       "destination": "China",
       "fields": {
-        "note": "UK citizens visa-free through end 2028 (trial programme).\nPublished only to 31 Dec 2028."
-      }
+        "note": "UK citizens visa-free through end 2028 (trial programme).\nPublished only to 31 Dec 2028.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
@@ -5526,21 +5619,22 @@
       "passport": "KR",
       "destination": "Bahrain",
       "fields": {
-        "note": "Not visa-free for ordinary passports. Get an e-Visa before travel or a visa on arrival. Fees are card-only, no cash. Stay per entry: up to 30 days on the 90-day multiple-entry e-Visa; up to 90 days on the 1-year and 5-year multiple-entry e-Visas. Ebola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda).",
+        "note": "Not visa-free for ordinary passports. Get an e-Visa before travel or a visa on arrival. Fees are card-only, no cash. Stay per entry: up to 30 days on the 90-day multiple-entry e-Visa; up to 90 days on the 1-year and 5-year multiple-entry e-Visas. Ebola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda). Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "cost": "On arrival: BHD 5 (single entry, 2 weeks) or BHD 12 (multiple entry, valid 90 days). e-Visa: BHD 9 (single entry, 2 weeks), BHD 17 (multiple entry, valid 90 days), BHD 45 (1 year), BHD 65 (5 years). Card only, no cash",
         "extension": "Not verified",
         "ext_cost": "Not verified"
       },
-      "checked": "2026-11-16"
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
       "destination": "Brunei",
       "fields": {
         "apply": "No visa needed for ordinary multiple-use passports (30 days); single-use passports are not visa-free and need a visa. e-Arrival Card at imm.gov.bn (Not verified — whether it is compulsory)",
-        "extension": "Possible — apply for a Social Visit Pass (temporary stay permit) to stay beyond 30 days"
+        "extension": "Possible — apply for a Social Visit Pass (temporary stay permit) to stay beyond 30 days",
+        "note": "Brunei's own MFA country-category index places South Korea (\"Korea, Republic of\") in Category D2 — visa-free, but a shorter 30-day tier than Germany/Ireland/Netherlands/UK/US's Category D1 (90 days). Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-11-16"
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
