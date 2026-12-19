@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T12:32:59Z",
+  "generated_at": "2026-12-19T13:06:22Z",
   "entries": [
     {
       "passport": "AU",
@@ -3862,7 +3862,7 @@
       "passport": "IN",
       "destination": "Zimbabwe",
       "fields": {
-        "note": "Visa: get a visa on arrival, or apply online in advance at evisa.gov.zw (about 7 working days; apply at least 3 weeks ahead).\nMultiple entry: not issued at the port and must be pre-applied online.\nKAZA UniVisa: an e-visa valid 3 months from issue. It covers Zimbabwe and Zambia, plus Botswana day trips at Kazungula.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "note": "Visa: get a visa on arrival, or apply online in advance at evisa.gov.zw (about 7 working days; apply at least 3 weeks ahead). Zimbabwe lists India in Category B, so you don't need to apply before you travel; you can submit the entry declaration online before you go.\nMultiple entry: not issued at the port.\nKAZA UniVisa: an e-visa valid 3 months from issue. It covers Zimbabwe and Zambia, plus Botswana day trips at Kazungula.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "stay": "30 days, single entry"
       },
       "checked": "2026-12-17"
