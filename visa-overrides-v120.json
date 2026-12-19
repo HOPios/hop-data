@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:40:00Z",
+  "generated_at": "2026-12-19T09:40:39Z",
   "entries": [
     {
       "passport": "AU",
@@ -1051,6 +1051,15 @@
     },
     {
       "passport": "CA",
+      "destination": "Saint Barthélemy",
+      "fields": {
+        "stay": "90 days in any half-year, separate from Schengen",
+        "note": "Good to know: Saint Barthélemy is French but not in Schengen. As an overseas collectivity it falls under a different instrument from the departments: the arrêté du 18 avril 2012, shared with Saint-Martin.\nVisa: Canada is on that list too with no special conditions, so the outcome is the same. A change to one list does not automatically apply to the other.\nYellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
       "destination": "United Kingdom",
       "fields": {
         "stay": "Up to 6 months",
@@ -1236,8 +1245,10 @@
       "passport": "DE",
       "destination": "Malta",
       "fields": {
-        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
-      }
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)",
+        "note": "Germany is an EU member, so German citizens enter Malta under EU free movement (Directive 2004/38/EC), not the third-country 90/180 exemption, and carry no day cap for the first 3 months. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
@@ -1425,8 +1436,10 @@
       "passport": "NL",
       "destination": "Malta",
       "fields": {
-        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
-      }
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)",
+        "note": "The Netherlands is an EU member, so Dutch citizens enter Malta under EU free movement (Directive 2004/38/EC), not the third-country 90/180 exemption, and carry no day cap for the first 3 months. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
@@ -1600,8 +1613,10 @@
       "passport": "IE",
       "destination": "Malta",
       "fields": {
-        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)"
-      }
+        "stay": "Up to 3 months freely; longer if working, studying or self-funded (EU free movement)",
+        "note": "Ireland is an EU member, so Irish citizens enter Malta under EU free movement (Directive 2004/38/EC), not the third-country 90/180 exemption, and carry no day cap for the first 3 months. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
@@ -1669,12 +1684,137 @@
       }
     },
     {
+      "passport": "UK",
+      "destination": "Cook Islands",
+      "fields": {
+        "ext_cost": "NZD 115 for a 31-day extension",
+        "stay": "31 days",
+        "note": "Visa: a free visitor permit is stamped on arrival for essentially every nationality.\nBring: a confirmed onward ticket and pre-booked accommodation. Airlines do check, and it is a real requirement rather than a formality.\nGood to know: Rarotonga is the only international airport.\nInsurance: medical facilities are limited. Evacuation insurance to New Zealand is worth having.",
+        "extension": "Possible — upon application you can visit up to 8 months in total"
+      },
+      "checked": "2026-11-09"
+    },
+    {
+      "passport": "US",
+      "destination": "Cook Islands",
+      "fields": {
+        "ext_cost": "NZD 115 for a 31-day extension",
+        "stay": "31 days",
+        "extension": "Possible — upon application you can visit up to 8 months in total"
+      },
+      "checked": "2026-11-09"
+    },
+    {
+      "passport": "KR",
+      "destination": "Cook Islands",
+      "fields": {
+        "ext_cost": "NZD 115 for a 31-day extension",
+        "note": "No visa needed before travel — a free visitor permit is issued on arrival for 31 days. Passport valid 6+ months beyond departure with 2 blank pages. Show an onward or return ticket, sufficient funds and arranged accommodation.",
+        "stay": "31 days",
+        "visa": "vf",
+        "apply": "On arrival at Rarotonga — a visitor permit issued at the border, no advance application",
+        "extension": "Possible — upon application you can visit up to 8 months in total"
+      },
+      "checked": "2026-11-09"
+    },
+    {
+      "passport": "DE",
+      "destination": "Cook Islands",
+      "fields": {
+        "ext_cost": "NZD 115 for a 31-day extension",
+        "note": "No advance visa — a free visitor permit is issued on arrival for 31 days. Passport valid 6+ months beyond departure, with 2 blank pages. Show an onward or return ticket, enough funds and booked accommodation.",
+        "stay": "31 days",
+        "visa": "vf",
+        "apply": "On arrival at Rarotonga — a visitor permit issued at the border, no advance application",
+        "extension": "Possible — upon application you can visit up to 8 months in total"
+      },
+      "checked": "2026-11-09"
+    },
+    {
+      "passport": "NL",
+      "destination": "Cook Islands",
+      "fields": {
+        "ext_cost": "NZD 115 for a 31-day extension",
+        "note": "No visa needed before travel — a free visitor permit for 31 days is issued on arrival. Passport valid 6+ months beyond departure, with 2 blank pages. Onward/return ticket, sufficient funds and arranged accommodation required.",
+        "stay": "31 days",
+        "visa": "vf",
+        "apply": "On arrival at Rarotonga — a visitor permit issued at the border, no advance application",
+        "extension": "Possible — upon application you can visit up to 8 months in total"
+      },
+      "checked": "2026-11-09"
+    },
+    {
+      "passport": "IE",
+      "destination": "Cook Islands",
+      "fields": {
+        "ext_cost": "NZD 115 for a 31-day extension",
+        "note": "No visa needed in advance — a free visitor permit for 31 days is issued on arrival. Passport valid 6+ months beyond departure with 2 blank pages. Show an onward/return ticket, sufficient funds and arranged accommodation.",
+        "stay": "31 days",
+        "visa": "vf",
+        "apply": "On arrival at Rarotonga — a visitor permit issued at the border, no advance application",
+        "extension": "Possible — upon application you can visit up to 8 months in total"
+      },
+      "checked": "2026-11-09"
+    },
+    {
+      "passport": "IN",
+      "destination": "Cook Islands",
+      "fields": {
+        "ext_cost": "NZD 115 for a 31-day extension",
+        "note": "No visa needed in advance — a visitor permit is issued free on arrival for 31 days. Passport valid 6+ months beyond departure, with 2 blank pages. Show an onward/return ticket, sufficient funds and arranged accommodation.",
+        "stay": "31 days",
+        "visa": "vf",
+        "apply": "On arrival at Rarotonga — a visitor permit issued at the border, no advance application",
+        "extension": "Possible — upon application you can visit up to 8 months in total"
+      },
+      "checked": "2026-11-09"
+    },
+    {
+      "passport": "CA",
+      "destination": "Cook Islands",
+      "fields": {
+        "ext_cost": "NZD 115 for a 31-day extension",
+        "note": "Visa: an International Visitor Permit is issued free on arrival to everyone except New Zealand and Australian passport holders. It is for 31 days, not the 90 days that New Zealand and Australian passport holders get, so don't read across from a New Zealand source.\nBring: proof of onward travel, sufficient funds, accommodation details and a passport valid 6 months.\nStay: with extensions you can stay up to 8 months in total.",
+        "stay": "31 days",
+        "extension": "Possible — upon application you can visit up to 8 months in total"
+      },
+      "checked": "2026-11-09"
+    },
+    {
+      "passport": "KR",
+      "destination": "Niue",
+      "fields": {
+        "stay": "29 days",
+        "note": "Visa-free for 29 days. Yellow fever: certificate needed only if you are aged over 9 months and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Saint Kitts and Nevis",
+      "fields": {
+        "stay": "Up to 6 months",
+        "note": "Visa: not visa-free in practice. Since 26 May 2025 \"every visitor must present an approved eTA before departing their country of origin and on arrival\".\nExempt: only nationals and residents of Saint Kitts and Nevis, the OECS and CARICOM are exempt from the charge.\nApply: at knatravelform.kn or via the Saint Kitts and Nevis e-Border app. App applicants get the fast-track biometric corridor.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
       "passport": "US",
       "destination": "Bahamas",
       "fields": {
-        "stay": "Up to 90 days"
+        "stay": "Up to 90 days",
+        "note": "No visa needed — complete the Embarkation/Disembarkation card and carry a return or onward ticket with evidence of funds. A USD 20 departure tax applies to everyone aged 6 and over. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-11-13"
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Pakistan",
+      "fields": {
+        "stay": "Up to 30 days",
+        "note": "Travel outside major cities needs a separate permit (NOC). Ordinary passports use the standard eVisa. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
@@ -1686,24 +1826,89 @@
       "checked": "2026-12-05"
     },
     {
+      "passport": "IN",
+      "destination": "Turkmenistan",
+      "fields": {
+        "stay": "10 days to 1 year, set by the visa",
+        "note": "Indian nationals staying one month or more must submit an original HIV/AIDS test certificate issued within the month before applying, in addition to the standard Letter of Invitation requirement."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Antigua and Barbuda",
+      "fields": {
+        "stay": "Up to 90 days",
+        "note": "Visa-free entry, permitted to stay as long as business/holiday takes up to 90 days, provided there is an onward or return ticket, confirmed accommodation, evidence of ability to maintain themselves, and a valid passport. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Curaçao",
+      "fields": {
+        "stay": "90 days in any 180-day period",
+        "note": "Visa-free, but Korean visitors get the 30-day tier, not 90 days. The free DI card (Digital Immigration Card) must be completed within 7 days before departure. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Jordan",
+      "fields": {
+        "stay": "90 days",
+        "note": "Visa issued on arrival. Passport valid at least 6 months from arrival. A Jordan Pass bought online before arrival waives the JOD 40 visa fee for stays of at least 2 nights (3 days). Yellow fever: certificate needed only if you arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
       "passport": "KR",
       "destination": "Saint Lucia",
       "fields": {
         "stay": "90 days",
-        "apply": "Complete the online arrival form (travelslu.govt.lc) before arrival; no visa"
-      }
+        "apply": "Complete the online arrival form (travelslu.govt.lc) before arrival; no visa",
+        "note": "No visa required for South Korean passports. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Niue",
+      "fields": {
+        "stay": "Under 30 days",
+        "note": "German citizens can stay under 30 days in Niue without a visa. Yellow fever: certificate needed only if you are aged over 9 months and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
       "destination": "Kazakhstan",
       "fields": {
         "stay": "30 days per entry, 60 per 180",
-        "note": "ETA: Kazakhstan began phased operation of its Electronic Travel Authorization (ETA), QazETA, in November 2026 for visa-exempt visitors including Koreans. Until 30 June 2027 you will not be refused entry only for lacking an ETA, but Kazakhstan asks visitors to get one in advance. From 1 July 2027 the ETA is mandatory, and visitors without approval may be refused entry.\nNot needed: if you get a visa from the Kazakh embassy or consulate in Korea.\nStay: Korean citizens may enter without a visa for up to 30 days after crossing the border, for a total of 60 days in each period of 180 days.",
+        "note": "ETA: Kazakhstan began phased operation of its Electronic Travel Authorization (ETA), QazETA, in November 2026 for visa-exempt visitors including Koreans. Until 30 June 2027 you will not be refused entry only for lacking an ETA, but Kazakhstan asks visitors to get one in advance. From 1 July 2027 the ETA is mandatory, and visitors without approval may be refused entry.\nNot needed: if you get a visa from the Kazakh embassy or consulate in Korea.\nStay: Korean citizens may enter without a visa for up to 30 days after crossing the border, for a total of 60 days in each period of 180 days.\nYellow fever: certificate needed only if you arrive from, or transit through an airport in, a country with yellow fever risk.",
         "apply": "Apply for a QazETA ETA, free, through its mobile app or at https://qazeta.kz/en at least 72 hours before entry (phased operation since November 2026; valid for up to 180 days after approval). Longer stays: Not verified",
         "visa": "vf",
         "cost": "Free (the QazETA application is free of charge)"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Democratic Republic of the Congo",
+      "fields": {
+        "visa": "vr",
+        "apply": "The Embassy of the Democratic Republic of the Congo, Ottawa",
+        "note": "Which Congo: this is the DRC (Kinshasa), not Congo-Brazzaville.\nVisa: Canadians must get a visa from the DRC embassy in Ottawa before leaving Canada. You cannot get a visa at a port of entry or at a DRC embassy outside your country of residence.\nAirport tax: air passengers leaving the DRC must pay the IDEF airport tax and show proof of payment, called a Go Pass, to board.\nYellow fever: certificate required for every arriving traveller aged 9 months and over."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Solomon Islands",
+      "fields": {
+        "visa": "vf",
+        "apply": "Not required",
+        "note": "Visa: German citizens need none for stays of up to 90 days within 180 days. For longer stays, contact a Solomon Islands mission in advance.\nArriving: the only international airport is in Honiara. Arriving by sea is allowed only at official ports of entry. Landing elsewhere brings heavy fines, detention and deportation at your own cost.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
