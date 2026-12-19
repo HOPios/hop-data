@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:54:31Z",
+  "generated_at": "2026-12-19T09:55:08Z",
   "entries": [
     {
       "passport": "AU",
@@ -13689,6 +13689,206 @@
       "destination": "Malta",
       "fields": {
         "note": "Schengen · ETIAS is not yet in operation; no start date announced. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Malta",
+      "fields": {
+        "note": "Schengen. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Martinique",
+      "fields": {
+        "note": "French but NOT in Schengen. A Schengen visa is not valid here and an overseas visa is not valid for Schengen, so days here do not consume your Schengen 90/180. Same exemption list as Guadeloupe and French Guiana under the arrêté du 26 juillet 2011, with Canada carrying no special conditions. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Martinique",
+      "fields": {
+        "note": "Ordinary passports need a separate outre-mer short-stay visa for Martinique; a Schengen visa does not cover it, and vice versa. Exemptions apply only to diplomatic passports, certain multiple-entry French Schengen visa holders and cruise passengers stopping 24 hours or less. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Montserrat",
+      "fields": {
+        "note": "India appears on Montserrat's own official visa-exempt country list — a real, notable finding since India requires a visa at most other Caribbean UK Overseas Territories; Montserrat is an exception. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Myanmar",
+      "fields": {
+        "note": "Tourist e-visa required (evisa.moip.gov.mm) — the stay is 28 days, not the 30 that circulates. Tourist stays cannot be extended; Myanmar's extension system covers business e-visas only. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Myanmar",
+      "fields": {
+        "note": "Canada is not on Myanmar's bilateral visa-exemption list, so a visa is required and tourists apply online. Note the stay is 28 days, not 30 — a figure that circulates wrongly. Myanmar's official extension system covers business e-visa holders only, so a tourist stay cannot be extended. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Myanmar",
+      "fields": {
+        "note": "Germany is eligible for Myanmar's standard Tourist e-Visa (28 days, USD 50). Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Myanmar",
+      "fields": {
+        "note": "Ireland is eligible for Myanmar's standard Tourist e-Visa (28 days, USD 50). Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Myanmar",
+      "fields": {
+        "note": "Eligible for the standard Tourist e-Visa on an ordinary passport: 28-day stay, USD 50 fee. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Myanmar",
+      "fields": {
+        "note": "South Korea is eligible for Myanmar's standard Tourist e-Visa (28 days, USD 50). Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Myanmar",
+      "fields": {
+        "note": "The Netherlands is eligible for Myanmar's standard Tourist e-Visa (28 days, USD 50). Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Namibia",
+      "fields": {
+        "note": "On Namibia's visa-on-arrival list — take it at a designated port or apply online ahead as an e-visa. You are granted the days you request, up to 90 in a calendar year. Passport valid 6 months with 3 blank pages. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Namibia",
+      "fields": {
+        "note": "NEW VISA REQUIRED since 1 April 2025 (reciprocity). Visa-on-arrival at major airports/borders, OR apply online at eservices.mhaiss.gov.na. Fee ~N$1,600 (~USD 90 / £70). Previously visa-free. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Namibia",
+      "fields": {
+        "note": "On Namibia's visa-on-arrival list — take it at a designated port or apply online ahead as an e-visa. You are granted the days you request, up to 90 in a calendar year. Passport valid 6 months with 3 blank pages. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Nepal",
+      "fields": {
+        "note": "Visa on arrival at Tribhuvan airport in three tiers (US$30/15 days, $50/30, $125/90) — available unless your nationality is on Nepal's exclusion list. Validity runs from arrival and expires six months from issue; employment is prohibited. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Nepal",
+      "fields": {
+        "note": "A visa on arrival is available to Canadians — Nepal publishes an exclusion list of nationalities who cannot use it and Canada is not on it. Three tiers are sold. The visa's validity runs from the date of arrival and expires six months from the date of issue. Employment is prohibited on this visa. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Nepal",
+      "fields": {
+        "note": "Germany is not on Nepal's Visa-on-Arrival restricted list. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Nepal",
+      "fields": {
+        "note": "Ireland is not on Nepal's Visa-on-Arrival restricted list. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Nepal",
+      "fields": {
+        "note": "Indian citizens do not need a visa to enter Nepal — fully visa-exempt, not just the SAARC fee concession. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Nepal",
+      "fields": {
+        "note": "South Korea is not on Nepal's Visa-on-Arrival restricted list. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Nepal",
+      "fields": {
+        "note": "The Netherlands is not on Nepal's Visa-on-Arrival restricted list. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Nepal",
+      "fields": {
+        "note": "Visa on arrival at Kathmandu and land entry points. Fill in the online form at the immigration portal first, then pay at arrival. New Zealand is not on the ineligible list. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Nepal",
+      "fields": {
+        "note": "Visa on arrival at Kathmandu airport or land borders. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Nepal",
+      "fields": {
+        "note": "Visa on arrival at Tribhuvan airport in three tiers (US$30/15 days, $50/30, $125/90) — available unless your nationality is on Nepal's exclusion list. Validity runs from arrival and expires six months from issue; employment is prohibited. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Nicaragua",
+      "fields": {
+        "note": "CA-4 zone: the 90 days is shared with Guatemala, Honduras and El Salvador, extendable in-country to a 180-day regional ceiling. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     }
