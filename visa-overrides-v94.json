@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T10:12:34Z",
+  "generated_at": "2026-12-19T09:30:14Z",
   "entries": [
     {
       "passport": "AU",
@@ -179,14 +179,38 @@
       "destination": "Grenada",
       "fields": {
         "stay": "Officer sets at entry: 14, 30, 60, 90 or 180 days",
-        "ext_cost": "XCD 75 per month"
-      }
+        "ext_cost": "XCD 75 per month",
+        "note": "No visa needed, but Grenada publishes no fixed visa-free period. The officer grants a period on arrival, and staying beyond what is stamped means applying in country. Ask for the period you need and check the endorsement before leaving the desk. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
       "destination": "Qatar",
       "fields": {
         "note": "Stay: 30 days. Qatar publishes two waiver lists and Canada is on the 30-day one, not the 90-day one that covers most of Europe.\nFee: Free at the port of entry.\nPassport: Valid for 6 months. You also need a return or onward ticket.\nInsurance: if you plan to stay more than 30 days, you must have health insurance recognised by Qatar's Ministry of Public Health to enter.\nGood to know: Entry may be refused if the passport shows Israeli visas or stamps, or Egyptian or Jordanian stamps from an office bordering Israel.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "CA",
+      "destination": "Sao Tome and Principe",
+      "fields": {
+        "note": "Visa: Short trips need nothing. For 15 days or more, an e-visa is applied for online with the Serviço de Migração e Fronteiras and decided within 7 working days.\nFee: The fee is paid at the border on arrival, not online. This is unusual and easy to get wrong.\nPassport: Valid at least 6 months beyond the date you leave. A return ticket is mandatory.\nBring: Proof of means of subsistence, around EUR 100 a day.\nYellow fever: A certificate is needed only if you are aged 1 year or over and arrive from, or transit through, a country with yellow fever risk.",
+        "apply": "Not required under 15 days. For 15+ days: Not verified (the e-visa site smf.st has an expired security certificate)"
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Senegal",
+      "fields": {
+        "note": "Visa-free 90 days. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit through, a country with yellow fever risk. Stable democracy, one of West Africa's safer tourist destinations. Most visitors focus on Dakar, Saint-Louis and the Sine-Saloum delta."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Sierra Leone",
+      "fields": {
+        "note": "Visa on arrival (USD 80, cash) or an eVisa applied for online before travel. A yellow fever vaccination certificate is required of every arriving traveller. Commonwealth member, generally stable since civil war ended. Freetown and beaches are popular. Malaria prophylaxis recommended."
       }
     },
     {
@@ -249,9 +273,40 @@
         "extension": "Not possible: the e-Tourist Visa is non-extendable and non-convertible",
         "ext_cost": "Not applicable: the e-Tourist Visa cannot be extended",
         "stay": "30 days from arrival on the 30-day e-Tourist Visa; 1- and 5-year versions: up to 180 days per calendar year",
-        "note": "Designated airports and seaports only.\nBefore travel: complete the online e-Arrival Card up to 3 days before arriving.\nEbola: complete the online health self-declaration form up to 24 hours before arrival."
+        "note": "Designated airports and seaports only.\nBefore travel: complete the online e-Arrival Card up to 3 days before arriving.\nEbola: complete the online health self-declaration form up to 24 hours before arrival.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "India",
+      "fields": {
+        "extension": "Not possible: the e-Tourist Visa is non-extendable and non-convertible",
+        "ext_cost": "Not applicable: the e-Tourist Visa cannot be extended",
+        "stay": "30 days from arrival on the 30-day e-Tourist Visa; 1- and 5-year versions: up to 180 days per calendar year",
+        "note": "e-Tourist Visa required. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Antigua and Barbuda",
+      "fields": {
+        "ext_cost": "XCD 300 application fee (non-CARICOM nationals)",
+        "stay": "Up to six months",
+        "note": "Visa-free under the Immigration Department's exemption schedule. Carry a passport valid beyond your return date, a paid onward ticket, confirmed accommodation or a sponsor's letter, and evidence of funds. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Antigua and Barbuda",
+      "fields": {
+        "ext_cost": "XCD 300 application fee (non-CARICOM nationals)",
+        "stay": "Up to six months",
+        "note": "Visa-free under the Immigration Department's exemption schedule. Carry a passport valid beyond your return date, a paid onward ticket, confirmed accommodation or a sponsor's letter, and evidence of funds. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
@@ -286,6 +341,33 @@
         "ext_cost": "PHP 3,030 for the first 29-day extension, then extendable up to 36 months",
         "note": "Visa-free up to 30 days under Executive Order 408 — may be admitted into the Philippines even with passports of less than six (6) months validity from date of arrival and a return or onward ticket required. eTravel registration is mandatory and can only be filed within the 72 hours before arrival."
       }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Bahamas",
+      "fields": {
+        "note": "New Zealand is on the Bahamian visa waiver list, for stays of up to 3 months. Passport, return ticket and proof of funds are required; work is not permitted. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "stay": "90 days from your arrival date in practice; officer decides"
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Cambodia",
+      "fields": {
+        "note": "Visa: apply online for a single-entry tourist e-Visa and pay. You receive an approval letter within about 3 days, and the visa is stamped on arrival.\nStay: the visa allows 30 days, counted from the date of entry.\nArrival form: a free e-Arrival declaration, submitted within the 7 days before arrival or on arrival.\nScam warning: paid look-alike sites are abundant for Cambodia. Only .gov.kh domains are official.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Antigua and Barbuda",
+      "fields": {
+        "extension": "Possible — up to 3 months (90 days) per extension; apply to the Chief Immigration Officer / Immigration Department before the entry endorsement expires",
+        "stay": "180 days from your arrival date",
+        "note": "Visa-free entry, permitted to stay as long as business/holiday takes up to six months, provided there is an onward or return ticket, confirmed accommodation, evidence of ability to maintain themselves, and a valid passport. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -366,6 +448,33 @@
         "note": "Stay: Denmark counts New Zealanders' time from first entry into Denmark rather than pooling it with the rest of Schengen, and deducts any time spent in Denmark in the preceding 6 months. This applies regardless of whether you have stayed in another Schengen country prior to entry into Denmark.\nETIAS: Not in force as at August 2026.\nEntry/Exit System: Live.\nBilateral agreement: Denmark holds a 1.1.1949 bilateral visa waiver agreement with New Zealand allowing 3 months. The European Commission lists it as an extension-of-stay agreement (all passports).\nSource: The Danish Immigration Service states 3 months counted from first entry into Denmark, less any time spent there in the preceding 6 months."
       },
       "checked": "2026-11-16"
+    },
+    {
+      "passport": "DE",
+      "destination": "Wallis and Futuna",
+      "fields": {
+        "stay": "Up to 3 months without formality (EU citizens)",
+        "note": "German passport holders are visa-exempt for Wallis and Futuna as EU citizens — exempt from a visa whether for a short or long stay. Taking up paid employment while visiting still requires authorisation from the Préfet. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Wallis and Futuna",
+      "fields": {
+        "stay": "Up to 3 months without formality (EU citizens)",
+        "note": "Dutch passport holders are visa-exempt for Wallis and Futuna as EU citizens — exempt from a visa whether for a short or long stay. Taking up paid employment while visiting still requires authorisation from the Préfet. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Wallis and Futuna",
+      "fields": {
+        "stay": "Up to 3 months without formality (EU citizens)",
+        "note": "Irish passport holders are visa-exempt for Wallis and Futuna as EU citizens — exempt from a visa whether for a short or long stay. Taking up paid employment while visiting still requires authorisation from the Préfet. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
@@ -7048,9 +7157,10 @@
     {
       "destination": "Liberia",
       "fields": {
-        "official_link": null
+        "official_link": null,
+        "blurb": "A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over. Liberia's visa on arrival is not a walk-up service — you apply and pay online before flying and the sticker is issued at the airport on landing."
       },
-      "checked": "2026-11-13"
+      "checked": "2026-11-14"
     },
     {
       "destination": "Tanzania",
@@ -7173,9 +7283,9 @@
     {
       "destination": "Togo",
       "fields": {
-        "blurb": "Togo no longer issues visas on arrival, so the e-visa must be obtained before you fly. Apply at least seven working days before your flight. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+        "blurb": "Togo no longer issues visas on arrival, so the e-visa must be obtained before you fly. Apply at least seven working days before your flight. Yellow fever certificate required for all arriving travellers aged 9 months or over."
       },
-      "checked": "2026-11-14"
+      "checked": "2026-12-17"
     },
     {
       "destination": "Congo",
@@ -7188,13 +7298,6 @@
       "destination": "Nigeria",
       "fields": {
         "blurb": "Visa on arrival was discontinued in May 2025, so entry must be arranged before you fly. Foreign arrivals must also complete the online Landing Card (only from 72 hours before arrival; not needed on a Nigerian passport), and everyone the Health Declaration before boarding. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over. Nigeria runs two official portals, so check you are on the government one. Other websites that offer to submit the application for you are not operated by the Government of Nigeria and may charge an additional fee."
-      },
-      "checked": "2026-11-14"
-    },
-    {
-      "destination": "Liberia",
-      "fields": {
-        "blurb": "A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over. Liberia's visa on arrival is not a walk-up service — you apply and pay online before flying and the sticker is issued at the airport on landing."
       },
       "checked": "2026-11-14"
     },
@@ -7215,16 +7318,16 @@
     {
       "destination": "Mauritania",
       "fields": {
-        "blurb": "Since 5 January 2025 the e-visa must be held before boarding — it is no longer issued at the border. Biometrics are captured on arrival. A yellow fever vaccination certificate is required of every arriving traveller aged 1 year and over. Mauritania's foreign ministry publishes its list of visa-waiver agreements; outside North and West Africa they cover only diplomatic, service or official passports."
+        "blurb": "Since 5 January 2025 the e-visa must be held before boarding — it is no longer issued at the border. Biometrics are captured on arrival. A yellow fever certificate is needed only if you arrive from a country with yellow fever risk. Mauritania's foreign ministry publishes its list of visa-waiver agreements; outside North and West Africa they cover only diplomatic, service or official passports."
       },
-      "checked": "2026-11-14"
+      "checked": "2026-12-17"
     },
     {
       "destination": "Gambia",
       "fields": {
-        "blurb": "A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk. Every arriving and departing passenger also pays a USD 20 (or D1000) Securiport airport fee — that is not a visa fee and is collected separately."
+        "blurb": "Gambia's government website says all visitors need a yellow fever vaccination card. The same page also says a certificate is required if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. Every arriving and departing passenger also pays a USD 20 (or D1000) Securiport airport fee — that is not a visa fee and is collected separately."
       },
-      "checked": "2026-11-14"
+      "checked": "2026-12-19"
     },
     {
       "destination": "Aruba",
@@ -7368,9 +7471,9 @@
     {
       "destination": "Zimbabwe",
       "fields": {
-        "official_link": null
+        "official_link": "https://www.evisa.gov.zw/"
       },
-      "checked": "2026-11-24"
+      "checked": "2026-12-19"
     },
     {
       "destination": "Dominican Republic",
@@ -7413,6 +7516,48 @@
       "fields": {
         "blurb": "Every visitor signs the Palau Pledge, an environmental commitment stamped into the passport, and is assessed a USD 100 Pristine Paradise Environmental Fee included by international airlines in the price of the ticket into Palau. Passports need 6+ months validity and proof of onward travel."
       }
+    },
+    {
+      "destination": "Georgia",
+      "fields": {
+        "blurb": "Georgia's visa-free entitlements are unusually long, but they sit in a government ordinance rather than a treaty and the country list has been amended before, so re-check it before planning a long stay. Since 1 January 2026 all tourists need health and accident insurance of at least GEL 30,000 for the whole stay."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "destination": "Iran",
+      "fields": {
+        "blurb": "Applications start on the foreign ministry's e-visa portal, which issues a grant notice rather than the visa itself; the visa is then collected at an Iranian mission or, for some nationalities, at an airport counter. Iran does not publish which nationalities qualify for that counter, so do not assume it is open to you. Travellers arriving from a polio-affected country must show proof of polio vaccination."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "destination": "Pitcairn Islands",
+      "fields": {
+        "blurb": "There is no airport. Most visitors arrive on the government-chartered ship from Mangareva in French Polynesia. Up to 14 days, arriving and leaving on the same vessel, is dealt with on arrival using a combined immigration and biosecurity form. Longer stays need a visa arranged in advance, with medical checks. All visitors need comprehensive travel insurance that includes medical evacuation cover."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "destination": "Jordan",
+      "fields": {
+        "blurb": "A Jordan Pass bought before you arrive waives the visa fee entirely, but only if you stay at least two whole nights in Jordan — buying it after landing does not work. Jordan also keeps a restricted list of nationalities who cannot be issued a visa at the border. A yellow fever certificate is needed only if you arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "destination": "Saudi Arabia",
+      "fields": {
+        "blurb": "Saudi Arabia says eligible tourists may also obtain the visa on arrival, but the e-visa is the route to plan on rather than counting on the counter. The visa covers tourism, events, family visits, leisure and Umrah — it does not cover Hajj. Hajj and Umrah pilgrims and seasonal workers need a meningococcal (quadrivalent) vaccination certificate to enter Saudi Arabia."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "destination": "Somalia",
+      "fields": {
+        "blurb": "Somalia moved to a mandatory electronic travel authorisation on 1 September 2025; embassies no longer process visas in person and applications go through the portal only. No fee, stay length or eligibility list is published in readable form. Somaliland runs its own separate immigration regime, with visa on arrival only at Hargeisa and Berbera airports. A yellow fever certificate is needed only if you arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     }
   ]
 }
