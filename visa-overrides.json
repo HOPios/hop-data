@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:44:01Z",
+  "generated_at": "2026-12-19T09:44:37Z",
   "entries": [
     {
       "passport": "AU",
@@ -7864,9 +7864,10 @@
       "passport": "DE",
       "destination": "North Korea",
       "fields": {
-        "note": "Visa: required. Normally issued by the North Korean embassy in Berlin (exceptionally another DPRK embassy, e.g. Beijing).\nInvitation: always required from the Korean side. Processing takes at least four weeks.\nPassport: must be valid at least three months from entry.\nExtension: possible locally only in exceptional cases.",
+        "note": "Visa: required. Normally issued by the North Korean embassy in Berlin (exceptionally another DPRK embassy, e.g. Beijing).\nInvitation: always required from the Korean side. Processing takes at least four weeks.\nPassport: must be valid at least three months from entry.\nExtension: possible locally only in exceptional cases.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk.",
         "stay": "Not verified — no stay length published. Tourist trips are possible; the travel agency arranges the required invitation."
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
@@ -7915,8 +7916,9 @@
       "passport": "IE",
       "destination": "Honduras",
       "fields": {
-        "note": "Passport: valid 6+ months from arrival. Passport cards are not accepted.\nPre-registration: pre-register at prechequeo.inm.gob.hn before arrival and departure, and carry the confirmation.\nEntry stamp: get a stamp on entry. Some CA-4 land borders do not stamp, and a missing stamp can mean a fine of up to USD 250.\nStay: CA-4 allowance is 90 days from first entry. Honduras' INM can extend a tourist stay by up to 90 more days.\nGood to know: some UK-born Irish citizens have been caught by the 2024 visa rule for UK tourists. Contact the Irish Embassy in Mexico."
-      }
+        "note": "Passport: valid 6+ months from arrival. Passport cards are not accepted.\nPre-registration: pre-register at prechequeo.inm.gob.hn before arrival and departure, and carry the confirmation.\nEntry stamp: get a stamp on entry. Some CA-4 land borders do not stamp, and a missing stamp can mean a fine of up to USD 250.\nStay: CA-4 allowance is 90 days from first entry. Honduras' INM can extend a tourist stay by up to 90 more days.\nGood to know: some UK-born Irish citizens have been caught by the 2024 visa rule for UK tourists. Contact the Irish Embassy in Mexico.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
@@ -7929,11 +7931,11 @@
       "passport": "IE",
       "destination": "Namibia",
       "fields": {
-        "note": "Visa: required since 1 April 2025, available on arrival or as an e-visa.\nPassport: valid at least 6 months beyond arrival, with at least 3 blank pages.\nTravellers under 18: need a full unabridged birth certificate showing both parents' details, or an affidavit of consent if not travelling with both parents or legal guardians.",
+        "note": "Visa: required since 1 April 2025, available on arrival or as an e-visa.\nPassport: valid at least 6 months beyond arrival, with at least 3 blank pages.\nTravellers under 18: need a full unabridged birth certificate showing both parents' details, or an affidavit of consent if not travelling with both parents or legal guardians.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek), up to 90 days in a calendar year in total",
         "stay": "As requested at application, up to 90 days in a calendar year"
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
@@ -7946,8 +7948,9 @@
       "passport": "IE",
       "destination": "Saudi Arabia",
       "fields": {
-        "note": "Visa: the multiple-entry, 1-year tourist eVisa allows 90 days in total, non-renewable. Apply online in preference to visa on arrival (credit card or MADA only).\nPassport: valid at least 6 months from entry. Passport cards are not accepted.\nGood to know: non-Muslims may not enter the Holy Mosque in Makkah or the Prophet's Mosque in Madinah.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda, South Sudan and Kenya, including anyone who stayed in one of them in the 21 days before arriving. Entry is also barred for anyone who stayed in any other country with an active Ebola outbreak in those 21 days. The Ministry of Health announced the DR Congo, Uganda and South Sudan measures on 25 June 2026 and the state news agency SPA reported the Kenya measures on 30 October 2026. No end date has been given."
-      }
+        "note": "Visa: the multiple-entry, 1-year tourist eVisa allows 90 days in total, non-renewable. Apply online in preference to visa on arrival (credit card or MADA only).\nPassport: valid at least 6 months from entry. Passport cards are not accepted.\nGood to know: non-Muslims may not enter the Holy Mosque in Makkah or the Prophet's Mosque in Madinah.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nHajj and Umrah pilgrims and seasonal workers need a meningococcal (quadrivalent) vaccination certificate to enter Saudi Arabia.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda, South Sudan and Kenya, including anyone who stayed in one of them in the 21 days before arriving. Entry is also barred for anyone who stayed in any other country with an active Ebola outbreak in those 21 days. The Ministry of Health announced the DR Congo, Uganda and South Sudan measures on 25 June 2026 and the state news agency SPA reported the Kenya measures on 30 October 2026. No end date has been given."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
@@ -7967,9 +7970,10 @@
       "passport": "IE",
       "destination": "Zimbabwe",
       "fields": {
-        "note": "Visa: on arrival, or apply online in advance at evisa.gov.zw. Processing averages 7 working days, so apply at least 3 weeks ahead.\nMultiple entry: available online or on arrival at the port of entry.\nKAZA UniVisa: valid for three months from the date of issue. It covers Zimbabwe and Zambia, plus Botswana day trips at Kazungula.",
+        "note": "Visa: on arrival, or apply online in advance at evisa.gov.zw. Processing averages 7 working days, so apply at least 3 weeks ahead.\nMultiple entry: available online or on arrival at the port of entry.\nKAZA UniVisa: valid for three months from the date of issue. It covers Zimbabwe and Zambia, plus Botswana day trips at Kazungula.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "cost": "USD 55 (single entry), USD 75 (double entry) or USD 90 (multiple entry), online or at the port of entry"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
@@ -7991,16 +7995,18 @@
       "passport": "IN",
       "destination": "Colombia",
       "fields": {
-        "note": "Visa: Visa V (Visitor) required, unless you hold a valid Schengen or US residence permit, or a Schengen or US visa with at least 180 days' validity left on arrival. Then you may be allowed in without a visa.\nTransit: a transit visa is needed even for direct airport transit.\nBefore you fly: Check-Mig online pre-registration is recommended.\nResolucion 5488 of 2022, article 3, literal C (as modified by Resolucion 3717 of 2023), lists India among the nationals who may be authorised to enter without a visa and stay temporarily if they hold a valid residence permit in a Schengen state or in the United States, or a Schengen or United States visa with a minimum validity of 180 days when entering Colombia."
-      }
+        "note": "Visa: Visa V (Visitor) required, unless you hold a valid Schengen or US residence permit, or a Schengen or US visa with at least 180 days' validity left on arrival. Then you may be allowed in without a visa.\nTransit: a transit visa is needed even for direct airport transit.\nBefore you fly: Check-Mig online pre-registration is recommended.\nResolucion 5488 of 2022, article 3, literal C (as modified by Resolucion 3717 of 2023), lists India among the nationals who may be authorised to enter without a visa and stay temporarily if they hold a valid residence permit in a Schengen state or in the United States, or a Schengen or United States visa with a minimum validity of 180 days when entering Colombia.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
       "destination": "French Polynesia",
       "fields": {
-        "note": "Visa: required in advance; not available on arrival.\nExemption: holders of a valid residence permit or valid long-stay (type D) visa from France or a Schengen state.\nPassport: valid 3+ months beyond departure, 2 blank pages, issued within the last 10 years.\nShow: accommodation, funds, a return or onward ticket and trip purpose.",
+        "note": "Visa: required in advance; not available on arrival.\nExemption: holders of a valid residence permit or valid long-stay (type D) visa from France or a Schengen state.\nPassport: valid 3+ months beyond departure, 2 blank pages, issued within the last 10 years.\nShow: accommodation, funds, a return or onward ticket and trip purpose.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "stay": "Up to 3 months in any 6-month period"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
@@ -8049,8 +8055,9 @@
       "passport": "KR",
       "destination": "Honduras",
       "fields": {
-        "note": "Passport: valid at least 6 months from arrival.\nEntry stamp: make sure you get a stamp on entry. Some CA-4 land borders don't stamp, and no stamp can mean a fine of up to USD 250.\nPre-registration: pre-register online at prechequeo.inm.gob.hn before arrival and departure, and carry the confirmation.\nStay: the CA-4 allowance runs 90 days from first entry.\nExtension: Honduras' INM can extend a tourist stay by up to 90 more days."
-      }
+        "note": "Passport: valid at least 6 months from arrival.\nEntry stamp: make sure you get a stamp on entry. Some CA-4 land borders don't stamp, and no stamp can mean a fine of up to USD 250.\nPre-registration: pre-register online at prechequeo.inm.gob.hn before arrival and departure, and carry the confirmation.\nStay: the CA-4 allowance runs 90 days from first entry.\nExtension: Honduras' INM can extend a tourist stay by up to 90 more days.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
@@ -8077,8 +8084,9 @@
       "passport": "KR",
       "destination": "Venezuela",
       "fields": {
-        "note": "Visa: South Korea is on the Venezuelan foreign ministry's list of countries exempt from the tourist visa for entry by air. South Korea's foreign ministry (0404.go.kr) states that Korea and Venezuela have an agreement allowing 90 days visa-free.\nBring: immigration may ask to see a flight ticket leaving within 90 days and proof of accommodation, so carry both."
-      }
+        "note": "Visa: South Korea is on the Venezuelan foreign ministry's list of countries exempt from the tourist visa for entry by air. South Korea's foreign ministry (0404.go.kr) states that Korea and Venezuela have an agreement allowing 90 days visa-free.\nBring: immigration may ask to see a flight ticket leaving within 90 days and proof of accommodation, so carry both.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
@@ -8091,8 +8099,9 @@
       "passport": "NL",
       "destination": "Honduras",
       "fields": {
-        "note": "Passport: valid at least 6 months from arrival.\nPre-register: at prechequeo.inm.gob.hn before arrival and departure. Carry the confirmation.\nEntry stamp: make sure you get stamped. Some CA-4 land borders don't stamp, and a missing stamp can bring a fine of up to USD 250.\nStay: the CA-4 allowance (Honduras, Guatemala, El Salvador, Nicaragua) is 90 days from first entry.\nExtension: Honduras' INM can extend a tourist stay by up to 90 more days."
-      }
+        "note": "Passport: valid at least 6 months from arrival.\nPre-register: at prechequeo.inm.gob.hn before arrival and departure. Carry the confirmation.\nEntry stamp: make sure you get stamped. Some CA-4 land borders don't stamp, and a missing stamp can bring a fine of up to USD 250.\nStay: the CA-4 allowance (Honduras, Guatemala, El Salvador, Nicaragua) is 90 days from first entry.\nExtension: Honduras' INM can extend a tourist stay by up to 90 more days.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
@@ -8105,29 +8114,30 @@
       "passport": "NL",
       "destination": "Namibia",
       "fields": {
-        "note": "Visa: required since 1 April 2025, available on arrival or as an e-visa.\nPassport: must be valid at least 6 months beyond arrival, with at least 3 blank pages.\nUnder 18: travellers need a full unabridged birth certificate showing both parents' details, or an affidavit of consent if not travelling with both parents or legal guardians.",
+        "note": "Visa: required since 1 April 2025, available on arrival or as an e-visa.\nPassport: must be valid at least 6 months beyond arrival, with at least 3 blank pages.\nUnder 18: travellers need a full unabridged birth certificate showing both parents' details, or an affidavit of consent if not travelling with both parents or legal guardians.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "extension": "If you need more days, you can apply for an extension at a Home Affairs regional office, e.g. Khomas Regional Office (Windhoek), up to 90 days in a calendar year in total",
         "stay": "As requested at application, up to 90 days in a calendar year"
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
       "destination": "Saudi Arabia",
       "fields": {
-        "note": "Visa: apply for the eVisa online or buy a visa on arrival.\nPassport: must be valid at least 6 months from departure.\nHajj and Umrah: need separate visas via Nusuk.\nOverstay: overstaying the 90 days brings fines and possible exit restrictions until paid.\nGood to know: non-Muslims may not enter the Holy Mosque in Makkah or the Prophet's Mosque in Madinah.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda, South Sudan and Kenya, including anyone who stayed in one of them in the 21 days before arriving. Entry is also barred for anyone who stayed in any other country with an active Ebola outbreak in those 21 days. The Ministry of Health announced the DR Congo, Uganda and South Sudan measures on 25 June 2026 and the state news agency SPA reported the Kenya measures on 30 October 2026. No end date has been given.",
+        "note": "Visa: apply for the eVisa online or buy a visa on arrival.\nPassport: must be valid at least 6 months from departure.\nHajj and Umrah: need separate visas via Nusuk.\nOverstay: overstaying the 90 days brings fines and possible exit restrictions until paid.\nGood to know: non-Muslims may not enter the Holy Mosque in Makkah or the Prophet's Mosque in Madinah.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nHajj and Umrah pilgrims and seasonal workers need a meningococcal (quadrivalent) vaccination certificate to enter Saudi Arabia.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda, South Sudan and Kenya, including anyone who stayed in one of them in the 21 days before arriving. Entry is also barred for anyone who stayed in any other country with an active Ebola outbreak in those 21 days. The Ministry of Health announced the DR Congo, Uganda and South Sudan measures on 25 June 2026 and the state news agency SPA reported the Kenya measures on 30 October 2026. No end date has been given.",
         "stay": "90 days in a period of 1 year"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
       "destination": "Solomon Islands",
       "fields": {
-        "note": "Visa: EU passports (official, diplomatic and ordinary) are covered by Solomon Islands' mutual visa arrangement with the EU. Visa fee exempted, maximum stay 90 days, single entry, work prohibited.\nApply: from outside Solomon Islands, by email to immigration.visas@immigration.gov.sb using the manual application form while the eVisa portal is down, with a sponsor support letter, your passport biopage, a return ticket and a cover letter giving the purpose of travel.\nGrant letter: emailed to you. You must present a copy when you enter.\nPassport: you may not be allowed in if your passport validity is less than 6 months.",
+        "note": "Visa: EU passports (official, diplomatic and ordinary) are covered by Solomon Islands' mutual visa arrangement with the EU. Visa fee exempted, maximum stay 90 days, single entry, work prohibited.\nApply: from outside Solomon Islands, by email to immigration.visas@immigration.gov.sb using the manual application form while the eVisa portal is down, with a sponsor support letter, your passport biopage, a return ticket and a cover letter giving the purpose of travel.\nGrant letter: emailed to you. You must present a copy when you enter.\nPassport: you may not be allowed in if your passport validity is less than 6 months.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.",
         "stay": "90 days, single entry",
         "apply": "In advance by email (immigration.visas@immigration.gov.sb) using the manual application forms while the eVisa portal at immigration.gov.sb is down, lodged from outside Solomon Islands"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
@@ -8191,9 +8201,10 @@
       "passport": "NZ",
       "destination": "Bahrain",
       "fields": {
-        "note": "Visa: Bahrain's own eligibility engine (evisa.gov.bh) shows two visas for a New Zealand passport on a general tourist visit, both obtainable at the Arrival Counter: Visit Visa 2 Weeks Single Entry (2-week stay) and Visit Visa Three Months Multiple Entry (1 month per entry).\nOnline: The same nationality also qualifies for four visas online, including One Year and 5 Year multiple-entry options allowing 90 days per visit. Applying in advance buys a longer stay than turning up does.\nCountry lists: Ignore Bahrain's published country lists as a guide to eligibility. They name all 204 countries and mark every one “conditions apply”.\nFee: The fees shown are Bahrain’s published eVisa fees. That fee list does not cover the Arrival Counter, so check the counter fee when you arrive.\nEbola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda).",
+        "note": "Visa: Bahrain's own eligibility engine (evisa.gov.bh) shows two visas for a New Zealand passport on a general tourist visit, both obtainable at the Arrival Counter: Visit Visa 2 Weeks Single Entry (2-week stay) and Visit Visa Three Months Multiple Entry (1 month per entry).\nOnline: The same nationality also qualifies for four visas online, including One Year and 5 Year multiple-entry options allowing 90 days per visit. Applying in advance buys a longer stay than turning up does.\nCountry lists: Ignore Bahrain's published country lists as a guide to eligibility. They name all 204 countries and mark every one “conditions apply”.\nFee: The fees shown are Bahrain’s published eVisa fees. That fee list does not cover the Arrival Counter, so check the counter fee when you arrive.\nEbola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda).\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "ext_cost": "Not verified"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -8213,8 +8224,9 @@
       "passport": "NZ",
       "destination": "Cambodia",
       "fields": {
-        "note": "Visa: New Zealand is not in Cambodia's exemption tables, so a tourist visa is needed. It is available on arrival at airports and major land crossings, or in advance online.\nOfficial site: Only evisa.gov.kh is the official e-visa website.\nScam warning: Other websites that offer to submit the application for you are not operated by the Government of Cambodia and may charge an additional fee.\nArrival card: All travellers must also submit the free e-Arrival card within 7 days before arrival.\nPassport: Needs 6+ months validity."
-      }
+        "note": "Visa: New Zealand is not in Cambodia's exemption tables, so a tourist visa is needed. It is available on arrival at airports and major land crossings, or in advance online.\nOfficial site: Only evisa.gov.kh is the official e-visa website.\nScam warning: Other websites that offer to submit the application for you are not operated by the Government of Cambodia and may charge an additional fee.\nArrival card: All travellers must also submit the free e-Arrival card within 7 days before arrival.\nPassport: Needs 6+ months validity.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -8227,8 +8239,9 @@
       "passport": "NZ",
       "destination": "China",
       "fields": {
-        "note": "Visa: New Zealand is on China's unilateral visa-free list for ordinary passports, covering tourism, business, visiting family or friends, exchange visits and transit.\nTrial policy: This is a trial policy that expires at 24:00 on 31 December 2028 and has to be re-checked before then.\nStay: Stays longer than 30 days still need a visa arranged in advance.\nTransit: The separate 240-hour visa-free transit scheme is a different thing and only applies if you are passing through to a third country.\nPublished only to 31 Dec 2028."
-      }
+        "note": "Visa: New Zealand is on China's unilateral visa-free list for ordinary passports, covering tourism, business, visiting family or friends, exchange visits and transit.\nTrial policy: This is a trial policy that expires at 24:00 on 31 December 2028 and has to be re-checked before then.\nStay: Stays longer than 30 days still need a visa arranged in advance.\nTransit: The separate 240-hour visa-free transit scheme is a different thing and only applies if you are passing through to a third country.\nPublished only to 31 Dec 2028.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -8248,27 +8261,28 @@
       "passport": "NZ",
       "destination": "Cuba",
       "fields": {
-        "note": "Visa: eVisaCuba, the Cuban Foreign Ministry's official electronic visa portal, states that “the tourist visa is valid for a single entry to Cuba, for a stay of 90 days, extendable for 90 days”. This is the replacement for the old paper tourist card.\nFee: The portal does not publish a fee or an exempt-nationality list, and Cuba's foreign ministry and diplomatic sites would not load at all, so the price is unconfirmed.\nNot confirmed: Two further requirements are widely applied but not stated on this portal and were not confirmed: the D'Viajeros online traveller declaration and compulsory travel medical insurance.\nTiming: Allow 72 business hours for a decision."
-      }
+        "note": "Visa: eVisaCuba, the Cuban Foreign Ministry's official electronic visa portal, states that “the tourist visa is valid for a single entry to Cuba, for a stay of 90 days, extendable for 90 days”. This is the replacement for the old paper tourist card.\nFee: The portal does not publish a fee or an exempt-nationality list, and Cuba's foreign ministry and diplomatic sites would not load at all, so the price is unconfirmed.\nNot confirmed: Two further requirements are widely applied but not stated on this portal and were not confirmed: the D'Viajeros online traveller declaration and compulsory travel medical insurance.\nTiming: Allow 72 business hours for a decision.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
       "destination": "Dominican Republic",
       "fields": {
-        "note": "Visa: Entry is on a Tourist Card, for tourism only. Business travel needs a consular visa.\nFee: The USD 10 card is normally included in air tickets issued outside the Dominican Republic (since 2018), so most travellers have already paid it; private-boat arrivals pay on arrival.\nBefore you fly: The free electronic entry/exit form (E-Ticket) is compulsory for every traveller entering or leaving, at airports and ports.",
+        "note": "Visa: Entry is on a Tourist Card, for tourism only. Business travel needs a consular visa.\nFee: The USD 10 card is normally included in air tickets issued outside the Dominican Republic (since 2018), so most travellers have already paid it; private-boat arrivals pay on arrival.\nBefore you fly: The free electronic entry/exit form (E-Ticket) is compulsory for every traveller entering or leaving, at airports and ports.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "ext_cost": "RD$2,500 (about US$50) for one additional month, paid on departure at the migration counter; the charge is proportional to the length of stay",
         "apply": "Not required — but complete the free E-Ticket at https://eticket.migracion.gob.do/ (mandatory for every traveller entering or leaving, at airports and ports)"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
       "destination": "Egypt",
       "fields": {
-        "note": "Visa: New Zealand is on Egypt's e-visa eligible list. Apply at least 7 days before departure.\nVisa on arrival: Nationals of New Zealand can also obtain a visa upon arrival at any Egyptian port of entry, per the Egyptian Consulate General in London.\nPassport: Must be valid 6+ months.\nDo not rely on: The often-quoted free South Sinai entry stamp for Sharm El Sheikh arrivals. The Egyptian Consulate General in London lists it only for UK, EU and US nationals.",
+        "note": "Visa: New Zealand is on Egypt's e-visa eligible list. Apply at least 7 days before departure.\nVisa on arrival: Nationals of New Zealand can also obtain a visa upon arrival at any Egyptian port of entry, per the Egyptian Consulate General in London.\nPassport: Must be valid 6+ months.\nDo not rely on: The often-quoted free South Sinai entry stamp for Sharm El Sheikh arrivals. The Egyptian Consulate General in London lists it only for UK, EU and US nationals.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "stay": "Up to 30 days (single-entry visa)"
       },
-      "checked": "2026-12-06"
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -8333,8 +8347,9 @@
       "passport": "NZ",
       "destination": "Guatemala",
       "fields": {
-        "note": "Visa: The Instituto Guatemalteco de Migración's current country classification places “Nueva Zelandia” in Categoría A, exento de visa. Entry is on a valid passport alone.\nStay: The 90 days is a single allowance covering Guatemala, El Salvador, Honduras and Nicaragua together. Moving between them does not reset it, and leaving the CA-4 region entirely voids the permit.\nNicaragua: As of 2026, Nicaragua now requires New Zealanders to hold a Visa Consultada, so you cannot simply cross into Nicaragua on this permit even though it is a CA-4 member. Treat the practical free-movement zone as Guatemala, El Salvador and Honduras."
-      }
+        "note": "Visa: The Instituto Guatemalteco de Migración's current country classification places “Nueva Zelandia” in Categoría A, exento de visa. Entry is on a valid passport alone.\nStay: The 90 days is a single allowance covering Guatemala, El Salvador, Honduras and Nicaragua together. Moving between them does not reset it, and leaving the CA-4 region entirely voids the permit.\nNicaragua: As of 2026, Nicaragua now requires New Zealanders to hold a Visa Consultada, so you cannot simply cross into Nicaragua on this permit even though it is a CA-4 member. Treat the practical free-movement zone as Guatemala, El Salvador and Honduras.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -8347,8 +8362,9 @@
       "passport": "NZ",
       "destination": "Guyana",
       "fields": {
-        "note": "Visa: New Zealand is on Guyana's visa exemption schedule, confirmed on three separate government sources.\nStay: None of them states how long a visa-exempt visitor may stay. The one-month figure that circulates comes from Guyana's visa fee schedule, which by its own wording applies only to nationalities that do need a visa."
-      }
+        "note": "Visa: New Zealand is on Guyana's visa exemption schedule, confirmed on three separate government sources.\nStay: None of them states how long a visa-exempt visitor may stay. The one-month figure that circulates comes from Guyana's visa fee schedule, which by its own wording applies only to nationalities that do need a visa.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -8368,8 +8384,9 @@
       "passport": "NZ",
       "destination": "India",
       "fields": {
-        "note": "Apply: Apply online at least 4 days before arrival and enter only through a designated airport or seaport.\nLimits: The e-Visa cannot be extended or converted, and it is not valid for Protected, Restricted or Cantonment areas.\nOfficial site: Apply through the official website of the Government of India, indianvisaonline.gov.in.\nScam warning: Other websites that offer to submit the application for you are not operated by the Government of India and may charge an additional fee."
-      }
+        "note": "Apply: Apply online at least 4 days before arrival and enter only through a designated airport or seaport.\nLimits: The e-Visa cannot be extended or converted, and it is not valid for Protected, Restricted or Cantonment areas.\nOfficial site: Apply through the official website of the Government of India, indianvisaonline.gov.in.\nScam warning: Other websites that offer to submit the application for you are not operated by the Government of India and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -8459,23 +8476,26 @@
       "passport": "NZ",
       "destination": "Malaysia",
       "fields": {
-        "note": "Visa: Malaysia's Immigration Department lists New Zealand among countries needing no visa for any purpose of entry, but publishes no permitted stay anywhere on that page.\nArrival card: Complete the Malaysia Digital Arrival Card before you fly. It is an online pre-arrival form that can be filled in up to three days before arrival, and the Canadian and Dutch governments both say it is needed."
-      }
+        "note": "Visa: Malaysia's Immigration Department lists New Zealand among countries needing no visa for any purpose of entry, but publishes no permitted stay anywhere on that page.\nArrival card: Complete the Malaysia Digital Arrival Card before you fly. It is an online pre-arrival form that can be filled in up to three days before arrival, and the Canadian and Dutch governments both say it is needed.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
       "destination": "Maldives",
       "fields": {
-        "note": "Visa: free 30-day visa on arrival, for all nationalities.\nDeclaration: submit the IMUGA Traveller Declaration online within 96 hours before arrival, and again before departure. Both are compulsory.\nBring: a confirmed onward ticket, a prepaid booking at a registered property or sufficient funds, and a passport valid at least a month.",
+        "note": "Visa: free 30-day visa on arrival, for all nationalities.\nDeclaration: submit the IMUGA Traveller Declaration online within 96 hours before arrival, and again before departure. Both are compulsory.\nBring: a confirmed onward ticket, a prepaid booking at a registered property or sufficient funds, and a passport valid at least a month.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "stay": "Up to 30 days"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
       "destination": "Martinique",
       "fields": {
-        "note": "Schengen: Martinique is a French overseas department and is not in the Schengen area. A Schengen visa gives no right of entry here, and days spent here do not count against your Schengen 90/180.\nVisa: New Zealand appears in the French government's exemption table for these territories, with no special conditions attached."
-      }
+        "note": "Schengen: Martinique is a French overseas department and is not in the Schengen area. A Schengen visa gives no right of entry here, and days spent here do not count against your Schengen 90/180.\nVisa: New Zealand appears in the French government's exemption table for these territories, with no special conditions attached.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
