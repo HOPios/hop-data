@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T10:36:29Z",
+  "generated_at": "2026-12-19T10:52:53Z",
   "entries": [
     {
       "passport": "AU",
@@ -2760,7 +2760,7 @@
       "fields": {
         "visa": "voa",
         "note": "Ireland is on Malawi's official Category Two list of countries that can get a visa on arrival, with or without prior authorisation. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
-        "apply": "Online at evisa.gov.mw, as early as possible before you travel – travellers without an e-visa have been denied boarding. If your e-visa has not been issued in time, bring US dollars in cash to pay on arrival."
+        "apply": "Online at evisa.gov.mw (strongly encouraged before you travel), or on arrival at a designated port of entry."
       }
     },
     {
@@ -5283,7 +5283,8 @@
       "destination": "Congo",
       "fields": {
         "note": "Confidence: Medium, stated in the ministry's own words.\nVisa: The Ministry of Foreign Affairs page for foreigners travelling to the Republic of the Congo states that most travellers need a visa, applied for as either a tourist or a business visa at the nearest Congolese embassy or consulate.\nExemptions: It publishes no exemption list, so New Zealand's position rests on that general statement rather than on being named.\nBring: Expect to need a valid passport, a photo, a letter of invitation and proof of accommodation.\nYellow fever: A vaccination certificate is required of every arriving traveller aged 9 months and over.\nFee and stay: Under Congo's 2017 entry law, a visitor's stay cannot exceed three months. Confirm the fee with the mission.",
-        "stay": "Up to 3 months"
+        "stay": "Up to 3 months",
+        "apply": "https://diplomatie.cg/etrangers-voyageant-en-republique-du-congo"
       },
       "checked": "2026-12-05"
     },
@@ -6267,7 +6268,7 @@
       "passport": "AU",
       "destination": "Malawi",
       "fields": {
-        "note": "Visa: on arrival at all designated ports, restored for Category Two nationals since 24 Feb 2026. Airlines are instructed to board you without a pre-obtained visa. Online e-visas remain available (about 3 working days).\nStay: the visa admits you, but the officer's permit sets your days.\nYellow fever: certificate needed only if you are aged 1 or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "note": "Visa: on arrival at all designated ports for Category Two nationals (Australia is on the list), effective 24 Feb 2026. The notice informs airlines of this. Online e-visas remain available and applying in advance is strongly encouraged.\nStay: the visa admits you, but the officer's permit sets your days.\nYellow fever: certificate needed only if you are aged 1 or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
         "stay": "30 days on entry; may be extended for a further 60 days"
       }
     },
@@ -6275,14 +6276,14 @@
       "passport": "CA",
       "destination": "Malawi",
       "fields": {
-        "note": "Visa: a public notice effective 24 February 2026 restored visa on arrival for Category Two nationals at all designated ports of entry, and instructs airlines to board them without a pre-obtained visa. Canada is a Category Two country.\nApply: applying online in advance is still encouraged and is processed in 3 working days.\nStay: a 3-month visa does not mean a 3-month stay. The permit written at the border is a maximum of 30 days.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+        "note": "Visa: a public notice effective 24 February 2026 made Category Two nationals eligible for a visa on arrival at all designated ports of entry, and informs airlines of this. Canada is a Category Two country.\nApply: applying online in advance is strongly encouraged.\nStay: a 3-month visa does not mean a 3-month stay. The permit written at the border is a maximum of 30 days.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
       }
     },
     {
       "passport": "NZ",
       "destination": "Malawi",
       "fields": {
-        "note": "Visa: New Zealand is not visa-exempt for Malawi, but sits in the category that can get a visa on arrival at all designated ports. This change took effect on 24 February 2026.\nBefore you fly: Applying online beforehand is recommended and speeds up entry.\nFee: Malawi's own sources disagree on the single-entry fee (USD 50 vs USD 75).\nYellow fever: A certificate is needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+        "note": "Visa: New Zealand is not visa-exempt for Malawi, but sits in the category that can get a visa on arrival at all designated ports. This change took effect on 24 February 2026.\nBefore you fly: applying online beforehand at evisa.gov.mw is strongly encouraged.\nFee: Malawi's own sources disagree on the single-entry fee (USD 50 vs USD 75).\nYellow fever: A certificate is needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
       }
     },
     {
@@ -6315,14 +6316,14 @@
       "passport": "DE",
       "destination": "Malawi",
       "fields": {
-        "note": "Source note: Germany's Category Two status is inferred by analogy with Hop's already-verified CA/NZ baseline. The Malawi page on auswaertiges-amt.de did not expose a reachable entry-requirements sub-page.\nPassport: must be valid at least 6 months beyond arrival.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+        "note": "Visa: Germany is on Malawi's official Category Two list of countries that can get a visa on arrival, with or without prior authorisation.\nPassport: must be valid at least 6 months beyond arrival.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
       }
     },
     {
       "passport": "IN",
       "destination": "Malawi",
       "fields": {
-        "note": "Visa: apply for the e-visa online before travel. Visa on arrival is not confirmed for Indian passports.\nPassport: must be valid at least 6 months beyond arrival.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "note": "Visa: apply for the e-visa online before travel. India is on Malawi's official Category One list: you must get a visa or prior authorisation before you travel. Visa on arrival is not confirmed for Indian passports.\nPassport: must be valid at least 6 months beyond arrival.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
         "stay": "30 days on entry; may be extended for a further 60 days",
         "cost": "USD 50 (single entry) or USD 150 (multiple entry, 6 or 12 months), from the Brussels embassy fee table"
       },
@@ -7246,7 +7247,7 @@
       "passport": "CA",
       "destination": "Israel",
       "fields": {
-        "note": "ETA-IL: mandatory for visa-exempt nationalities, Canada included, since 1 January 2025. Apply at least 72 hours before arrival.\nValidity: up to 2 years or until your passport expires, whichever comes first. A new one is needed if you change passport, name, gender or citizenship.\nPassport: must be valid at least 3 months from arrival.\nGood to know: an ETA-IL only gets you to the border. The officer there decides admission."
+        "note": "ETA-IL: mandatory for visa-exempt nationalities, Canada included, since 1 January 2025. Apply at least 72 hours before arrival.\nValidity: up to 2 years or until your passport expires, whichever comes first. A new one is needed if you change passport, name, gender or citizenship.\nPassport: must be valid at least 3 months from arrival.\nGood to know: an ETA-IL only gets you to the border. The officer there decides admission.\nEntry: If you are not an Israeli citizen or resident and have been in the DR Congo, Uganda or South Sudan in the 21 days before you arrive, temporary entry restrictions apply."
       }
     },
     {
@@ -7312,7 +7313,7 @@
       "passport": "CA",
       "destination": "Libya",
       "fields": {
-        "note": "Visa: must be obtained in advance. There is no visa on arrival.\nOnline: Libya's E-Visa site lists the tourist visa as open for online application. The sponsor, a tourism company, must be registered with the Passports, Nationality and Foreigners Affairs Authority and hold a delegate card, and a copy of its letter identifying the tourist group and the destination of the visit is uploaded to the system.\nFunds: for the e-visa, at least one thousand US dollars or its equivalent in a convertible currency.\nIn person: Canada's travel advice says visas are only issued to residents of the country where the application is made, so apply in person at a Libyan embassy or consulate. Mail-in applications are not accepted.\nPassport: valid at least 6 months.\nProcessing: normally about 20 working days for an embassy application.\nConsular help: there is no Government of Canada office in Libya. Consular support runs from the Embassy of Canada in Tunis.",
+        "note": "Visa: must be obtained in advance. There is no visa on arrival.\nOnline: Libya's E-Visa site says Canadian passport holders are eligible and can apply for a visa online now. The sponsor, a tourism company, must be registered with the Passports, Nationality and Foreigners Affairs Authority and hold a delegate card, and a copy of its letter identifying the tourist group and the destination of the visit is uploaded to the system.\nFunds: for the e-visa, at least one thousand US dollars or its equivalent in a convertible currency.\nIn person: Canada's travel advice says visas are only issued to residents of the country where the application is made, so apply in person at a Libyan embassy or consulate. Mail-in applications are not accepted.\nPassport: valid at least 6 months.\nProcessing: normally about 20 working days for an embassy application.\nConsular help: there is no Government of Canada office in Libya. Consular support runs from the Embassy of Canada in Tunis.",
         "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)",
         "visa": "ev",
         "cost": "CAD 102.50 one month single entry; CAD 205.00 three months; CAD 410.00 six months (embassy)",
@@ -8383,7 +8384,7 @@
       "passport": "NZ",
       "destination": "Israel",
       "fields": {
-        "note": "Before you fly: New Zealanders are visa-exempt, but since 1 January 2025 every visa-exempt traveller must hold an approved ETA-IL before boarding. Without it, entry is refused.\nApply: Apply at least 72 hours before arrival on the official government website.\nScam warning: Other websites that offer to submit the application for you are not operated by the Government of Israel and may charge an additional fee.\nValidity: Approval lasts 2 years or until your passport expires.\nStay: For longer than 90 days you must apply to the Population and Immigration Authority."
+        "note": "Before you fly: New Zealanders are visa-exempt, but since 1 January 2025 every visa-exempt traveller must hold an approved ETA-IL before boarding. Without it, entry is refused.\nApply: Apply at least 72 hours before arrival on the official government website.\nScam warning: Other websites that offer to submit the application for you are not operated by the Government of Israel and may charge an additional fee.\nValidity: Approval lasts 2 years or until your passport expires.\nStay: For longer than 90 days you must apply to the Population and Immigration Authority.\nEntry: If you are not an Israeli citizen or resident and have been in the DR Congo, Uganda or South Sudan in the 21 days before you arrive, temporary entry restrictions apply."
       }
     },
     {
@@ -11566,7 +11567,8 @@
       "passport": "DE",
       "destination": "Israel",
       "fields": {
-        "stay": "Up to 3 months"
+        "stay": "Up to 3 months",
+        "note": "Visa-exempt, but an ETA-IL is required before travel — apply only at israel-entry.piba.gov.il. For an ETA-IL tourist visit the passport (Reisepass, vorläufiger Reisepass or Kinderreisepass; ID cards not accepted) must be valid three months beyond the trip; other categories need six months.\nEntry: If you are not an Israeli citizen or resident and have been in the DR Congo, Uganda or South Sudan in the 21 days before you arrive, temporary entry restrictions apply."
       }
     },
     {
@@ -14632,6 +14634,55 @@
         "note": "No visa is required for entry, based on St Helena's nationality-independent eVisa eligibility result; not independently re-run for Ireland specifically. Passport must be valid 6+ months after arrival. Insurance: you need medical insurance that covers medical evacuation to the value of GBP 175,000 to get the short-term entry permit."
       },
       "checked": "2026-12-19"
+    },
+    {
+      "passport": "AU",
+      "destination": "Israel",
+      "fields": {
+        "note": "ETA-IL electronic authorisation required for Australians before boarding. Entry itself is visa-free 90 days.\nEntry: If you are not an Israeli citizen or resident and have been in the DR Congo, Uganda or South Sudan in the 21 days before you arrive, temporary entry restrictions apply."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Israel",
+      "fields": {
+        "note": "Visa-exempt, but an ETA-IL is required on arrival for all ages — apply only at israel-entry.piba.gov.il. A new ETA-IL is needed after a new passport or a change of name, gender or citizenship; approval can be revoked.\nEntry: If you are not an Israeli citizen or resident and have been in the DR Congo, Uganda or South Sudan in the 21 days before you arrive, temporary entry restrictions apply."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Israel",
+      "fields": {
+        "note": "Not eligible for ETA-IL. An eVisa-B2 pilot (from around July 2025) covers Indian passport holders living in India. Needed: passport copy, white-background photo, round-trip tickets, health insurance valid in Israel, proof of accommodation and of funds.\nEntry: If you are not an Israeli citizen or resident and have been in the DR Congo, Uganda or South Sudan in the 21 days before you arrive, temporary entry restrictions apply."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Israel",
+      "fields": {
+        "note": "South Korean passport holders fall under Israel's ETA-IL regime for visa-exempt nationalities, mandatory since 1 January 2025 — confirmed via the Israeli Embassy in Seoul's own ETA-IL notice.\nEntry: If you are not an Israeli citizen or resident and have been in the DR Congo, Uganda or South Sudan in the 21 days before you arrive, temporary entry restrictions apply."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Israel",
+      "fields": {
+        "note": "Visa-exempt for 90 days or less, but an ETA-IL is required in advance — apply only at israel-entry.piba.gov.il. Passport must be valid at least 3 months from arrival.\nEntry: If you are not an Israeli citizen or resident and have been in the DR Congo, Uganda or South Sudan in the 21 days before you arrive, temporary entry restrictions apply."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Israel",
+      "fields": {
+        "note": "ETA-IL is mandatory for visa-exempt nationals — apply at least 72 hours before arrival (NIS 25; valid up to 2 years or until your passport expires, whichever is first). An entry card is issued instead of a passport stamp; keep it until you leave.\nEntry: If you are not an Israeli citizen or resident and have been in the DR Congo, Uganda or South Sudan in the 21 days before you arrive, temporary entry restrictions apply."
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Israel",
+      "fields": {
+        "note": "ETA-IL required before travel for visa-exempt nationals — NIS 25, valid 2 years, visits up to 90 days. An entry card is issued instead of a passport stamp; keep it until you leave.\nEntry: If you are not an Israeli citizen or resident and have been in the DR Congo, Uganda or South Sudan in the 21 days before you arrive, temporary entry restrictions apply."
+      }
     }
   ],
   "destinations": [
