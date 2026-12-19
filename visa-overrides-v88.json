@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:41:55Z",
+  "generated_at": "2026-12-19T09:42:32Z",
   "entries": [
     {
       "passport": "AU",
@@ -3433,6 +3433,7 @@
       "passport": "AU",
       "destination": "Christmas Island",
       "fields": {
+        "visa": "vf",
         "note": "Australian territory: no passport or visa needed from the mainland. The Department of Infrastructure says \"Passports and visas are not required when travelling to Christmas Island from the Australian mainland.\""
       }
     },
@@ -3440,6 +3441,7 @@
       "passport": "AU",
       "destination": "Cocos (Keeling) Islands",
       "fields": {
+        "visa": "vf",
         "note": "Australian territory: no passport or visa needed from the mainland. The Department of Infrastructure says \"Passports and visas are not required when travelling to the Cocos (Keeling) Islands from the Australian mainland.\""
       }
     },
@@ -3447,24 +3449,28 @@
       "passport": "NZ",
       "destination": "Jamaica",
       "fields": {
-        "stay": "Officer sets the initial stay on entry; Commonwealth citizens can extend up to a maximum of 12 months in total"
-      }
+        "stay": "Officer sets the initial stay on entry; Commonwealth citizens can extend up to a maximum of 12 months in total",
+        "note": "No visa needed. Every arriving traveller must complete the Immigration/Customs C5 form, either online in advance or on paper. The 12 months is the Commonwealth maximum, not what you are automatically granted. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
       "destination": "Colombia",
       "fields": {
         "stay": "Less than 90 days; can be extended up to 180 days in the cases the rules set",
-        "note": "Extendable up to 180 days, in the cases the rules set."
-      }
+        "note": "Extendable up to 180 days, in the cases the rules set. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
       "destination": "Colombia",
       "fields": {
         "stay": "Less than 90 days; can be extended up to 180 days in the cases the rules set",
-        "note": "New Zealand is named in Colombia's current exemption resolution. The 90 days is the general tourism maximum granted at the officer's discretion, not a New Zealand-specific guarantee."
-      }
+        "note": "New Zealand is named in Colombia's current exemption resolution. The 90 days is the general tourism maximum granted at the officer's discretion, not a New Zealand-specific guarantee. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
@@ -3551,17 +3557,19 @@
       "destination": "Panama",
       "fields": {
         "stay": "Up to 3 months",
-        "note": "Panama admits most nationalities for three (3) months. Be ready to show economic solvency of at least B/.500 and an onward ticket — Panama publishes and enforces both conditions."
-      }
+        "note": "Panama admits most nationalities for three (3) months. Be ready to show economic solvency of at least B/.500 and an onward ticket — Panama publishes and enforces both conditions. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
       "destination": "Kazakhstan",
       "fields": {
         "visa": "vf",
-        "note": "Visa: not needed for stays up to 30 days. A stay over 30 days needs a visa.\nETA: whether an ETA via QazETA is mandatory is not confirmed.\nBring: your passport at all times. Not verified — whether you are given a white immigration card on entry that you must carry.\nPenalties: if you violate the conditions of a visa you could face a short term of imprisonment and/or an entry ban of up to 5 years. Not verified — whether overstaying the date on the immigration card carries similar penalties.",
+        "note": "Visa: not needed for stays up to 30 days. A stay over 30 days needs a visa.\nETA: whether an ETA via QazETA is mandatory is not confirmed.\nBring: your passport at all times. Not verified — whether you are given a white immigration card on entry that you must carry.\nPenalties: if you violate the conditions of a visa you could face a short term of imprisonment and/or an entry ban of up to 5 years. Not verified — whether overstaying the date on the immigration card carries similar penalties.\nYellow fever: certificate needed only if you arrive from, or transit through an airport in, a country with yellow fever risk.",
         "cost": "Free (no visa needed)"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
@@ -3592,25 +3600,29 @@
       "destination": "Thailand",
       "fields": {
         "stay": "30 days",
-        "note": "Stay: the Thai Cabinet's cut of the exemption from 60 to 30 days for most countries (Royal Gazette, 31 August 2026) took effect 15 September 2026.\nBring: a passport valid 6 months, a confirmed ticket out within 30 days, and funds of at least NZD 2,000.\nLand borders: entries are capped at twice per calendar year under the new 30-day exemption.\nArrival card: the Thailand Digital Arrival Card is compulsory for all non-Thais, free, and must be submitted within 3 days before arrival.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced the quarantine on 27 May 2026 and its guidelines of 29 May 2026 say these travellers must enter through Suvarnabhumi Airport only. No end date has been given, and we found no official notice lifting either country."
-      }
+        "note": "Stay: the Thai Cabinet's cut of the exemption from 60 to 30 days for most countries (Royal Gazette, 31 August 2026) took effect 15 September 2026.\nBring: a passport valid 6 months, a confirmed ticket out within 30 days, and funds of at least NZD 2,000.\nLand borders: entries are capped at twice per calendar year under the new 30-day exemption.\nArrival card: the Thailand Digital Arrival Card is compulsory for all non-Thais, free, and must be submitted within 3 days before arrival.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced the quarantine on 27 May 2026 and its guidelines of 29 May 2026 say these travellers must enter through Suvarnabhumi Airport only. No end date has been given, and we found no official notice lifting either country."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
       "destination": "Panama",
       "fields": {
         "stay": "Up to 3 months",
-        "extension": "Possible — but only up to a three-month total, so it tops up a shorter admission rather than extending beyond three months"
-      }
+        "extension": "Possible — but only up to a three-month total, so it tops up a shorter admission rather than extending beyond three months",
+        "note": "Panama enforces its entry conditions at the border: proof of funds of at least USD 500, a passport valid at least 3 months, and a confirmed onward or exit booking. Under-18s are exempt from the funds requirement. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
       "destination": "Kazakhstan",
       "fields": {
         "visa": "vf",
-        "note": "Not verified — whether an ETA is mandatory for Indian passports. Indian citizens may enter without a visa for up to 14 days, 42 days in total in each period of 180 days. Not verified — what a longer stay requires.",
+        "note": "Not verified — whether an ETA is mandatory for Indian passports. Indian citizens may enter without a visa for up to 14 days, 42 days in total in each period of 180 days. Not verified — what a longer stay requires. Yellow fever: certificate needed only if you arrive from, or transit through an airport in, a country with yellow fever risk.",
         "cost": "Free (no visa needed)"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
@@ -3633,8 +3645,9 @@
       "passport": "IN",
       "destination": "Panama",
       "fields": {
-        "note": "Visa required, unless you hold a valid visa or residence for Canada, the US, Australia, South Korea, Japan, the UK, Singapore or an EU country: then up to 30 days without one, with a passport valid at least 3 months, proof of at least US$500 and a return ticket"
-      }
+        "note": "Visa required, unless you hold a valid visa or residence for Canada, the US, Australia, South Korea, Japan, the UK, Singapore or an EU country: then up to 30 days without one, with a passport valid at least 3 months, proof of at least US$500 and a return ticket\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
@@ -3676,9 +3689,10 @@
       "fields": {
         "visa": "voa",
         "cost": "Tourist card, usually included in the air ticket; private-boat arrivals pay on arrival",
-        "note": "Category C — a tourist card, valid 30 days. The US$10 tourist card is usually included in the air ticket; private-boat arrivals pay on arrival. The free E-Ticket form is mandatory for every traveller entering or leaving, at airports and ports.",
+        "note": "Category C — a tourist card, valid 30 days. The US$10 tourist card is usually included in the air ticket; private-boat arrivals pay on arrival. The free E-Ticket form is mandatory for every traveller entering or leaving, at airports and ports. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "apply": "No application; the tourist card is usually included in the air ticket and private-boat arrivals pay on arrival"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -3702,17 +3716,19 @@
       "passport": "IN",
       "destination": "Zimbabwe",
       "fields": {
-        "note": "Visa: get a visa on arrival, or apply online in advance at evisa.gov.zw (about 7 working days; apply at least 3 weeks ahead).\nMultiple entry: not issued at the port and must be pre-applied online.\nKAZA UniVisa: an e-visa valid 3 months from issue. It covers Zimbabwe and Zambia, plus Botswana day trips at Kazungula.",
+        "note": "Visa: get a visa on arrival, or apply online in advance at evisa.gov.zw (about 7 working days; apply at least 3 weeks ahead).\nMultiple entry: not issued at the port and must be pre-applied online.\nKAZA UniVisa: an e-visa valid 3 months from issue. It covers Zimbabwe and Zambia, plus Botswana day trips at Kazungula.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "stay": "30 days, single entry"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
       "destination": "Suriname",
       "fields": {
-        "note": "Not on Suriname's visa-required list — use the online Entry Fee route, not an embassy. Entry Fee USD 50 or EUR 50 plus a USD 8 or EUR 8 service fee, paid at suriname.vfsevisa.com; the fee may already be in your airfare, so check with the airline. Passport valid 6+ months with a blank page.",
+        "note": "Not on Suriname's visa-required list — use the online Entry Fee route, not an embassy. Entry Fee USD 50 or EUR 50 plus a USD 8 or EUR 8 service fee, paid at suriname.vfsevisa.com; the fee may already be in your airfare, so check with the airline. Passport valid 6+ months with a blank page. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "cost": "Entry Fee USD 50 or EUR 50, plus USD 8 or EUR 8 service fee"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -3744,35 +3760,37 @@
       "fields": {
         "stay": "Under 60 days (visa given free on arrival); other types of visit need a visa before you travel",
         "apply": "On arrival",
-        "note": "If you're staying less than 60 days, a visa will be provided to you free of charge on arrival. The immigration officer decides how long you may stay on each visit. Bring a return ticket, adequate funds and a confirmed accommodation booking, and complete the online arrival form.\nEbola: non-Mauritians who were in or passed through DR Congo or South Sudan in the previous 21 days are temporarily banned from entry; holders of a valid work, residence or occupation permit, or a business or student visa, may enter but face a 21-day quarantine.",
+        "note": "If you're staying less than 60 days, a visa will be provided to you free of charge on arrival. The immigration officer decides how long you may stay on each visit. Bring a return ticket, adequate funds and a confirmed accommodation booking, and complete the online arrival form.\nEbola: non-Mauritians who were in or passed through DR Congo or South Sudan in the previous 21 days are temporarily banned from entry; holders of a valid work, residence or occupation permit, or a business or student visa, may enter but face a 21-day quarantine.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
         "visa": "voa"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
       "destination": "Grenada",
       "fields": {
         "stay": "Set by the immigration officer, up to 12 months",
-        "note": "'No Visa Required' on Grenada's official schedule. Grenada publishes no per-country stay period — the immigration officer sets the period in the permit, up to 12 months. Cruise passengers ashore for under 24 hours need no formalities.",
+        "note": "'No Visa Required' on Grenada's official schedule. Grenada publishes no per-country stay period — the immigration officer sets the period in the permit, up to 12 months. Cruise passengers ashore for under 24 hours need no formalities. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "ext_cost": "XCD 75 per month"
       },
-      "checked": "2026-11-13"
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
       "destination": "Sri Lanka",
       "fields": {
-        "stay": "30 days, double entry permitted"
+        "stay": "30 days, double entry permitted",
+        "note": "Germany is on Sri Lanka's 40-country free-ETA list, effective 25 May 2026. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-11-13"
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
       "destination": "Singapore",
       "fields": {
-        "note": "Visa: Indian ordinary passport holders need a visa, issued as an e-Visa. Diplomatic, official and service passports are exempt.\nTransit: travellers transiting by air to or from a third country may instead qualify for the Visa-Free Transit Facility.\nApply: your visa application can be submitted online through a strategic partner or a local contact in Singapore, or at the nearest Singapore Overseas Mission or through its authorised visa agent."
-      }
+        "note": "Visa: Indian ordinary passport holders need a visa, issued as an e-Visa. Diplomatic, official and service passports are exempt.\nTransit: travellers transiting by air to or from a third country may instead qualify for the Visa-Free Transit Facility.\nApply: your visa application can be submitted online through a strategic partner or a local contact in Singapore, or at the nearest Singapore Overseas Mission or through its authorised visa agent.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
@@ -3820,61 +3838,66 @@
       "passport": "IN",
       "destination": "Jamaica",
       "fields": {
-        "note": "Visa-free for 30 days for tourism or business. Commonwealth citizens can reach a maximum of 12 months with an approved Extension of Stay."
-      }
+        "note": "Visa-free for 30 days for tourism or business. Commonwealth citizens can reach a maximum of 12 months with an approved Extension of Stay. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
       "destination": "Jamaica",
       "fields": {
         "stay": "90 days (extendable to a maximum of 12 months with an approved Extension of Stay)",
-        "note": "Visa-free 90 days, extendable to a maximum of 12 months with an approved Extension of Stay. Complete C5 Immigration/Customs form online before arrival. Commonwealth member. Take care in certain Kingston and Montego Bay areas."
+        "note": "Visa-free 90 days, extendable to a maximum of 12 months with an approved Extension of Stay. Complete C5 Immigration/Customs form online before arrival. Commonwealth member. Take care in certain Kingston and Montego Bay areas. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-11-13"
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
       "destination": "Pakistan",
       "fields": {
         "visa": "ev",
-        "note": "Visa: Pakistani missions abroad can grant US nationals a five-year multiple-entry visa with a maximum stay of three months.\nPermit: you need advance permission to travel in Khyber Pakhtunkhwa, parts of Azad Kashmir and Balochistan.\nBring: copies of your passport data page, visa and entry stamp, with you at all times."
-      }
+        "note": "Visa: Pakistani missions abroad can grant US nationals a five-year multiple-entry visa with a maximum stay of three months.\nPermit: you need advance permission to travel in Khyber Pakhtunkhwa, parts of Azad Kashmir and Balochistan.\nBring: copies of your passport data page, visa and entry stamp, with you at all times.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
       "destination": "Pakistan",
       "fields": {
-        "note": "A non-extendable tourist visa valid for 14 days is issued by the Pakistan High Commission, New Delhi through approved tour operators or travel agents.\nPolice registration: report for police registration within 24 hours of entry, and before departure from or arrival at each later place you visit in Pakistan.",
+        "note": "A non-extendable tourist visa valid for 14 days is issued by the Pakistan High Commission, New Delhi through approved tour operators or travel agents.\nPolice registration: report for police registration within 24 hours of entry, and before departure from or arrival at each later place you visit in Pakistan.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "stay": "Non-extendable tourist visa valid for 14 days",
         "apply": "Through approved tour operators or travel agents (Pakistan High Commission, New Delhi)",
         "extension": "Not possible",
         "cost": "The fee at present is Rs.15/- inclusive of all charges for issuance, extension or transit visas."
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
       "destination": "Pakistan",
       "fields": {
-        "stay": "Three months validity and stay, double entry; extendable to a maximum of six months including the initial period"
+        "stay": "Three months validity and stay, double entry; extendable to a maximum of six months including the initial period",
+        "note": "Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-11-13"
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
       "destination": "Pakistan",
       "fields": {
-        "stay": "Three months validity and stay, double entry; extendable to a maximum of six months including the initial period"
+        "stay": "Three months validity and stay, double entry; extendable to a maximum of six months including the initial period",
+        "note": "Visa required. Passport valid at least 6 months; Irish Passport Cards not accepted. Apply online at visa.nadra.gov.pk, which also handles extensions. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-11-13"
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
       "destination": "Pakistan",
       "fields": {
-        "stay": "Three months validity and stay, double entry; extendable to a maximum of six months including the initial period"
+        "stay": "Three months validity and stay, double entry; extendable to a maximum of six months including the initial period",
+        "note": "Travel outside major cities needs a separate permit (NOC). Visa-free entry for Korean diplomatic and official passports does not cover ordinary passports. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-11-13"
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
