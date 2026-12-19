@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:30:14Z",
+  "generated_at": "2026-12-19T09:40:00Z",
   "entries": [
     {
       "passport": "AU",
@@ -611,8 +611,9 @@
       "fields": {
         "cost": "Free · the QazETA ETA is free of charge",
         "apply": "No visa needed · apply for an ETA through the QazETA portal at least 72 hours before travel (you should from 1 November; mandatory from 1 July 2027) · gov.uk/foreign-travel-advice/kazakhstan",
-        "note": "Stay: 30 days visa-free, with a maximum of 90 days in any 180-day period.\nETA: from 1 November, if you travel without a visa you should apply for an Electronic Travel Authorisation (ETA) through the QazETA portal.\nETA dates: until 30 June, if you arrive without one you will not be refused entry but will be told of the requirement. From 1 July 2027 the ETA is mandatory for all visa-free nationals and you will be refused entry without one.\nETA details: it is free, valid for 180 days from issue, and does not extend your visa-free stay.\nETA not needed: if you are under 16 or over 65, staying in the airport transit area without crossing the border, travelling on a diplomatic or service passport, or holding a valid Kazakh visa or residence permit."
-      }
+        "note": "Stay: 30 days visa-free, with a maximum of 90 days in any 180-day period.\nETA: from 1 November, if you travel without a visa you should apply for an Electronic Travel Authorisation (ETA) through the QazETA portal.\nETA dates: until 30 June, if you arrive without one you will not be refused entry but will be told of the requirement. From 1 July 2027 the ETA is mandatory for all visa-free nationals and you will be refused entry without one.\nETA details: it is free, valid for 180 days from issue, and does not extend your visa-free stay.\nETA not needed: if you are under 16 or over 65, staying in the airport transit area without crossing the border, travelling on a diplomatic or service passport, or holding a valid Kazakh visa or residence permit.\nYellow fever: certificate needed only if you arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
@@ -699,16 +700,18 @@
       "destination": "Jamaica",
       "fields": {
         "stay": "Up to 90 days, set by the officer; an extension is needed to stay longer",
-        "note": "Visa: Canada is named on PICA's own entry visa requirements table as not requiring a visa, tagged Commonwealth.\nStay: PICA allows Commonwealth citizens a maximum of 12 months as a visitor against 6 months for non-Commonwealth. The period actually granted is what the officer stamps, so treat 12 months as a ceiling.\nDeclaration: the electronic C5 passenger declaration is mandatory for all arriving passengers and is free on the official website.\nScam warning: other websites that offer to fill it in for you are not operated by the Government of Jamaica and may charge a fee."
-      }
+        "note": "Visa: Canada is named on PICA's own entry visa requirements table as not requiring a visa, tagged Commonwealth.\nStay: PICA allows Commonwealth citizens a maximum of 12 months as a visitor against 6 months for non-Commonwealth. The period actually granted is what the officer stamps, so treat 12 months as a ceiling.\nDeclaration: the electronic C5 passenger declaration is mandatory for all arriving passengers and is free on the official website.\nScam warning: other websites that offer to fill it in for you are not operated by the Government of Jamaica and may charge a fee.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
       "destination": "United Arab Emirates",
       "fields": {
         "stay": "30 days (free visitor visa on arrival); longer stays need an extension, at immigration's discretion",
-        "note": "Visa on arrival free for US citizens.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
-      }
+        "note": "Visa on arrival free for US citizens. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -732,10 +735,10 @@
       "destination": "Montserrat",
       "fields": {
         "stay": "Up to 90 days without asking for an extension; the officer sets the period, up to 6 months",
-        "note": "Visa-free. The southern part of the island, around the active Soufrière volcano, is uninhabitable after an earlier major eruption, and entry to it is forbidden. Access is via Antigua by ferry or helicopter.",
+        "note": "Visa-free. The southern part of the island, around the active Soufrière volcano, is uninhabitable after an earlier major eruption, and entry to it is forbidden. Access is via Antigua by ferry or helicopter. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit through an airport in, a country with yellow fever risk.",
         "ext_cost": "$100 for a grant of extension of permit to remain as a visitor"
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
@@ -751,24 +754,27 @@
       "fields": {
         "stay": "30 days, usually granted on arrival",
         "cost": "US$108",
-        "note": "Visa: needed, and obtainable on arrival, per the Gambia Immigration Department's own nationality list.\nFee: a Securiport security fee of USD 20 (GMD 1,000), payable in cash on arrival and again on departure at Banjul. Carry dollars or dalasi. It is separate from the visa fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
-      }
+        "note": "Visa: needed, and obtainable on arrival, per the Gambia Immigration Department's own nationality list.\nFee: a Securiport security fee of USD 20 (GMD 1,000), payable in cash on arrival and again on departure at Banjul. Carry dollars or dalasi. It is separate from the visa fee.\nYellow fever: Gambia's government website says all visitors need a yellow fever vaccination card. The same page also says a certificate is required if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-19"
     },
     {
       "passport": "CA",
       "destination": "Samoa",
       "fields": {
         "stay": "60 days",
-        "note": "A visitor permit is issued on arrival for stays of up to 60 days, with no advance visa. A return or onward ticket is required."
-      }
+        "note": "A visitor permit is issued on arrival for stays of up to 60 days, with no advance visa. A return or onward ticket is required. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
       "destination": "Samoa",
       "fields": {
         "stay": "60 days",
-        "note": "Visa-free entry permit on arrival. Must show onward ticket and accommodation. Independent Samoa (not to be confused with American Samoa). Stunning beaches and Polynesian culture."
-      }
+        "note": "Visa-free entry permit on arrival. Must show onward ticket and accommodation. Independent Samoa (not to be confused with American Samoa). Stunning beaches and Polynesian culture. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
@@ -776,7 +782,7 @@
       "fields": {
         "stay": "Up to 90 days",
         "ext_cost": "$300.00 (Non-CARICOM Nationals)",
-        "note": "Visa-free entry, permitted to stay as long as business/holiday takes up to 90 days, provided there is an onward or return ticket, confirmed accommodation, evidence of ability to maintain themselves, and a valid passport."
+        "note": "Visa-free entry, permitted to stay as long as business/holiday takes, up to 90 days, provided there is an onward or return ticket, confirmed accommodation, evidence of ability to maintain themselves, and a valid passport."
       }
     },
     {
@@ -792,8 +798,9 @@
       "destination": "Antigua and Barbuda",
       "fields": {
         "stay": "Up to six months",
-        "note": "Visa-free for up to six months. Complete ArriveAntigua.com form (mobile only) within 72h of travel — recommended not mandatory. Tourism Guest Levy USD 5/night payable at hotel."
-      }
+        "note": "Visa-free for up to six months. Complete ArriveAntigua.com form (mobile only) within 72h of travel — recommended, not mandatory. Tourism Guest Levy USD 5/night payable at hotel. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
@@ -807,8 +814,10 @@
       "passport": "CA",
       "destination": "Antigua and Barbuda",
       "fields": {
-        "stay": "180 days from your arrival date, officer's discretion"
-      }
+        "stay": "180 days from your arrival date, officer's discretion",
+        "note": "Canada is named on the Immigration Department's visa-exempt list under Commonwealth countries. You need a passport valid beyond your return date, a paid return or onward ticket, confirmed accommodation or a sponsor's letter, and evidence of funds. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
@@ -838,8 +847,10 @@
       "passport": "NZ",
       "destination": "Antigua and Barbuda",
       "fields": {
-        "stay": "180 days from your arrival date"
-      }
+        "stay": "180 days from your arrival date",
+        "note": "New Zealand is listed among the Commonwealth countries that do not require a visa. The period granted is at the officer's discretion up to six months, and employment is not permitted. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -854,8 +865,10 @@
       "passport": "KR",
       "destination": "Dominica",
       "fields": {
-        "stay": "90 days from your arrival date"
-      }
+        "stay": "90 days from your arrival date",
+        "note": "South Korea is explicitly named on Dominica's own three-month visa-exemption list (South Korea is not a Commonwealth member, so it does not qualify for the longer 6-month category). Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
@@ -869,8 +882,10 @@
       "passport": "DE",
       "destination": "Dominica",
       "fields": {
-        "stay": "90 days from your arrival date"
-      }
+        "stay": "90 days from your arrival date",
+        "note": "Germany is explicitly named on Dominica's own three-month visa-exemption list. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
@@ -884,54 +899,65 @@
       "passport": "NL",
       "destination": "Antigua and Barbuda",
       "fields": {
-        "stay": "Up to 6 months"
-      }
+        "stay": "Up to 6 months",
+        "note": "Visa-free entry, permitted to stay as long as business/holiday takes up to six months, provided there is an onward or return ticket, confirmed accommodation, evidence of ability to maintain themselves, and a valid passport. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
       "destination": "Dominica",
       "fields": {
-        "stay": "90 days from your arrival date"
-      }
+        "stay": "90 days from your arrival date",
+        "note": "The Netherlands is on Dominica's three-month visa-exemption list. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
       "destination": "Dominica",
       "fields": {
-        "stay": "Up to 3 months"
-      }
+        "stay": "Up to 3 months",
+        "note": "Ireland is explicitly named on Dominica's own three-month visa-exemption list (Ireland is not a Commonwealth member, having left in 1949, so it does not qualify for the longer 6-month category). Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
       "destination": "Bahamas",
       "fields": {
         "stay": "240 days from your arrival date, officer's discretion",
-        "note": "Visa: Canadian citizens are named on the Immigration Department's exemption list.\nEntry card: complete the Disembarkation/Embarkation Card.\nBring: a return or onward ticket and evidence of funds.\nFee: a USD 20 departure tax applies to everyone aged 6 and over.\nGood to know: the 30-day figure on that page applies to Canadian permanent residents holding Form 1000, not to citizens."
-      }
+        "note": "Visa: Canadian citizens are named on the Immigration Department's exemption list.\nEntry card: complete the Disembarkation/Embarkation Card.\nBring: a return or onward ticket and evidence of funds.\nFee: a USD 20 departure tax applies to everyone aged 6 and over.\nGood to know: the 30-day figure on that page applies to Canadian permanent residents holding Form 1000, not to citizens.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
       "destination": "Bahamas",
       "fields": {
-        "stay": "90 days from your arrival date"
-      }
+        "stay": "90 days from your arrival date",
+        "note": "No visa needed — complete the Embarkation/Disembarkation card and carry a return or onward ticket with evidence of funds. A USD 20 departure tax applies to everyone aged 6 and over. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
       "destination": "Bahamas",
       "fields": {
         "stay": "Up to 30 days, extendable to a maximum of 8 months",
-        "note": "Visa-free entry for up to 30 days, extendable to a maximum of 8 months, subject to proof of means of support and at the immigration officer's discretion. Customs form C17 is a baggage declaration; visitors with only used personal belongings declare orally. If arriving from USA, Bahamas time counts toward your ESTA 90 days.",
+        "note": "Visa-free entry for up to 30 days, extendable to a maximum of 8 months, subject to proof of means of support and at the immigration officer's discretion. Customs form C17 is a baggage declaration; visitors with only used personal belongings declare orally. If arriving from USA, Bahamas time counts toward your ESTA 90 days. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "apply": "No visa. Customs form C17 is a baggage declaration; visitors with only used personal belongings declare orally · gov.uk/foreign-travel-advice/bahamas"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
       "destination": "Curaçao",
       "fields": {
         "stay": "90 days a year",
-        "note": "Good to know: Curaçao is part of the Kingdom of the Netherlands but has its own entry rules and is not in Schengen.\nBefore you fly: Every arriving traveller must complete the free online Digital Immigration Card within 7 days before departure on the official website.\nScam warning: Other websites that offer to fill it in for you are not operated by the Government of Curaçao and may charge a fee."
-      }
+        "note": "Good to know: Curaçao is part of the Kingdom of the Netherlands but has its own entry rules and is not in Schengen.\nBefore you fly: Every arriving traveller must complete the free online Digital Immigration Card within 7 days before departure on the official website.\nScam warning: Other websites that offer to fill it in for you are not operated by the Government of Curaçao and may charge a fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -945,37 +971,46 @@
       "passport": "KR",
       "destination": "Bahamas",
       "fields": {
-        "stay": "90 days from your arrival date"
-      }
+        "stay": "90 days from your arrival date",
+        "note": "Visa-free entry. A USD 20 departure tax applies to everyone aged 6 and over. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
       "destination": "Bahamas",
       "fields": {
-        "stay": "90 days from your arrival date"
-      }
+        "stay": "90 days from your arrival date",
+        "note": "Visa-free entry. A USD 20 departure tax applies to everyone aged 6 and over. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
       "destination": "Bahamas",
       "fields": {
-        "stay": "90 days from your arrival date"
-      }
+        "stay": "90 days from your arrival date",
+        "note": "Visa required. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
       "destination": "Bahamas",
       "fields": {
-        "stay": "Up to 3 months"
+        "stay": "Up to 3 months",
+        "note": "Visa-free entry. A USD 20 departure tax applies to everyone aged 6 and over. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-11-13"
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
       "destination": "Bahamas",
       "fields": {
-        "stay": "90 days from your arrival date"
-      }
+        "stay": "90 days from your arrival date",
+        "note": "Visa-free entry. A USD 20 departure tax applies to everyone aged 6 and over. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
