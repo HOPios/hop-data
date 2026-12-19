@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:50:11Z",
+  "generated_at": "2026-12-19T09:50:48Z",
   "entries": [
     {
       "passport": "AU",
@@ -185,6 +185,22 @@
       "checked": "2026-12-17"
     },
     {
+      "passport": "AU",
+      "destination": "Bangladesh",
+      "fields": {
+        "note": "Not all entry points. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Bangladesh",
+      "fields": {
+        "note": "Not all entry points. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
       "passport": "NZ",
       "destination": "Grenada",
       "fields": {
@@ -320,6 +336,14 @@
         "ext_cost": "XCD 300 application fee (non-CARICOM nationals)",
         "stay": "Up to six months",
         "note": "Visa-free under the Immigration Department's exemption schedule. Carry a passport valid beyond your return date, a paid onward ticket, confirmed accommodation or a sponsor's letter, and evidence of funds. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Bangladesh",
+      "fields": {
+        "note": "New Zealand is named on the official on-arrival list for tourism, but issue is not guaranteed — the immigration officer decides at the port of entry and may question purpose, duration and accommodation. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
@@ -8519,6 +8543,182 @@
       "destination": "Albania",
       "fields": {
         "note": "Visa-free for up to 90 days. Longer stays need a long-stay visa before travel or a residence permit applied for within 30 days of arrival. Passport valid at least 3 months on entry. Yellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Albania",
+      "fields": {
+        "note": "Confirmed via Albania's own visa-regime checker: a South Korean national passport is WITHOUT VISA for both C (short-term) and D (long-term) categories. Passport must be valid at least 3 months after departure and issued within the last 10 years. Yellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Albania",
+      "fields": {
+        "note": "Confirmed via Albania's own visa-regime checker: a Dutch national passport is WITHOUT VISA for both C (short-term) and D (long-term) categories, independent of EU membership. Passport must be valid at least 3 months after departure and issued within the last 10 years. Yellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Albania",
+      "fields": {
+        "note": "New Zealand is listed as visa-free in Albania's own visa regime table, marked passport-only — a national ID card is not accepted. Staying beyond 90 days needs a type D long-stay visa rather than an extension. Yellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Albania",
+      "fields": {
+        "note": "90-day visa-free. Not Schengen — doesn't count against Schengen quota. Yellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Algeria",
+      "fields": {
+        "note": "Apply via embassy. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Algeria",
+      "fields": {
+        "note": "Application should be lodged at least four weeks before travel; visas are not issued at airports or border crossings. Travel to southern Algeria additionally requires an invitation from a travel agency recognised by Algeria's Ministry of Tourism and Handicrafts. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Algeria",
+      "fields": {
+        "note": "Ireland has no resident Embassy in Algeria; DFA routes emergency consular assistance via the Irish Embassy in Switzerland. Passport must be valid 6+ months from date of entry. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Algeria",
+      "fields": {
+        "note": "India does not appear in any of the three tables (e-visa, visa-free, visa-on-arrival) on MEA's VFFIN.htm, consistent with Algeria's general rule that all foreigners need a visa unless specifically exempted. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Algeria",
+      "fields": {
+        "note": "Ordinary Korean passports are not covered by any visa exemption (only diplomatic and official passports are). Get a visa in advance. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Algeria",
+      "fields": {
+        "note": "Dutch passport must remain valid at least 6 months from arrival. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Algeria",
+      "fields": {
+        "note": "Algeria's visa exemption list covers only nine nationalities and New Zealand is not one of them. Tourist applications need either a hotel booking confirmed by a travel agency or a legalised invitation from a host in Algeria. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Algeria",
+      "fields": {
+        "note": "Apply via embassy. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Bangladesh",
+      "fields": {
+        "note": "Canada is named on the Special Branch (Bangladesh Police) visa-on-arrival list, but issuance is at the immigration officer's discretion, not an entitlement. Carry a return ticket and show at least USD 500 in cash or a credit card. You must enter and leave through the same port. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Bangladesh",
+      "fields": {
+        "note": "The on-arrival visa is discretionary; a return ticket and proof of funds are required. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Bangladesh",
+      "fields": {
+        "note": "The on-arrival visa is discretionary; a return ticket and proof of funds are required. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Benin",
+      "fields": {
+        "note": "Ireland routes emergency consular assistance for Benin via its Embassy in Nigeria — Ireland has no resident mission in Benin. Yellow fever vaccination is recommended, but vaccination cards are no longer checked at entry."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Benin",
+      "fields": {
+        "note": "MEA lists Benin under its e-Visa table for Indian nationals, consistent with the universal evisa.bj requirement. Yellow fever vaccination is recommended, but vaccination cards are no longer checked at entry."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Benin",
+      "fields": {
+        "note": "Ordinary passports need a visa; apply for the e-visa at evisa.bj. Yellow fever vaccination is recommended, but vaccination cards are no longer checked at entry."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Benin",
+      "fields": {
+        "note": "Dutch passport must remain valid 6+ months from arrival. Yellow fever vaccination is recommended, but vaccination cards are no longer checked at entry."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Benin",
+      "fields": {
+        "note": "Benin's visa exemption covers only the 53 African countries, so New Zealanders need an e-visa before travel. Apply through the official portal at evisa.bj. Other websites that offer to submit the application for you are not operated by the Government of Benin and may charge an additional fee. Yellow fever vaccination is recommended, but vaccination cards are no longer checked at entry."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Bonaire",
+      "fields": {
+        "note": "Visa-exempt. A $75 Bonaire Visitor Entry Tax (age 13+; $10 for 12 and under) is payable online up to 7 days before arrival, or by card at the airport — not a visa fee. Anyone diving, snorkelling, swimming, windsurfing or kitesurfing also pays a ~$40/yr STINAPA Nature Fee. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Bonaire",
+      "fields": {
+        "note": "India is not on the Netherlands' Caribbean visa-exemption list, so a short-stay Caribbean visa is required in advance of travel to Bonaire, applied for through VFS Global on the Dutch government's behalf. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     }
