@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:48:46Z",
+  "generated_at": "2026-12-19T09:49:29Z",
   "entries": [
     {
       "passport": "AU",
@@ -11493,54 +11493,61 @@
       "passport": "IE",
       "destination": "Bonaire",
       "fields": {
-        "note": "Visa-exempt. Bring proof of return or onward travel and a passport valid for the whole visit; border officers may shorten your stay. A USD 75 Tourist Entry Tax applies per person, per visit (USD 10 for children aged 12 and under)."
-      }
+        "note": "Visa-exempt. Bring proof of return or onward travel and a passport valid for the whole visit; border officers may shorten your stay. A USD 75 Tourist Entry Tax applies per person, per visit (USD 10 for children aged 12 and under). Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
       "destination": "Saint Lucia",
       "fields": {
-        "note": "Visa-free 6 weeks on entry (reciprocates UK's 6-week grant to St Lucians). Complete immigration and customs form online before arrival (travelslu.govt.lc). Commonwealth / OECS member.",
+        "note": "Visa-free 6 weeks on entry (reciprocates UK's 6-week grant to St Lucians). Complete immigration and customs form online before arrival (travelslu.govt.lc). Commonwealth / OECS member. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.",
         "apply": "travelslu.govt.lc · gov.uk/foreign-travel-advice/st-lucia"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
       "destination": "Brunei",
       "fields": {
-        "note": "No visa for visits of up to 90 days under Brunei's Category D. A Brunei e-Arrival Card is offered online. Not verified — whether it is compulsory, and the 3-day window."
-      }
+        "note": "No visa for visits of up to 90 days under Brunei's Category D. A Brunei e-Arrival Card is offered online. Not verified — whether it is compulsory, and the 3-day window. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
       "destination": "Brunei",
       "fields": {
-        "note": "Canada is in Brunei's Category D — no visa — and Brunei's own visa-arrangements table allows Canadians to stay up to 90 days. The Brunei Immigration e-Arrival Card is offered online. Not verified — that it must be completed, and the 3-day window.",
+        "note": "Canada is in Brunei's Category D — no visa — and Brunei's own visa-arrangements table allows Canadians to stay up to 90 days. The Brunei Immigration e-Arrival Card is offered online. Not verified — that it must be completed, and the 3-day window. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "apply": "No visa. e-Arrival Card at imm.gov.bn (Not verified — whether it is compulsory, and the 3-day window)."
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
       "destination": "Thailand",
       "fields": {
-        "note": "Visa-exempt stay cut from 60 to 30 days for tourism, effective 15 September 2026. TDAC digital arrival card required (free). A proposed entry fee, now 450 THB, has not been confirmed in force — check before you fly.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced the quarantine on 27 May 2026 and its guidelines of 29 May 2026 say these travellers must enter through Suvarnabhumi Airport only. No end date has been given, and we found no official notice lifting either country.",
+        "note": "Visa-exempt stay cut from 60 to 30 days for tourism, effective 15 September 2026. TDAC digital arrival card required (free). A proposed entry fee, now 450 THB, has not been confirmed in force — check before you fly. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced the quarantine on 27 May 2026 and its guidelines of 29 May 2026 say these travellers must enter through Suvarnabhumi Airport only. No end date has been given, and we found no official notice lifting either country.",
         "cost": "Free (visa-exempt) — proposed 450 THB entry fee not yet in force"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
       "destination": "Thailand",
       "fields": {
-        "note": "Visa-exempt stay cut from 60 to 30 days for tourism, effective 15 September 2026. TDAC digital arrival card required (free). A proposed entry fee, now 450 THB, has not been confirmed in force — check before you fly.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced the quarantine on 27 May 2026 and its guidelines of 29 May 2026 say these travellers must enter through Suvarnabhumi Airport only. No end date has been given, and we found no official notice lifting either country.",
+        "note": "Visa-exempt stay cut from 60 to 30 days for tourism, effective 15 September 2026. TDAC digital arrival card required (free). A proposed entry fee, now 450 THB, has not been confirmed in force — check before you fly. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced the quarantine on 27 May 2026 and its guidelines of 29 May 2026 say these travellers must enter through Suvarnabhumi Airport only. No end date has been given, and we found no official notice lifting either country.",
         "cost": "Free (visa-exempt) — proposed 450 THB entry fee not yet in force"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
       "destination": "Guatemala",
       "fields": {
-        "note": "CA-4 zone — the 90 days is shared with El Salvador, Honduras and Nicaragua. An electronic traveller declaration exists. Not verified — whether it must be completed before arriving and again before leaving."
-      }
+        "note": "CA-4 zone — the 90 days is shared with El Salvador, Honduras and Nicaragua. An electronic traveller declaration exists. Not verified — whether it must be completed before arriving and again before leaving. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
@@ -11553,44 +11560,55 @@
       "passport": "IE",
       "destination": "Bangladesh",
       "fields": {
-        "note": "Visa required; visa on arrival is available depending on purpose of visit, but a visa in advance is recommended. An online Electronic Arrival Card is offered. Not verified — whether it is mandatory. Passport valid 6 months from entry."
-      }
+        "note": "Visa required; visa on arrival is available depending on purpose of visit, but a visa in advance is recommended. An online Electronic Arrival Card is offered. Not verified — whether it is mandatory. Passport valid 6 months from entry. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
       "destination": "Grenada",
       "fields": {
         "stay": "Up to 12 months, as set by the immigration officer on your entry permit (Immigration Act, Cap 145)",
-        "ext_cost": "XCD 75 per month"
-      }
+        "ext_cost": "XCD 75 per month",
+        "note": "'No Visa Required' on Grenada's official schedule. Grenada publishes no per-country stay period — admissions run from 14 days to 6 months at the officer's discretion, so do not assume 90 days. Cruise passengers ashore for under 24 hours need no formalities. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
       "destination": "Grenada",
       "fields": {
-        "ext_cost": "XCD 75 per month"
-      }
+        "ext_cost": "XCD 75 per month",
+        "note": "'No Visa required' on Grenada's official visa list — India is fully visa-free. The list's own notes section states admissions run 14–180 days at the discretion of the border officer, with no per-country figure published. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
       "destination": "Grenada",
       "fields": {
-        "ext_cost": "XCD 75 per month"
-      }
+        "ext_cost": "XCD 75 per month",
+        "note": "No visa required. The border officer sets the stay, between 14 and 180 days. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
       "destination": "Grenada",
       "fields": {
-        "ext_cost": "XCD 75 per month"
-      }
+        "ext_cost": "XCD 75 per month",
+        "note": "Visa-free for up to 3 months on entry — OECS / Commonwealth member. Complete Grenada Immigration & Customs online form before arrival. Known as 'Spice Isle'. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
       "destination": "Cambodia",
       "fields": {
-        "stay": "1 month"
-      }
+        "stay": "1 month",
+        "note": "eVisa or VOA. Overstay $10/day fine. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
@@ -11603,23 +11621,28 @@
       "passport": "NL",
       "destination": "Fiji",
       "fields": {
-        "stay": "Up to 120 days"
-      }
+        "stay": "Up to 120 days",
+        "note": "Visa-free for stays of up to 120 days (4 months). Onward/return ticket, a Fiji address and an arrival card required; passport valid 6+ months beyond departure. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
       "destination": "Bangladesh",
       "fields": {
-        "stay": "Up to 30 days, single entry"
-      }
+        "stay": "Up to 30 days, single entry",
+        "note": "The on-arrival visa is discretionary. You need a return ticket and proof of funds. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
       "destination": "Mauritius",
       "fields": {
         "stay": "Up to 60 days",
-        "note": "Visa-free 60 days for tourism, 90 for business. Commonwealth member. Extendable up to 180 days per year. Must fill Mauritius All-In-One travel form online before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
-      }
+        "note": "Visa-free 60 days for tourism, 90 for business. Commonwealth member. Extendable up to 180 days per year. Must fill Mauritius All-In-One travel form online before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
@@ -11654,50 +11677,64 @@
       "passport": "AU",
       "destination": "Saint Barthélemy",
       "fields": {
-        "stay": "Up to 3 months in any 6 months"
-      }
+        "stay": "Up to 3 months in any 6 months",
+        "note": "Visa-free. French overseas collectivity — outside Schengen and the EU customs area. Nearly all arrivals connect via Sint Maarten (SXM) by small plane or ferry, so check that territory's rules as well. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
       "destination": "Saint Barthélemy",
       "fields": {
-        "stay": "Up to 3 months in any 6 months"
-      }
+        "stay": "Up to 3 months in any 6 months",
+        "note": "Visa-exempt, as on the Schengen list, which France applies to its overseas territories. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
       "destination": "Saint Barthélemy",
       "fields": {
-        "stay": "Up to 3 months in any 6 months"
-      }
+        "stay": "Up to 3 months in any 6 months",
+        "note": "Visa-free. French overseas collectivity — outside Schengen and the EU customs area. Nearly all arrivals connect via Sint Maarten (SXM) by small plane or ferry, so check that territory's rules as well. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
       "destination": "Saint Martin",
       "fields": {
-        "stay": "Up to 3 months in any 6 months"
-      }
+        "stay": "Up to 3 months in any 6 months",
+        "note": "Visa-free. The French northern half of the island shared with Dutch Sint Maarten — open land border, but separate immigration systems. The airport (SXM) is on the Dutch side, so you clear Sint Maarten immigration first and need its free ED card. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
       "destination": "Saint Martin",
       "fields": {
-        "stay": "Up to 3 months in any 6 months"
-      }
+        "stay": "Up to 3 months in any 6 months",
+        "note": "South Korea is visa-free under France's arrêté du 18 avril 2012 (Annexe II), except for paid work during a stay of more than 90 days. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
       "destination": "Saint Martin",
       "fields": {
-        "stay": "Up to 3 months in any 6 months"
-      }
+        "stay": "Up to 3 months in any 6 months",
+        "note": "Visa-free. The French northern half of the island shared with Dutch Sint Maarten — open land border, but separate immigration systems. The airport (SXM) is on the Dutch side, so you clear Sint Maarten immigration first and need its free ED card. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
       "destination": "Martinique",
       "fields": {
-        "stay": "Up to 3 months in any 6 months"
-      }
+        "stay": "Up to 3 months in any 6 months",
+        "note": "Visa-free, except for paid work, which needs a French work permit. Martinique is a French overseas département, separate from the Schengen area. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
@@ -11717,16 +11754,19 @@
       "passport": "UK",
       "destination": "Saint Martin",
       "fields": {
-        "stay": "Up to 3 months in any 6 months"
-      }
+        "stay": "Up to 3 months in any 6 months",
+        "note": "Visa-free. The French northern half of an island shared with Dutch Sint Maarten — the land border is open with no controls, but the two sides have completely separate immigration systems. The airport (SXM) is on the Dutch side, so you clear Sint Maarten immigration first and need its ED card. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
       "destination": "French Polynesia",
       "fields": {
         "stay": "Up to 3 months in any 6 months",
-        "note": "Visa-free for up to 3 months in any 6 months under France's own Pacific rules, separate from Schengen. Show proof of funds, accommodation, a return or onward ticket and the purpose of the visit. Passport must be valid 3+ months beyond departure with at least 2 blank pages."
-      }
+        "note": "Visa-free for up to 3 months in any 6 months under France's own Pacific rules, separate from Schengen. Show proof of funds, accommodation, a return or onward ticket and the purpose of the visit. Passport must be valid 3+ months beyond departure with at least 2 blank pages. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
