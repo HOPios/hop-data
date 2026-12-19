@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:44:37Z",
+  "generated_at": "2026-12-19T09:45:17Z",
   "entries": [
     {
       "passport": "AU",
@@ -8381,8 +8381,9 @@
       "passport": "NZ",
       "destination": "Mauritius",
       "fields": {
-        "note": "No visa required — New Zealand is named in the immigration office's own country table. It publishes no permitted stay for visa-free nationals anywhere. Entry conditions are a return ticket, adequate funds and confirmed accommodation. The All-in-One Travel Digital Form is a legal requirement, not optional — refusal or false information can mean a fine of up to MUR 500,000 and imprisonment of up to five years. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
-      }
+        "note": "No visa required — New Zealand is named in the immigration office's own country table. It publishes no permitted stay for visa-free nationals anywhere. Entry conditions are a return ticket, adequate funds and confirmed accommodation. The All-in-One Travel Digital Form is a legal requirement, not optional — refusal or false information can mean a fine of up to MUR 500,000 and imprisonment of up to five years. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -8404,8 +8405,9 @@
       "passport": "NZ",
       "destination": "Myanmar",
       "fields": {
-        "note": "Entry: single entry only. Re-entry needs a fresh visa.\nTiming: the approval letter must be used within 90 days of issue, and the 28 days runs from arrival.\nApply: through the official website of the Government of Myanmar.\nScam warning: other websites that offer to submit the application for you are not operated by the Government of Myanmar and may charge an additional fee."
-      }
+        "note": "Entry: single entry only. Re-entry needs a fresh visa.\nTiming: the approval letter must be used within 90 days of issue, and the 28 days runs from arrival.\nApply: through the official website of the Government of Myanmar.\nScam warning: other websites that offer to submit the application for you are not operated by the Government of Myanmar and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -8425,15 +8427,17 @@
       "passport": "NZ",
       "destination": "Nicaragua",
       "fields": {
-        "note": "Visa: required. This is a reversal, so do not rely on any older visa-free answer.\nDecree: Disposición No. 002-2026 of Nicaragua's Dirección General de Migración y Extranjería, signed in Managua on 13 February 2026 and in force from 16 February 2026, lists New Zealand at number 86 among the nationalities that \"requieren de Visa Consultada, Categoría Migratoria C, para entrar a Nicaragua\".\nVisa-free list: New Zealand is not on the decree's visa-free list, which runs to 69 countries. Number 50 is Norway, and New Zealand is absent.\nVisa Consultada: the most restrictive category. The consulate must refer the application to Managua for authorisation before issuing, so allow substantial lead time.\nFee and stay: the decree sets no fee and no permitted stay.\nApply: through a Nicaraguan consulate well before you travel."
-      }
+        "note": "Visa: required. This is a reversal, so do not rely on any older visa-free answer.\nDecree: Disposición No. 002-2026 of Nicaragua's Dirección General de Migración y Extranjería, signed in Managua on 13 February 2026 and in force from 16 February 2026, lists New Zealand at number 86 among the nationalities that \"requieren de Visa Consultada, Categoría Migratoria C, para entrar a Nicaragua\".\nVisa-free list: New Zealand is not on the decree's visa-free list, which runs to 69 countries. Number 50 is Norway, and New Zealand is absent.\nVisa Consultada: the most restrictive category. The consulate must refer the application to Managua for authorisation before issuing, so allow substantial lead time.\nFee and stay: the decree sets no fee and no permitted stay.\nApply: through a Nicaraguan consulate well before you travel.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
       "destination": "Niue",
       "fields": {
-        "note": "Entry: New Zealanders enter under the free-association provisions of Niue's Immigration Act, which confirms the right of New Zealand citizens to travel to and remain in Niue. They do not enter under the visa-waiver schedule, which grants 30 days and does not list New Zealand.\nConditions: regardless of nationality, Niue requires pre-booked confirmed accommodation for the whole stay, a return or onward ticket, and a passport valid 3+ months. These are refusal-of-entry conditions, not suggestions."
-      }
+        "note": "Entry: New Zealanders enter under the free-association provisions of Niue's Immigration Act, which confirms the right of New Zealand citizens to travel to and remain in Niue. They do not enter under the visa-waiver schedule, which grants 30 days and does not list New Zealand.\nConditions: regardless of nationality, Niue requires pre-booked confirmed accommodation for the whole stay, a return or onward ticket, and a passport valid 3+ months. These are refusal-of-entry conditions, not suggestions.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -8446,8 +8450,9 @@
       "passport": "NZ",
       "destination": "North Korea",
       "fields": {
-        "note": "Portal: no traveller-facing official portal exists for this destination, and there is unlikely ever to be one. No reachable DPRK immigration or visa site exists. The state news site carries no entry information, and the foreign ministry and tourism domains return nothing.\nTours: all tourism runs through state-approved tour operators. No official source confirms whether tourism is currently open to Western visitors.\nGood to know: anything claiming a specific DPRK visa rule has almost certainly come from a tour operator, not the government."
-      }
+        "note": "Portal: no traveller-facing official portal exists for this destination, and there is unlikely ever to be one. No reachable DPRK immigration or visa site exists. The state news site carries no entry information, and the foreign ministry and tourism domains return nothing.\nTours: all tourism runs through state-approved tour operators. No official source confirms whether tourism is currently open to Western visitors.\nGood to know: anything claiming a specific DPRK visa rule has almost certainly come from a tour operator, not the government.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -8535,51 +8540,58 @@
       "passport": "NZ",
       "destination": "Saint Kitts and Nevis",
       "fields": {
-        "note": "Visa: New Zealand is not on the Ministry of Foreign Affairs list of countries that require visas upon entry into Saint Kitts and Nevis, so no visa is needed.\neTA: an Electronic Travel Authorisation is needed. Since 26 May 2025 the government requires that \"every visitor must present an approved eTA before departing their country of origin and on arrival\". Only nationals and residents of Saint Kitts and Nevis, the OECS and CARICOM are exempt from the charge.\nApply: through knatravelform.kn or the Saint Kitts and Nevis e-Border app. App applicants get the fast-track biometric corridor on arrival.\nGood to know: anything still describing this destination as simply visa-free is out of date."
-      }
+        "note": "Visa: New Zealand is not on the Ministry of Foreign Affairs list of countries that require visas upon entry into Saint Kitts and Nevis, so no visa is needed.\neTA: an Electronic Travel Authorisation is needed. Since 26 May 2025 the government requires that \"every visitor must present an approved eTA before departing their country of origin and on arrival\". Only nationals and residents of Saint Kitts and Nevis, the OECS and CARICOM are exempt from the charge.\nApply: through knatravelform.kn or the Saint Kitts and Nevis e-Border app. App applicants get the fast-track biometric corridor on arrival.\nGood to know: anything still describing this destination as simply visa-free is out of date.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
       "destination": "Saint Lucia",
       "fields": {
-        "note": "Visa: New Zealand is on Saint Lucia's list of nationalities not requiring a visa.\nStay: six weeks is shorter than the three or six months most Caribbean states give, so check the date you are stamped to.\nForm: all travellers should complete the online immigration and customs form before arrival.\nCruise: one-day cruise passengers are exempt from visas."
-      }
+        "note": "Visa: New Zealand is on Saint Lucia's list of nationalities not requiring a visa.\nStay: six weeks is shorter than the three or six months most Caribbean states give, so check the date you are stamped to.\nForm: all travellers should complete the online immigration and customs form before arrival.\nCruise: one-day cruise passengers are exempt from visas.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
       "destination": "Saint Martin",
       "fields": {
-        "note": "Area: the French northern half of the island is an overseas collectivity outside the Schengen area.\nVisa: New Zealand appears in the French government's exemption table for Saint-Barthélemy and Saint-Martin, with no conditions.\nSint Maarten: the Dutch southern half of the same island is a separate jurisdiction with its own rules. Nothing here applies to it."
-      }
+        "note": "Area: the French northern half of the island is an overseas collectivity outside the Schengen area.\nVisa: New Zealand appears in the French government's exemption table for Saint-Barthélemy and Saint-Martin, with no conditions.\nSint Maarten: the Dutch southern half of the same island is a separate jurisdiction with its own rules. Nothing here applies to it.\nYellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
       "destination": "Singapore",
       "fields": {
-        "note": "Stay: New Zealand visitors to Singapore are able to stay for 90 days. The period of stay is decided by the immigration officer at the point of entry.\nArrival card: the SG Arrival Card is compulsory, free, and must be submitted within 3 days before arrival. Sites charging for it are not official.",
+        "note": "Stay: New Zealand visitors to Singapore are able to stay for 90 days. The period of stay is decided by the immigration officer at the point of entry.\nArrival card: the SG Arrival Card is compulsory, free, and must be submitted within 3 days before arrival. Sites charging for it are not official.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "stay": "Up to 90 days, as the immigration officer decides"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
       "destination": "Sint Maarten",
       "fields": {
-        "note": "Which island: this is the Dutch half of the island and a constituent country of the Kingdom of the Netherlands, not French Saint Martin.\nBring: a passport issued within the last 10 years, proof of onward or return travel, funds of roughly USD 150–200 a day if you stay in a hotel and medical insurance covering at least USD 15,000 including repatriation.\nEntry form: an ED card is required by law. The official online form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory."
-      }
+        "note": "Which island: this is the Dutch half of the island and a constituent country of the Kingdom of the Netherlands, not French Saint Martin.\nBring: a passport issued within the last 10 years, proof of onward or return travel, funds of roughly USD 150–200 a day if you stay in a hotel and medical insurance covering at least USD 15,000 including repatriation.\nEntry form: an ED card is required by law. The official online form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
       "destination": "Somalia",
       "fields": {
-        "note": "Visa: Somalia moved to a mandatory electronic travel authorisation from 1 September 2025. Embassies no longer process visas in person, and applications go through the portal only.\nNot published: no fee, stay or nationality list is published in readable form.\nSomaliland: runs its own separate immigration regime, with visa on arrival only at Hargeisa and Berbera airports.\nData breach: Somalia's e-visa platform previously suffered a data breach affecting travellers' personal information (Nov 2025)."
-      }
+        "note": "Visa: Somalia moved to a mandatory electronic travel authorisation from 1 September 2025. Embassies no longer process visas in person, and applications go through the portal only.\nNot published: no fee, stay or nationality list is published in readable form.\nSomaliland: runs its own separate immigration regime, with visa on arrival only at Hargeisa and Berbera airports.\nData breach: Somalia's e-visa platform previously suffered a data breach affecting travellers' personal information (Nov 2025).\nYellow fever: certificate needed only if you arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
       "destination": "South Africa",
       "fields": {
-        "note": "Passport: must have at least two unused pages for stamps and be valid at least 30 days beyond your intended departure. Both cause real refusals.\nAuthorisation: South Africa's new travel authorisation is for visa-required nationalities only, so New Zealanders do not need one.\nTraveller declaration: new from 1 July 2026, everyone entering or leaving must submit an online traveller declaration no more than 24 hours before departure. It is a customs form, not an entry permit, and it is free."
-      }
+        "note": "Passport: must have at least two unused pages for stamps and be valid at least 30 days beyond your intended departure. Both cause real refusals.\nAuthorisation: South Africa's new travel authorisation is for visa-required nationalities only, so New Zealanders do not need one.\nTraveller declaration: new from 1 July 2026, everyone entering or leaving must submit an online traveller declaration no more than 24 hours before departure. It is a customs form, not an entry permit, and it is free.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -8607,8 +8619,9 @@
       "passport": "NZ",
       "destination": "Sri Lanka",
       "fields": {
-        "note": "ETA: New Zealand is one of 40 nationalities getting the tourist ETA free from 25 May 2026. The authorisation is still mandatory. Only the fee is waived.\nApply: before you travel, on the immigration department's own portal.\nSecond entry: uses the balance of the same 30 days, not a fresh 30."
-      }
+        "note": "ETA: New Zealand is one of 40 nationalities getting the tourist ETA free from 25 May 2026. The authorisation is still mandatory. Only the fee is waived.\nApply: before you travel, on the immigration department's own portal.\nSecond entry: uses the balance of the same 30 days, not a fresh 30.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -8621,9 +8634,9 @@
       "passport": "NZ",
       "destination": "Suriname",
       "fields": {
-        "note": "Coded as an authorisation rather than visa-free deliberately. Suriname abolished the visa for most nationalities in 2022 and replaced it with a compulsory Entry Fee — you buy the voucher online before departure and show it at check-in, so calling it visa-free would mislead you into boarding without it. New Zealand is not on the 21-country visa-required list. There is no tourist card for New Zealanders.\nEntry form: Entry Fee travellers must also fill in the ICF form at icf.sr."
+        "note": "Coded as an authorisation rather than visa-free deliberately. Suriname abolished the visa for most nationalities in 2022 and replaced it with a compulsory Entry Fee — you buy the voucher online before departure and show it at check-in, so calling it visa-free would mislead you into boarding without it. New Zealand is not on the 21-country visa-required list. There is no tourist card for New Zealanders.\nEntry form: Entry Fee travellers must also fill in the ICF form at icf.sr.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -8736,16 +8749,18 @@
       "passport": "NZ",
       "destination": "Venezuela",
       "fields": {
-        "note": "Visa: the foreign ministry's exemption list naming New Zealand is expressly for entry by air. Nothing official covers land or sea arrivals, so do not assume an overland crossing from Colombia or Brazil is visa-free.\nStay: the immigration authority publishes nothing at all for prospective visitors, but the foreign ministry's own migratory-requirements page sets a maximum tourist stay of 90 days."
-      }
+        "note": "Visa: the foreign ministry's exemption list naming New Zealand is expressly for entry by air. Nothing official covers land or sea arrivals, so do not assume an overland crossing from Colombia or Brazil is visa-free.\nStay: the immigration authority publishes nothing at all for prospective visitors, but the foreign ministry's own migratory-requirements page sets a maximum tourist stay of 90 days.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
       "destination": "Wallis and Futuna",
       "fields": {
-        "note": "Area: a French overseas collectivity outside the Schengen area, with its own entry regime.\nVisa: New Zealand is named on the territory's own short-stay exemption list, and the exemption covers all passport types.\nGood to know: France's central visa portal does not mention Wallis and Futuna on its New Zealand page. It covers only New Caledonia and French Polynesia, so the territory's own prefecture is the source that matters here.",
+        "note": "Area: a French overseas collectivity outside the Schengen area, with its own entry regime.\nVisa: New Zealand is named on the territory's own short-stay exemption list, and the exemption covers all passport types.\nGood to know: France's central visa portal does not mention Wallis and Futuna on its New Zealand page. It covers only New Caledonia and French Polynesia, so the territory's own prefecture is the source that matters here.\nYellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "stay": "Up to 3 months in any 6 months"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -8758,31 +8773,35 @@
       "passport": "NZ",
       "destination": "Zimbabwe",
       "fields": {
-        "note": "Visa: New Zealand is a Category B country. A visa is required but can be bought at the port of entry, or online beforehand.\nStay: Zimbabwe publishes no permitted stay anywhere official, so do not rely on the 30-days-extendable-to-90 figure that circulates.\nKAZA UniVisa: USD 50, covers Zimbabwe and Zambia for 30 days and is the better buy if you are crossing at Victoria Falls more than once."
-      }
+        "note": "Visa: New Zealand is a Category B country. A visa is required but can be bought at the port of entry, or online beforehand.\nStay: Zimbabwe publishes no permitted stay anywhere official, so do not rely on the 30-days-extendable-to-90 figure that circulates.\nKAZA UniVisa: USD 50, covers Zimbabwe and Zambia for 30 days and is the better buy if you are crossing at Victoria Falls more than once.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
       "destination": "Bahrain",
       "fields": {
-        "note": "Good to know: Bahrain's published country lists are no use as a guide. They name all 204 countries and mark every one \"conditions apply\".\nSource: the figures below come from Bahrain's own eligibility engine, queried for this nationality.\nVisa: applying online buys a longer stay than turning up does. UK passports get the widest on-arrival range of the four, including a 6-month multiple-entry visa issued at the counter.\nEbola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda).",
+        "note": "Good to know: Bahrain's published country lists are no use as a guide. They name all 204 countries and mark every one \"conditions apply\".\nSource: the figures below come from Bahrain's own eligibility engine, queried for this nationality.\nVisa: applying online buys a longer stay than turning up does. UK passports get the widest on-arrival range of the four, including a 6-month multiple-entry visa issued at the counter.\nEbola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda).\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "extension": "Not verified",
         "ext_cost": "Not verified"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
       "destination": "Bonaire",
       "fields": {
-        "note": "Visa: visa-exempt.\nFee: $75 Bonaire Visitor Entry Tax (age 13+; $10 for 12 and under), payable online up to 7 days before arrival, or by card at the airport. It is not a visa fee.\nNature Fee: anyone diving, snorkelling, swimming, windsurfing or kitesurfing also pays a STINAPA Nature Fee of about $40 a year.\nPassport: must be valid at least 6 months after arrival."
-      }
+        "note": "Visa: visa-exempt.\nFee: $75 Bonaire Visitor Entry Tax (age 13+; $10 for 12 and under), payable online up to 7 days before arrival, or by card at the airport. It is not a visa fee.\nNature Fee: anyone diving, snorkelling, swimming, windsurfing or kitesurfing also pays a STINAPA Nature Fee of about $40 a year.\nPassport: must be valid at least 6 months after arrival.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
       "destination": "Curaçao",
       "fields": {
-        "note": "Visa: visa-free, but the Digital Immigration (DI) card is mandatory. It is free and must be completed within 7 days before departure.\nStay: the 90-day allowance is specific to Curaçao (immigrationcur.org). It is not pooled with Aruba, Sint Maarten or the Caribbean Netherlands for visa-exempt visitors.\nGood to know: outside the hurricane belt."
-      }
+        "note": "Visa: visa-free, but the Digital Immigration (DI) card is mandatory. It is free and must be completed within 7 days before departure.\nStay: the 90-day allowance is specific to Curaçao (immigrationcur.org). It is not pooled with Aruba, Sint Maarten or the Caribbean Netherlands for visa-exempt visitors.\nGood to know: outside the hurricane belt.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
@@ -8841,16 +8860,18 @@
       "passport": "UK",
       "destination": "Martinique",
       "fields": {
-        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid here and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count.\nGood to know: Mount Pelée is an active volcano. Hurricane season runs June to November.",
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid here and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count.\nGood to know: Mount Pelée is an active volcano. Hurricane season runs June to November.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "stay": "Up to 3 months in any 6 months"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
       "destination": "Niue",
       "fields": {
-        "note": "Visa: visa-free.\nBring: pre-booked accommodation. It is strictly enforced and you will not be allowed to board without it, because the island simply cannot absorb walk-ups.\nFlights: Air New Zealand from Auckland is the only air link (twice weekly to end-Oct 2026, then weekly).\nGood to know: one of the world's smallest countries and a raised coral atoll with no beaches to speak of, but exceptional diving."
-      }
+        "note": "Visa: visa-free.\nBring: pre-booked accommodation. It is strictly enforced and you will not be allowed to board without it, because the island simply cannot absorb walk-ups.\nFlights: Air New Zealand from Auckland is the only air link (twice weekly to end-Oct 2026, then weekly).\nGood to know: one of the world's smallest countries and a raised coral atoll with no beaches to speak of, but exceptional diving.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
@@ -8871,9 +8892,10 @@
       "passport": "UK",
       "destination": "Saint Barthélemy",
       "fields": {
-        "note": "Visa: visa-free. French overseas collectivity, outside both Schengen and the EU customs area, with its own visa rules.\nGetting there: almost all arrivals connect through Sint Maarten (SXM) by small plane or ferry, so check that territory's rules too.\nStay: entry is governed by the arrêté du 18 avril 2012 (the same instrument covering Saint-Martin), which sets its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count.\nSchengen: Saint Barthélemy is not in the Schengen area.",
+        "note": "Visa: visa-free. French overseas collectivity, outside both Schengen and the EU customs area, with its own visa rules.\nGetting there: almost all arrivals connect through Sint Maarten (SXM) by small plane or ferry, so check that territory's rules too.\nStay: entry is governed by the arrêté du 18 avril 2012 (the same instrument covering Saint-Martin), which sets its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count.\nSchengen: Saint Barthélemy is not in the Schengen area.\nYellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "stay": "Up to 3 months in any 6 months"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
@@ -8894,15 +8916,17 @@
       "passport": "UK",
       "destination": "Singapore",
       "fields": {
-        "note": "Stay: the FCDO states that ICA \"decides who can enter Singapore and how long they can stay\", that \"the period of stay permitted is at the discretion of the immigration officer\", and that it \"is normally between 30 and 90 days for British citizens\".\nGood to know: Singapore publishes no fixed visa-free period at all, so check the visit pass you are actually given.\nOverstay: penalties include fines, imprisonment, caning and deportation.\nArrival card: the SG Arrival Card is compulsory and free within the 3 days before arrival."
-      }
+        "note": "Stay: the FCDO states that ICA \"decides who can enter Singapore and how long they can stay\", that \"the period of stay permitted is at the discretion of the immigration officer\", and that it \"is normally between 30 and 90 days for British citizens\".\nGood to know: Singapore publishes no fixed visa-free period at all, so check the visit pass you are actually given.\nOverstay: penalties include fines, imprisonment, caning and deportation.\nArrival card: the SG Arrival Card is compulsory and free within the 3 days before arrival.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
       "destination": "Sint Maarten",
       "fields": {
-        "note": "Visa: visa-free. An ED card is required by law, including for passengers merely transiting to Anguilla, Saba, St Barths or St Kitts. The official form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory.\nFee: the official ED card is free. Other websites that offer to fill it in for you are not operated by the Government of Sint Maarten and may charge a fee.\nGood to know: the airport (SXM) also serves French Saint-Martin."
-      }
+        "note": "Visa: visa-free. An ED card is required by law, including for passengers merely transiting to Anguilla, Saba, St Barths or St Kitts. The official form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory.\nFee: the official ED card is free. Other websites that offer to fill it in for you are not operated by the Government of Sint Maarten and may charge a fee.\nGood to know: the airport (SXM) also serves French Saint-Martin.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
