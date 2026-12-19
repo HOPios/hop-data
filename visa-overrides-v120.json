@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T10:52:53Z",
+  "generated_at": "2026-12-19T11:20:44Z",
   "entries": [
     {
       "passport": "AU",
@@ -2183,7 +2183,7 @@
       "fields": {
         "visa": "voa",
         "note": "Ireland is on Malawi's official Category Two list of countries that can get a visa on arrival, with or without prior authorisation. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
-        "apply": "Online at evisa.gov.mw (strongly encouraged before you travel), or on arrival at a designated port of entry."
+        "apply": "Online at evisa.gov.mw (strongly encouraged before you travel), or on arrival at a designated port of entry. Ireland's Department of Foreign Affairs advises applying as early as possible, says the embassy is aware of travellers without an e-visa being denied boarding, and advises bringing US dollars in cash to pay on arrival if your e-visa has not been issued in time."
       }
     },
     {
@@ -4026,11 +4026,11 @@
       "passport": "US",
       "destination": "Malawi",
       "fields": {
-        "note": "Visa: visas are not required for U.S. citizens visiting Malawi for less than 30 days.\nEntry fee: U.S. citizens should be prepared to pay an entry fee in US dollars of $50 per adult and $25 per child. The entry fee policy is not implemented consistently, and credit card machines may not be available to pay this entry fee.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
-        "visa": "vf",
+        "note": "Visa: the United States is on Malawi's official Category Two list of countries that can get a visa on arrival, with or without prior authorisation. The U.S. Department of State says visas are not required for U.S. citizens visiting Malawi for less than 30 days; the two official sources differ, so confirm before you travel.\nEntry fee: U.S. citizens should be prepared to pay an entry fee in US dollars of $50 per adult and $25 per child. The entry fee policy is not implemented consistently, and credit card machines may not be available to pay this entry fee.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "visa": "voa",
         "stay": "Visits of less than 30 days",
         "cost": "Entry fee in US dollars of $50 per adult and $25 per child",
-        "apply": "Not required for visits of less than 30 days"
+        "apply": "Online at evisa.gov.mw, or on arrival at a designated port of entry"
       }
     },
     {
@@ -4112,7 +4112,9 @@
       "passport": "AU",
       "destination": "Rwanda",
       "fields": {
-        "note": "30-day tourist visa issued free on arrival for Commonwealth citizens — no prior application needed. Multiple-entry and East Africa Tourist visas carry fees. A yellow fever certificate is needed if you arrive from a country where yellow fever is endemic or has an active outbreak, or if you have visited an outbreak country in the last 24 days.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda with valid proof of residency are allowed in, but must quarantine if they were in or transited through the DR Congo in the last 30 days."
+        "note": "30-day tourist visa issued free on arrival for Commonwealth citizens — no prior application needed. Multiple-entry and East Africa Tourist visas carry fees. A yellow fever certificate is needed if you arrive from a country where yellow fever is endemic or has an active outbreak, or if you have visited an outbreak country in the last 24 days.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda with valid proof of residency are allowed in, but must quarantine if they were in or transited through the DR Congo in the last 30 days.",
+        "extension": "Possible in exceptional circumstances",
+        "ext_cost": "Not verified — no extension fee published"
       }
     },
     {
@@ -4128,7 +4130,9 @@
       "passport": "UK",
       "destination": "Rwanda",
       "fields": {
-        "note": "Visa: on arrival for all nationalities (since Jan 2018). 30 days, on arrival or via evisa.irembo.gov.rw.\nEast Africa Tourist Visa: USD 100, 90 days. It covers Kenya, Rwanda and Uganda.\nGood to know: one of Africa's safest countries.\nYellow fever: a certificate is needed if you arrive from a country where yellow fever is endemic or has an active outbreak, or if you have visited an outbreak country in the last 24 days.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
+        "note": "Visa: on arrival for all nationalities (since Jan 2018). 30 days, on arrival or via evisa.irembo.gov.rw.\nEast Africa Tourist Visa: USD 100, 90 days. It covers Kenya, Rwanda and Uganda.\nYellow fever: a certificate is needed if you arrive from a country where yellow fever is endemic or has an active outbreak, or if you have visited an outbreak country in the last 24 days.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules.",
+        "extension": "Possible in exceptional circumstances",
+        "ext_cost": "Not verified — no extension fee published"
       },
       "checked": "2026-12-05"
     },
@@ -4136,7 +4140,9 @@
       "passport": "US",
       "destination": "Rwanda",
       "fields": {
-        "note": "30-day tourist visa issued on arrival for all nationalities (USD 50 single), or apply in advance via the embassy. East Africa Tourist Visa available for multi-country trips. A yellow fever certificate is needed if you arrive from a country where yellow fever is endemic or has an active outbreak, or if you have visited an outbreak country in the last 24 days.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
+        "note": "30-day tourist visa issued on arrival for all nationalities (USD 50 single), or apply in advance via the embassy. East Africa Tourist Visa available for multi-country trips. A yellow fever certificate is needed if you arrive from a country where yellow fever is endemic or has an active outbreak, or if you have visited an outbreak country in the last 24 days.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules.",
+        "extension": "Possible in exceptional circumstances",
+        "ext_cost": "Not verified — no extension fee published"
       },
       "checked": "2026-12-05"
     },
@@ -5848,7 +5854,7 @@
       "passport": "UK",
       "destination": "Ecuador",
       "fields": {
-        "note": "Visa-free 90 days within one year from your first entry. State of Emergency active — expect checkpoints. Travel insurance mandatory. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Visa-free 90 days within one year from your first entry. Two emergencies are in force: a 90-day national emergency due to El Niño, declared from 13 December (expect possible flooding, road closures and flight disruption, especially in coastal provinces and the Galápagos), and a State of Emergency for security reasons in 7 provinces (Guayas, Manabí, Santa Elena, Los Ríos, El Oro, Esmeraldas, Santo Domingo de los Tsáchilas), with more police and military on the streets. Travel health insurance is mandatory for foreign tourists visiting the Galápagos Islands. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
