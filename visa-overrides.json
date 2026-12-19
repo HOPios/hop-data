@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:58:21Z",
+  "generated_at": "2026-12-19T10:36:29Z",
   "entries": [
     {
       "passport": "AU",
@@ -177,8 +177,9 @@
       "passport": "CA",
       "destination": "Rwanda",
       "fields": {
-        "cost": "Free for a 30-day visit (Commonwealth fee waiver); otherwise USD 50 single entry, USD 70 multiple entry. East Africa Tourist Visa USD 100",
-        "note": "Visa: Rwanda grants a visa on arrival to citizens of every country with no prior application, and has since 1 January 2018. Canadians get the V1 visitor visa.\nWhere to get it: you can also get it in advance online through Irembo, at an immigration office or at a Rwandan mission.\nFee: As a Commonwealth country, Canadians get the visa on arrival free for a 30-day visit.\nExtension: The East Africa Tourist Visa (class V11, USD 100) covers Kenya, Uganda and Rwanda. Rwanda's immigration directorate says it may be extended in exceptional circumstances, while Canada's travel advice says it cannot be extended.\nYellow fever: A certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
+        "cost": "Free for a 30-day single-entry visit (Commonwealth fee waiver); USD 70 for a 90-day multiple-entry visa. East Africa Tourist Visa USD 100",
+        "note": "Visa: Rwanda grants a visa on arrival to citizens of every country with no prior application, and has since 1 January 2018. Canadians get the V1 visitor visa.\nWhere to get it: you can also get it in advance online through Irembo, at an immigration office or at the Rwandan mission in your country of residence.\nFee: As a Commonwealth country, Canadians get the visa on arrival free for a 30-day visit. Rwanda's immigration directorate says this visa is also issued at an embassy free of charge, but the High Commission in Canada's own page lists CAD 70 for a 30-day single-entry visa (CAD 95 for 90 days), so confirm the fee with the High Commission before applying there.\nExtension: The East Africa Tourist Visa (USD 100) covers Kenya, Uganda and Rwanda. Rwanda's immigration directorate says it may be extended in exceptional circumstances, while Canada's travel advice says it cannot be extended.\nYellow fever: A certificate is needed if you arrive from a country where yellow fever is endemic or has an active outbreak, or if you have visited an outbreak country in the last 24 days.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules.",
+        "extension": "Possible in exceptional circumstances"
       },
       "checked": "2026-12-05"
     },
@@ -268,7 +269,7 @@
       "passport": "CA",
       "destination": "Qatar",
       "fields": {
-        "note": "Stay: 30 days. Qatar publishes two waiver lists and Canada is on the 30-day one, not the 90-day one that covers most of Europe.\nFee: Free at the port of entry.\nPassport: Valid for 6 months. You also need a return or onward ticket.\nInsurance: if you plan to stay more than 30 days, you must have health insurance recognised by Qatar's Ministry of Public Health to enter.\nGood to know: Entry may be refused if the passport shows Israeli visas or stamps, or Egyptian or Jordanian stamps from an office bordering Israel.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+        "note": "Stay: 30 days. Qatar publishes two waiver lists and Canada is on the 30-day one, not the 90-day one that covers most of Europe.\nFee: Free at the port of entry.\nPassport: must be valid at least 6 months beyond the date you leave Qatar. You also need a return or onward ticket.\nInsurance: if you plan to stay more than 30 days, you must have health insurance recognised by Qatar's Ministry of Public Health to enter.\nGood to know: Entry may be refused if the passport shows Israeli visas or stamps, or Egyptian or Jordanian stamps from an office bordering Israel.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
       }
     },
     {
@@ -5759,7 +5760,7 @@
       "passport": "NL",
       "destination": "Gambia",
       "fields": {
-        "note": "Fee: USD 20 airport security fee (or GMD 1,000, or the EUR/GBP equivalent), payable in cash at airport kiosks on arrival and departure. It is not a visa fee.\nExempt: infants 1 and under and transit passengers.\nPassport: valid for the whole stay.\nYellow fever: Gambia's government website says all visitors need a yellow fever vaccination card. The same page also says a certificate is required if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Fee: an airport security tax of the equivalent of EUR 20 per person, payable in cash on arrival and departure at Banjul International Airport. It is not a visa fee.\nExempt: infants 1 and under and transit passengers.\nPassport: must be valid for at least 6 months when you arrive.\nYellow fever: Gambia's government website says all visitors need a yellow fever vaccination card. The same page also says a certificate is required if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-19"
     },
@@ -6681,14 +6682,15 @@
       "passport": "AU",
       "destination": "Rwanda",
       "fields": {
-        "note": "30-day tourist visa issued free on arrival for Commonwealth citizens — no prior application needed. Multiple-entry and East Africa Tourist visas carry fees. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Permanent residents of Rwanda may be allowed in but may need to quarantine for 21 days."
+        "note": "30-day tourist visa issued free on arrival for Commonwealth citizens — no prior application needed. Multiple-entry and East Africa Tourist visas carry fees. A yellow fever certificate is needed if you arrive from a country where yellow fever is endemic or has an active outbreak, or if you have visited an outbreak country in the last 24 days.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda with valid proof of residency are allowed in, but must quarantine if they were in or transited through the DR Congo in the last 30 days."
       }
     },
     {
       "passport": "NZ",
       "destination": "Rwanda",
       "fields": {
-        "note": "Visa: the \"Rwanda is visa-free for everyone\" headline is not quite right. In Rwanda's own words it is a visa on arrival for all nationalities without prior application.\nFee: New Zealand gets the fee waived as a Commonwealth member, giving 30 days at no charge.\nPassport: valid 6+ months.\nWork: not permitted on it.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
+        "note": "Visa: the \"Rwanda is visa-free for everyone\" headline is not quite right. In Rwanda's own words it is a visa on arrival for all nationalities without prior application.\nFee: New Zealand gets the fee waived as a Commonwealth member, giving 30 days at no charge.\nPassport: valid 6+ months.\nWork: not permitted on it.\nYellow fever: a certificate is needed if you arrive from a country where yellow fever is endemic or has an active outbreak, or if you have visited an outbreak country in the last 24 days.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules.",
+        "extension": "Possible in exceptional circumstances"
       },
       "checked": "2026-12-05"
     },
@@ -6696,7 +6698,7 @@
       "passport": "UK",
       "destination": "Rwanda",
       "fields": {
-        "note": "Visa: on arrival for all nationalities (since Jan 2018). 30 days, on arrival or via evisa.irembo.gov.rw.\nEast Africa Tourist Visa: USD 100, 90 days. It covers Kenya, Rwanda and Uganda.\nGood to know: one of Africa's safest countries.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
+        "note": "Visa: on arrival for all nationalities (since Jan 2018). 30 days, on arrival or via evisa.irembo.gov.rw.\nEast Africa Tourist Visa: USD 100, 90 days. It covers Kenya, Rwanda and Uganda.\nGood to know: one of Africa's safest countries.\nYellow fever: a certificate is needed if you arrive from a country where yellow fever is endemic or has an active outbreak, or if you have visited an outbreak country in the last 24 days.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
       },
       "checked": "2026-12-05"
     },
@@ -6704,7 +6706,7 @@
       "passport": "US",
       "destination": "Rwanda",
       "fields": {
-        "note": "30-day tourist visa issued on arrival for all nationalities (USD 50 single), or apply in advance via the embassy. East Africa Tourist Visa available for multi-country trips. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
+        "note": "30-day tourist visa issued on arrival for all nationalities (USD 50 single), or apply in advance via the embassy. East Africa Tourist Visa available for multi-country trips. A yellow fever certificate is needed if you arrive from a country where yellow fever is endemic or has an active outbreak, or if you have visited an outbreak country in the last 24 days.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
       },
       "checked": "2026-12-05"
     },
@@ -6712,14 +6714,16 @@
       "passport": "KR",
       "destination": "Rwanda",
       "fields": {
-        "note": "Visa: no prior application is required. South Korea is not a member of the African Union, the Commonwealth or La Francophonie, so South Korean citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
+        "note": "Visa: no prior application is required. South Korea is not a member of the African Union, the Commonwealth or La Francophonie, so South Korean citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nYellow fever: a certificate is needed if you arrive from a country where yellow fever is endemic or has an active outbreak, or if you have visited an outbreak country in the last 24 days.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules.",
+        "extension": "Possible in exceptional circumstances"
       }
     },
     {
       "passport": "DE",
       "destination": "Rwanda",
       "fields": {
-        "note": "Fee: Germany is not a member of the African Union, the Commonwealth or La Francophonie, so German citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nVisa: no prior application is required.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
+        "note": "Fee: Germany is not a member of the African Union, the Commonwealth or La Francophonie, so German citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nVisa: no prior application is required.\nYellow fever: a certificate is needed if you arrive from a country where yellow fever is endemic or has an active outbreak, or if you have visited an outbreak country in the last 24 days.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules.",
+        "extension": "Possible in exceptional circumstances"
       },
       "checked": "2026-12-05"
     },
@@ -6727,7 +6731,8 @@
       "passport": "IN",
       "destination": "Rwanda",
       "fields": {
-        "note": "Visa issued at the border for 30 days. As a Commonwealth country, India's visa-on-arrival fee is waived. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
+        "note": "Visa issued at the border for 30 days. As a Commonwealth country, India's visa-on-arrival fee is waived. A yellow fever certificate is needed if you arrive from a country where yellow fever is endemic or has an active outbreak, or if you have visited an outbreak country in the last 24 days.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules.",
+        "extension": "Possible in exceptional circumstances"
       },
       "checked": "2026-12-05"
     },
@@ -6735,7 +6740,8 @@
       "passport": "NL",
       "destination": "Rwanda",
       "fields": {
-        "note": "Visa: the Netherlands is not a member of the African Union, the Commonwealth or La Francophonie. Dutch citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nApply: no prior application is required.\nYellow fever: certificate not needed if you arrive from a country where yellow fever is not endemic and there is no active outbreak.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
+        "note": "Visa: the Netherlands is not a member of the African Union, the Commonwealth or La Francophonie. Dutch citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nApply: no prior application is required.\nYellow fever: a certificate is needed if you arrive from a country where yellow fever is endemic or has an active outbreak, or if you have visited an outbreak country in the last 24 days.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules.",
+        "extension": "Possible in exceptional circumstances"
       },
       "checked": "2026-12-09"
     },
@@ -6743,7 +6749,8 @@
       "passport": "IE",
       "destination": "Rwanda",
       "fields": {
-        "note": "Fee: Ireland left the Commonwealth in 1949 and is not a member of the African Union or La Francophonie, so Irish citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nVisa: no prior application is required.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules."
+        "note": "Fee: Ireland left the Commonwealth in 1949 and is not a member of the African Union or La Francophonie, so Irish citizens pay the standard visa-on-arrival fee rather than qualifying for the fee waiver.\nVisa: no prior application is required.\nYellow fever: a certificate is needed if you arrive from a country where yellow fever is endemic or has an active outbreak, or if you have visited an outbreak country in the last 24 days.\nEntry: If you have been in or transited through the DR Congo in the last 30 days, you will be refused entry. Foreign residents of Rwanda may face different rules.",
+        "extension": "Possible in exceptional circumstances"
       },
       "checked": "2026-12-05"
     },
@@ -7856,7 +7863,8 @@
       "passport": "DE",
       "destination": "Antarctica",
       "fields": {
-        "note": "Approval: Germany's Federal Environment Agency (Umweltbundesamt, UBA) says Germans planning an Antarctic activity need its approval, and names tourists among those who apply.\nBefore you book: use an IAATO-member tour operator, and check with the operator or the UBA whether your trip needs German approval.\nSeason: October-April.\nGood to know: the departure country (commonly Argentina or Chile) has its own entry rules."
+        "note": "Approval: if you join an organised Antarctic cruise, check that your tour operator has obtained the permit; individual passengers do not need to apply separately. If you organise your own trip from Germany (for example by yacht, a station visit or a climb), you must apply to Germany's Federal Environment Agency (Umweltbundesamt, UBA) in writing. The UBA says the same applies if you organise the trip from another country, such as Chile or New Zealand.\nBefore you book: use an IAATO-member tour operator, and check with the operator or the UBA whether your trip needs German approval.\nSeason: October-April.\nGood to know: the departure country (commonly Argentina or Chile) has its own entry rules.",
+        "apply": "Through your Antarctic tour operator (cruise passengers need no separate application); if you organise the trip yourself, apply to Germany's Umweltbundesamt (UBA) in writing"
       }
     },
     {
@@ -9664,7 +9672,7 @@
       "passport": "UK",
       "destination": "Ecuador",
       "fields": {
-        "note": "Visa-free 90 days per rolling year. State of Emergency active — expect checkpoints. Travel insurance mandatory. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Visa-free 90 days within one year from your first entry. State of Emergency active — expect checkpoints. Travel insurance mandatory. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
@@ -13082,7 +13090,7 @@
       "passport": "NZ",
       "destination": "Ecuador",
       "fields": {
-        "note": "The 90 days are counted across a rolling year from your first entry, not per visit. New Zealand is not on Ecuador's visa-required list. Passport must have at least 6 months validity. Travel insurance is not listed as an entry requirement on the official page. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "The 90 days are counted within one year from your first entry, not per visit. New Zealand is not on Ecuador's visa-required list. Passport must have at least 6 months validity. Travel insurance is not listed as an entry requirement on the official page. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
@@ -14984,7 +14992,7 @@
     {
       "destination": "Rwanda",
       "fields": {
-        "blurb": "In Rwanda's own words this is a visa on arrival for all nationalities, issued without prior application: 30 days, USD 50 payable on arrival or online beforehand, waived for citizens of African Union, Commonwealth and La Francophonie countries. Passports must be valid six months and work is not permitted. The East Africa Tourist Visa (USD 100, 90 days) covers Kenya, Rwanda and Uganda together. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "blurb": "In Rwanda's own words this is a visa on arrival for all nationalities, issued without prior application: 30 days, USD 50 payable on arrival or online beforehand, waived for citizens of African Union, Commonwealth and La Francophonie countries. Passports must be valid six months and work is not permitted. The East Africa Tourist Visa (USD 100, 90 days) covers Kenya, Rwanda and Uganda together. A yellow fever certificate is needed if you arrive from a country where yellow fever is endemic or has an active outbreak, or if you have visited an outbreak country in the last 24 days."
       },
       "checked": "2026-11-14"
     },
@@ -15112,6 +15120,12 @@
         "blurb": "Somalia moved to a mandatory electronic travel authorisation on 1 September 2025; embassies no longer process visas in person and applications go through the portal only. No fee, stay length or eligibility list is published in readable form. Somaliland runs its own separate immigration regime, with visa on arrival only at Hargeisa and Berbera airports. A yellow fever certificate is needed only if you arrive from a country with yellow fever risk."
       },
       "checked": "2026-12-17"
+    },
+    {
+      "destination": "Ecuador",
+      "fields": {
+        "blurb": "The 90 days are counted within one year from first entry, not per visit. Travel to the Galapagos needs separate pre-registration, and passports must have at least 6 months validity. Travel insurance is often quoted as compulsory but is not listed as an entry requirement on the official page."
+      }
     }
   ]
 }
