@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:57:42Z",
+  "generated_at": "2026-12-19T09:58:21Z",
   "entries": [
     {
       "passport": "AU",
@@ -10974,6 +10974,30 @@
       "destination": "Saint Helena",
       "fields": {
         "note": "No visa is required for entry, based on St Helena's nationality-independent eVisa eligibility result; not independently re-run for Germany specifically. Passport must be valid 6+ months after arrival. Insurance: you need medical insurance that covers medical evacuation to the value of GBP 175,000 to get the short-term entry permit."
+      },
+      "checked": "2026-12-19"
+    },
+    {
+      "passport": "IN",
+      "destination": "Saint Helena",
+      "fields": {
+        "note": "Advance e-visa required before travel — India is on St Helena's statutory list of nationalities that must obtain a travel visa prior to embarking, via evisa.sainthelena.gov.sh. Passport must be valid 6+ months after arrival. Insurance: you need medical insurance that covers medical evacuation to the value of GBP 175,000 to get the short-term entry permit."
+      },
+      "checked": "2026-12-19"
+    },
+    {
+      "passport": "NL",
+      "destination": "Saint Helena",
+      "fields": {
+        "note": "No visa is required for entry, based on St Helena's nationality-independent eVisa eligibility result; not independently re-run for the Netherlands specifically. Passport must be valid 6+ months after arrival. Insurance: you need medical insurance that covers medical evacuation to the value of GBP 175,000 to get the short-term entry permit."
+      },
+      "checked": "2026-12-19"
+    },
+    {
+      "passport": "IE",
+      "destination": "Saint Helena",
+      "fields": {
+        "note": "No visa is required for entry, based on St Helena's nationality-independent eVisa eligibility result; not independently re-run for Ireland specifically. Passport must be valid 6+ months after arrival. Insurance: you need medical insurance that covers medical evacuation to the value of GBP 175,000 to get the short-term entry permit."
       },
       "checked": "2026-12-19"
     }
