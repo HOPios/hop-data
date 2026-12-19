@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:46:44Z",
+  "generated_at": "2026-12-19T09:47:26Z",
   "entries": [
     {
       "passport": "AU",
@@ -291,31 +291,35 @@
       "destination": "Qatar",
       "fields": {
         "cost": "with a cost of $21 per person",
-        "stay": "The visa is valid for 90 days from the date of issuance and entitles the holder to spend up to 90 days in Qatar, or multiple entries during the 90-day validity."
-      }
+        "stay": "The visa is valid for 90 days from the date of issuance and entitles the holder to spend up to 90 days in Qatar, or multiple entries during the 90-day validity.",
+        "note": "US citizens on a tourist passport can get a visa on arrival, costing $21 per person. You need six months validity left on your passport and a return or onward ticket. The visa allows multiple entries while it is valid and may be extended. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
       "destination": "Saint Helena",
       "fields": {
-        "note": "No visa needed, An entry fee of GBP £20.00 is chargeable — entry permission is still subject to an Immigration Officer's discretion on arrival. Access is a weekly SA Airlink flight from Johannesburg only. Comprehensive medical insurance strongly advised. Ascension and Tristan da Cunha have separate, stricter permit rules."
-      }
+        "note": "No visa needed, An entry fee of GBP £20.00 is chargeable — entry permission is still subject to an Immigration Officer's discretion on arrival. Access is a weekly SA Airlink flight from Johannesburg only. Insurance: you need medical insurance that covers medical evacuation to the value of GBP 175,000 to get the short-term entry permit. Ascension and Tristan da Cunha have separate, stricter permit rules."
+      },
+      "checked": "2026-12-19"
     },
     {
       "passport": "US",
       "destination": "Saint Lucia",
       "fields": {
-        "note": "No visa. The stay is 6 WEEKS, not three months — shorter than most of the Caribbean. A return ticket is required of all visitors, and the online customs and immigration form at travelslu.govt.lc can be completed wherever the internet is available.",
+        "note": "No visa. The stay is 6 WEEKS, not three months — shorter than most of the Caribbean. A return ticket is required of all visitors, and the online customs and immigration form at travelslu.govt.lc can be completed wherever the internet is available. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.",
         "stay": "Up to 6 weeks"
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
       "destination": "Uganda",
       "fields": {
-        "note": "Apply online before travel; biometrics are captured on arrival. All travelers to Uganda must have a valid yellow fever immunization card. The East Africa Tourist Visa (USD 100, multiple entry, 90 days) covers Uganda, Kenya and Rwanda only.\nEbola: anyone who has been in DR Congo may not transit Uganda. Every traveller must fill in the Passenger Locator Form before arrival and be screened by Port Health. Source: Uganda Ministry of Health statement of 25 October 2026."
-      }
+        "note": "Apply online before travel; biometrics are captured on arrival. Yellow fever: a certificate is no longer mandatory for entry (Uganda notice, 2 October 2026). The East Africa Tourist Visa (USD 100, multiple entry, 90 days) covers Uganda, Kenya and Rwanda only.\nEbola: anyone who has been in DR Congo may not transit Uganda. Every traveller must fill in the Passenger Locator Form before arrival and be screened by Port Health. Source: Uganda Ministry of Health statement of 25 October 2026."
+      },
+      "checked": "2026-12-19"
     },
     {
       "passport": "AU",
@@ -399,8 +403,9 @@
       "destination": "Philippines",
       "fields": {
         "ext_cost": "PHP 3,030 for the first 29-day extension, then extendable up to 36 months",
-        "note": "Visa-free up to 30 days under Executive Order 408 — may be admitted into the Philippines even with passports of less than six (6) months validity from date of arrival and a return or onward ticket required. eTravel registration is mandatory and can only be filed within the 72 hours before arrival."
-      }
+        "note": "Visa-free up to 30 days under Executive Order 408 — may be admitted into the Philippines even with passports of less than six (6) months validity from date of arrival and a return or onward ticket required. eTravel registration is mandatory and can only be filed within the 72 hours before arrival. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NZ",
@@ -9725,8 +9730,9 @@
       "fields": {
         "extension": "Not verified",
         "ext_cost": "Not verified",
-        "note": "On-arrival fees are payable by credit card only. Visa applications accept only 'M' or 'F' as a sex marker. Dual German/Bahraini nationals must travel on a Bahraini passport. Ebola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda)."
-      }
+        "note": "On-arrival fees are payable by credit card only. Visa applications accept only 'M' or 'F' as a sex marker. Dual German/Bahraini nationals must travel on a Bahraini passport. Ebola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda). Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
@@ -9734,8 +9740,9 @@
       "fields": {
         "extension": "Not verified",
         "ext_cost": "Not verified",
-        "note": "The Netherlands is eligible for both Bahrain's eVisa and visa on arrival. Ebola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda)."
-      }
+        "note": "The Netherlands is eligible for both Bahrain's eVisa and visa on arrival. Ebola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda). Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
@@ -9751,8 +9758,10 @@
       "destination": "Grenada",
       "fields": {
         "apply": "Complete the online arrival card (edcard.gov.gd) before arrival; no visa",
-        "ext_cost": "XCD 75 per month"
-      }
+        "ext_cost": "XCD 75 per month",
+        "note": "No visa required. Ordinary passport holders get 90 days under a bilateral agreement. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
@@ -9790,8 +9799,9 @@
         "apply": "Apply online through ICP Smart Services. Ordinary passport holders and their family members only, with a valid visa, residence permit or US Green Card issued by the US, EU or UK, or a valid residence permit issued by Japan, South Korea, Australia, Canada, Singapore or New Zealand. The UAE government also calls this a visa on arrival.",
         "cost": "Issuance fee AED 100 (14 days) or AED 250 (60 days); the ICP service pages list a separate AED 100 smart-services fee for each",
         "ext_cost": "Not verified",
-        "note": "Only for ordinary passport holders and their family members who hold a valid visa, residence permit or US Green Card issued by the US, EU or UK, or a valid residence permit issued by Japan, South Korea, Australia, Canada, Singapore or New Zealand. Not a general visa-free allowance. Passport must be valid at least six months on entry.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
-      }
+        "note": "Only for ordinary passport holders and their family members who hold a valid visa, residence permit or US Green Card issued by the US, EU or UK, or a valid residence permit issued by Japan, South Korea, Australia, Canada, Singapore or New Zealand. Not a general visa-free allowance. Passport must be valid at least six months on entry. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -9799,8 +9809,9 @@
       "fields": {
         "extension": "Not verified",
         "ext_cost": "Not verified",
-        "note": "Bahrain International Airport states that all non-GCC visitors need a visa in some form, but no Bahraini source could be obtained that says which route — visa on arrival, e-visa or prior visa — is open to a Canadian, or on what terms. Check evisa.gov.bh before you travel. Ebola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda)."
-      }
+        "note": "Bahrain International Airport states that all non-GCC visitors need a visa in some form, but no Bahraini source could be obtained that says which route — visa on arrival, e-visa or prior visa — is open to a Canadian, or on what terms. Check evisa.gov.bh before you travel. Ebola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda). Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
@@ -9808,8 +9819,9 @@
       "fields": {
         "extension": "Not verified",
         "ext_cost": "Not verified",
-        "note": "Bahrain's published country lists are useless as a guide — they name all 204 countries and mark every one “conditions apply”. The figures below come from Bahrain's own eligibility engine, queried for this nationality. Applying online buys a longer stay than turning up does. Ebola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda)."
-      }
+        "note": "Bahrain's published country lists are useless as a guide — they name all 204 countries and mark every one “conditions apply”. The figures below come from Bahrain's own eligibility engine, queried for this nationality. Applying online buys a longer stay than turning up does. Ebola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda). Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
@@ -9818,9 +9830,9 @@
         "extension": "Not verified",
         "ext_cost": "Not verified",
         "cost": "BHD 25 (3-month eVisa for Irish citizens)",
-        "note": "Passport valid 6 months from entry. Carry photo ID at all times (BHD 300 fine if you cannot produce it). Unpaid debt, an active legal matter or an unextended residency can block departure. Ebola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda)."
+        "note": "Passport valid 6 months from entry. Carry photo ID at all times (BHD 300 fine if you cannot produce it). Unpaid debt, an active legal matter or an unextended residency can block departure. Ebola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda). Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
@@ -9892,8 +9904,9 @@
       "destination": "Jamaica",
       "fields": {
         "stay": "No visa for tourism or business stays of less than 90 days",
-        "note": "No visa required under PICA's entry table. What the officer stamps governs. Complete the electronic C5 passenger declaration before arrival."
-      }
+        "note": "No visa required under PICA's entry table. What the officer stamps governs. Complete the electronic C5 passenger declaration before arrival. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
@@ -9954,16 +9967,18 @@
       "destination": "Benin",
       "fields": {
         "stay": "30 days or 90 days",
-        "note": "A valid yellow fever vaccination certificate is needed to enter Benin. Some airlines may want to see one when you leave."
+        "note": "Yellow fever vaccination is recommended, but vaccination cards are no longer checked at entry. Some airlines may want to see one when you leave."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-19"
     },
     {
       "passport": "US",
       "destination": "Benin",
       "fields": {
-        "stay": "30 days or 90 days"
-      }
+        "stay": "30 days or 90 days",
+        "note": "Yellow fever vaccination is recommended, but vaccination cards are no longer checked at entry."
+      },
+      "checked": "2026-12-19"
     },
     {
       "passport": "NL",
@@ -9987,34 +10002,37 @@
       "passport": "DE",
       "destination": "Saint Kitts and Nevis",
       "fields": {
-        "stay": "Up to 90 days per half-year"
+        "stay": "Up to 90 days per half-year",
+        "note": "Germany is visa-exempt, but the eTA is mandatory for all foreign visitors. Yellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
       },
-      "checked": "2026-11-25"
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
       "destination": "Saint Kitts and Nevis",
       "fields": {
         "stay": "90 days or less",
-        "note": "Every visitor must present an approved eTA before departing their country of origin and on arrival in Saint Kitts and Nevis. Citizens of member states of the Organisation of Eastern Caribbean States (OECS) do not need to apply for an eTA."
+        "note": "Every visitor must present an approved eTA before departing their country of origin and on arrival in Saint Kitts and Nevis. Citizens of member states of the Organisation of Eastern Caribbean States (OECS) do not need to apply for an eTA. Yellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
       },
-      "checked": "2026-11-26"
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
       "destination": "Paraguay",
       "fields": {
-        "stay": "Up to 90 days"
+        "stay": "Up to 90 days",
+        "note": "Indian nationals need a visa for Paraguay (Resolución 210, 15/03/2023). Apply online for the non-resident visa, followed by consular review and an interview. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through a country with yellow fever risk."
       },
-      "checked": "2026-11-25"
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
       "destination": "Malaysia",
       "fields": {
-        "stay": "Less than 3 months"
+        "stay": "Less than 3 months",
+        "note": "Visa-exempt for any purpose of entry. MDAC registration is mandatory before arrival for all foreign visitors. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-11-25"
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
@@ -10162,7 +10180,7 @@
       "fields": {
         "stay": "3 months stay, single entry",
         "apply": "By email to immigration.visas@immigration.gov.sb (manual form) while the eVisa portal is down; pay in Solomon Islands via the Ministry of Finance",
-        "note": "Visitor visas must be applied for in advance. The eVisa portal is currently down, so lodge manual application forms by email. Have sufficient funds to support yourself. Work is not permitted."
+        "note": "Visitor visas must be applied for in advance. The eVisa portal is currently down, so lodge manual application forms by email. Have sufficient funds to support yourself. Work is not permitted. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
@@ -10172,9 +10190,9 @@
       "fields": {
         "stay": "3 months stay, single entry",
         "apply": "In advance by email: send a manual application form to immigration.visas@immigration.gov.sb while the eVisa portal is down; pay when in Solomon Islands through the Ministry of Finance",
-        "note": "Visitor visas must be applied for in advance. The eVisa portal is currently down, so lodge manual applications by email. Show a return or onward ticket and sufficient funds, with a passport valid 6 months. Work is not permitted."
+        "note": "Visitor visas must be applied for in advance. The eVisa portal is currently down, so lodge manual applications by email. Show a return or onward ticket and sufficient funds, with a passport valid 6 months. Work is not permitted. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
@@ -10182,9 +10200,9 @@
       "fields": {
         "stay": "3 months stay, single entry",
         "apply": "In advance by email: send a manual application form to immigration.visas@immigration.gov.sb while the eVisa portal is down; pay when in Solomon Islands through the Ministry of Finance",
-        "note": "Visitor visas must be applied for in advance. The eVisa portal is currently down, so lodge manual applications by email. Show a return or onward ticket and sufficient funds, with a passport valid 6 months. Work is not permitted."
+        "note": "Visitor visas must be applied for in advance. The eVisa portal is currently down, so lodge manual applications by email. Show a return or onward ticket and sufficient funds, with a passport valid 6 months. Work is not permitted. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
@@ -10192,9 +10210,9 @@
       "fields": {
         "stay": "3 months stay, single entry",
         "apply": "In advance by email: send a manual application form to immigration.visas@immigration.gov.sb while the eVisa portal is down; pay when in Solomon Islands through the Ministry of Finance",
-        "note": "Visitor visas must be applied for in advance and carry an official fee. The eVisa portal is currently down, so lodge manual applications by email. Have sufficient funds to support yourself. Work is not permitted."
+        "note": "Visitor visas must be applied for in advance and carry an official fee. The eVisa portal is currently down, so lodge manual applications by email. Have sufficient funds to support yourself. Work is not permitted. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
@@ -10244,18 +10262,18 @@
       "destination": "Guatemala",
       "fields": {
         "cost": "Tourist card bought at the airport (the page gives no price)",
-        "note": "CA-4 zone — the 90 days is shared with El Salvador, Honduras and Nicaragua. An electronic traveller declaration exists. Not verified — whether it must be completed before arriving and again before leaving."
+        "note": "CA-4 zone — the 90 days is shared with El Salvador, Honduras and Nicaragua. An electronic traveller declaration exists. Not verified — whether it must be completed before arriving and again before leaving. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
       "destination": "Qatar",
       "fields": {
         "visa": "voa",
-        "note": "Australian passport holders are entitled to apply for a visa on arrival. You may be asked to show proof of your accommodation."
+        "note": "Australian passport holders are entitled to apply for a visa on arrival. You may be asked to show proof of your accommodation. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
