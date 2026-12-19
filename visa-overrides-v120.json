@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:43:20Z",
+  "generated_at": "2026-12-19T09:44:01Z",
   "entries": [
     {
       "passport": "AU",
@@ -4298,11 +4298,19 @@
     },
     {
       "passport": "CA",
+      "destination": "India",
+      "fields": {
+        "note": "Visa: Canada is named on India's e-Visa eligible list. The product a tourist buys is the e-Tourist Visa.\nFee: the 30-day version is seasonally priced, cheaper April to June than July to March. A 3% bank charge is added to all e-Visa fees.\nTerms: the 30-day e-Tourist Visa is multiple entry, non-extendable and non-convertible.\nArrival card: an e-Arrival Card must be submitted within the 72 hours before arrival.\nScam warning: apply only at indianvisaonline.gov.in, the official website. Other websites that offer to submit the application for you are not operated by the Government of India and may charge an additional fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
       "destination": "Indonesia",
       "fields": {
-        "note": "Visa: Canadians are not visa-exempt for Indonesia. You use the visa on arrival, which can be bought online in advance as an e-VOA or at the counter at an approved entry point. It is eligible for conversion into another type of stay permit through a bridging visa mechanism.\nGood to know: the visa on arrival is Indonesia's B1 Tourism Visitor Visa, at IDR 500,000 for 30 days.\nCustoms: an electronic customs declaration is also required of all international arrivals."
+        "note": "Visa: Canadians are not visa-exempt for Indonesia. You use the visa on arrival, which can be bought online in advance as an e-VOA or at the counter at an approved entry point. It is eligible for conversion into another type of stay permit through a bridging visa mechanism.\nGood to know: the visa on arrival is Indonesia's B1 Tourism Visitor Visa, at IDR 500,000 for 30 days.\nCustoms: an electronic customs declaration is also required of all international arrivals.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -4318,6 +4326,14 @@
         "note": "Good to know: there are two separate regimes, federal Iraq and the Kurdistan Region.\nFederal Iraq: e-visa from the Ministry of Interior at evisa.iq, 30-day stay, single or multiple entry; the Ottawa embassy says it is valid for 60 days. Register with the Iraqi Residence Office after 10 days and apply for a residence permit after 3 months.\nKurdistan Region (Erbil, Sulaymaniyah): runs its own e-visa at visit.gov.krd. Canada is on its List A, 30 days, valid 90 days from issue, extendable twice to 90 days total, roughly 100,000 IQD.\nWarning: a Kurdistan visa does not let you travel into the rest of Iraq.\nIsraeli stamps: extra screening applies if your passport shows an Israeli visa or stamp, except for Kurdistan travel."
       },
       "checked": "2026-12-05"
+    },
+    {
+      "passport": "CA",
+      "destination": "Jordan",
+      "fields": {
+        "note": "Allenby Bridge: no visa on arrival at the King Hussein / Allenby Bridge crossing from the West Bank. You must already hold a visa to cross there.\nVisa on arrival: works at the international airports, the Sheikh Hussein Bridge and Wadi Araba (Aqaba).\nJordan Pass: bought before you arrive, it waives the 40 JOD visa fee if you stay at least 2 nights, and includes Petra.\nYellow fever: certificate needed only if you arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -4341,10 +4357,34 @@
     },
     {
       "passport": "CA",
+      "destination": "Malaysia",
+      "fields": {
+        "note": "Visa: Canada is named on Malaysia's list of countries that need no visa for any purpose of entry. The Government of Canada says a tourist visa is not required for stays of up to 90 days.\nArrival card: you must complete the Malaysia Digital Arrival Card, an online pre-arrival form that can be filled in up to three days before arrival.\nGood to know: the Government of Canada advises that the MDAC is free and to use only the official website.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Maldives",
+      "fields": {
+        "note": "Visa: a free 30-day visa is issued on arrival to every nationality except Israeli passport holders. No pre-approval.\nTraveller Declaration: the form is now mandatory, not merely recommended as it once was. It must be submitted within the 96 hours before travelling in each direction.\nBring: a machine-readable passport valid at least 1 month, a confirmed onward ticket, and either a prepaid booking at a registered facility or proof of funds of USD 100 plus USD 50 per day.\nWork: employment is prohibited.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
       "destination": "Mauritius",
       "fields": {
         "note": "Visa: no visa for Canadians. Mauritius states plainly that visas and extensions of stay are issued free of charge.\nStay: the total tourist stay is capped at six months in a calendar year, granted case by case.\nBring: a valid return ticket, adequate funds and a confirmed hotel booking or sponsorship for accommodation.\nTravel form: the online Mauritius All-in-One Travel Digital Form is a legal requirement, not optional. Refusal or false information can mean a fine of up to MUR 500,000 and imprisonment of up to five years.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nOverstay: overstaying is a criminal offence prosecuted in court.\nEbola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
       }
+    },
+    {
+      "passport": "CA",
+      "destination": "Namibia",
+      "fields": {
+        "note": "Visa: Canada lost visa-free entry on 1 April 2025. Canadians now appear on Namibia's visa-on-arrival list and must pay.\nApply: online in advance as an e-visa, or take it on arrival at a designated port of entry. You are granted the number of days you request, to a maximum of 90 in a calendar year.\nPassport: valid 6 months with 3 blank pages.\nGood to know: this is confirmed from three separate Namibian government sources. Do not carry a visa-free rule forward.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -4355,11 +4395,43 @@
     },
     {
       "passport": "CA",
+      "destination": "Nicaragua",
+      "fields": {
+        "note": "Visa: Nicaragua changed its visa categories in Disposición No. 002-2026, in force 16 February 2026. Canada is confirmed on the Libre Visado (visa-exempt) list at number 18.\nFee: a USD 10 tourist card is payable on arrival under the General Tourism Law. This is not mentioned in Canadian travel advice, so carry small US dollars.\nPassport: must have more than six months' validity.\nStay: the officer sets the days.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Niue",
+      "fields": {
+        "note": "Entry rules: confirmed by travel.gc.ca (25 Aug 2026). The Government of Niue and its finance ministry publish arrival and departure forms and contact details but no entry requirements, no length of stay and no visa-waiver schedule.\nLaw: the schedule sits in the Entry, Residence and Departure Act 1985, which is not published on any Niue government domain.\nGood to know: New Zealanders enter Niue under a statutory right and are deliberately omitted from the waiver schedule, so deriving Niue's rule from New Zealand's position gives the opposite of the truth.\nContact: immigration@gov.nu before travelling.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
       "destination": "Norfolk Island",
       "fields": {
         "note": "Visa: Norfolk Island no longer runs its own immigration system. The administering department states plainly that its visa requirements are the same as Australia's.\nArriving directly: you need the subclass 601 ETA.\nFrom the mainland: arriving from the Australian mainland needs no passport or visa, but photo ID is required.",
         "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
+    },
+    {
+      "passport": "CA",
+      "destination": "Pakistan",
+      "fields": {
+        "note": "Visa: Canadians apply online through Pakistan's official visa portal before travelling. Pakistan's own Consulate General in Montreal directs Canadian passport holders there.\nStay: the USD tiers are visa validity, not permitted stay per entry. Pakistan does not publish the stay on any page that could be read.\nFee: applications lodged through the consulate rather than online attract an extra CAD 50 surcharge, or CAD 60 urgent.\nProcessing: for Canadian passport holders it is 7–10 working days.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Panama",
+      "fields": {
+        "note": "Visa: Canada is named by name in a Panamanian migration resolution, Resolución No. 22706 of 10 September 2021. It excepts citizens of the United States and Canada from the general tourist rule.\nStay: 180 days, where most nationalities get 90.\nEntry conditions: Panama publishes and enforces its entry conditions: economic solvency of at least B/.500 and a confirmed booking to leave the country.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -4374,8 +4446,9 @@
       "passport": "CA",
       "destination": "Philippines",
       "fields": {
-        "note": "Visa: Canadians enter visa-free for up to 30 days under Executive Order 408.\nPassport: Valid at least 6 months beyond the intended stay. You also need a return or onward ticket.\nGood to know: Admission is at the Bureau of Immigration's discretion.\nBefore you fly: eTravel registration is mandatory for arriving passengers, with official exceptions such as foreign diplomats and holders of diplomatic or official passports. It can only be filed within the 72 hours before arrival and is free on the official website.\nScam warning: Other websites that offer to fill it in for you are not operated by the Government of the Philippines and may charge a fee."
-      }
+        "note": "Visa: Canadians enter visa-free for up to 30 days under Executive Order 408.\nPassport: Valid at least 6 months beyond the intended stay. You also need a return or onward ticket.\nGood to know: Admission is at the Bureau of Immigration's discretion.\nBefore you fly: eTravel registration is mandatory for arriving passengers, with official exceptions such as foreign diplomats and holders of diplomatic or official passports. It can only be filed within the 72 hours before arrival and is free on the official website.\nScam warning: Other websites that offer to fill it in for you are not operated by the Government of the Philippines and may charge a fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -4386,28 +4459,62 @@
     },
     {
       "passport": "CA",
+      "destination": "Saint Kitts and Nevis",
+      "fields": {
+        "note": "Visa: Canada is not on the Ministry of Foreign Affairs' list of countries requiring a visa on entry, so no visa is needed. But it is not plain visa-free.\nBefore you fly: Saint Kitts launched an eTA on 26 May 2025 that applies to visa-free travellers. You must obtain one before entry.\nGood to know: The eTA is valid 90 days from issue and you must travel within that window. That is the authorisation's validity, not your permitted stay, which Saint Kitts does not publish.\nGood to know: The eTA is single-use. There is no need to reapply if it expires while you are in the country.\nScam warning: The government has warned about unofficial travel-authorisation sites. Use only knatravelform.kn.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
       "destination": "Saint Lucia",
       "fields": {
-        "note": "Visa: Canada is named on the Department of External Affairs schedule as not requiring a visa.\nStay: 6 weeks, not three months. That is shorter than most of the Caribbean and easy to get wrong.\nBring: A return ticket is explicitly required of all visitors.\nBefore you fly: Complete the online customs and immigration form at travelslu.govt.lc. The official launch notice sets no time limit on early submission. Show the emailed receipt on arrival.",
+        "note": "Visa: Canada is named on the Department of External Affairs schedule as not requiring a visa.\nStay: 6 weeks, not three months. That is shorter than most of the Caribbean and easy to get wrong.\nBring: A return ticket is explicitly required of all visitors.\nBefore you fly: Complete the online customs and immigration form at travelslu.govt.lc. The official launch notice sets no time limit on early submission. Show the emailed receipt on arrival.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.",
         "apply": "No visa. Complete the online immigration and customs form at travelslu.govt.lc before travel."
-      }
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Saint Martin",
+      "fields": {
+        "note": "Good to know: This entry is the French side only. It is French but not in Schengen, and falls under the arrêté du 18 avril 2012 with Saint-Barthélemy.\nGood to know: The Dutch side, Sint Maarten, is a separate country with its own rules. Do not read one entry across to the other.\nGood to know: The land border is unmarked, but no official source could be found describing how it is controlled. Plan on satisfying each side's rules independently.\nYellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
       "destination": "Saudi Arabia",
       "fields": {
-        "note": "Visa: Canada is on the eligible list for the Saudi eVisa. Apply online before you travel, or take the visa on arrival at Immigration Department visa offices.\nGood to know: It covers tourism, events, family visits and Umrah, but not Hajj and not study.\nPassport: Valid 6 months or more.\nGood to know: Overstaying attracts heavy fines and you will not be allowed to leave until they are paid.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda, South Sudan and Kenya, including anyone who stayed in one of them in the 21 days before arriving. Entry is also barred for anyone who stayed in any other country with an active Ebola outbreak in those 21 days. The Ministry of Health announced the DR Congo, Uganda and South Sudan measures on 25 June 2026 and the state news agency SPA reported the Kenya measures on 30 October 2026. No end date has been given."
-      }
+        "note": "Visa: Canada is on the eligible list for the Saudi eVisa. Apply online before you travel, or take the visa on arrival at Immigration Department visa offices.\nGood to know: It covers tourism, events, family visits and Umrah, but not Hajj and not study.\nPassport: Valid 6 months or more.\nGood to know: Overstaying attracts heavy fines and you will not be allowed to leave until they are paid.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nHajj and Umrah pilgrims and seasonal workers need a meningococcal (quadrivalent) vaccination certificate to enter Saudi Arabia.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda, South Sudan and Kenya, including anyone who stayed in one of them in the 21 days before arriving. Entry is also barred for anyone who stayed in any other country with an active Ebola outbreak in those 21 days. The Ministry of Health announced the DR Congo, Uganda and South Sudan measures on 25 June 2026 and the state news agency SPA reported the Kenya measures on 30 October 2026. No end date has been given."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Sint Maarten",
+      "fields": {
+        "note": "Visa: Visa-free under the Kingdom of the Netherlands' Caribbean visa regime. Canada is on the exemption list with no island-specific restriction, unlike some nationalities that are flagged as still needing a visa for Sint Maarten.\nStay: Sint Maarten defines a tourist as someone staying no longer than three months. No residence permit or admission application is needed. Treat 90 days as the ceiling: Sint Maarten says the maximum depends on country of origin but publishes no table.\nGood to know: Employment is prohibited on a tourist stay.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
       "destination": "Solomon Islands",
       "fields": {
-        "note": "Visa: Visitor visas must be applied for in advance. The eVisa portal is currently down, so lodge manual applications by email.\nBring: A passport valid 6 months, a return or onward air ticket and proof of funds.\nGood to know: Work is prohibited on a visitor visa.\nGood to know: Canada is not named on any published list that can be checked. The Immigration Division's concessional-entry list is a scanned image with no text layer. Verify before travelling.",
+        "note": "Visa: Visitor visas must be applied for in advance. The eVisa portal is currently down, so lodge manual applications by email.\nBring: A passport valid 6 months, a return or onward air ticket and proof of funds.\nGood to know: Work is prohibited on a visitor visa.\nGood to know: Canada is not named on any published list that can be checked. The Immigration Division's concessional-entry list is a scanned image with no text layer. Verify before travelling.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.",
         "stay": "3 months stay, single entry",
         "apply": "In advance by email: send a manual application form to immigration.visas@immigration.gov.sb while the eVisa portal is down; pay when in Solomon Islands through the Ministry of Finance"
       },
-      "checked": "2026-12-04"
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "South Africa",
+      "fields": {
+        "note": "Visa: Canada is listed at 90 days on South Africa's own exemption table, with no fee.\nGood to know: The electronic travel authorisation does not apply to Canadians. As of May 2026 it covers only tourists from China, India, Mexico and Indonesia, all visa-required nationalities. Expansion is stated policy, so re-check.\nPassport: Valid 30 days beyond departure, with at least 2 blank pages.\nBring: Travelling with anyone under 18 requires an unabridged birth certificate. South Africa's own advisory says this applies to visa-exempt foreign nationals too. One parent travelling alone also needs an affidavit of consent from the other.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -4416,6 +4523,22 @@
         "note": "Stay: Canada gets an unusually generous allowance. The K-ETA eligible-countries table lists Canada at six months, where most nationalities get 90 days.\nBefore you fly: The K-ETA is currently waived. The Ministry of Justice extended the temporary exemption to 31 December 2027.\nFee: Unless it is extended again, the K-ETA requirement returns after 31 December 2027 at 10,000 KRW (about USD 7-8).\nGood to know: You can still apply for one voluntarily if you want the pre-approval."
       },
       "checked": "2026-12-09"
+    },
+    {
+      "passport": "CA",
+      "destination": "Sri Lanka",
+      "fields": {
+        "note": "Visa: Canada is named among the 40 countries whose nationals get the tourist ETA free. The ETA is still required. Only the fee is waived. Apply before you arrive.\nStay: On a second entry you get only the balance of the original 30 days, not a fresh 30.\nGood to know: The current arrangement is set out in Alert 01, effective 25 May 2026. Sri Lanka has changed this repeatedly, so check before you travel.\nScam warning: eta.gov.lk is the only official website. Other websites that offer to submit the application for you are not operated by the Government of Sri Lanka and may charge an additional fee.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Suriname",
+      "fields": {
+        "note": "Visa: Not plain visa-free, and getting this wrong would strand you at check-in. Canadians travel without a visa but must buy a paid Entry Fee voucher for every entry.\nBefore you fly: Since 15 January 2024 the voucher must be shown to airline staff before boarding. Buy it online before you fly.\nGood to know: CARICOM nationals and holders of a Surinamese visa or residence permit are exempt from the fee. Canadians are not.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -4428,8 +4551,9 @@
       "passport": "CA",
       "destination": "Thailand",
       "fields": {
-        "note": "Stay: Thailand's 60-day visa exemption was revoked by Cabinet on 19 May 2026 and the tourism exemption reverts to 30 days. It takes effect 15 days after Royal Gazette publication. Canada is on the 30-day exemption table.\nBefore you fly: The Thailand Digital Arrival Card is required of all non-Thai nationals. It is free. File it within the 3 days before arrival, including the arrival date, and only at tdac.immigration.go.th.\nScam warning: Other websites that offer to fill it in for you are not operated by the Government of Thailand and may charge a fee.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced the quarantine on 27 May 2026 and its guidelines of 29 May 2026 say these travellers must enter through Suvarnabhumi Airport only. No end date has been given, and we found no official notice lifting either country."
-      }
+        "note": "Stay: Thailand's 60-day visa exemption was revoked by Cabinet on 19 May 2026 and the tourism exemption reverts to 30 days. It takes effect 15 days after Royal Gazette publication. Canada is on the 30-day exemption table.\nBefore you fly: The Thailand Digital Arrival Card is required of all non-Thai nationals. It is free. File it within the 3 days before arrival, including the arrival date, and only at tdac.immigration.go.th.\nScam warning: Other websites that offer to fill it in for you are not operated by the Government of Thailand and may charge a fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nEbola quarantine: travellers arriving from or through DR Congo or Uganda are quarantined at a venue a disease-control officer designates until at least 21 days have passed since they left that country (isolated at a state medical facility if they have symptoms). Thailand's Department of Disease Control announced the quarantine on 27 May 2026 and its guidelines of 29 May 2026 say these travellers must enter through Suvarnabhumi Airport only. No end date has been given, and we found no official notice lifting either country."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -4451,8 +4575,9 @@
       "passport": "CA",
       "destination": "United Arab Emirates",
       "fields": {
-        "note": "Visa: Free visa on arrival, stamped at the port of entry. The UAE's residency directorate names Canada on its visa-on-arrival list.\nStay: The 90-day figure comes from the Government of Canada. The UAE's own portal publishes separate 30-day and 90-day categories but does not make the country lists readable. Confirm with your airline if you plan a long stay.\nPassport: Valid 6 months or more. Leave on the same passport you entered on.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
-      }
+        "note": "Visa: Free visa on arrival, stamped at the port of entry. The UAE's residency directorate names Canada on its visa-on-arrival list.\nStay: The 90-day figure comes from the Government of Canada. The UAE's own portal publishes separate 30-day and 90-day categories but does not make the country lists readable. Confirm with your airline if you plan a long stay.\nPassport: Valid 6 months or more. Leave on the same passport you entered on.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nEbola entry measures: travellers arriving from DR Congo or South Sudan, including through a third country, are denied entry to the UAE unless they have spent more than 21 days outside those countries before arriving, and new visas for DR Congo and South Sudan nationals stay suspended. Uganda was eased on 11 November 2026: Ugandan nationals can enter if at least 21 days have passed since they left Uganda. Announced by NCEMA and ICP (via WAM) on 5 June 2026; no end date has been given."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "CA",
@@ -4463,13 +4588,29 @@
       }
     },
     {
+      "passport": "CA",
+      "destination": "Venezuela",
+      "fields": {
+        "note": "Visa: Canada is not on Venezuela's tourist-visa exemption list. The list runs to 71 countries and Canada is absent. You must hold a visa before travelling. None are issued on arrival, and the penalties for arriving without one include lengthy detention.\nGood to know: Canada's embassy in Caracas has been closed since 2019 and consular help is run remotely from Bogotá.\nPassport: Canadian-Venezuelan dual nationals must enter and leave on a Venezuelan passport.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Zimbabwe",
+      "fields": {
+        "note": "Visa: Canada is Category B. You do not apply in advance, but you must pay for and obtain a visa when you enter. You can also buy it online beforehand.\nPassport: Valid 6 months with 2 blank pages.\nGood to know: The KAZA UNIVISA is the better buy if you are doing Victoria Falls. USD 50 covers Zimbabwe and Zambia with multiple entries for up to 30 days, and permits Botswana day trips through Kazungula. Canada is eligible.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
       "passport": "DE",
       "destination": "Honduras",
       "fields": {
-        "note": "Passport: valid 6+ months from arrival.\nEntry stamp: make sure your passport is stamped. Some CA-4 land borders don't stamp, and a missing stamp can bring a fine of up to USD 250.\nPre-register: at prechequeo.inm.gob.hn before arrival and departure, and carry the confirmation.\nStay: the CA-4 allowance is 90 days from first entry. An extension is possible, up to 120 days in total in Honduras. It does not automatically cover the whole CA-4 area: each country's migration authority decides.",
+        "note": "Passport: valid 6+ months from arrival.\nEntry stamp: make sure your passport is stamped. Some CA-4 land borders don't stamp, and a missing stamp can bring a fine of up to USD 250.\nPre-register: at prechequeo.inm.gob.hn before arrival and departure, and carry the confirmation.\nStay: the CA-4 allowance is 90 days from first entry. An extension is possible, up to 120 days in total in Honduras. It does not automatically cover the whole CA-4 area: each country's migration authority decides.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "extension": "Possible — at an INM office, up to 120 days in total in Honduras. It does not automatically cover the whole CA-4 area: each country's migration authority decides"
       },
-      "checked": "2026-12-07"
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
