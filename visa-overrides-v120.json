@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:52:16Z",
+  "generated_at": "2026-12-19T09:53:08Z",
   "entries": [
     {
       "passport": "AU",
@@ -9119,6 +9119,206 @@
       "destination": "Egypt",
       "fields": {
         "note": "Passport valid 6+ months from arrival with at least one blank page. For the sticker visa, the embassy in Berlin or consulate in Frankfurt needs a passport copy, 2 biometric photos and the application form. Overstaying more than 14 days risks a fine on exit. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Egypt",
+      "fields": {
+        "note": "E-visa available. Holders of a valid US, Schengen, UK or GCC visa already used at least once can get a visa on arrival instead. Passport valid 6+ months with a blank page. Overstaying more than 14 days risks a fine on exit. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Egypt",
+      "fields": {
+        "note": "Passport must be valid 6+ months from arrival with at least one blank page (gov.uk/ireland.ie, corroborating; Egypt-wide rule). Overstaying more than 14 days on an expired visa risks a fine on exit (gov.uk). Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Egypt",
+      "fields": {
+        "note": "Passport must be valid 6+ months with a blank page. Nederlandwereldwijd warns: use no other providers or websites than the official channels to avoid becoming a victim of fraud. Overstaying more than 14 days on an expired visa risks a fine on exit (gov.uk). Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Fiji",
+      "fields": {
+        "note": "No tourist visa. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Fiji",
+      "fields": {
+        "note": "Canada is named on Fiji's visa-exempted countries list and a visitor permit is issued at immigration clearance. You need a return or onward ticket. Also required: a completed arrival card, a confirmed address in Fiji and proof of sufficient funds. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Fiji",
+      "fields": {
+        "note": "Visa-free for up to 4 months. Passport valid at least 6 months at the time of departure. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Fiji",
+      "fields": {
+        "note": "Visa-free for up to 4 months. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Fiji",
+      "fields": {
+        "note": "Visa-free for up to 4 months. Indian government listings show visa on arrival instead, so confirm before departure. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Fiji",
+      "fields": {
+        "note": "No visa needed for stays of up to 4 months. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Fiji",
+      "fields": {
+        "note": "New Zealand is on Fiji's visa-exempt list but you still get a visitor permit at the border, and you must show a confirmed return or onward ticket — a ticket, not a reservation — plus proof of funds. The permit extends by 2 months to 6 months total and no further. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Fiji",
+      "fields": {
+        "note": "Generous 4-month visa-free for UK passports. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Fiji",
+      "fields": {
+        "note": "Visitor permit issued at immigration clearance. Fiji requires an onward or return ticket, plus a completed arrival card, a confirmed address and proof of funds. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "French Polynesia",
+      "fields": {
+        "note": "Visa-free. NOT in Schengen and not in the EU — its own visa rules. Tahiti (PPT) is the gateway to Bora Bora and the Marquesas; direct flights from Auckland make this an easy Pacific run. Currency is the CFP franc (XPF), pegged to the euro. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "French Polynesia",
+      "fields": {
+        "note": "French but NOT in Schengen, so this is separate headroom: you can spend a full Schengen 90/180 in metropolitan France and still take a short stay here. Canada appears in the exemption table for French Polynesia with no special conditions. A passport is required. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "French Polynesia",
+      "fields": {
+        "note": "Visa-exempt as EU citizens — present a valid passport. Working requires a work permit from the local government. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "French Polynesia",
+      "fields": {
+        "note": "No visa needed as an EU citizen — present a valid passport. Working requires a work permit from the local government. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NZ",
+      "destination": "French Polynesia",
+      "fields": {
+        "note": "A French overseas collectivity outside the Schengen area with its own entry rules — a Schengen visa is not valid here and time spent does not count against the Schengen allowance. Anything over three months needs a long-stay visa, which requires local approval and takes considerably longer. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "French Polynesia",
+      "fields": {
+        "note": "Visa-free. French overseas collectivity — NOT in Schengen and not in the EU, with its own visa rules. Tahiti (PPT) is the gateway to Bora Bora and the Marquesas. Currency is the CFP franc (XPF), pegged to the euro. Long-haul flights usually route via Auckland, LA or Paris. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Guatemala",
+      "fields": {
+        "note": "Visa-exempt. Guatemala is in the CA-4 zone — the 90 days is shared across the region from your first CA-4 entry, not fresh per country. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Guatemala",
+      "fields": {
+        "note": "Visa exempt. Part of the CA-4 zone: the 90 days is a shared regional allowance set at the first CA-4 entry point, not a fresh 90 days per country. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Guatemala",
+      "fields": {
+        "note": "India is on Guatemala's Categoría B (\"Visa Consular\") list published by the Instituto Guatemalteco de Migración — not visa-exempt. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Guatemala",
+      "fields": {
+        "note": "Visa-free. Guatemala is in the CA-4 free-movement zone — the 90 days is one regional allowance set at the first CA-4 entry, not a fresh 90 days per country. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Guatemala",
+      "fields": {
+        "note": "Visa-exempt. Guatemala is part of the CA-4 zone: the 90 days is shared across the region from the first CA-4 entry, not a fresh 90 days per country. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Guyana",
+      "fields": {
+        "note": "No visa required under Guyana's official schedule. Guyana publishes no standard visa-free stay — the period is endorsed by the immigration officer at entry, so check your stamp before leaving the desk. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Guyana",
+      "fields": {
+        "note": "Visa-free for up to 90 days — longer than the 30 days most other visa-exempt nationalities get. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     }
