@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:56:24Z",
+  "generated_at": "2026-12-19T09:57:04Z",
   "entries": [
     {
       "passport": "AU",
@@ -380,6 +380,14 @@
       "fields": {
         "ext_cost": "PHP 3,030 for the first 29-day extension, then extendable up to 36 months",
         "note": "Visa-free up to 30 days under Executive Order 408 — may be admitted into the Philippines even with passports of less than six (6) months validity from date of arrival and a return or onward ticket required. eTravel registration is mandatory and can only be filed within the 72 hours before arrival. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Samoa",
+      "fields": {
+        "note": "A free 90-day visitors permit is issued on arrival — you apply for it on the arrival card. You need a return or onward ticket, an address in Samoa and evidence of sufficient funds. Work is not permitted on it. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
@@ -10319,6 +10327,198 @@
       "destination": "Samoa",
       "fields": {
         "note": "India's own Ministry of External Affairs states that Indian passport holders don't need an entry permit or visa for stays of less than 60 days in Samoa. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Samoa",
+      "fields": {
+        "note": "South Korean citizens can visit Samoa without a visa for up to 90 days. This rests on Samoa's general visa-free policy rather than a Korea-specific statement. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Samoa",
+      "fields": {
+        "note": "The Dutch government's own country page confirms that a stay of 60 days or less needs no visa for Dutch passport holders. Passport must be valid at least 6 months beyond departure from Samoa; longer stays require contacting the Samoan embassy in Brussels. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Samoa",
+      "fields": {
+        "note": "90-day visitor permit issued on arrival via the passenger arrival card. Onward ticket and accommodation details expected. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Senegal",
+      "fields": {
+        "note": "Tourist visas were abolished in 2015 for nationalities on Senegal's exemption list, which includes Germany — not for all nationalities. Passport must be valid 6+ months beyond arrival. Show proof of return or onward travel and arranged accommodation at the border. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Senegal",
+      "fields": {
+        "note": "No visa needed. Passport valid 6+ months beyond arrival. Show proof of return or onward travel and arranged accommodation at the border. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Senegal",
+      "fields": {
+        "note": "Senegal abolished pre-arrival tourist visas in 2015 for nationalities on its exemption list, which includes India — not for all nationalities. Passport valid 6+ months beyond arrival; show return or onward travel and proof of accommodation to border officials. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Senegal",
+      "fields": {
+        "note": "No visa needed — Senegal abolished pre-arrival tourist visas in 2015. Passport valid 6+ months beyond arrival. Show return or onward travel and proof of accommodation at the border. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Senegal",
+      "fields": {
+        "note": "No visa needed for tourism since 2015. Passport must be valid 6+ months beyond arrival. Show return or onward travel and proof of accommodation at the border. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Singapore",
+      "fields": {
+        "note": "A 90-day permit is issued on entry; overstaying carries strict penalties. Passport must be valid 6+ months with blank pages. Fingerprints are scanned at every entry and exit (age 6+). Complete the free SG Arrival Card online before departure. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Singapore",
+      "fields": {
+        "note": "No visa normally needed for up to 30 days. Passport valid 6+ months beyond departure. Submit the free SG Arrival Card within 3 days before arrival on the official website. Other websites that offer to fill it in for you are not operated by the Government of Singapore and may charge a fee. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Singapore",
+      "fields": {
+        "note": "The 90-day stay applies since 2 March 2006. Submit the free SG Arrival Card online within 3 days before arrival. Working, studying or staying beyond 90 days needs a separate visa. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Singapore",
+      "fields": {
+        "note": "Rijksoverheid/Nederland Wereldwijd: staying 90 days or less on a Dutch passport, no visa needed; staying longer requires an LTVP. Every traveller must complete the free Singapore Arrival Card within 3 days before arrival. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Somalia",
+      "fields": {
+        "note": "Visa required for all foreign passports. Entry via Mogadishu needs an eVisa in advance; Hargeisa (Somaliland) uses a separate single-entry visa on arrival. Yellow fever: certificate needed only if you arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Somalia",
+      "fields": {
+        "note": "Visa required. For Mogadishu, get an eVisa in advance at etas.gov.so; Hargeisa (Somaliland) uses a separate single-entry visa on arrival. Yellow fever: certificate needed only if you arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Somalia",
+      "fields": {
+        "note": "A visa is required. Entry via Mogadishu needs an eVisa in advance at etas.gov.so; Hargeisa (Somaliland) uses a separate single-entry visa on arrival. Yellow fever: certificate needed only if you arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Somalia",
+      "fields": {
+        "note": "Visa required. Entry via Mogadishu needs an eVisa in advance at etas.gov.so; entry via Hargeisa (Somaliland) uses a separate single-entry visa on arrival. Yellow fever: certificate needed only if you arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Somalia",
+      "fields": {
+        "note": "Visa required for all foreign passports. Entry via Mogadishu needs an eVisa in advance at etas.gov.so; Hargeisa (Somaliland) uses a separate single-entry visa on arrival. Yellow fever: certificate needed only if you arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "South Africa",
+      "fields": {
+        "note": "2 blank pages. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "South Africa",
+      "fields": {
+        "note": "Ordinary passports are visa-exempt for 90 days, no visa fee (exemption schedule issued 9 December 2025). Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "South Africa",
+      "fields": {
+        "note": "Visa-exempt for 90 days, no fee (exemption schedule issued 9 December 2025). Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "South Africa",
+      "fields": {
+        "note": "Ordinary Indian passports are not visa-exempt. Get a standard visitor visa in advance through South Africa's e-Visa portal or a VFS Global visa application centre. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "South Africa",
+      "fields": {
+        "note": "South Korean passport holders get 30 days visa-free, not the usual 90. A visa and its fee apply only for visits over 30 days. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "South Africa",
+      "fields": {
+        "note": "Visa-exempt for 90 days, no visa fee. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "South Africa",
+      "fields": {
+        "note": "Visa-free for UK tourists. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     }
