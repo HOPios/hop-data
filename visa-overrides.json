@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:50:48Z",
+  "generated_at": "2026-12-19T09:51:31Z",
   "entries": [
     {
       "passport": "AU",
@@ -12697,6 +12697,206 @@
       "destination": "Bonaire",
       "fields": {
         "note": "India is not on the Netherlands' Caribbean visa-exemption list, so a short-stay Caribbean visa is required in advance of travel to Bonaire, applied for through VFS Global on the Dutch government's behalf. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Bonaire",
+      "fields": {
+        "note": "Visa-exempt. A $75 Bonaire Visitor Entry Tax (age 13+; $10 for 12 and under) is payable online up to 7 days before arrival, or by card at the airport — not a visa fee. Anyone diving, snorkelling, swimming, windsurfing or kitesurfing also pays a ~$40/yr STINAPA Nature Fee. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Botswana",
+      "fields": {
+        "note": "Per year. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Botswana",
+      "fields": {
+        "note": "Canada is named on Botswana's visa-exempt list. You may stay 90 days without a residence or work permit; an extension must be applied for before the 90 days lapse. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Botswana",
+      "fields": {
+        "note": "Entry permission for tourism is granted free of charge at the border. Provisional-passport holders must obtain a visa in advance. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Botswana",
+      "fields": {
+        "note": "Ireland is not on Botswana's visa-required list. Consular assistance is via the Irish Embassy in South Africa. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Botswana",
+      "fields": {
+        "note": "Visa required — apply online for an e-visa before travel. Stay is normally up to 90 days. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Botswana",
+      "fields": {
+        "note": "Visa-free for ordinary passports, on a reciprocal basis. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Botswana",
+      "fields": {
+        "note": "Travellers with children under 18 must carry an authenticated copy of the birth certificate. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Botswana",
+      "fields": {
+        "note": "New Zealand is on Botswana's visa exemption list, and visitors may stay 90 days without a residence or work permit. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Botswana",
+      "fields": {
+        "note": "No visa for stays up to 90 days. Apply for any extension at the Department of Immigration before the 90 days lapse. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Brunei",
+      "fields": {
+        "note": "Brunei's own MFA country-category index places Germany in Category D1 (visa-free, longest tier). Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Brunei",
+      "fields": {
+        "note": "Brunei's own MFA country-category index places Ireland in Category D1 (visa-free, longest tier). Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Brunei",
+      "fields": {
+        "note": "Visa required in advance for ordinary passports, through the nearest Brunei mission abroad. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Brunei",
+      "fields": {
+        "note": "Brunei's own MFA country-category index places the Netherlands in Category D1 (visa-free, longest tier). Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Brunei",
+      "fields": {
+        "note": "Brunei places New Zealand in its 30-day visa waiver category. A visa must be arranged in advance for stays longer than 30 days, and separately for business or professional visits of any length. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Brunei",
+      "fields": {
+        "note": "Generous 90-day visa-free for UK. Strict sharia law in force. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Cambodia",
+      "fields": {
+        "note": "Standard e-Visa (Visa T) route — the same online application and terms apply regardless of nationality. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Cambodia",
+      "fields": {
+        "note": "Standard e-Visa (Visa T) route — the same online application and terms apply regardless of nationality. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Cambodia",
+      "fields": {
+        "note": "Standard e-Visa (Visa T) route — the same online application and terms apply regardless of nationality. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Cambodia",
+      "fields": {
+        "note": "eVisa preferred. VOA at main airports. Thailand-Cambodia border tensions ongoing. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "China",
+      "fields": {
+        "note": "US citizens need visa. China's 2024 visa-free waiver does NOT apply to US passports. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Colombia",
+      "fields": {
+        "note": "Visa-free for short stays. Online Check-Mig pre-registration (recommended, not mandatory) between 72 and 1 hour before travel. Irish citizens are exempt from the stay-extension fee. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Colombia",
+      "fields": {
+        "note": "South Korea (the Republic of Korea) is visa-exempt for short-stay visits. Check-Mig online pre-registration with Migración Colombia (recommended, not mandatory) between 72 and 1 hours before travel. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Colombia",
+      "fields": {
+        "note": "Visa-exempt for short stays. Check-Mig online pre-registration (apps.migracioncolombia.gov.co/pre-registro) is recommended, not mandatory, between 72 and 1 hour before travel. As an EU citizen, no fee applies to a stay extension. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Colombia",
+      "fields": {
+        "note": "Extendable to 180. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     }
