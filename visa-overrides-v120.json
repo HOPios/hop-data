@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:53:08Z",
+  "generated_at": "2026-12-19T09:53:53Z",
   "entries": [
     {
       "passport": "AU",
@@ -9319,6 +9319,206 @@
       "destination": "Guyana",
       "fields": {
         "note": "Visa-free for up to 90 days — longer than the 30 days most other visa-exempt nationalities get. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Guyana",
+      "fields": {
+        "note": "Irish citizens do not need a visa to visit Guyana as a tourist. Passport must be valid at least 6 months from date of entry, and a customs/immigration form must be completed before arriving and departing. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Guyana",
+      "fields": {
+        "note": "Ordinary Indian passports are not visa-exempt. Get an approval letter online before travel — boarding is refused without it. The visa is then added to the passport on arrival at the airport. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Guyana",
+      "fields": {
+        "note": "South Korea is named explicitly on Guyana's own visa-exempt list with a fixed 30-day allowance, unlike most other visa-exempt nationalities on the same list which carry no stated day figure. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Guyana",
+      "fields": {
+        "note": "No visa needed. Passport must be valid at least 6 months beyond arrival. No fixed stay length is published. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Guyana",
+      "fields": {
+        "note": "Visa-free 30 days. English-speaking. Strict overstay enforcement — up to 1 year prison + fine. Passport must have 6 months validity. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Guyana",
+      "fields": {
+        "note": "No visa required under Guyana's official schedule. Guyana publishes no standard visa-free stay — the period is endorsed by the immigration officer at entry, so check your stamp before leaving the desk. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Haiti",
+      "fields": {
+        "note": "Passport must be valid for at least 6 months at entry. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Haiti",
+      "fields": {
+        "note": "Irish passports must have a minimum validity of 6 months for travel to Haiti; passport cards cannot be used. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Haiti",
+      "fields": {
+        "note": "Visa-free by informal practice, not treaty. A renewable one-year visa on arrival for specific purposes is also listed; the two arrangements are not fully reconciled. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Haiti",
+      "fields": {
+        "note": "Entry formalities are completed on arrival — the USD 10 fee is a tourist tax, not a visa application, and cannot be paid or arranged in advance. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Haiti",
+      "fields": {
+        "note": "Dutch passport holders do not need a visa for stays of up to 90 days; longer stays require a visa, arranged through the Haitian Embassy in Brussels, Belgium — there is no Haitian mission in the Netherlands. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Haiti",
+      "fields": {
+        "note": "No visa, but a USD 10 fee is collected on arrival at the airport and the passport must have at least 6 months validity. Staying beyond 3 months needs a residence permit from the immigration directorate. Haiti also runs a compulsory digital arrival form called iKat that you will meet on the way in. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Honduras",
+      "fields": {
+        "note": "CA-4 zone. Immigration writes the days granted into the stamp — 90 is not guaranteed. An extension of up to 30 days is possible, to a maximum stay of 120 days. Entering by land costs USD 3 or the lempira equivalent; entering by air is free. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Honduras",
+      "fields": {
+        "note": "CA-4 zone — the officer writes the days granted into your stamp, and 90 is not guaranteed; Honduras' INM can extend a tourist stay by up to 90 more days. Land entry costs USD 3 (or lempira equivalent); air entry is free. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Indonesia",
+      "fields": {
+        "note": "Extendable to 60. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Indonesia",
+      "fields": {
+        "note": "See AU — identical Visitor Visa (e-VOA) mechanics; Germany is on the same eligible-countries list. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Indonesia",
+      "fields": {
+        "note": "See AU — identical Visitor Visa (e-VOA) mechanics; Ireland is on the same eligible-countries list. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Indonesia",
+      "fields": {
+        "note": "See AU — identical Visitor Visa (e-VOA) mechanics; India is on the same eligible-countries list. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Indonesia",
+      "fields": {
+        "note": "See AU — identical Visitor Visa (e-VOA) mechanics; the Republic of Korea is on the same eligible-countries list. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Indonesia",
+      "fields": {
+        "note": "e-VOA or VOA on arrival. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Indonesia",
+      "fields": {
+        "note": "e-VOA recommended; extendable once. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Jamaica",
+      "fields": {
+        "note": "PICA's own entry-requirements table records \"NO visa required for 90 days\" for German passport holders. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Jamaica",
+      "fields": {
+        "note": "Effective 5 March 2024, PICA's table grants Irish ordinary/diplomatic/official passport holders visa-free entry for tourism or cultural purposes up to 90 days (or transit for the same purposes). Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Jamaica",
+      "fields": {
+        "note": "PICA's own entry-requirements table records \"NO visa required for 90 days\" for South Korean passport holders. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Jamaica",
+      "fields": {
+        "note": "PICA's own entry-requirements table records \"NO visa required for 90 days\" for Netherlands passport holders (the same table also extends this to Aruba, Bonaire, Curaçao and Sint Maarten). Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     }
