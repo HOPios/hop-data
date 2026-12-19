@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:48:06Z",
+  "generated_at": "2026-12-19T09:48:46Z",
   "entries": [
     {
       "passport": "AU",
@@ -7096,8 +7096,9 @@
       "destination": "Dominican Republic",
       "fields": {
         "stay": "Up to 30 days as a tourist",
-        "note": "Visa required in advance, through the Dominican Embassy in New Delhi. Most visa types need a Police Clearance Certificate and Spanish translations of supporting documents. Every traveller entering or leaving the Dominican Republic, foreign or Dominican, must complete the free online E-Ticket (eticket.migracion.gob.do) and show its QR code at the airport or port."
-      }
+        "note": "Visa required in advance, through the Dominican Embassy in New Delhi. Most visa types need a Police Clearance Certificate and Spanish translations of supporting documents. Every traveller entering or leaving the Dominican Republic, foreign or Dominican, must complete the free online E-Ticket (eticket.migracion.gob.do) and show its QR code at the airport or port. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
@@ -7111,9 +7112,10 @@
       "passport": "KR",
       "destination": "Saint Kitts and Nevis",
       "fields": {
-        "stay": "Up to 90 days (Saint Kitts's Washington embassy says the maximum stay is initially one month)"
+        "stay": "Up to 90 days (Saint Kitts's Washington embassy says the maximum stay is initially one month)",
+        "note": "South Korea is visa-exempt, but the eTA is mandatory for all foreign visitors. Yellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
@@ -7144,9 +7146,10 @@
       "passport": "UK",
       "destination": "Benin",
       "fields": {
-        "stay": "Not verified as a stay — the e-visa is valid 30 or 90 days, whichever you choose to match your trip"
+        "stay": "Not verified as a stay — the e-visa is valid 30 or 90 days, whichever you choose to match your trip",
+        "note": "eVisa required — apply at evisa.gouv.bj. Yellow fever vaccination is recommended, but vaccination cards are no longer checked at entry. ECOWAS member. Beach, voodoo heritage, and former slave coast history are popular draws. Security generally stable."
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-19"
     },
     {
       "passport": "US",
@@ -7168,8 +7171,9 @@
       "destination": "Saudi Arabia",
       "fields": {
         "stay": "90 days per visit (1 year validity)",
-        "note": "eVisa available for US citizens.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda, South Sudan and Kenya, including anyone who stayed in one of them in the 21 days before arriving. Entry is also barred for anyone who stayed in any other country with an active Ebola outbreak in those 21 days. The Ministry of Health announced the DR Congo, Uganda and South Sudan measures on 25 June 2026 and the state news agency SPA reported the Kenya measures on 30 October 2026. No end date has been given."
-      }
+        "note": "eVisa available for US citizens. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. Hajj and Umrah pilgrims and seasonal workers need a meningococcal (quadrivalent) vaccination certificate to enter Saudi Arabia.\nEbola entry ban: Saudi Arabia has suspended visas and entry for travellers arriving from DR Congo, Uganda, South Sudan and Kenya, including anyone who stayed in one of them in the 21 days before arriving. Entry is also barred for anyone who stayed in any other country with an active Ebola outbreak in those 21 days. The Ministry of Health announced the DR Congo, Uganda and South Sudan measures on 25 June 2026 and the state news agency SPA reported the Kenya measures on 30 October 2026. No end date has been given."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "AU",
@@ -7199,24 +7203,28 @@
       "passport": "AU",
       "destination": "Maldives",
       "fields": {
-        "stay": "Up to 30 days"
-      }
+        "stay": "Up to 30 days",
+        "note": "Free 30-day visa issued on arrival to every nationality (Israeli passport holders excepted). The Traveller Declaration is mandatory — submit it within the 96 hours before travel, in each direction. Machine-readable passport required. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
       "destination": "Maldives",
       "fields": {
-        "stay": "Up to 30 days"
+        "stay": "Up to 30 days",
+        "note": "Maldives' VOA policy is universal — all nationalities are eligible, except Israel since 15 April 2025 — not nationality-specific. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
       "destination": "Maldives",
       "fields": {
-        "stay": "Up to 30 days"
+        "stay": "Up to 30 days",
+        "note": "Maldives' VOA policy is universal — all nationalities are eligible, except Israel since 15 April 2025 — not nationality-specific. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-05"
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
@@ -7258,33 +7266,37 @@
       "passport": "AU",
       "destination": "Egypt",
       "fields": {
-        "stay": "Up to 30 days (single-entry visa)"
+        "stay": "Up to 30 days (single-entry visa)",
+        "note": "e-Visa online (USD 30 single entry or USD 65 multiple entry; tourist e-visas valid up to 3 months) or visa on arrival at approved airports (US$30 cash; from 1 Aug 2026 Cairo also sells digital VOAs for US$36). 30-day stays. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-06"
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
       "destination": "Egypt",
       "fields": {
-        "stay": "Up to 30 days (single-entry visa)"
+        "stay": "Up to 30 days (single-entry visa)",
+        "note": "Passport valid 6 months from arrival. No visa needed for up to 15 days in Sharm El Sheikh, Dahab, Nuweiba and Taba only. Evidence of travel to Israel may cause difficulty entering some other regional countries. Overstaying more than 14 days risks a fine on exit. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-06"
+      "checked": "2026-12-17"
     },
     {
       "passport": "UK",
       "destination": "Egypt",
       "fields": {
-        "stay": "Up to 30 days (single-entry visa)"
+        "stay": "Up to 30 days (single-entry visa)",
+        "note": "e-Visa online (USD 30 single entry or USD 65 multiple entry) or visa on arrival at approved airports (US$30 cash; from 1 Aug 2026 Cairo sells digital VOAs for US$36). Sharm el-Sheikh resorts: free 15-day entry stamp if you stay in-resort. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-06"
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
       "destination": "Egypt",
       "fields": {
-        "stay": "Up to 30 days (single-entry visa)"
+        "stay": "Up to 30 days (single-entry visa)",
+        "note": "eVisa or VOA at airports. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-06"
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
@@ -7316,17 +7328,18 @@
       "passport": "UK",
       "destination": "Dominican Republic",
       "fields": {
-        "note": "Visa-free 30 days — tourist card previously required but bilateral agreement allows UK passport-only entry (valid to 31 Dec 2026, rules may change after). Extendable to 120 days. Must show onward ticket. Every traveller entering or leaving the Dominican Republic, foreign or Dominican, must complete the free online E-Ticket (eticket.migracion.gob.do) and show its QR code at the airport or port."
+        "note": "Visa-free 30 days — tourist card previously required but bilateral agreement allows UK passport-only entry (valid to 31 Dec 2026, rules may change after). Extendable to 120 days. Must show onward ticket. Every traveller entering or leaving the Dominican Republic, foreign or Dominican, must complete the free online E-Ticket (eticket.migracion.gob.do) and show its QR code at the airport or port. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-12-09"
+      "checked": "2026-12-17"
     },
     {
       "passport": "US",
       "destination": "Dominican Republic",
       "fields": {
-        "note": "US$10 tourist card, usually included in the air ticket (private-boat arrivals pay on arrival). Every traveller entering or leaving the Dominican Republic, foreign or Dominican, must complete the free online E-Ticket (eticket.migracion.gob.do) and show its QR code at the airport or port.",
+        "note": "US$10 tourist card, usually included in the air ticket (private-boat arrivals pay on arrival). Every traveller entering or leaving the Dominican Republic, foreign or Dominican, must complete the free online E-Ticket (eticket.migracion.gob.do) and show its QR code at the airport or port. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "apply": "No application; the US$10 tourist card is usually included in the air ticket"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
@@ -7377,87 +7390,105 @@
       "passport": "KR",
       "destination": "Dominican Republic",
       "fields": {
-        "apply": "Not required — complete the free E-Ticket at eticket.migracion.gob.do before travel (mandatory for every traveller entering or leaving, at airports and ports)"
-      }
+        "apply": "Not required — complete the free E-Ticket at eticket.migracion.gob.do before travel (mandatory for every traveller entering or leaving, at airports and ports)",
+        "note": "Visa-free. The tourist card/E-Ticket gives up to 30 days, extendable by a further 60 days. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
       "destination": "Dominican Republic",
       "fields": {
-        "apply": "Not required — complete the free E-Ticket at eticket.migracion.gob.do before travel (mandatory for every traveller entering or leaving, at airports and ports)"
-      }
+        "apply": "Not required — complete the free E-Ticket at eticket.migracion.gob.do before travel (mandatory for every traveller entering or leaving, at airports and ports)",
+        "note": "Visa-free. The tourist card/E-Ticket gives up to 30 days, extendable to 120 days total. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
       "destination": "Dominican Republic",
       "fields": {
-        "apply": "Not required — complete the free E-Ticket at eticket.migracion.gob.do before travel (mandatory for every traveller entering or leaving, at airports and ports)"
-      }
+        "apply": "Not required — complete the free E-Ticket at eticket.migracion.gob.do before travel (mandatory for every traveller entering or leaving, at airports and ports)",
+        "note": "Visa-free. The tourist card/E-Ticket gives up to 30 days, extendable to 120 days total. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
       "destination": "Dominican Republic",
       "fields": {
-        "apply": "Not required — complete the free E-Ticket at eticket.migracion.gob.do before travel (mandatory for every traveller entering or leaving, at airports and ports)"
-      }
+        "apply": "Not required — complete the free E-Ticket at eticket.migracion.gob.do before travel (mandatory for every traveller entering or leaving, at airports and ports)",
+        "note": "Visa-free. The tourist card/E-Ticket gives up to 30 days, extendable to 120 days total. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
       "destination": "Sint Maarten",
       "fields": {
-        "note": "Visa-free for up to 90 days per 180-day period. An ED card is required by law, and the official form at entry.sx is free and fulfils it; completing it before travel is strongly encouraged but not yet mandatory. It is not a visa.",
+        "note": "Visa-free for up to 90 days per 180-day period. An ED card is required by law, and the official form at entry.sx is free and fulfils it; completing it before travel is strongly encouraged but not yet mandatory. It is not a visa. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.",
         "apply": "Online at entry.sx — the ED card is required by law (completing it before travel is strongly encouraged but not yet mandatory); not a visa"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
       "destination": "Sint Maarten",
       "fields": {
-        "apply": "Online at entry.sx — the ED card is required by law (completing it before travel is strongly encouraged but not yet mandatory); not a visa"
-      }
+        "apply": "Online at entry.sx — the ED card is required by law (completing it before travel is strongly encouraged but not yet mandatory); not a visa",
+        "note": "Sint Maarten is outside EU free movement. Germany is visa-exempt under the Kingdom's Caribbean short-stay rules, 90 days per 180 days, like the UK and Australia. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
       "destination": "Sint Maarten",
       "fields": {
-        "apply": "Online at entry.sx — the ED card is required by law (completing it before travel is strongly encouraged but not yet mandatory); not a visa"
-      }
+        "apply": "Online at entry.sx — the ED card is required by law (completing it before travel is strongly encouraged but not yet mandatory); not a visa",
+        "note": "Outside EU free movement: Irish citizens need no visa under the Dutch Caribbean short-stay rules, for 90 days per 180, as for the UK and Australia. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IN",
       "destination": "Sint Maarten",
       "fields": {
-        "note": "Indian nationals need a Caribbean visa unless they hold a valid multiple-entry US or Canadian visa (not an ESTA). An ED card is also required by law; the free official form is at entry.sx (completing it before travel is strongly encouraged but not yet mandatory)."
-      }
+        "note": "Indian nationals need a Caribbean visa unless they hold a valid multiple-entry US or Canadian visa (not an ESTA). An ED card is also required by law; the free official form is at entry.sx (completing it before travel is strongly encouraged but not yet mandatory). Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
       "destination": "Sint Maarten",
       "fields": {
-        "note": "Dutch nationals are Kingdom nationals and not subject to Sint Maarten's visa regime; they may stay as tourists for up to 180 consecutive days in any 365-day period. An ED card is required by law; the official form is at entry.sx (completing it before travel is strongly encouraged but not yet mandatory).",
+        "note": "Dutch nationals are Kingdom nationals and not subject to Sint Maarten's visa regime; they may stay as tourists for up to 180 consecutive days in any 365-day period. An ED card is required by law; the official form is at entry.sx (completing it before travel is strongly encouraged but not yet mandatory). Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.",
         "apply": "No visa application — the ED card is required by law; the official form is at entry.sx (completing it before travel is strongly encouraged but not yet mandatory)"
-      }
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
       "destination": "Bonaire",
       "fields": {
-        "note": "Visa-exempt. Bring proof of return or onward travel and a passport valid for the whole visit; border officers may shorten your stay. A USD 75 Tourist Entry Tax applies per person, per visit (USD 10 for children aged 12 and under)."
-      }
+        "note": "Visa-exempt. Bring proof of return or onward travel and a passport valid for the whole visit; border officers may shorten your stay. A USD 75 Tourist Entry Tax applies per person, per visit (USD 10 for children aged 12 and under). Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
       "destination": "Bonaire",
       "fields": {
-        "note": "Visa-exempt. Bring proof of return or onward travel and a passport valid for the whole visit; border officers may shorten your stay. A USD 75 Tourist Entry Tax applies per person, per visit (USD 10 for children aged 12 and under)."
-      }
+        "note": "Visa-exempt. Bring proof of return or onward travel and a passport valid for the whole visit; border officers may shorten your stay. A USD 75 Tourist Entry Tax applies per person, per visit (USD 10 for children aged 12 and under). Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "NL",
       "destination": "Bonaire",
       "fields": {
-        "note": "Visa-exempt. Bring proof of return or onward travel and a passport valid for the whole visit; border officers may shorten your stay. A USD 75 Tourist Entry Tax applies per person, per visit (USD 10 for children aged 12 and under)."
-      }
+        "note": "Visa-exempt. Bring proof of return or onward travel and a passport valid for the whole visit; border officers may shorten your stay. A USD 75 Tourist Entry Tax applies per person, per visit (USD 10 for children aged 12 and under). Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
     },
     {
       "passport": "IE",
