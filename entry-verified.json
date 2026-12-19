@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T00:53:02.061Z",
+ "generated_at": "2026-12-19T13:26:17.979Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-17",
@@ -2724,7 +2724,6 @@
   "AU|Norway",
   "AU|Sudan",
   "CA|Cook Islands",
-  "CA|Libya",
   "CA|Qatar",
   "DE|Antarctica",
   "DE|Cook Islands",
@@ -2808,7 +2807,7 @@
   "sentences_checked": 22,
   "sentences_found": 22,
   "entries_checked": 2,
-  "dates_moved": 2,
+  "dates_moved": 0,
   "published": true,
   "pages_read": {
    "plain": 4,
