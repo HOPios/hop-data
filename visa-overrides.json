@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:57:04Z",
+  "generated_at": "2026-12-19T09:57:42Z",
   "entries": [
     {
       "passport": "AU",
@@ -915,17 +915,17 @@
       "passport": "DE",
       "destination": "Zimbabwe",
       "fields": {
-        "stay": "30 days"
+        "note": "Visa on arrival, or apply online in advance at evisa.gov.zw (about 7 working days; apply at least 3 weeks ahead). Multiple entry must be applied for online. The KAZA UniVisa (1 month) covers Zimbabwe and Zambia, plus Botswana day trips at Kazungula. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-10-21"
+      "checked": "2026-12-17"
     },
     {
       "passport": "KR",
       "destination": "Zimbabwe",
       "fields": {
-        "stay": "30 days"
+        "note": "Visa on arrival, or apply online in advance at evisa.gov.zw (about 7 working days; apply at least 3 weeks ahead). Multiple entry must be applied for online in advance. The KAZA UniVisa (1-month validity) covers Zimbabwe and Zambia, plus Botswana day trips at Kazungula. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
-      "checked": "2026-10-21"
+      "checked": "2026-12-17"
     },
     {
       "passport": "DE",
@@ -14477,6 +14477,190 @@
         "note": "Visa-free for UK tourists. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "South Africa",
+      "fields": {
+        "note": "Visa-free for US tourists. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Sri Lanka",
+      "fields": {
+        "note": "The tourist ETA is required — apply at eta.gov.lk before arrival. Sri Lanka's Alert 01 (25 May 2026) waives the fee for a ~40-country list, so check whether your passport qualifies before paying. A second entry gets only the balance of the original 30 days, not a fresh 30. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Sri Lanka",
+      "fields": {
+        "note": "Ireland is not on the 40-country free-ETA list, so the standard ETA fee applies. All holiday travellers need an ETA; approval is typically within 24 hours. The online system had delays after 18 February 2026. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Sri Lanka",
+      "fields": {
+        "note": "India is on Sri Lanka's 40-country free-ETA list, effective 25 May 2026. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Sri Lanka",
+      "fields": {
+        "note": "South Korea is on Sri Lanka's 40-country free-ETA list, effective 25 May 2026. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Sri Lanka",
+      "fields": {
+        "note": "The Netherlands is on Sri Lanka's 40-country free-ETA list, effective 25 May 2026 (listed as 'NETHERLAND' on the official notice). Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Sri Lanka",
+      "fields": {
+        "note": "ETA required; system updated 2024 with new provider. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Suriname",
+      "fields": {
+        "note": "No visa needed: pay the online Entry Fee instead. Passport valid 6+ months with a blank page; show the Entry Fee voucher to the airline before boarding. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Suriname",
+      "fields": {
+        "note": "NOT plain visa-free: US travellers must pay the Entry Fee online before travelling and show the voucher at check-in. State Dept: \"Tourism: Visitors must pay a fee online prior to traveling via the Suriname E-Visa website.\" Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Venezuela",
+      "fields": {
+        "note": "Entry on the tourist card for exempt nationalities — carry evidence of your return flight and funds. Consular help on the ground is minimal; check current entry conditions before booking. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Venezuela",
+      "fields": {
+        "note": "Germany is on Venezuela's 71-country air-entry exemption list. The German Foreign Office names the arrival document specifically — the tourist card 'DEX-2', issued by the airline at check-in or on board — which must be carried at all times as proof of legal residence. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IE",
+      "destination": "Venezuela",
+      "fields": {
+        "note": "Visa-free for air arrivals up to 90 days. If arriving overland or by sea, check with a Venezuelan embassy or consulate first. Proof of return or onward travel may be requested. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Venezuela",
+      "fields": {
+        "note": "No visa for stays of 90 days or less; show an outbound ticket and booked accommodation on arrival. Longer stays need a visa from the Venezuelan embassy in The Hague. Dutch/Venezuelan dual nationals must enter and leave on their Venezuelan passport. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Wallis and Futuna",
+      "fields": {
+        "note": "French but NOT in Schengen, and it runs its own regime under the Arrêté du 26 juillet 2011 rather than the general overseas guide — Canada is named on the territory's own exemption list. Days here do not consume your Schengen 90/180. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Wallis and Futuna",
+      "fields": {
+        "note": "A court séjour visa from a French consulate is needed before travel, unless the passport already holds a French multiple-entry visa valid 6 months to 5 years. Bring an attestation d'accueil or hotel booking, proof of funds and a return or onward ticket. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Wallis and Futuna",
+      "fields": {
+        "note": "Visa-exempt for tourist or business visits of under three months. The exemption does not cover taking up paid work. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Zimbabwe",
+      "fields": {
+        "note": "3 blank pages needed. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Zimbabwe",
+      "fields": {
+        "note": "Visa on arrival, or apply online in advance at evisa.gov.zw (about 7 working days; apply at least 3 weeks ahead). Multiple entry must be pre-applied online. The KAZA UniVisa (1 month) covers Zimbabwe and Zambia, plus Botswana day trips at Kazungula. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Zimbabwe",
+      "fields": {
+        "note": "Visa-on-arrival OR eVisa (evisa.gov.zw). UK pays USD 55 single / USD 70 double entry. KAZA UniVisa (USD 50, 30 days) covers Zim+Zambia if visiting both — better value. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Zimbabwe",
+      "fields": {
+        "note": "Category B — no advance application, but you pay for the visa when you enter (or buy it online beforehand). Passport valid 6 months with 2 blank pages. Doing Victoria Falls? The KAZA Univisa (USD 50) covers Zimbabwe and Zambia with multiple entries for up to 30 days. Yellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Benin",
+      "fields": {
+        "note": "Flight tickets and proof of yellow fever vaccination are mandatory for the application; border checkpoints and airports no longer issue visas on arrival. Yellow fever vaccination is recommended, but vaccination cards are no longer checked at entry."
+      },
+      "checked": "2026-12-19"
+    },
+    {
+      "passport": "KR",
+      "destination": "Saint Helena",
+      "fields": {
+        "note": "No visa is required for entry to St Helena, though entry permission remains subject to an Immigration Officer's discretion on arrival. Passport must be valid 6+ months after arrival. Insurance: you need medical insurance that covers medical evacuation to the value of GBP 175,000 to get the short-term entry permit."
+      },
+      "checked": "2026-12-19"
+    },
+    {
+      "passport": "DE",
+      "destination": "Saint Helena",
+      "fields": {
+        "note": "No visa is required for entry, based on St Helena's nationality-independent eVisa eligibility result; not independently re-run for Germany specifically. Passport must be valid 6+ months after arrival. Insurance: you need medical insurance that covers medical evacuation to the value of GBP 175,000 to get the short-term entry permit."
+      },
+      "checked": "2026-12-19"
     }
   ],
   "destinations": [
