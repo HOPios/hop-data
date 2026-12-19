@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T23:04:33Z",
+ "generated_at": "2026-12-19T22:32:20Z",
  "uk_rule_version": "2026-09-12",
  "feeds": {
   "AU": {
    "status": "ok",
    "cadence": "daily",
-   "next_due": "2026-12-19T20:00:00Z",
-   "fetched_at": "2026-12-18T23:04:33Z",
+   "next_due": "2026-12-20T20:00:00Z",
+   "fetched_at": "2026-12-19T22:32:20Z",
    "source_records": 180,
    "joined": 179,
    "unmatched_source": [],
@@ -16,8 +16,8 @@
   "CA": {
    "status": "ok",
    "cadence": "daily",
-   "next_due": "2026-12-19T20:00:00Z",
-   "fetched_at": "2026-12-18T23:04:33Z",
+   "next_due": "2026-12-20T20:00:00Z",
+   "fetched_at": "2026-12-19T22:32:20Z",
    "source_records": 230,
    "joined": 228,
    "unmatched_source": [],
@@ -26,8 +26,8 @@
   "US": {
    "status": "ok",
    "cadence": "daily",
-   "next_due": "2026-12-19T20:00:00Z",
-   "fetched_at": "2026-12-18T23:04:33Z",
+   "next_due": "2026-12-20T20:00:00Z",
+   "fetched_at": "2026-12-19T22:32:20Z",
    "source_records": 218,
    "joined": 214,
    "unmatched_source": [],
@@ -36,39 +36,40 @@
   "UK": {
    "status": "ok",
    "cadence": "daily",
-   "next_due": "2026-12-19T20:00:00Z",
-   "fetched_at": "2026-12-18T23:04:33Z",
+   "next_due": "2026-12-20T20:00:00Z",
+   "fetched_at": "2026-12-19T22:32:20Z",
    "source_records": 226,
    "joined": 228,
    "unmatched_source": [],
-   "newest_source_date": "2026-12-18"
+   "newest_source_date": "2026-12-19"
   },
   "NZ": {
    "status": "ok",
    "cadence": "weekly",
    "next_due": "2026-12-20T20:00:00Z",
-   "fetched_at": "2026-12-18T23:04:33Z",
+   "fetched_at": "2026-12-19T22:32:20Z",
    "source_records": 222,
    "joined": 154,
    "unmatched_source": [],
    "newest_source_date": "2026-12-17"
   },
   "DE": {
-   "status": "ok",
+   "status": "stale",
    "cadence": "daily",
-   "next_due": "2026-12-19T20:00:00Z",
+   "next_due": null,
    "fetched_at": "2026-12-18T23:04:33Z",
    "source_records": 200,
    "joined": 200,
    "unmatched_source": [],
    "newest_source_date": "2026-12-18",
-   "attribution": "Data (c) Auswaertiges Amt (German Federal Foreign Office); taken over completely and kept current every run via https://www.auswaertiges-amt.de/opendata/travelwarning"
+   "attribution": "Data (c) Auswaertiges Amt (German Federal Foreign Office); taken over completely and kept current every run via https://www.auswaertiges-amt.de/opendata/travelwarning",
+   "reason": "gate 1: transport error: HTTP 400"
   },
   "NL": {
    "status": "ok",
    "cadence": "daily",
-   "next_due": "2026-12-19T20:00:00Z",
-   "fetched_at": "2026-12-18T23:04:33Z",
+   "next_due": "2026-12-20T20:00:00Z",
+   "fetched_at": "2026-12-19T22:32:20Z",
    "source_records": 223,
    "joined": 223,
    "unmatched_source": [],
@@ -2246,7 +2247,7 @@
    "Israel": "2026-12-01",
    "Italy": "2026-12-18",
    "Jamaica": "2026-05-06",
-   "Japan": "2026-12-18",
+   "Japan": "2026-12-19",
    "Jordan": "2026-11-18",
    "Kazakhstan": "2026-10-30",
    "Kenya": "2026-11-06",
