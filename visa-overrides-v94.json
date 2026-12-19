@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T09:53:53Z",
+  "generated_at": "2026-12-19T09:54:31Z",
   "entries": [
     {
       "passport": "AU",
@@ -653,6 +653,14 @@
       "fields": {
         "stay": "Up to six months",
         "note": "Visa-free for up to six months. Complete ArriveAntigua.com form (mobile only) within 72h of travel — recommended, not mandatory. Tourism Guest Levy USD 5/night payable at hotel. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Jamaica",
+      "fields": {
+        "note": "No visa required under PICA's entry table; the officer's stamp sets your stay (non-Commonwealth ceiling is 6 months). Complete the electronic C5 passenger declaration before arrival. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
@@ -9774,6 +9782,198 @@
       "destination": "Jamaica",
       "fields": {
         "note": "PICA's own entry-requirements table records \"NO visa required for 90 days\" for Netherlands passport holders (the same table also extends this to Aruba, Bonaire, Curaçao and Sint Maarten). Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Jordan",
+      "fields": {
+        "note": "Visa issued on arrival. Passport must be valid at least 6 months from arrival. A Jordan Pass bought online before arrival waives the JOD 40 visa fee for stays of at least 2 nights (3 days). Yellow fever: certificate needed only if you arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Jordan",
+      "fields": {
+        "note": "Visa on arrival (cash or card) at the airport or a border post, or an e-visa online in advance. Passport valid at least 6 months from arrival. A Jordan Pass (2+ nights) waives the JOD 40 fee. Yellow fever: certificate needed only if you arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Jordan",
+      "fields": {
+        "note": "JOD 40. Yellow fever: certificate needed only if you arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Kazakhstan",
+      "fields": {
+        "note": "Visa-free 30 days per entry, capped at 90 days in any 180-day period and 120 days per calendar year. An arrival notification must be filed within 3 working days — hotels usually do it, but independent travellers should confirm. Yellow fever: certificate needed only if you arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Kazakhstan",
+      "fields": {
+        "note": "Visa-free for up to 30 days on an ordinary passport. Your host or hotel must notify the migration service of your arrival within 3 working days — hotels do this automatically, but if you stay privately it is your host's obligation and it does apply to visa-free arrivals. Yellow fever: certificate needed only if you arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Kazakhstan",
+      "fields": {
+        "note": "Visa-free 30 days per entry, capped at 90 days in any 180-day period and 120 days per calendar year. An arrival notification must be filed within 3 working days — hotels usually do it, but independent travellers should confirm. Yellow fever: certificate needed only if you arrive from, or transit through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Malaysia",
+      "fields": {
+        "note": "MDAC required. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Malaysia",
+      "fields": {
+        "note": "Germany is absent from Malaysia's own enumerated \"Countries required to apply for a visa to enter Malaysia\" list, and is named on the MDAC portal's Autogate-eligible \"Visitor from\" list. MDAC registration is mandatory before arrival. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Malaysia",
+      "fields": {
+        "note": "Visa-free under a temporary, dated exemption. A separate eNTRI pre-registration scheme for Indian nationals also exists; whether it is still needed alongside the exemption is unclear. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Malaysia",
+      "fields": {
+        "note": "Visa not required for short-term tourism. MDAC registration is mandatory before arrival; eligible for the Autogate. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Malaysia",
+      "fields": {
+        "note": "The Netherlands is named on Malaysia's list of countries that need no visa for any purpose of entry, and the Dutch government says no visa is needed for stays of 90 days or less. A first-time visitor or tourist needs a Malaysia Digital Arrival Card (MDAC). Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Malaysia",
+      "fields": {
+        "note": "MDAC required before arrival. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Malaysia",
+      "fields": {
+        "note": "MDAC required online. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "DE",
+      "destination": "Maldives",
+      "fields": {
+        "note": "Maldives' VOA policy is universal — all nationalities are eligible, except Israel since 15 April 2025 — not nationality-specific. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Maldives",
+      "fields": {
+        "note": "Maldives' VOA policy is universal — all nationalities are eligible, except Israel since 15 April 2025 — not nationality-specific. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NL",
+      "destination": "Maldives",
+      "fields": {
+        "note": "Maldives' VOA policy is universal — all nationalities are eligible, except Israel since 15 April 2025 — not nationality-specific. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Maldives",
+      "fields": {
+        "note": "Free visa on arrival. Green Tax ~US$6/day per person at resorts. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "US",
+      "destination": "Maldives",
+      "fields": {
+        "note": "Free VOA. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "AU",
+      "destination": "Malta",
+      "fields": {
+        "note": "Schengen. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Malta",
+      "fields": {
+        "note": "Canada appears without qualification on the exempt-nationalities list Malta hosts on its own identity agency domain. Malta asks that the passport stay valid at least 3 months after your return from the Schengen area. No Maltese registration duty and no bilateral extra days. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Malta",
+      "fields": {
+        "note": "A full Schengen visa is required in advance. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "KR",
+      "destination": "Malta",
+      "fields": {
+        "note": "Malta applies the common EU Visa Code and Regulation (EU) 2018/1806 Annex II, under which this passport is exempt for short stays. For nationalities that do need a visa, the EU Visa Code fee is EUR 90 (EUR 45 for children aged 6–11). Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "NZ",
+      "destination": "Malta",
+      "fields": {
+        "note": "Schengen. ETIAS is not yet in operation; no start date announced. The Entry/Exit System is fully operational, so expect fingerprints and a facial image at the border instead of a passport stamp. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+      },
+      "checked": "2026-12-17"
+    },
+    {
+      "passport": "UK",
+      "destination": "Malta",
+      "fields": {
+        "note": "Schengen · ETIAS is not yet in operation; no start date announced. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     }
