@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T11:25:48Z",
+  "generated_at": "2026-12-19T12:32:04Z",
   "entries": [
     {
       "passport": "AU",
@@ -3492,6 +3492,15 @@
         "note": "Apply before travel through the Embassy of South Sudan in Washington DC — e-visa and online applications are temporarily suspended, and visas are not issued on arrival. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
         "visa": "vr",
         "apply": "Embassy of South Sudan, 1101 Vermont Ave N.W, STE 850, Washington DC (visa services Mon, Wed, Fri 10:00 AM–1:00 PM; mail-in accepted). E-visa and online applications are temporarily suspended."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "South Sudan",
+      "fields": {
+        "note": "Apply for the e-visa online before travel, or get a one-month visa on arrival. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "stay": "One month",
+        "extension": "Can be extended for 1 to 12 months"
       }
     },
     {

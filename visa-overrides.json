@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T11:25:48Z",
+  "generated_at": "2026-12-19T12:32:04Z",
   "entries": [
     {
       "passport": "AU",
@@ -5249,7 +5249,9 @@
       "passport": "IN",
       "destination": "South Sudan",
       "fields": {
-        "note": "Visa must be obtained online in advance; not issued on arrival. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over."
+        "note": "Apply for the e-visa online before travel, or get a one-month visa on arrival. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "stay": "One month",
+        "extension": "Can be extended for 1 to 12 months"
       }
     },
     {
