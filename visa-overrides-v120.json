@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T13:06:22Z",
+  "generated_at": "2026-12-20T05:38:41Z",
   "entries": [
     {
       "passport": "AU",
@@ -2944,6 +2944,15 @@
       "checked": "2026-12-17"
     },
     {
+      "passport": "IN",
+      "destination": "Turkey",
+      "fields": {
+        "stay": "Up to 30 days (e-Visa valid 180 days)",
+        "note": "Visa required. An e-Visa (valid 180 days, stay up to 30 days) is available only to holders of a valid Schengen, US, UK or Ireland visa or residence permit. Others need a standard visa from the Turkish Embassy in New Delhi."
+      },
+      "checked": "2026-11-13"
+    },
+    {
       "passport": "AU",
       "destination": "Liberia",
       "fields": {
@@ -3029,6 +3038,15 @@
         "note": "Online visas: the official eligibility form for Indian passports (general visit) lists these Visit Visas: 2 weeks single entry (stay 2 weeks), 3 months multiple entry (stay 1 month) and one year multiple entry (stay 90 days).\nVisa on arrival: also listed, with conditions that apply to every visa: 2 weeks single entry at the arrival counter, or 3 months multiple entry (stay 1 month) through Bahrain.bh.\nWho qualifies: India's foreign ministry says visa on arrival is for Indian nationals holding a valid UAE, UK, US, Saudi (not Hajj/Umrah) or Schengen visit visa, or a US Green Card.\nEbola entry ban: foreign visitors are refused entry if they were in an Ebola-affected country in the 30 days before arrival (at the time of the source: DR Congo, South Sudan and Uganda).\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
+    },
+    {
+      "passport": "IN",
+      "destination": "Central African Republic",
+      "fields": {
+        "visa": "vr",
+        "apply": "Get a visa from a Central African Republic embassy before travel",
+        "note": "Visa: India's foreign ministry (MEA) lists the Central African Republic under visa on arrival but gives no details, so get a visa before you travel. Timatic (13 Nov 2026) says a valid visa issued by the Central African Republic is required.\nYellow fever: vaccination certificate required of every arriving traveller aged 9 months and over."
+      }
     },
     {
       "passport": "AU",
@@ -4900,7 +4918,7 @@
       "passport": "IN",
       "destination": "Armenia",
       "fields": {
-        "note": "Visa: required for ordinary passports. Use the e-visa, or get a visa on arrival if you hold a valid visa or residence permit from the EU/Schengen states, the USA, Australia, New Zealand, South Korea, the UK, Canada, Russia or Japan, or a UAE, Saudi, Kuwait or Qatar residence permit.\nBring: without one of those, bring travel insurance, a return air ticket, an invitation letter and proof of funds.\nInsurance: travel/medical insurance is mandatory for the e-visa.",
+        "note": "Visa: required for ordinary passports. Use the e-visa, or get a visa on arrival if you hold a valid visa or residence permit from the EU/Schengen states, the USA, Australia, New Zealand, South Korea, the UK, Canada, Russia or Japan, or a UAE, Saudi, Kuwait or Qatar residence permit.\nBring: without one of those (or a Bahrain or Oman residence permit, which the e-visa also accepts), bring travel insurance, a return air ticket, an invitation letter and proof of funds.\nInsurance: travel/medical insurance is mandatory for the e-visa.",
         "stay": "Up to 21 days or up to 120 days, by visa option"
       },
       "checked": "2026-12-17"
@@ -9567,7 +9585,7 @@
       "passport": "IN",
       "destination": "Haiti",
       "fields": {
-        "note": "Visa-free by informal practice, not treaty. A renewable one-year visa on arrival for specific purposes is also listed; the two arrangements are not fully reconciled. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "note": "Visa-free by informal practice, not treaty. The visa-on-arrival list also says that, after entry, the visa may be renewed for one year for a specific purpose; the two arrangements are not fully reconciled. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
@@ -10950,6 +10968,13 @@
         "cost": "Not required (visa-free)",
         "apply": "Not required (visa-free)",
         "note": "Visa-free for 90 days, as India's foreign ministry lists it. The ministry also lists an e-visa for employment and education."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Oman",
+      "fields": {
+        "note": "eVisa required — not visa-free. Options: a 10-day single-entry tourist visa, or a 1- or 3-month visa. Visa on arrival applies only to holders of a valid UK, US, Australian, Japanese or Canadian visa."
       }
     }
   ],
