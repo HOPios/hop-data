@@ -1,0 +1,45 @@
+# LIVE since 20 Dec 2026 (roll-out step (a), see security/sec1-2026-12-19/E-private-data-plan.md). Runs only while the repository variable PRIVATE_DATA_SYNC is "on".
+# What it does: for each file in tools/private-data/files.json that exists in hop-data -- checks it is JSON and under the size cap, signs it
+# (Ed25519, tools/sign), proves the signature with the PUBLIC key, then uploads file and .sig to the private R2 bucket. Nothing else is uploaded.
+# Secrets (hop-data): HOP_SIGN_KEY (Ed25519 private key, one line), R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY (an R2 token limited to the one bucket, Object Read & Write)
+# Variables (hop-data): HOP_SIGN_PUB (the public key, not secret), R2_ACCOUNT_ID, PRIVATE_DATA_SYNC ("on" to run)
+# hop-data needs a copy of tools/sign/ (lib.js, sign.js, verify.js) and tools/private-data/files.json committed to it. They are small and are not secret.
+name: publish-signed
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: publish-signed
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: ${{ vars.PRIVATE_DATA_SYNC == 'on' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      HOP_SIGN_KEY: ${{ secrets.HOP_SIGN_KEY }}
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      R2_ACCOUNT_ID: ${{ vars.R2_ACCOUNT_ID }}
+      HOP_SIGN_PUB: ${{ vars.HOP_SIGN_PUB }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check, sign, prove, upload
+        shell: bash
+        run: |
+          set -euo pipefail
+          for v in HOP_SIGN_KEY HOP_SIGN_PUB AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY R2_ACCOUNT_ID; do [ -n "${!v}" ] || { echo "$v not set"; exit 1; }; done
+          mkdir -p "$RUNNER_TEMP/out"
+          node tools/private-data/stage.js "$RUNNER_TEMP/out"
+          cd "$RUNNER_TEMP/out"
+          find . -type f | sed 's#^\./##' | while read -r f; do
+            ct="application/json"; case "$f" in *.sig) ct="text/plain";; esac
+            aws s3 cp "$f" "s3://hop-private-data/$f" --endpoint-url "https://${R2_ACCOUNT_ID}.r2.cloudflarestorage.com" --content-type "$ct" --cache-control "public, max-age=300" --only-show-errors
+          done
+          echo "uploaded $(find . -type f | wc -l) objects"

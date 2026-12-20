@@ -1,0 +1,11 @@
+{
+  "note": "The one list of files that are published signed to the private bucket and served at /d/<file>. The Worker and the sync Action both read it. Add a file here, nowhere else.",
+  "files": [
+    "advisories.json", "entry-verified.json", "notices.json",
+    "visa-overrides.json", "visa-overrides-v84.json", "visa-overrides-v87.json", "visa-overrides-v88.json", "visa-overrides-v94.json", "visa-overrides-v120.json",
+    "legal/track-1.json", "legal/track-2.json", "texts/track-1.json",
+    "premium/passport-validity.json", "premium/power.json", "premium/schengen.json", "premium/flags.json"
+  ],
+  "archive_pattern": "^legal/archive/t[12]-v\\d{1,3}-\\d{4}-\\d{2}-\\d{2}\\.json$",
+  "max_bytes": 1500000
+}
