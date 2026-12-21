@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-20T05:38:41Z",
+  "generated_at": "2026-12-21T14:16:11Z",
   "entries": [
     {
       "passport": "AU",
@@ -1413,21 +1413,24 @@
       "passport": "AU",
       "destination": "Barbados",
       "fields": {
-        "stay": "Up to 6 months"
+        "stay": "Up to 6 months",
+        "note": "No visa required. Everyone completes the online Immigration and Customs Form (available from 72 hours before arrival) and shows the receipt on landing, plus a return ticket, intended address and evidence of support.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk (Guyana and the island of Trinidad do not count unless an outbreak is occurring)."
       }
     },
     {
       "passport": "US",
       "destination": "Barbados",
       "fields": {
-        "stay": "Up to 6 months"
+        "stay": "Up to 6 months",
+        "note": "No visa required. Everyone completes the online Immigration and Customs Form (available from 72 hours before arrival) and shows the receipt on landing, plus a return ticket, intended address and evidence of support.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk (Guyana and the island of Trinidad do not count unless an outbreak is occurring)."
       }
     },
     {
       "passport": "NZ",
       "destination": "Barbados",
       "fields": {
-        "stay": "Up to 6 months"
+        "stay": "Up to 6 months",
+        "note": "New Zealand is named as visa-free with a six-month maximum in the Barbados foreign ministry's own visa schedule. Visitors are asked for a return ticket to their country of residence, an intended address and evidence of personal support.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk (Guyana and the island of Trinidad do not count unless an outbreak is occurring)."
       }
     },
     {
@@ -3580,7 +3583,7 @@
       "destination": "Christmas Island",
       "fields": {
         "visa": "vf",
-        "note": "Australian territory: no passport or visa needed from the mainland. The Department of Infrastructure says \"Passports and visas are not required when travelling to Christmas Island from the Australian mainland.\""
+        "note": "Australian territory: no passport or visa needed from the mainland. The Department of Infrastructure says \"Passports and visas are not required when travelling to Christmas Island from the Australian mainland.\"\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count)."
       }
     },
     {
@@ -3678,7 +3681,7 @@
       "destination": "Australia",
       "fields": {
         "cost": "Free (eVisitor)",
-        "note": "eVisitor (subclass 651): free, multiple entry, valid 12 months from grant, up to 3 months per entry.",
+        "note": "eVisitor (subclass 651): free, multiple entry, valid 12 months from grant, up to 3 months per entry.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count).",
         "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
@@ -6909,7 +6912,8 @@
       "fields": {
         "stay": "Up to 3 months per visit",
         "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia.",
-        "ext_cost": "From AUD 250 for a Visitor 600 (Tourist stream), applied for outside Australia"
+        "ext_cost": "From AUD 250 for a Visitor 600 (Tourist stream), applied for outside Australia",
+        "note": "eVisitor (651) free for UK passport holders.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count)."
       },
       "checked": "2026-11-14"
     },
@@ -6918,7 +6922,7 @@
       "destination": "Australia",
       "fields": {
         "cost": "Free (eVisitor)",
-        "note": "eVisitor (subclass 651): free, multiple entry, valid 12 months from grant, up to 3 months per entry.",
+        "note": "eVisitor (subclass 651): free, multiple entry, valid 12 months from grant, up to 3 months per entry.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count).",
         "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
@@ -6968,7 +6972,8 @@
       "destination": "Australia",
       "fields": {
         "stay": "Up to 3 months per entry; valid for 12 months or until your passport expires, whichever is shorter",
-        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia.",
+        "note": "Canadians are NOT eligible for eVisitor (subclass 651) — that is for European passports. The correct product is the Electronic Travel Authority, subclass 601, and it can only be applied for through the Australian ETA app.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count)."
       },
       "checked": "2026-11-15"
     },
@@ -7024,7 +7029,7 @@
       "passport": "CA",
       "destination": "Barbados",
       "fields": {
-        "note": "Visa: Canada is named as no-visa-required on the Ministry of Foreign Affairs visa schedule.\nEntry form: all travellers must complete the online Immigration and Customs Form, available from 72 hours before arrival. Present the receipt on arrival.\nBring: a return ticket to your country of residence, your intended address and evidence of personal support."
+        "note": "Visa: Canada is named as no-visa-required on the Ministry of Foreign Affairs visa schedule.\nEntry form: all travellers must complete the online Immigration and Customs Form, available from 72 hours before arrival. Present the receipt on arrival.\nBring: a return ticket to your country of residence, your intended address and evidence of personal support.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk (Guyana and the island of Trinidad do not count unless an outbreak is occurring)."
       }
     },
     {
@@ -7081,7 +7086,7 @@
       "passport": "CA",
       "destination": "Christmas Island",
       "fields": {
-        "note": "Good to know: an Australian external territory inside Australia's migration zone, so Australian visa rules simply apply.\nVisa: arriving from outside Australia you need the same subclass 601 ETA as for the mainland. Canada is a listed eligible passport.\nDomestic flight: arriving on a domestic flight from the Australian mainland needs no passport or visa, but photo ID must be produced for every passenger including children.",
+        "note": "Good to know: an Australian external territory inside Australia's migration zone, so Australian visa rules simply apply.\nVisa: arriving from outside Australia you need the same subclass 601 ETA as for the mainland. Canada is a listed eligible passport.\nDomestic flight: arriving on a domestic flight from the Australian mainland needs no passport or visa, but photo ID must be produced for every passenger including children.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count).",
         "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
@@ -8084,7 +8089,7 @@
       "passport": "KR",
       "destination": "Barbados",
       "fields": {
-        "note": "Visa: visa-free. South Korea's foreign ministry lists 90 days for Barbados under an agreement.\nBefore you fly: complete the online Immigration and Customs Form, available from 72 hours before arrival.\nBring: a passport valid at least 6 months, a return ticket to your country of residence, your intended address and evidence of personal support."
+        "note": "Visa: visa-free. South Korea's foreign ministry lists 90 days for Barbados under an agreement.\nBefore you fly: complete the online Immigration and Customs Form, available from 72 hours before arrival.\nBring: a passport valid at least 6 months, a return ticket to your country of residence, your intended address and evidence of personal support.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk (Guyana and the island of Trinidad do not count unless an outbreak is occurring)."
       },
       "checked": "2026-11-16"
     },
@@ -8230,7 +8235,7 @@
       "passport": "NZ",
       "destination": "Australia",
       "fields": {
-        "note": "Visa: No visa or ETA is applied for in advance. Presenting a valid NZ passport, having submitted an Australia Travel Declaration and answered its health and character questions, counts as applying for the Special Category visa (subclass 444), granted at the border subject to health and character checks.\nGood to know: The visa ceases on departure and is re-granted each entry. It does not itself lead to permanent residence."
+        "note": "Visa: No visa or ETA is applied for in advance. Presenting a valid NZ passport, having submitted an Australia Travel Declaration and answered its health and character questions, counts as applying for the Special Category visa (subclass 444), granted at the border subject to health and character checks.\nGood to know: The visa ceases on departure and is re-granted each entry. It does not itself lead to permanent residence.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count)."
       },
       "checked": "2026-12-04"
     },
@@ -8291,7 +8296,7 @@
       "passport": "NZ",
       "destination": "Christmas Island",
       "fields": {
-        "note": "Territory: An Australian external territory inside the Australian migration zone, so Australian immigration law applies exactly as on the mainland.\nVisa: Presenting a valid New Zealand passport counts as applying for the Special Category visa (subclass 444), which Home Affairs grants on arrival, free of charge, subject to health and character checks. Home Affairs says “if you apply on arrival in Australia, your application will be processed at the airport or seaport”.\nGood to know: The visa ceases when you leave and is re-granted on each entry.\nGetting there: Flights arrive via Perth, where you are cleared into Australia.\nBiosecurity: Strict."
+        "note": "Territory: An Australian external territory inside the Australian migration zone, so Australian immigration law applies exactly as on the mainland.\nVisa: Presenting a valid New Zealand passport counts as applying for the Special Category visa (subclass 444), which Home Affairs grants on arrival, free of charge, subject to health and character checks. Home Affairs says “if you apply on arrival in Australia, your application will be processed at the airport or seaport”.\nGood to know: The visa ceases when you leave and is re-granted on each entry.\nGetting there: Flights arrive via Perth, where you are cleared into Australia.\nBiosecurity: Strict.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count)."
       }
     },
     {
@@ -9428,7 +9433,7 @@
       "passport": "NL",
       "destination": "Australia",
       "fields": {
-        "note": "Apply for the eVisitor (subclass 651): multiple entry, valid 12 months from grant, up to 3 months per entry.",
+        "note": "Apply for the eVisitor (subclass 651): multiple entry, valid 12 months from grant, up to 3 months per entry.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count).",
         "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
@@ -10929,7 +10934,7 @@
       "destination": "Australia",
       "fields": {
         "stay": "Generally up to 3 months; up to 12 months in certain circumstances",
-        "note": "India is absent from both the ETA (601) and eVisitor (651) eligible-passport lists. Indian nationals must obtain a Visitor visa (subclass 600) Tourist stream in advance, not an instant electronic authority.",
+        "note": "India is absent from both the ETA (601) and eVisitor (651) eligible-passport lists. Indian nationals must obtain a Visitor visa (subclass 600) Tourist stream in advance, not an instant electronic authority.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count).",
         "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
       }
     },
@@ -11002,7 +11007,8 @@
       "passport": "UK",
       "destination": "Barbados",
       "fields": {
-        "stay": "Up to 6 months, as the immigration officer decides"
+        "stay": "Up to 6 months, as the immigration officer decides",
+        "note": "Visa-free up to 6 months — one of the most generous Caribbean stays. Complete BIMSafe / online immigration form before arrival. Popular for UK retirees and long-stay holidays.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk (Guyana and the island of Trinidad do not count unless an outbreak is occurring)."
       },
       "checked": "2026-12-05"
     },
@@ -11921,14 +11927,16 @@
       "passport": "DE",
       "destination": "Christmas Island",
       "fields": {
-        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia.",
+        "note": "Entry is under Australia's visitor-visa system, since Christmas Island is in Australia's migration zone. German passports use the free eVisitor (subclass 651), not the ETA: 3 months per entry, valid for 12 months.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count)."
       }
     },
     {
       "passport": "IE",
       "destination": "Christmas Island",
       "fields": {
-        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia.",
+        "note": "Entry follows Australia's standard visitor-visa system. Ireland is on the eVisitor (subclass 651) eligible-passport list.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count)."
       }
     },
     {
@@ -11936,35 +11944,40 @@
       "destination": "Christmas Island",
       "fields": {
         "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia.",
-        "ext_cost": "From AUD 250 for a Visitor 600 (Tourist stream), applied for outside Australia"
+        "ext_cost": "From AUD 250 for a Visitor 600 (Tourist stream), applied for outside Australia",
+        "note": "Not eligible for the ETA or eVisitor. Get a Visitor visa (subclass 600, Tourist stream) in advance — the same as for mainland Australia.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count)."
       }
     },
     {
       "passport": "KR",
       "destination": "Christmas Island",
       "fields": {
-        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia.",
+        "note": "Entry follows Australia's standard visitor-visa system, since Christmas Island is within Australia's migration zone. South Korea is on the ETA (subclass 601) eligible-passport list.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count)."
       }
     },
     {
       "passport": "NL",
       "destination": "Christmas Island",
       "fields": {
-        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia.",
+        "note": "Entry follows Australia's standard visitor-visa system. The Netherlands is on the eVisitor (subclass 651) eligible-passport list.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count)."
       }
     },
     {
       "passport": "UK",
       "destination": "Christmas Island",
       "fields": {
-        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
+        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia.",
+        "note": "Inside the Australian migration zone — the same Australian visa as the mainland is required. UK citizens use the ETA (subclass 601). Access is by air from Perth.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count)."
       }
     },
     {
       "passport": "US",
       "destination": "Christmas Island",
       "fields": {
-        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
+        "extension": "Not extendable — ETA gives 3 months per entry over 12 months. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia.",
+        "note": "Inside the Australian migration zone — the same Australian visa as the mainland is required. US citizens use the ETA (subclass 601). Access is by air from Perth.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count)."
       }
     },
     {
@@ -12073,14 +12086,16 @@
       "passport": "KR",
       "destination": "Australia",
       "fields": {
-        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia.",
+        "note": "South Korea uses the ETA (subclass 601), not the eVisitor (651). The ETA costs AUD 20, is valid 12 months from grant, and allows up to 3 months per entry.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count)."
       }
     },
     {
       "passport": "US",
       "destination": "Australia",
       "fields": {
-        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia."
+        "extension": "Not extendable. Visas applied for from 28 November 2026 have a No Further Stay condition: you can't apply for another visa while in Australia unless it's waived, which happens only in limited circumstances. To stay longer, apply from outside Australia.",
+        "note": "ETA required (through the Australian ETA app).\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk (the Galapagos Islands of Ecuador do not count)."
       }
     },
     {
