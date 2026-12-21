@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "track": 2,
-  "version": 5,
-  "published": "2026-12-05",
+  "version": 7,
+  "published": "2026-12-22",
   "privacy": {
     "title": "Hop Privacy Policy",
     "subtitle": "You don’t need an account. Your trips, bookings and documents stay in Hop on your phone.",
-    "applies_from": "2026-12-05",
-    "version_line": "Version 5, applying from 5 December 2026",
+    "applies_from": "2026-12-22",
+    "version_line": "Version 7, applying from 22 December 2026",
     "body": [
       {
         "type": "paragraph",
@@ -37,7 +37,7 @@
       {
         "type": "paragraph",
         "lead": "Network requests Hop makes.",
-        "text": "Hop’s screens and information are built into the app, so it works without a connection. When you’re online, Hop downloads public data files to keep its information current between app updates: government travel-advisory levels, entry-rule corrections, the dates on which Hop last checked each destination’s entry rules, the current version of these legal texts, passport validity, power socket and Schengen country data, switches that can turn new features off, and short in-app notices. They come from raw.githubusercontent.com (GitHub), or from a jsDelivr mirror if that fails. Hop also fetches exchange rates directly from ExchangeRate-API about once a day, with Frankfurter (European Central Bank rates) as a fallback. Like any web request, these send your IP address and standard technical details, such as the time and your device’s network software, to the provider, which handles them under its own privacy policy. Hop adds no personal information, trip details, documents or identifier to them. Offline, Hop uses the last rates and texts it saved, or the ones built into the app."
+        "text": "Hop’s screens and information are built into the app, so it works without a connection. When you’re online, Hop downloads public data files to keep its information current between app updates: government travel-advisory levels, entry-rule corrections, the dates on which Hop last checked each destination’s entry rules, the current version of these legal texts, passport validity, power socket and Schengen country data, switches that can turn new features off, and short in-app notices. They come from Hop’s own website, hoptravelapp.com (served by Cloudflare), or, if that fails, from raw.githubusercontent.com (GitHub) or a jsDelivr mirror. Hop checks that each file is signed by Hop before using it. Hop also fetches exchange rates directly from ExchangeRate-API about once a day, with Frankfurter (European Central Bank rates) as a fallback. When you open a rate chart, Hop also asks Frankfurter for past exchange rates. It sends only the two currency codes and the dates of the chart, and keeps your recent charts on your phone. Like any web request, these send your IP address and standard technical details, such as the time and your device’s network software, to the provider, which handles them under its own privacy policy. Hop adds no personal information, trip details, documents or identifier to them. Offline, Hop uses the last rates and texts it saved, or the ones built into the app."
       },
       {
         "type": "paragraph",
@@ -99,12 +99,16 @@
       {
         "type": "paragraph",
         "lead": "Counting how Hop is used.",
-        "text": "From Hop 1.2.2, to learn which parts of Hop are useful, and how use changes after our posts, Hop sends a short count to our own counter, run for us by Cloudflare, when you open Hop (and, from Hop 1.2.3, whether you’re online at the time); open a destination (and from where: Explore, Search, Trips or the map, and from Hop 1.2.3 also the Check tab or the destination of the day); open one of Hop’s tabs; use search; open the Hop Premium screen (and from where); choose a plan; start a trial, buy, cancel or don’t complete a purchase; tap Restore Purchases; share a trip or your travel map; and, from Hop 1.2.3, tap an official link such as a government visa or travel-advice page (and which kind), create a trip or add a stop to one, use Auto-fill (and whether it worked), tap Redeem code, mark a place as visited, or when something Hop downloads, such as travel advice, exchange rates or a Premium photo, fails to load. Each count says only what happened, the destination’s country code where there is one, whether a search result was tapped, the passport you chose in Hop, Hop’s version, whether you use iPhone or Android, the day, and the country you’re in, which Cloudflare works out from your IP address. It never includes what you type in search, your trips or documents, a name, an ID of any kind or your RevenueCat ID, and Hop stores nothing on your phone to recognise you next time, so counts can’t be linked to each other or to you. Our counter doesn’t store your IP address. We see only totals, such as how many people with a given passport opened a destination on a given day. You can turn counting off in Hop’s Settings, under Legal. We also see how many people subscribe and renew through RevenueCat, as described above."
+        "text": "From Hop 1.2.2, to learn which parts of Hop are useful, and how use changes after our posts, Hop sends a short count to our own counter, run for us by Cloudflare, when you open Hop (and, from Hop 1.2.3, whether you’re online at the time); open a destination (and from where: Explore, Search, Trips or the map, and from Hop 1.2.3 also the Check tab or the destination of the day); open one of Hop’s tabs; use search; open the Hop Premium screen (and from where); choose a plan; start a trial, buy, cancel or don’t complete a purchase; tap Restore Purchases; share a trip or your travel map; and, from Hop 1.2.3, tap an official link such as a government visa or travel-advice page (and which kind), create a trip or add a stop to one, use Auto-fill (and whether it worked), tap Redeem code, mark a place as visited, or when something Hop downloads, such as travel advice, exchange rates or a Premium photo, fails to load. From Hop 1.2.8, Hop also counts how often Map, Look up and Get are tapped in guides, with the destination and the guide section only, and which passport is chosen. Each count says only what happened, the destination’s country code where there is one, whether a search result was tapped, the passport you chose in Hop, Hop’s version, whether you use iPhone or Android, the day, and the country you’re in, which Cloudflare works out from your IP address. It never includes what you type in search, your trips or documents, a name, an ID of any kind or your RevenueCat ID, and Hop stores nothing on your phone to recognise you next time, so counts can’t be linked to each other or to you. Our counter doesn’t store your IP address. We see only totals, such as how many people with a given passport opened a destination on a given day. You can turn counting off in Hop’s Settings, under Legal. We also see how many people subscribe and renew through RevenueCat, as described above."
       },
       {
         "type": "paragraph",
         "lead": "Links out.",
         "text": "Government visa and advisory links open other websites, which have their own privacy practices."
+      },
+      {
+        "type": "paragraph",
+        "text": "Map, Look up and Get open your maps app (Apple Maps, Google Maps or your phone’s own), Google Search, the App Store or Google Play. Hop passes on only the name you tapped and its country. What happens there is covered by Apple’s or Google’s own privacy policy."
       },
       {
         "type": "paragraph",
@@ -145,7 +149,7 @@
             "Single counts deleted within 3 months; daily totals kept up to 2 years"
           ],
           [
-            "Premium photo requests and visits to hoptravelapp.com (your IP address and the photo or page requested, seen by Cloudflare)",
+            "Premium photo requests, public data file requests and visits to hoptravelapp.com (your IP address and the photo or page requested, seen by Cloudflare)",
             "To deliver the photos you open and the website you visit",
             "Performing our contract with you (photos); our legitimate interest in running our website (website)",
             "Hop keeps no record. Cloudflare keeps routine technical data as its own privacy policy describes"
@@ -171,7 +175,12 @@
       {
         "type": "paragraph",
         "lead": "Where your information is processed.",
-        "text": "Our service providers process information outside Australia, mainly in the United States: RevenueCat (subscription records), under a data processing agreement that includes the EU Standard Contractual Clauses and the UK International Data Transfer Addendum; and Google Workspace (email), under Google’s data processing terms, which also include the EU Standard Contractual Clauses. You can ask us for a copy of the safeguards we rely on. Cloudflare serves Hop’s Premium photos and the Hop website, and runs our usage counter; photo requests and usage counts are handled for us under Cloudflare’s data processing terms, Hop does not receive photo requests, and how long Cloudflare keeps that data is set by its own privacy policy (cloudflare.com/privacypolicy). When your device or browser fetches public data files, legal texts or exchange rates, GitHub, jsDelivr, ExchangeRate-API or Frankfurter receives your IP address directly. Apple and Google handle testing, purchases, offer codes, billing logs and app statistics as independent businesses under their own terms."
+        "text": "Our service providers process information outside Australia, mainly in the United States: RevenueCat (subscription records), under a data processing agreement that includes the EU Standard Contractual Clauses and the UK International Data Transfer Addendum; and Google Workspace (email), under Google’s data processing terms, which also include the EU Standard Contractual Clauses. You can ask us for a copy of the safeguards we rely on. Cloudflare serves Hop’s Premium photos, the Hop website and Hop’s public data files, and runs our usage counter; photo requests and usage counts are handled for us under Cloudflare’s data processing terms, Hop does not receive photo requests, and how long Cloudflare keeps that data is set by its own privacy policy (cloudflare.com/privacypolicy). When your device or browser fetches public data files, legal texts or exchange rates, GitHub, jsDelivr, ExchangeRate-API or Frankfurter receives your IP address directly. Apple and Google handle testing, purchases, offer codes, ratings, billing logs and app statistics as independent businesses under their own terms."
+      },
+      {
+        "type": "paragraph",
+        "lead": "Automated decisions.",
+        "text": "Hop doesn’t use a computer program, including AI, to make decisions about you that significantly affect your rights or interests. Two things happen automatically. The entry rules Hop shows follow the passport you choose; that choice stays on your phone, and only the destination’s government decides whether you can enter. If you buy Hop Premium, RevenueCat checks your anonymous app user ID and purchase records to switch Premium on or off. If it’s switched off by mistake, email support@hoptravelapp.com and we’ll look into it. Auto-fill reads text from your photo on your phone, using your phone’s own text recognition, and the photo isn’t sent anywhere."
       },
       {
         "type": "paragraph",
@@ -190,16 +199,16 @@
       }
     ],
     "change": "minor",
-    "summary": "Hop 1.2.5 can keep passport expiry dates, a second passport, visa reminders and Schengen stays on your phone. None of it is sent to us. It also downloads three more public data files.",
+    "summary": "Hop 1.2.9: live data files now come from Hop’s own website and are signed and checked before use, opening a rate chart asks Frankfurter for past exchange rates, and a new Automated decisions section says what Hop does automatically.",
     "what_changed": [
-      "Hop 1.2.5 can keep passport expiry dates, a second passport, visa reminders and Schengen stays on your phone. None of it is sent to us. It also downloads three more public data files."
+      "Hop 1.2.9: live data files now come from Hop’s own website and are signed and checked before use, opening a rate chart asks Frankfurter for past exchange rates, and a new Automated decisions section says what Hop does automatically."
     ]
   },
   "terms": {
     "title": "Hop Terms of Service",
     "subtitle": "The short version: Hop is a travel reference. Always confirm the rules with official sources before you book and again before you travel.",
-    "applies_from": "2026-12-05",
-    "version_line": "Version 5, applying from 5 December 2026",
+    "applies_from": "2026-12-22",
+    "version_line": "Version 7, applying from 22 December 2026",
     "body": [
       {
         "type": "heading",
@@ -716,8 +725,8 @@
   },
   "disclaimer": {
     "title": "Hop Disclaimer",
-    "applies_from": "2026-12-05",
-    "version_line": "Version 5, applying from 5 December 2026",
+    "applies_from": "2026-12-22",
+    "version_line": "Version 7, applying from 22 December 2026",
     "body": [
       {
         "type": "paragraph",
@@ -903,6 +912,40 @@
       "disclaimer": {
         "change": "minor",
         "applies_from": "2026-11-20"
+      }
+    },
+    {
+      "version": 5,
+      "applies_from": "2026-12-05",
+      "privacy": {
+        "change": "minor",
+        "summary": "Hop 1.2.5 can keep passport expiry dates, a second passport, visa reminders and Schengen stays on your phone. None of it is sent to us. It also downloads three more public data files.",
+        "applies_from": "2026-12-05"
+      },
+      "terms": {
+        "change": "minor",
+        "applies_from": "2026-12-05"
+      },
+      "disclaimer": {
+        "change": "minor",
+        "applies_from": "2026-12-05"
+      }
+    },
+    {
+      "version": 6,
+      "applies_from": "2026-12-19",
+      "privacy": {
+        "change": "minor",
+        "summary": "Hop 1.2.8 counts a few more things: how often Map, Look up and Get are tapped in guides, with the destination and the guide section only, and which passport is chosen. Map, Look up and Get open your maps app, Google Search, the App Store or Google Play, and Hop passes on only the name you tapped and its country. Still no ID, and you can turn counting off in Settings.",
+        "applies_from": "2026-12-19"
+      },
+      "terms": {
+        "change": "minor",
+        "applies_from": "2026-12-19"
+      },
+      "disclaimer": {
+        "change": "minor",
+        "applies_from": "2026-12-19"
       }
     }
   ]
