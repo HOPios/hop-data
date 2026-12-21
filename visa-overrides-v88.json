@@ -1,12 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T14:16:50Z",
+  "generated_at": "2026-12-21T14:17:27Z",
   "entries": [
     {
       "passport": "AU",
       "destination": "Costa Rica",
       "fields": {
-        "stay": "tourist visit of less than 90 days"
+        "stay": "tourist visit of less than 90 days",
+        "note": "Departure tax.\nYellow fever: certificate needed if you arrive from, or have been in the last six days in, a country with yellow fever risk (the health ministry's list includes Rwanda, Tanzania and Zambia); the vaccination must be done at least 10 days before you arrive. UK TravelHealthPro says it applies from age 9 months and not to airport-only transit."
       }
     },
     {
@@ -74,7 +75,8 @@
       "destination": "Costa Rica",
       "fields": {
         "stay": "Up to 90 days",
-        "extension": "Not permitted — the 90 days cannot be extended"
+        "extension": "Not permitted — the 90 days cannot be extended",
+        "note": "Visa-exempt (Group 1). Show funds of at least USD 100 per month (or part-month) of stay and a return/onward ticket.\nYellow fever: certificate needed if you arrive from, or have been in the last six days in, a country with yellow fever risk (the health ministry's list includes Rwanda, Tanzania and Zambia); the vaccination must be done at least 10 days before you arrive. UK TravelHealthPro says it applies from age 9 months and not to airport-only transit."
       }
     },
     {
@@ -1222,7 +1224,8 @@
       "passport": "IN",
       "destination": "Réunion",
       "fields": {
-        "stay": "Up to 90 days"
+        "stay": "Up to 90 days",
+        "note": "A Schengen visa does not cover Réunion; apply in advance for a French national visa for the overseas territories. Exception: a French-consulate multi-entry visa valid 6 months to 5 years, issued to a 13-country list including India, also allows entry. India's foreign ministry (MEA) also lists a visa on arrival for tourism, for stays of up to 15 days, when the trip is organised through a tour operator in Réunion authorised by the French Government, subject to strict regulations by the French Border Police."
       }
     },
     {
@@ -7055,7 +7058,7 @@
       "passport": "CA",
       "destination": "Costa Rica",
       "fields": {
-        "note": "Visa: Canada is in Costa Rica's first visa group. Entry without a visa.\nStay: the length of the grant is genuinely unresolved. Costa Rica's own embassy in Canada says 180 calendar days non-extendable, while the 2022 directive in the government legal database says 90 calendar days non-extendable. The current November 2025 directive is a PDF that cannot be read. Either way, the days granted are set by the immigration officer.\nBring: an onward ticket and funds of USD 100 per month of stay. Costa Rica publishes and enforces this."
+        "note": "Visa: Canada is in Costa Rica's first visa group. Entry without a visa.\nStay: the length of the grant is genuinely unresolved. Costa Rica's own embassy in Canada says 180 calendar days non-extendable, while the 2022 directive in the government legal database says 90 calendar days non-extendable. The current November 2025 directive is a PDF that cannot be read. Either way, the days granted are set by the immigration officer.\nBring: an onward ticket and funds of USD 100 per month of stay. Costa Rica publishes and enforces this.\nYellow fever: certificate needed if you arrive from, or have been in the last six days in, a country with yellow fever risk (the health ministry's list includes Rwanda, Tanzania and Zambia); the vaccination must be done at least 10 days before you arrive. UK TravelHealthPro says it applies from age 9 months and not to airport-only transit."
       }
     },
     {
@@ -7868,7 +7871,7 @@
       "passport": "DE",
       "destination": "Oman",
       "fields": {
-        "note": "Visa on arrival: free at the airport for tourist stays up to 14 days, with a return ticket, hotel reservation and proof of sufficient funds. The 14-day stay cannot be extended.\nLonger: for up to 30 days, a visa is available for a fee on entry. Longer multiple-entry visas (up to one year) are applied for before travel.\nPassport: travel documents must be valid at least 6 months after entry.\nOverstay: penalty of OMR 10 per day."
+        "note": "Visa on arrival: free at the airport for tourist stays up to 14 days, with a return ticket, hotel reservation and proof of sufficient funds. The 14-day stay cannot be extended.\nLonger: for up to 30 days, a visa is available for a fee on entry. Longer multiple-entry visas (up to one year) are applied for before travel.\nPassport: travel documents must be valid at least 6 months after entry.\nOverstay: penalty of OMR 10 per day.\nYellow fever: certificate needed if you are aged 9 months or over and arrive from a country with yellow fever risk (Rwanda and Tanzania also count), or if you have transited more than 12 hours through an airport in a country with yellow fever risk."
       }
     },
     {
@@ -8597,7 +8600,7 @@
       "passport": "NZ",
       "destination": "Oman",
       "fields": {
-        "note": "Stay: only 14 days, and it cannot be extended or converted. That is a shorter allowance than most people expect from a Gulf state.\nConditions: a passport valid 6+ months, a return ticket, a confirmed hotel booking, health insurance and sufficient funds. These are stated conditions of the exemption.\nLonger stays: buy an e-visa from the Royal Oman Police before you travel."
+        "note": "Stay: only 14 days, and it cannot be extended or converted. That is a shorter allowance than most people expect from a Gulf state.\nConditions: a passport valid 6+ months, a return ticket, a confirmed hotel booking, health insurance and sufficient funds. These are stated conditions of the exemption.\nLonger stays: buy an e-visa from the Royal Oman Police before you travel.\nYellow fever: certificate needed if you are aged 9 months or over and arrive from a country with yellow fever risk (Rwanda and Tanzania also count), or if you have transited more than 12 hours through an airport in a country with yellow fever risk."
       }
     },
     {
@@ -10011,7 +10014,7 @@
       "destination": "Oman",
       "fields": {
         "visa": "voa",
-        "note": "Australian citizens visiting Oman for up to 14 days for the purpose of tourism may be eligible for a free-of-charge entry visa. This is subject to the following conditions/requirements: evidence of your confirmed accommodation booking, evidence of health insurance to cover your stay, evidence of your return ticket, and a passport valid for more than six months. You need a valid visa to enter Oman if you're planning to stay for more than 14 days. Visit visas are available on arrival at the airport."
+        "note": "Australian citizens visiting Oman for up to 14 days for the purpose of tourism may be eligible for a free-of-charge entry visa. This is subject to the following conditions/requirements: evidence of your confirmed accommodation booking, evidence of health insurance to cover your stay, evidence of your return ticket, and a passport valid for more than six months. You need a valid visa to enter Oman if you're planning to stay for more than 14 days. Visit visas are available on arrival at the airport.\nYellow fever: certificate needed if you are aged 9 months or over and arrive from a country with yellow fever risk (Rwanda and Tanzania also count), or if you have transited more than 12 hours through an airport in a country with yellow fever risk."
       }
     },
     {
@@ -10065,7 +10068,7 @@
       "destination": "Benin",
       "fields": {
         "stay": "30 days or 90 days",
-        "note": "Yellow fever vaccination is recommended, but vaccination cards are no longer checked at entry. Some airlines may want to see one when you leave."
+        "note": "Yellow fever vaccination is recommended, but vaccination cards are no longer checked at entry."
       },
       "checked": "2026-12-19"
     },
@@ -10657,7 +10660,8 @@
       "destination": "Oman",
       "fields": {
         "extension": "Not possible — the 14 visa-free days cannot be extended or transferred",
-        "ext_cost": "Not applicable"
+        "ext_cost": "Not applicable",
+        "note": "Visa-free for 14 days — non-extendable and not convertible to any residence visa. Conditions: passport valid 6+ months, return ticket, confirmed hotel booking, health insurance and sufficient funds. Longer trips use the ROP eVisa (OMR 20, 30 days).\nYellow fever: certificate needed if you are aged 9 months or over and arrive from a country with yellow fever risk (Rwanda and Tanzania also count), or if you have transited more than 12 hours through an airport in a country with yellow fever risk."
       },
       "checked": "2026-12-04"
     },
@@ -14744,7 +14748,7 @@
       "passport": "IN",
       "destination": "Oman",
       "fields": {
-        "note": "eVisa required — not visa-free. Options: a 10-day single-entry tourist visa, or a 1- or 3-month visa. Visa on arrival applies only to holders of a valid UK, US, Australian, Japanese or Canadian visa."
+        "note": "eVisa required — not visa-free. Options: a 10-day single-entry tourist visa, or a 1- or 3-month visa. Visa on arrival applies only to holders of a valid UK, US, Australian, Japanese or Canadian visa.\nYellow fever: certificate needed if you are aged 9 months or over and arrive from a country with yellow fever risk (Rwanda and Tanzania also count), or if you have transited more than 12 hours through an airport in a country with yellow fever risk."
       }
     },
     {
@@ -14773,6 +14777,90 @@
       "destination": "Guadeloupe",
       "fields": {
         "note": "Guadeloupe is French but outside Schengen. A Schengen visa is not valid here, and days here do not count toward the Schengen 90/180.\nYellow fever: certificate needed only if you have stayed in, or transited more than 12 hours through, a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Oman",
+      "fields": {
+        "note": "Visa-free for stays up to 14 days — the UK is in Oman's unconditional exemption group. For longer stays apply for the ROP eVisa.\nYellow fever: certificate needed if you are aged 9 months or over and arrive from a country with yellow fever risk (Rwanda and Tanzania also count), or if you have transited more than 12 hours through an airport in a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Oman",
+      "fields": {
+        "note": "30 days visa-free for tourism, on a reciprocal basis. For longer, get the 30-day eVisa in advance; it can be extended once at the airport for 30 more days at OMR 20. Rule dates from March 2018.\nYellow fever: certificate needed if you are aged 9 months or over and arrive from a country with yellow fever risk (Rwanda and Tanzania also count), or if you have transited more than 12 hours through an airport in a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Oman",
+      "fields": {
+        "note": "No visa for stays of 14 days or less. Longer stays need a separate eVisa applied for in advance; the 14-day stay cannot be extended. Passport must be valid at least 6 months from departure. Overstaying can result in a fine.\nYellow fever: certificate needed if you are aged 9 months or over and arrive from a country with yellow fever risk (Rwanda and Tanzania also count), or if you have transited more than 12 hours through an airport in a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Oman",
+      "fields": {
+        "note": "Visa-free entry for up to 14 days needs a confirmed hotel booking, health insurance and a return ticket. The longer eVisa (OMR fee) is a separate advance application, not an in-country extension of the free 14-day stay.\nYellow fever: certificate needed if you are aged 9 months or over and arrive from a country with yellow fever risk (Rwanda and Tanzania also count), or if you have transited more than 12 hours through an airport in a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Costa Rica",
+      "fields": {
+        "note": "Entry without a visa under Costa Rica's first visa group. The stay is granted at entry; there is no in-country extension — longer stays mean leaving and re-entering.\nYellow fever: certificate needed if you arrive from, or have been in the last six days in, a country with yellow fever risk (the health ministry's list includes Rwanda, Tanzania and Zambia); the vaccination must be done at least 10 days before you arrive. UK TravelHealthPro says it applies from age 9 months and not to airport-only transit."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Costa Rica",
+      "fields": {
+        "note": "Visa-free up to 180 days (officer's discretion). Must show return ticket + proof of USD 100/month funds. Departure tax USD 29 (usually in airfare).\nYellow fever: certificate needed if you arrive from, or have been in the last six days in, a country with yellow fever risk (the health ministry's list includes Rwanda, Tanzania and Zambia); the vaccination must be done at least 10 days before you arrive. UK TravelHealthPro says it applies from age 9 months and not to airport-only transit."
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Costa Rica",
+      "fields": {
+        "note": "New Zealand is in Costa Rica's Group I, the longest visa-free category. The 180 days is non-renewable — you must leave when it ends. The officer grants the period at the border and may give less. An onward or exit ticket and proof of funds of about USD 100 per month of stay are required.\nYellow fever: certificate needed if you arrive from, or have been in the last six days in, a country with yellow fever risk (the health ministry's list includes Rwanda, Tanzania and Zambia); the vaccination must be done at least 10 days before you arrive. UK TravelHealthPro says it applies from age 9 months and not to airport-only transit."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Costa Rica",
+      "fields": {
+        "note": "Visa-free (Costa Rica's Group 1). Show proof of funds of at least USD 100 per month or part-month of stay, and a return or onward ticket.\nYellow fever: certificate needed if you arrive from, or have been in the last six days in, a country with yellow fever risk (the health ministry's list includes Rwanda, Tanzania and Zambia); the vaccination must be done at least 10 days before you arrive. UK TravelHealthPro says it applies from age 9 months and not to airport-only transit."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Costa Rica",
+      "fields": {
+        "note": "Visa-exempt (Group 1). Show funds of at least USD 100 per month of stay and a return or onward ticket.\nYellow fever: certificate needed if you arrive from, or have been in the last six days in, a country with yellow fever risk (the health ministry's list includes Rwanda, Tanzania and Zambia); the vaccination must be done at least 10 days before you arrive. UK TravelHealthPro says it applies from age 9 months and not to airport-only transit."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Costa Rica",
+      "fields": {
+        "note": "Consular visa required (Group 3). Single entry; once authorised, the visa must be stamped within 3 months and used within 60 working days. Passport valid 180 days. Show funds of at least USD 100 per month of stay and a return/onward ticket.\nYellow fever: certificate needed if you arrive from, or have been in the last six days in, a country with yellow fever risk (the health ministry's list includes Rwanda, Tanzania and Zambia); the vaccination must be done at least 10 days before you arrive. UK TravelHealthPro says it applies from age 9 months and not to airport-only transit."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Costa Rica",
+      "fields": {
+        "note": "Visa-exempt (Group 1). Requires proof of funds of at least USD 100 per month (or part-month) of stay, and a return/onward ticket.\nYellow fever: certificate needed if you arrive from, or have been in the last six days in, a country with yellow fever risk (the health ministry's list includes Rwanda, Tanzania and Zambia); the vaccination must be done at least 10 days before you arrive. UK TravelHealthPro says it applies from age 9 months and not to airport-only transit."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Syria",
+      "fields": {
+        "note": "Visa required in advance. India's foreign ministry (MEA) lists Syria among the countries that provide an e-Visa to Indian nationals, with no details. Syria's eVisa site was not working when checked on 16 Oct 2026, and no Syrian government page sets out the process for Indian passports."
       }
     }
   ],
