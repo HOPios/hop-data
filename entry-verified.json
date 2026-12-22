@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated_at": "2026-12-21T14:20:31.947Z",
+ "generated_at": "2026-12-22T02:52:09.058Z",
  "dates": {
   "AU": {
-   "Afghanistan": "2026-12-17",
+   "Afghanistan": "2026-12-21",
    "Albania": "2026-12-19",
    "Algeria": "2026-12-19",
    "American Samoa": "2026-12-21",
@@ -752,7 +752,7 @@
    "Eritrea": "2026-12-21",
    "Estonia": "2026-12-17",
    "Eswatini": "2026-12-21",
-   "Ethiopia": "2026-12-21",
+   "Ethiopia": "2026-12-22",
    "Falkland Islands": "2026-12-21",
    "Faroe Islands": "2026-12-21",
    "Fiji": "2026-12-21",
@@ -913,7 +913,7 @@
    "Åland Islands": "2026-12-17"
   },
   "IN": {
-   "Afghanistan": "2026-12-17",
+   "Afghanistan": "2026-12-21",
    "Algeria": "2026-12-21",
    "American Samoa": "2026-12-21",
    "Andorra": "2026-12-21",
@@ -1482,7 +1482,7 @@
    "Panama": "2026-12-21",
    "Papua New Guinea": "2026-12-21",
    "Paraguay": "2026-12-21",
-   "Peru": "2026-12-21",
+   "Peru": "2026-12-22",
    "Philippines": "2026-12-21",
    "Pitcairn Islands": "2026-12-21",
    "Poland": "2026-12-17",
@@ -1596,7 +1596,7 @@
    "Comoros": "2026-12-21",
    "Congo": "2026-12-11",
    "Cook Islands": "2026-12-04",
-   "Cote d'Ivoire": "2026-12-17",
+   "Cote d'Ivoire": "2026-12-21",
    "Croatia": "2026-12-21",
    "Cuba": "2026-12-21",
    "Curaçao": "2026-12-21",
@@ -1608,7 +1608,7 @@
    "Dominican Republic": "2026-12-21",
    "Ecuador": "2026-12-14",
    "Egypt": "2026-12-21",
-   "Equatorial Guinea": "2026-12-17",
+   "Equatorial Guinea": "2026-12-21",
    "Eritrea": "2026-12-21",
    "Estonia": "2026-12-18",
    "Ethiopia": "2026-12-21",
@@ -1678,7 +1678,7 @@
    "Mozambique": "2026-12-21",
    "Myanmar": "2026-12-21",
    "Namibia": "2026-12-21",
-   "Nauru": "2026-12-17",
+   "Nauru": "2026-12-21",
    "Nepal": "2026-12-21",
    "Netherlands": "2026-12-18",
    "New Caledonia": "2026-12-21",
@@ -2717,7 +2717,6 @@
   }
  },
  "review": [
-  "AU|Afghanistan",
   "AU|Armenia",
   "AU|Benin",
   "AU|Cook Islands",
@@ -2747,7 +2746,6 @@
   "IE|Réunion",
   "IE|Saint Pierre and Miquelon",
   "IE|Wallis and Futuna",
-  "IN|Afghanistan",
   "IN|Comoros",
   "IN|Cook Islands",
   "IN|Guadeloupe",
@@ -2770,10 +2768,7 @@
   "NL|South Korea",
   "NL|Wallis and Futuna",
   "NZ|Cook Islands",
-  "NZ|Cote d'Ivoire",
   "NZ|Ecuador",
-  "NZ|Equatorial Guinea",
-  "NZ|Nauru",
   "NZ|Réunion",
   "NZ|Solomon Islands",
   "UK|Cook Islands",
@@ -2787,20 +2782,20 @@
  ],
  "review_sentence": [],
  "stats": {
-  "run_date": "2026-12-21",
+  "run_date": "2026-12-22",
   "destinations_checked": 2,
-  "fetches": 6,
+  "fetches": 4,
   "fetch_failures": 0,
   "failure_rate": 0,
-  "sentences_checked": 20,
-  "sentences_found": 20,
-  "entries_checked": 3,
-  "dates_moved": 0,
+  "sentences_checked": 21,
+  "sentences_found": 21,
+  "entries_checked": 2,
+  "dates_moved": 2,
   "published": true,
   "pages_read": {
-   "plain": 5,
+   "plain": 2,
    "pdf": 0,
-   "browser": 1
+   "browser": 2
   }
  }
 }
