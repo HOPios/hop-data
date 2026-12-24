@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T07:20:37.578Z",
+ "generated_at": "2026-12-24T01:50:44.257Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-21",
@@ -687,7 +687,7 @@
   "IE": {
    "Afghanistan": "2026-12-14",
    "Albania": "2026-12-21",
-   "Algeria": "2026-12-17",
+   "Algeria": "2026-12-24",
    "American Samoa": "2026-12-21",
    "Andorra": "2026-12-21",
    "Angola": "2026-12-21",
@@ -774,7 +774,7 @@
    "Guatemala": "2026-12-21",
    "Guernsey": "2026-12-21",
    "Guinea-Bissau": "2026-12-21",
-   "Guyana": "2026-12-21",
+   "Guyana": "2026-12-24",
    "Haiti": "2026-12-21",
    "Holy See": "2026-12-21",
    "Honduras": "2026-12-21",
@@ -2784,14 +2784,20 @@
  ],
  "review_sentence": [],
  "stats": {
-  "run_date": "2026-12-23",
-  "method": "page-retry",
-  "page_run": "2026-12-21",
-  "pages_retried": 167,
-  "unchanged": 97,
-  "changed": 2,
-  "still_failed": 68,
-  "dates_moved": 112,
-  "published": true
+  "run_date": "2026-12-24",
+  "destinations_checked": 2,
+  "fetches": 5,
+  "fetch_failures": 0,
+  "failure_rate": 0,
+  "sentences_checked": 21,
+  "sentences_found": 21,
+  "entries_checked": 2,
+  "dates_moved": 2,
+  "published": true,
+  "pages_read": {
+   "plain": 5,
+   "pdf": 0,
+   "browser": 0
+  }
  }
 }
