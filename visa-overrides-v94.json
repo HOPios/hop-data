@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T01:36:41Z",
+  "generated_at": "2026-12-26T01:39:17Z",
   "entries": [
     {
       "passport": "AU",
@@ -1015,6 +1015,14 @@
       "fields": {
         "stay": "Up to 90 days",
         "note": "A Schengen visa does not cover Réunion; apply in advance for a French national visa for the overseas territories. Exception: a French-consulate multi-entry visa valid 6 months to 5 years, issued to a 13-country list including India, also allows entry. India's foreign ministry (MEA) also lists a visa on arrival for tourism, for stays of up to 15 days, when the trip is organised through a tour operator in Réunion authorised by the French Government, subject to strict regulations by the French Border Police."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "United States Virgin Islands",
+      "fields": {
+        "stay": "Set by the officer at entry — normally 180 days, up to 365 days",
+        "note": "US territory, same 8 U.S.C. 1101(a)(38) definition and Puerto Rico precedent — India is not a VWP member so the same B-1/B-2 visa requirement that applies to the mainland applies here; there is no separate US Virgin Islands immigration process. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the US Virgin Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
       }
     },
     {
@@ -3109,7 +3117,7 @@
       "destination": "Turkey",
       "fields": {
         "stay": "Up to 30 days (e-Visa valid 180 days)",
-        "note": "Visa required. An e-Visa (valid 180 days, stay up to 30 days) is available only to holders of a valid Schengen, US, UK or Ireland visa or residence permit. Others need a standard visa from the Turkish Embassy in New Delhi."
+        "note": "Visa required. An e-Visa (valid 180 days, stay up to 30 days) is available only to holders of a valid Schengen, US, UK or Ireland visa or residence permit. Others need a standard visa from the Turkish Embassy in New Delhi. Medical insurance: Turkish law lists travellers without valid medical insurance for their whole stay among those who can be refused entry. Carry proof of cover."
       },
       "checked": "2026-11-13"
     },
@@ -5130,6 +5138,13 @@
     },
     {
       "passport": "CA",
+      "destination": "Turkey",
+      "fields": {
+        "note": "Visa: Changed. Canadians no longer need an e-visa. Türkiye exempted Canadian ordinary passport holders from the visa requirement, announced by its missions in Canada on 8 February 2024.\nGood to know: The exemption covers ordinary passports and touristic travel only. Official and diplomatic passport holders still need a visa, as do other travel purposes such as work or study.\nMedical insurance: Turkish law lists travellers without valid medical insurance for their whole stay among those who can be refused entry, even when no visa is needed. Carry proof of cover."
+      }
+    },
+    {
+      "passport": "CA",
       "destination": "Turks and Caicos Islands",
       "fields": {
         "note": "Visa: Canada is named on the TCI Border Force visa-exempt list. TCI sets its own policy and the UK ETA does not apply.\nPassport: Validity differs by nationality. Border Force states US, UK and Canadian citizens need a passport valid for the duration of stay, while other visitors need six months.\nStay: No permitted stay period is published by TCI itself.",
@@ -5151,6 +5166,13 @@
       "fields": {
         "note": "Visa: Canadians need no US visa and are not Visa Waiver Program travellers, so ESTA does not apply.\nGood to know: Since 11 April 2025, and under a final rule effective 29 June 2026, any foreign national aged 14 or over who stays 30 days or longer must be registered and fingerprinted. DHS named Canadians specifically as the gap. Many are admitted at land borders with no I-94, so they were never registered.\nForm G-325R: if you did not get an I-94 or an admission stamp, file Form G-325R with USCIS before day 30. Snowbirds driving south for the winter are squarely inside this.\nBring: Registered travellers 18 and over must carry their evidence of registration at all times. Wilful failure to register is punishable by a fine of up to USD 5,000 or six months' imprisonment.\nGood to know: This is about citizenship. Canadian permanent residents who are not citizens do need a visa.\nEbola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight.",
         "stay": "Set by the CBP officer on admission; 6 months"
+      }
+    },
+    {
+      "passport": "CA",
+      "destination": "United States Virgin Islands",
+      "fields": {
+        "note": "Visa: The US Virgin Islands are inside the United States immigration zone. The INA's definition of 'United States' expressly includes them. No separate USVI visa or permit exists, and the 30-day US registration requirement applies.\nGood to know: The only USVI-specific immigration rule in the regulations is a waiver for British Virgin Islands nationals, which has no bearing on Canadians.\nGood to know: The USVI sits outside the US customs territory, so expect a customs inspection flying back to the mainland.\nEbola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the US Virgin Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
       }
     },
     {
@@ -5690,6 +5712,13 @@
     },
     {
       "passport": "NZ",
+      "destination": "Puerto Rico",
+      "fields": {
+        "note": "Visa: Puerto Rico is United States territory for immigration purposes, so the Visa Waiver Program applies and you need an approved ESTA before boarding. An e-passport is mandatory.\nESTA: approval normally lasts 2 years or until your passport expires.\nFee: adjusted for inflation each US financial year, so re-check it after 1 October.\nEbola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including Puerto Rico. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "NZ",
       "destination": "Saint Kitts and Nevis",
       "fields": {
         "note": "Visa: New Zealand is not on the Ministry of Foreign Affairs list of countries that require visas upon entry into Saint Kitts and Nevis, so no visa is needed.\neTA: an Electronic Travel Authorisation is needed. Since 26 May 2025 the government requires that \"every visitor must present an approved eTA before departing their country of origin and on arrival\". Only nationals and residents of Saint Kitts and Nevis, the OECS and CARICOM are exempt from the charge.\nApply: through knatravelform.kn or the Saint Kitts and Nevis e-Border app. App applicants get the fast-track biometric corridor on arrival.\nGood to know: anything still describing this destination as simply visa-free is out of date.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from a country with yellow fever risk."
@@ -6159,6 +6188,13 @@
         "cost": "The multiple entry e-visa fee is TTD800."
       },
       "checked": "2026-12-04"
+    },
+    {
+      "passport": "AU",
+      "destination": "Turkey",
+      "fields": {
+        "note": "Visa: visa-free for tourism and transit on an ordinary Australian passport. Older e-visa information is out of date: there is no e-visa to buy and no fee to pay.\nStay: Türkiye's foreign ministry words it as 90 days within any 180-day period.\nOfficial passports: holders still need a visa, which is the reverse of the usual pattern.\nPassport: allow six months' validity. The requirement is quoted variously as 150 days or six months beyond arrival.\nMedical insurance: Turkish law lists travellers without valid medical insurance for their whole stay among those who can be refused entry, even when no visa is needed. Carry proof of cover."
+      }
     },
     {
       "passport": "AU",
@@ -7671,7 +7707,8 @@
       "passport": "IN",
       "destination": "Puerto Rico",
       "fields": {
-        "stay": "Normally up to 6 months, as the officer decides"
+        "stay": "Normally up to 6 months, as the officer decides",
+        "note": "India is not in the Visa Waiver Program, so Indian passport holders need a US B1/B2 visitor visa for Puerto Rico, as for the US mainland. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including Puerto Rico. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
       }
     },
     {
@@ -11732,6 +11769,132 @@
       "destination": "Northern Mariana Islands",
       "fields": {
         "note": "Ireland is a US Visa Waiver Program (ESTA) member since 1 April 1995, and ESTA covers the CNMI. Not one of the ten Guam-CNMI-specific list nationalities, but does not need that route. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the Northern Mariana Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Puerto Rico",
+      "fields": {
+        "note": "US immigration applies in full — ESTA required under the Visa Waiver Program, exactly as for the mainland. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including Puerto Rico. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Puerto Rico",
+      "fields": {
+        "note": "US immigration applies in full — ESTA required under the Visa Waiver Program, exactly as for the mainland. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including Puerto Rico. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Puerto Rico",
+      "fields": {
+        "note": "US immigration law applies in full to Puerto Rico: use the same ESTA as for the mainland; there is no separate process. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including Puerto Rico. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Puerto Rico",
+      "fields": {
+        "note": "Puerto Rico follows US immigration law in full, so German passport holders (Visa Waiver Program) use the same ESTA as for the US mainland. There is no separate Puerto Rico process. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including Puerto Rico. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Puerto Rico",
+      "fields": {
+        "note": "US immigration law applies in full. Dutch passport holders use the same ESTA as for the mainland US; there is no separate Puerto Rico process. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including Puerto Rico. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Puerto Rico",
+      "fields": {
+        "note": "US immigration law applies in full to Puerto Rico, so Irish passport holders use the same ESTA as for the mainland US. There is no separate Puerto Rico immigration process. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including Puerto Rico. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "United States Virgin Islands",
+      "fields": {
+        "note": "US immigration applies in full — ESTA required under the Visa Waiver Program. Note the popular BVI ferry hop from St Thomas re-enters US territory on return. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the US Virgin Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "United States Virgin Islands",
+      "fields": {
+        "note": "US immigration applies in full — ESTA required under the Visa Waiver Program. The BVI ferry hop from St Thomas re-enters US territory on return. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the US Virgin Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "United States Virgin Islands",
+      "fields": {
+        "note": "The US Virgin Islands are the United States for immigration purposes, so the Visa Waiver Program applies with no separate territorial visa — you need an approved ESTA before boarding. Same rules and same fee as the mainland. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the US Virgin Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "United States Virgin Islands",
+      "fields": {
+        "note": "US territory, same 8 U.S.C. 1101(a)(38) definition and Puerto Rico precedent. South Korea's VWP membership carries over identically. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the US Virgin Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "United States Virgin Islands",
+      "fields": {
+        "note": "US territory, same 8 U.S.C. 1101(a)(38) definition and Puerto Rico precedent. Germany's VWP membership carries over identically. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the US Virgin Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "United States Virgin Islands",
+      "fields": {
+        "note": "US territory, same 8 U.S.C. 1101(a)(38) definition and Puerto Rico precedent. The Netherlands' VWP membership carries over identically — note this is unrelated to the Netherlands' own Caribbean constituent countries (Sint Maarten etc.), which are a separate matter entirely. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the US Virgin Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "United States Virgin Islands",
+      "fields": {
+        "note": "US territory, same 8 U.S.C. 1101(a)(38) definition and Puerto Rico precedent. Ireland's VWP membership carries over identically. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the US Virgin Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Turkey",
+      "fields": {
+        "note": "Visa-exempt for ordinary passports. Medical insurance: Turkish law lists travellers without valid medical insurance for their whole stay among those who can be refused entry, even when no visa is needed. Carry proof of cover."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Turkey",
+      "fields": {
+        "note": "UK citizens visa-free (was eVisa until 2024). Medical insurance: Turkish law lists travellers without valid medical insurance for their whole stay among those who can be refused entry, even when no visa is needed. Carry proof of cover."
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Turkey",
+      "fields": {
+        "note": "This changed — New Zealanders no longer need an e-visa for Türkiye. The foreign ministry lists New Zealand as visa-exempt for up to 90 days on ordinary and official passports. Passport must be valid at least 6 months from arrival. If you have older information saying e-visa, it is out of date. Medical insurance: Turkish law lists travellers without valid medical insurance for their whole stay among those who can be refused entry, even when no visa is needed. Carry proof of cover."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Turkey",
+      "fields": {
+        "note": "Visa-free for tourism up to 90 days, for ordinary and official passports. Study, work or other purposes need a visa in advance from the Turkish Embassy in Seoul. Medical insurance: Turkish law lists travellers without valid medical insurance for their whole stay among those who can be refused entry, even when no visa is needed. Carry proof of cover."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Turkey",
+      "fields": {
+        "note": "Visa-exempt for up to 90 days within 180 days. Leaving for a single day no longer restarts a fresh 90-day allowance. Passport must have at least one blank page. Medical insurance: Turkish law lists travellers without valid medical insurance for their whole stay among those who can be refused entry, even when no visa is needed. Carry proof of cover."
       }
     }
   ],
