@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T01:46:14Z",
+  "generated_at": "2026-12-26T02:53:11Z",
   "entries": [
     {
       "passport": "AU",
@@ -4381,6 +4381,14 @@
       "fields": {
         "note": "Visa: a short-stay visa (visa de court séjour) is needed in advance.\nGood to know: India is named in Mayotte's own order (arrêté du 4 février 2015, Annexe II). Under that entry the visa is waived for diplomatic passports, for ordinary passports carrying a multiple-entry visa valid for six months to five years issued by a French consulate, and for cruise passengers on a call of up to 24 hours with a stopover certificate from the cruise line.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
         "stay": "Up to 90 days in any 180 days"
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "New Caledonia",
+      "fields": {
+        "note": "Visa: visa-free for up to 3 months in any 6 months. Not in Schengen.\nSafety: serious civil unrest in 2024 caused deaths, a state of emergency and months of airport closure. Australians were repatriated by RAAF and ADF flights.\nGood to know: a short hop from Brisbane, so it is popular with Australians when calm.\nYellow fever: certificate needed only if you are aged 1 or over and arrive from a country with yellow fever risk.",
+        "stay": "Up to 3 months in any 6 months"
       }
     },
     {
@@ -11978,7 +11986,7 @@
     {
       "destination": "Cabo Verde",
       "fields": {
-        "blurb": "Every traveller, exempt or not, must pre-register on the EASE platform up to 5 days before travel and pay the airport security tax of about EUR 31; paying at the border instead costs more. Where a visa on arrival applies, it is not available at every entry point. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "blurb": "Every traveller, exempt or not, must pre-register on the EASE platform up to 5 days before travel and pay the airport security tax of 4,400 CVE on international flights; paying at the border instead costs more. Where a visa on arrival applies, it is not available at every entry point. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
       },
       "checked": "2026-11-14"
     },
@@ -12020,7 +12028,7 @@
     {
       "destination": "Madagascar",
       "fields": {
-        "blurb": "All nationalities are eligible, and the visa can also be issued on arrival at the e-visa counters, so in practice it is e-visa or visa on arrival. Fees are banded by length of stay. Apply through the official website of the Government of Madagascar. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+        "blurb": "The visa is issued on arrival or by a Malagasy embassy or consulate, and there is also an e-visa. Fees are banded by length of stay. When last checked, the e-visa site, evisamada.gov.mg, failed the security check: do not click past a browser warning. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
       },
       "checked": "2026-11-14"
     },
