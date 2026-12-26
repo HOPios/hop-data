@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T02:53:11Z",
+  "generated_at": "2026-12-26T03:20:15Z",
   "entries": [
     {
       "passport": "AU",
@@ -15478,7 +15478,8 @@
     {
       "destination": "Madagascar",
       "fields": {
-        "blurb": "The visa is issued on arrival or by a Malagasy embassy or consulate, and there is also an e-visa. Fees are banded by length of stay. When last checked, the e-visa site, evisamada.gov.mg, failed the security check: do not click past a browser warning. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+        "blurb": "The visa is issued on arrival or by a Malagasy embassy or consulate, and there is also an e-visa. Fees are banded by length of stay. When last checked, the e-visa site, evisamada.gov.mg, failed the security check: do not click past a browser warning. Other websites that offer to submit the application for you are not operated by the Government of Madagascar and may charge an additional fee. A yellow fever certificate is needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "official_link": null
       },
       "checked": "2026-11-14"
     },
@@ -15653,6 +15654,24 @@
       "destination": "Ecuador",
       "fields": {
         "blurb": "The 90 days are counted within one year from first entry, not per visit. Travel to the Galapagos needs separate pre-registration, and passports must have at least 6 months validity. Travel insurance is often quoted as compulsory but is not listed as an entry requirement on the official page."
+      }
+    },
+    {
+      "destination": "Saint Pierre and Miquelon",
+      "fields": {
+        "blurb": "Saint-Pierre and Miquelon is French but outside Schengen, with its own rules: a Schengen visa does not cover it, and whether you need a visa, and how long you can stay, depend on your passport. Apart from summer flights from Paris, every air and ferry route runs through Canada, so Canada's entry and transit rules apply too."
+      }
+    },
+    {
+      "destination": "Wallis and Futuna",
+      "fields": {
+        "blurb": "Wallis and Futuna is French but outside Schengen, with its own entry rules. Short stays run to 3 months. Whether you need a visa, and how the 3 months are counted, depend on your passport. Paid work may need separate permission."
+      }
+    },
+    {
+      "destination": "Yemen",
+      "fields": {
+        "blurb": "Yemen's embassy in Washington says it is not issuing tourist visas at this time, and its embassy in the Netherlands says entry visa requests are on hold, with visas only for people of Yemeni origin, international organisation staff, journalists and diplomats. The e-visa portal (yemenevisa.org) works through a Yemen-accredited travel agency, for a group of 10 or more or an agency-requested urgent visa. Check your own government's travel advice before planning a trip."
       }
     }
   ]
