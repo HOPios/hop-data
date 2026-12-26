@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T01:45:26Z",
+  "generated_at": "2026-12-26T01:46:14Z",
   "entries": [
     {
       "passport": "AU",
@@ -4038,7 +4038,7 @@
       "passport": "AU",
       "destination": "Liberia",
       "fields": {
-        "apply": "Pre-apply online before travel at https://visaonarrival.lis.gov.lr, unless there is a Liberian embassy in your country, in which case apply there; visa on arrival is available only at Roberts International Airport (ROB) in Monrovia",
+        "apply": "Pre-apply online before travel, unless there is a Liberian embassy in your country, in which case apply there; visa on arrival is available only at Roberts International Airport (ROB) in Monrovia",
         "note": "No Liberian mission operates in Australia, so apply through the Liberia Immigration Service visa-on-arrival portal before travel; the officer sets 30 or 90 days at entry. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
         "stay": "Not verified — the airport officer sets the visa's validity (30 or 90 days); no permitted stay is published"
       },
@@ -4048,7 +4048,7 @@
       "passport": "NZ",
       "destination": "Liberia",
       "fields": {
-        "apply": "Pre-apply online before travel at https://visaonarrival.lis.gov.lr/ (Liberia Immigration Service portal), unless there is a Liberian embassy in your country, in which case apply there",
+        "apply": "Pre-apply online before travel, unless there is a Liberian embassy in your country, in which case apply there",
         "note": "Visa: There is no Liberian embassy in New Zealand, so New Zealanders use the official online visa-on-arrival system. Apply and pay online before flying, and the sticker is issued at the airport. It is not a walk-up visa.\nYellow fever: A vaccination certificate is required of every arriving traveller aged 9 months and over.",
         "cost": "USD 102.5, non-refundable",
         "stay": "Not verified — the airport officer sets the visa's validity (30 or 90 days); no permitted stay is published"
@@ -4059,7 +4059,7 @@
       "passport": "CA",
       "destination": "Liberia",
       "fields": {
-        "apply": "Apply online before travel through Liberia's official visa-on-arrival system (https://visaonarrival.lis.gov.lr/, the Liberia Immigration Service portal; apply there unless there is a Liberian embassy in your country) — apply at least 7 days before travel; the visa is issued on arrival at Roberts International",
+        "apply": "Apply online before travel through Liberia's official visa-on-arrival system (apply there unless there is a Liberian embassy in your country) — apply at least 7 days before travel; the visa is issued on arrival at Roberts International",
         "note": "Visa: the online pre-approved visa on arrival is the correct route for Canadians.\nWhy: Liberia's online portal excludes applicants whose country has a Liberian embassy. Liberia's own foreign ministry publishes its mission list, and no Liberian embassy or consulate in Canada is on it.\nApply: at least 7 days before your flight and no more than 3 months ahead. The approval is then valid 3 months.\nPassport: valid 6 months.\nYellow fever: vaccination certificate required of every arriving traveller aged 9 months and over."
       }
     },
@@ -4067,7 +4067,7 @@
       "passport": "KR",
       "destination": "Liberia",
       "fields": {
-        "apply": "Online through Liberia's official visa-on-arrival system (https://visaonarrival.lis.gov.lr/, the Liberia Immigration Service portal; apply there unless there is a Liberian embassy in your country); show the approval PDF (QR code) at the airport's Visa on Arrival counter",
+        "apply": "Online through Liberia's official visa-on-arrival system (apply there unless there is a Liberian embassy in your country); show the approval PDF (QR code) at the airport's Visa on Arrival counter",
         "note": "Passport: valid at least 6 months.\nApply: 7 days to 3 months before travel. Approval is valid 3 months for a single visit, only at Roberts International Airport (ROB), Monrovia.\nAt the airport: fingerprints and face are captured.\nEmbassy: there is no Liberian embassy in South Korea.\nYellow fever: vaccination certificate required of every arriving traveller aged 9 months and over.",
         "stay": "Not verified — the airport officer sets the visa's validity (30 or 90 days); no permitted stay is published"
       },
@@ -4077,7 +4077,7 @@
       "passport": "NL",
       "destination": "Liberia",
       "fields": {
-        "apply": "Apply for a visa at the embassy of Liberia in Brussels, Belgium. The Liberia Immigration Service also runs an online pre-application portal for a visa on arrival, issued only at Roberts International Airport, at https://visaonarrival.lis.gov.lr/; its rule is to apply at the embassy instead if Liberia has one in your country.",
+        "apply": "Apply for a visa at the embassy of Liberia in Brussels, Belgium. The Liberia Immigration Service also runs an online pre-application portal for a visa on arrival, issued only at Roberts International Airport; its rule is to apply at the embassy instead if Liberia has one in your country.",
         "note": "Visa: there is no Liberian embassy in the Netherlands. Apply for a visa at the embassy of Liberia in Brussels, Belgium.\nChildren also need a valid passport and a visa for a trip to Liberia.\nPassport: valid at least 6 months.\nOn arrival: fingerprints and face captured.\nYellow fever: certificate required of every arriving traveller aged 9 months and over.",
         "visa": "vr",
         "cost": "EUR 100 (three months, single entry) or EUR 150 (six months, multiple entry, only after several entries to Liberia)"
@@ -6522,7 +6522,7 @@
       "passport": "NZ",
       "destination": "New Caledonia",
       "fields": {
-        "note": "Schengen: New Caledonia is French but outside the Schengen area, so this 90 days is separate from any Schengen allowance.\nVisa: France's own visa portal names New Zealand passport holders for New Caledonia explicitly.\nLong stay: stays over three months need a long-stay visa arranged before travel. Local approval slows it down considerably.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "note": "Schengen: New Caledonia is French but outside the Schengen area, so this allowance of 3 months in any 6 months is separate from any Schengen allowance.\nVisa: France's own visa portal names New Zealand passport holders for New Caledonia explicitly.\nLong stay: stays over three months need a long-stay visa arranged before travel. Local approval slows it down considerably.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
         "stay": "Up to 3 months in any 6 months"
       }
     },
@@ -6530,21 +6530,24 @@
       "passport": "UK",
       "destination": "New Caledonia",
       "fields": {
-        "note": "Visa: visa-free for 90 days.\nPassport: needs 3 months' validity beyond departure and 2 blank pages.\nUnrest: serious civil unrest in 2024 caused deaths, a state of emergency and the closure of Nouméa's airport for months. Tensions over independence remain.\nGood to know: not in Schengen.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "note": "Visa: visa-free for up to 3 months in any 6 months.\nPassport: needs 3 months' validity beyond departure and 2 blank pages.\nUnrest: serious civil unrest in 2024 caused deaths, a state of emergency and the closure of Nouméa's airport for months. Tensions over independence remain.\nGood to know: not in Schengen.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "stay": "Up to 3 months in any 6 months"
       }
     },
     {
       "passport": "US",
       "destination": "New Caledonia",
       "fields": {
-        "note": "Good to know: serious civil unrest in 2024 caused deaths, a state of emergency and months of airport closure. Tensions over independence remain.\nVisa: visa-free 90 days.\nSchengen: not in Schengen.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "note": "Good to know: serious civil unrest in 2024 caused deaths, a state of emergency and months of airport closure. Tensions over independence remain.\nVisa: visa-free for up to 3 months in any 6 months.\nSchengen: not in Schengen.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "stay": "Up to 3 months in any 6 months"
       }
     },
     {
       "passport": "KR",
       "destination": "New Caledonia",
       "fields": {
-        "note": "Visa: visa-free up to 90 days in any 180-day period under France's rules for its Pacific territories. This is separate from Schengen.\nBring: funds, accommodation, a return or onward ticket and the purpose of the visit.\nPassport: valid 3 months beyond departure with 2 blank pages.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "note": "Visa: visa-free for up to 3 months in any 6 months under France's rules for its Pacific territories. This is separate from Schengen.\nBring: funds, accommodation, a return or onward ticket and the purpose of the visit.\nPassport: valid 3 months beyond departure with 2 blank pages.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "stay": "Up to 3 months in any 6 months"
       }
     },
     {
@@ -6558,7 +6561,8 @@
       "passport": "IN",
       "destination": "New Caledonia",
       "fields": {
-        "note": "Visa: a short-stay (court séjour) visa is required from a French consulate before travel, not on arrival. The exception is a passport that holds a French multiple-entry visa valid 6 months to 5 years.\nPassport: valid 3+ months past departure, 2 blank pages, issued within 10 years.\nShow: accommodation, funds, onward ticket and purpose.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "note": "Visa: a short-stay (court séjour) visa is required from a French consulate before travel, not on arrival. The exception is a passport that holds a French multiple-entry visa valid 6 months to 5 years.\nPassport: valid 3+ months past departure, 2 blank pages, issued within 10 years.\nShow: accommodation, funds, onward ticket and purpose.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "stay": "Up to 3 months in any 6 months"
       }
     },
     {
@@ -7590,7 +7594,8 @@
       "passport": "CA",
       "destination": "Saint Martin",
       "fields": {
-        "note": "Good to know: This entry is the French side only. It is French but not in Schengen, and falls under the arrêté du 18 avril 2012 with Saint-Barthélemy.\nGood to know: The Dutch side, Sint Maarten, is a separate country with its own rules. Do not read one entry across to the other.\nGood to know: The land border is unmarked, but no official source could be found describing how it is controlled. Plan on satisfying each side's rules independently.\nYellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Good to know: This entry is the French side only. It is French but not in Schengen, and falls under the arrêté du 18 avril 2012 with Saint-Barthélemy.\nGood to know: The Dutch side, Sint Maarten, is a separate country with its own rules. Do not read one entry across to the other.\nGood to know: The land border is unmarked, but no official source could be found describing how it is controlled. Plan on satisfying each side's rules independently.\nYellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "stay": "Up to 90 days in any 180 days"
       },
       "checked": "2026-12-17"
     },
@@ -8690,7 +8695,8 @@
       "passport": "NZ",
       "destination": "Saint Martin",
       "fields": {
-        "note": "Area: the French northern half of the island is an overseas collectivity outside the Schengen area.\nVisa: New Zealand appears in the French government's exemption table for Saint-Barthélemy and Saint-Martin, with no conditions.\nSint Maarten: the Dutch southern half of the same island is a separate jurisdiction with its own rules. Nothing here applies to it.\nYellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Area: the French northern half of the island is an overseas collectivity outside the Schengen area.\nVisa: New Zealand appears in the French government's exemption table for Saint-Barthélemy and Saint-Martin, with no conditions.\nSint Maarten: the Dutch southern half of the same island is a separate jurisdiction with its own rules. Nothing here applies to it.\nYellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "stay": "Up to 90 days in any 180 days"
       },
       "checked": "2026-12-17"
     },
@@ -9099,7 +9105,8 @@
       "passport": "UK",
       "destination": "Wallis and Futuna",
       "fields": {
-        "note": "Visa: visa-free.\nGetting there: the only air access is a limited service from Nouméa (New Caledonia) and occasionally Fiji, so your itinerary depends on those territories' rules too.\nGood to know: genuinely remote, one of the least-visited places on earth. Not in Schengen. Very limited medical facilities, so evacuation insurance is strongly advised.\nYellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Visa: visa-free.\nGetting there: the only air access is a limited service from Nouméa (New Caledonia) and occasionally Fiji, so your itinerary depends on those territories' rules too.\nGood to know: genuinely remote, one of the least-visited places on earth. Not in Schengen. Very limited medical facilities, so evacuation insurance is strongly advised.\nYellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "stay": "Up to 3 months in any 6 months"
       },
       "checked": "2026-12-17"
     },
@@ -11689,8 +11696,8 @@
       "passport": "KR",
       "destination": "Saint Barthélemy",
       "fields": {
-        "stay": "Up to 3 months in any 6 months",
-        "note": "Visa-exempt, as on the Schengen list, which France applies to its overseas territories. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "stay": "Up to 90 days in any 180 days",
+        "note": "Visa-exempt: South Korea is named on the territory's own exemption list (arrêté du 18 avril 2012, Annexe II). Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
@@ -11707,7 +11714,7 @@
       "passport": "AU",
       "destination": "Saint Martin",
       "fields": {
-        "stay": "Up to 3 months in any 6 months",
+        "stay": "Up to 90 days in any 180 days",
         "note": "Visa-free. The French northern half of the island shared with Dutch Sint Maarten — open land border, but separate immigration systems. The airport (SXM) is on the Dutch side, so you clear Sint Maarten immigration first and need its free ED card. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
@@ -11716,8 +11723,8 @@
       "passport": "KR",
       "destination": "Saint Martin",
       "fields": {
-        "stay": "Up to 3 months in any 6 months",
-        "note": "South Korea is visa-free under France's arrêté du 18 avril 2012 (Annexe II), except for paid work during a stay of more than 90 days. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "stay": "Up to 90 days in any 180 days",
+        "note": "South Korea is visa-free under France's arrêté du 18 avril 2012 (Annexe II). The visa exemption does not cover paid work that needs a French work permit, unless you can show the permit at the border. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
@@ -11725,7 +11732,7 @@
       "passport": "US",
       "destination": "Saint Martin",
       "fields": {
-        "stay": "Up to 3 months in any 6 months",
+        "stay": "Up to 90 days in any 180 days",
         "note": "Visa-free. The French northern half of the island shared with Dutch Sint Maarten — open land border, but separate immigration systems. The airport (SXM) is on the Dutch side, so you clear Sint Maarten immigration first and need its free ED card. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
@@ -11758,7 +11765,7 @@
       "passport": "UK",
       "destination": "Saint Martin",
       "fields": {
-        "stay": "Up to 3 months in any 6 months",
+        "stay": "Up to 90 days in any 180 days",
         "note": "Visa-free. The French northern half of an island shared with Dutch Sint Maarten — the land border is open with no controls, but the two sides have completely separate immigration systems. The airport (SXM) is on the Dutch side, so you clear Sint Maarten immigration first and need its ED card. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
@@ -11794,7 +11801,7 @@
       "passport": "US",
       "destination": "French Polynesia",
       "fields": {
-        "stay": "90 days in any 6 months",
+        "stay": "Up to 3 months in any 6 months",
         "note": "Visa-free. NOT in Schengen and not in the EU — its own visa rules. Tahiti (PPT) is the gateway to Bora Bora and the Marquesas, with direct flights from Los Angeles. Currency is the CFP franc (XPF), pegged to the euro. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
@@ -13211,7 +13218,8 @@
       "passport": "AU",
       "destination": "French Polynesia",
       "fields": {
-        "note": "Visa-free. NOT in Schengen and not in the EU — its own visa rules. Tahiti (PPT) is the gateway to Bora Bora and the Marquesas; direct flights from Auckland make this an easy Pacific run. Currency is the CFP franc (XPF), pegged to the euro. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Visa-free. NOT in Schengen and not in the EU — its own visa rules. Tahiti (PPT) is the gateway to Bora Bora and the Marquesas; direct flights from Auckland make this an easy Pacific run. Currency is the CFP franc (XPF), pegged to the euro. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "stay": "Up to 3 months in any 6 months"
       },
       "checked": "2026-12-17"
     },
@@ -13251,7 +13259,8 @@
       "passport": "UK",
       "destination": "French Polynesia",
       "fields": {
-        "note": "Visa-free. French overseas collectivity — NOT in Schengen and not in the EU, with its own visa rules. Tahiti (PPT) is the gateway to Bora Bora and the Marquesas. Currency is the CFP franc (XPF), pegged to the euro. Long-haul flights usually route via Auckland, LA or Paris. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Visa-free. French overseas collectivity — NOT in Schengen and not in the EU, with its own visa rules. Tahiti (PPT) is the gateway to Bora Bora and the Marquesas. Currency is the CFP franc (XPF), pegged to the euro. Long-haul flights usually route via Auckland, LA or Paris. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "stay": "Up to 3 months in any 6 months"
       },
       "checked": "2026-12-17"
     },
@@ -14613,7 +14622,8 @@
       "passport": "IN",
       "destination": "Wallis and Futuna",
       "fields": {
-        "note": "A court séjour visa from a French consulate is needed before travel, unless the passport already holds a French multiple-entry visa valid 6 months to 5 years. Bring an attestation d'accueil or hotel booking, proof of funds and a return or onward ticket. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "A court séjour visa from a French consulate is needed before travel, unless the passport already holds a French multiple-entry visa valid 6 months to 5 years. Bring an attestation d'accueil or hotel booking, proof of funds and a return or onward ticket. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "stay": "Up to 3 months in any 6 months"
       },
       "checked": "2026-12-17"
     },
