@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T01:39:17Z",
+  "generated_at": "2026-12-26T01:41:42Z",
   "entries": [
     {
       "passport": "AU",
@@ -873,7 +873,7 @@
       "destination": "Curaçao",
       "fields": {
         "stay": "90 days a year",
-        "note": "Good to know: Curaçao is part of the Kingdom of the Netherlands but has its own entry rules and is not in Schengen.\nBefore you fly: Every arriving traveller must complete the free online Digital Immigration Card within 7 days before departure on the official website.\nScam warning: Other websites that offer to fill it in for you are not operated by the Government of Curaçao and may charge a fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+        "note": "Good to know: Curaçao is part of the Kingdom of the Netherlands but has its own entry rules and is not in Schengen.\nBefore you fly: Every arriving traveller must complete the free online Digital Immigration Card within 7 days before departure on the official website.\nScam warning: Other websites that offer to fill it in for you are not operated by the Government of Curaçao and may charge a fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.\nInsurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -2057,7 +2057,7 @@
       "destination": "Curaçao",
       "fields": {
         "stay": "90 days in any 180-day period",
-        "note": "Visa-free, but Korean visitors get the 30-day tier, not 90 days. The free DI card (Digital Immigration Card) must be completed within 7 days before departure. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+        "note": "Visa-free, but Korean visitors get the 30-day tier, not 90 days. The free DI card (Digital Immigration Card) must be completed within 7 days before departure. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk. Insurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -2171,7 +2171,7 @@
       "passport": "CA",
       "destination": "Curaçao",
       "fields": {
-        "note": "Visa: visa-free, but the free Digital Immigration Card is mandatory. Complete it within the 7 days before departure. It is checked at airline check-in and again on arrival.\nStay: Canadians can stay 90 days in any 180. To stay longer you must apply to Curaçao's Immigration Service for a short-stay residence permit, not a tourist extension.\nFunds: proof of funds of about USD 1,000 per week may be requested.\nPassport: must be valid for the duration of your stay in Curaçao.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+        "note": "Visa: visa-free, but the free Digital Immigration Card is mandatory. Complete it within the 7 days before departure. It is checked at airline check-in and again on arrival.\nStay: Canadians can stay 90 days in any 180. To stay longer you must apply to Curaçao's Immigration Service for a short-stay residence permit, not a tourist extension.\nFunds: proof of funds of about USD 1,000 per week may be requested.\nPassport: must be valid for the duration of your stay in Curaçao.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.\nInsurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -5068,7 +5068,7 @@
       "passport": "CA",
       "destination": "Sint Maarten",
       "fields": {
-        "note": "Visa: Visa-free under the Kingdom of the Netherlands' Caribbean visa regime. Canada is on the exemption list with no island-specific restriction, unlike some nationalities that are flagged as still needing a visa for Sint Maarten.\nStay: Sint Maarten defines a tourist as someone staying no longer than three months. No residence permit or admission application is needed. Treat 90 days as the ceiling: Sint Maarten says the maximum depends on country of origin but publishes no table.\nGood to know: Employment is prohibited on a tourist stay.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+        "note": "Visa: Visa-free under the Kingdom of the Netherlands' Caribbean visa regime. Canada is on the exemption list with no island-specific restriction, unlike some nationalities that are flagged as still needing a visa for Sint Maarten.\nStay: Sint Maarten defines a tourist as someone staying no longer than three months. No residence permit or admission application is needed. Treat 90 days as the ceiling: Sint Maarten says the maximum depends on country of origin but publishes no table.\nGood to know: Employment is prohibited on a tourist stay.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.\nInsurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -5867,7 +5867,7 @@
       "passport": "UK",
       "destination": "Bonaire",
       "fields": {
-        "note": "Visa: visa-exempt.\nFee: $75 Bonaire Visitor Entry Tax (age 13+; $10 for 12 and under), payable online up to 7 days before arrival, or by card at the airport. It is not a visa fee.\nNature Fee: anyone diving, snorkelling, swimming, windsurfing or kitesurfing also pays a STINAPA Nature Fee of about $40 a year.\nPassport: must be valid at least 6 months after arrival.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Visa: visa-exempt.\nFee: $75 Bonaire Visitor Entry Tax (age 13+; $10 for 12 and under), payable online up to 7 days before arrival, or by card at the airport. It is not a visa fee.\nNature Fee: anyone diving, snorkelling, swimming, windsurfing or kitesurfing also pays a STINAPA Nature Fee of about $40 a year.\nPassport: must be valid at least 6 months after arrival.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nInsurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -5875,7 +5875,7 @@
       "passport": "UK",
       "destination": "Curaçao",
       "fields": {
-        "note": "Visa: visa-free, but the Digital Immigration (DI) card is mandatory. It is free and must be completed within 7 days before departure.\nStay: the 90-day allowance is specific to Curaçao (immigrationcur.org). It is not pooled with Aruba, Sint Maarten or the Caribbean Netherlands for visa-exempt visitors.\nGood to know: outside the hurricane belt.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+        "note": "Visa: visa-free, but the Digital Immigration (DI) card is mandatory. It is free and must be completed within 7 days before departure.\nStay: the 90-day allowance is specific to Curaçao (immigrationcur.org). It is not pooled with Aruba, Sint Maarten or the Caribbean Netherlands for visa-exempt visitors.\nGood to know: outside the hurricane belt.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.\nInsurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -5958,7 +5958,7 @@
       "passport": "UK",
       "destination": "Sint Maarten",
       "fields": {
-        "note": "Visa: visa-free. An ED card is required by law, including for passengers merely transiting to Anguilla, Saba, St Barths or St Kitts. The official form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory.\nFee: the official ED card is free. Other websites that offer to fill it in for you are not operated by the Government of Sint Maarten and may charge a fee.\nGood to know: the airport (SXM) also serves French Saint-Martin.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+        "note": "Visa: visa-free. An ED card is required by law, including for passengers merely transiting to Anguilla, Saba, St Barths or St Kitts. The official form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory.\nFee: the official ED card is free. Other websites that offer to fill it in for you are not operated by the Government of Sint Maarten and may charge a fee.\nGood to know: the airport (SXM) also serves French Saint-Martin.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.\nInsurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -6009,7 +6009,7 @@
       "passport": "US",
       "destination": "Bonaire",
       "fields": {
-        "note": "Visa: visa-exempt.\nBonaire Visitor Entry Tax: $75 (age 13+; $10 for 12 and under), payable online up to 7 days before arrival, or by card at the airport. It is not a visa fee.\nNature Fee: anyone diving, snorkelling, swimming, windsurfing or kitesurfing also pays a ~$40/yr STINAPA Nature Fee.\nStay: US citizens get the longer 180 days per 365 days, confirmed on Rijksdienst Caribisch Nederland's own tourist-stay page (rijksdienstcn.com). Other nationalities get 90 days per 180.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Visa: visa-exempt.\nBonaire Visitor Entry Tax: $75 (age 13+; $10 for 12 and under), payable online up to 7 days before arrival, or by card at the airport. It is not a visa fee.\nNature Fee: anyone diving, snorkelling, swimming, windsurfing or kitesurfing also pays a ~$40/yr STINAPA Nature Fee.\nStay: US citizens get the longer 180 days per 365 days, confirmed on Rijksdienst Caribisch Nederland's own tourist-stay page (rijksdienstcn.com). Other nationalities get 90 days per 180.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nInsurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -6073,7 +6073,7 @@
       "passport": "US",
       "destination": "Sint Maarten",
       "fields": {
-        "note": "Visa: visa-free with a generous 180-day allowance, helped by the 1956 Friendship Treaty giving US citizens broadly Dutch-national treatment.\nArrival card: an ED card is required by law, including for transit passengers. The official form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory.\nScam warning: the official ED card is free. Other websites that offer to fill it in for you are not operated by the Government of Sint Maarten and may charge a fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+        "note": "Visa: visa-free with a generous 180-day allowance, helped by the 1956 Friendship Treaty giving US citizens broadly Dutch-national treatment.\nArrival card: an ED card is required by law, including for transit passengers. The official form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory.\nScam warning: the official ED card is free. Other websites that offer to fill it in for you are not operated by the Government of Sint Maarten and may charge a fee.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.\nInsurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -6105,7 +6105,7 @@
       "passport": "AU",
       "destination": "Bonaire",
       "fields": {
-        "note": "Visa: visa-exempt.\nBonaire Visitor Entry Tax: $75 (age 13+; $10 for 12 and under), payable online up to 7 days before arrival, or by card at the airport. It is not a visa fee.\nNature Fee: anyone diving, snorkelling, swimming, windsurfing or kitesurfing also pays about $40 a year to STINAPA.\nAdvisory: Smartraveller carries no dedicated Bonaire advisory page.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Visa: visa-exempt.\nBonaire Visitor Entry Tax: $75 (age 13+; $10 for 12 and under), payable online up to 7 days before arrival, or by card at the airport. It is not a visa fee.\nNature Fee: anyone diving, snorkelling, swimming, windsurfing or kitesurfing also pays about $40 a year to STINAPA.\nAdvisory: Smartraveller carries no dedicated Bonaire advisory page.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.\nInsurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -6161,7 +6161,7 @@
       "passport": "AU",
       "destination": "Sint Maarten",
       "fields": {
-        "note": "Visa: visa-free.\nED card: required by law, including for passengers transiting to Anguilla, Saba, St Barths or St Kitts. The official form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory.\nScam warning: the official ED card is free. Other websites that offer to fill it in for you are not operated by the Government of Sint Maarten and may charge a fee.\nGood to know: the airport (SXM) also serves French Saint-Martin.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+        "note": "Visa: visa-free.\nED card: required by law, including for passengers transiting to Anguilla, Saba, St Barths or St Kitts. The official form at entry.sx fulfils it; completing it before travel is strongly encouraged but not yet mandatory.\nScam warning: the official ED card is free. Other websites that offer to fill it in for you are not operated by the Government of Sint Maarten and may charge a fee.\nGood to know: the airport (SXM) also serves French Saint-Martin.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.\nInsurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -8208,7 +8208,7 @@
       "passport": "KR",
       "destination": "Sint Maarten",
       "fields": {
-        "note": "Visa-free for up to 90 days per 180-day period. An ED card is required by law, and the official form at entry.sx is free and fulfils it; completing it before travel is strongly encouraged but not yet mandatory. It is not a visa. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk.",
+        "note": "Visa-free for up to 90 days per 180-day period. An ED card is required by law, and the official form at entry.sx is free and fulfils it; completing it before travel is strongly encouraged but not yet mandatory. It is not a visa. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk. Insurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation.",
         "apply": "Online at entry.sx — the ED card is required by law (completing it before travel is strongly encouraged but not yet mandatory); not a visa"
       },
       "checked": "2026-12-17"
@@ -8218,7 +8218,7 @@
       "destination": "Sint Maarten",
       "fields": {
         "apply": "Online at entry.sx — the ED card is required by law (completing it before travel is strongly encouraged but not yet mandatory); not a visa",
-        "note": "Sint Maarten is outside EU free movement. Germany is visa-exempt under the Kingdom's Caribbean short-stay rules, 90 days per 180 days, like the UK and Australia. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+        "note": "Sint Maarten is outside EU free movement. Germany is visa-exempt under the Kingdom's Caribbean short-stay rules, 90 days per 180 days, like the UK and Australia. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk. Insurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -8227,7 +8227,7 @@
       "destination": "Sint Maarten",
       "fields": {
         "apply": "Online at entry.sx — the ED card is required by law (completing it before travel is strongly encouraged but not yet mandatory); not a visa",
-        "note": "Outside EU free movement: Irish citizens need no visa under the Dutch Caribbean short-stay rules, for 90 days per 180, as for the UK and Australia. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+        "note": "Outside EU free movement: Irish citizens need no visa under the Dutch Caribbean short-stay rules, for 90 days per 180, as for the UK and Australia. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk. Insurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -8252,7 +8252,7 @@
       "passport": "KR",
       "destination": "Bonaire",
       "fields": {
-        "note": "Visa-exempt. Bring proof of return or onward travel and a passport valid for the whole visit; border officers may shorten your stay. A USD 75 Tourist Entry Tax applies per person, per visit (USD 10 for children aged 12 and under). Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Visa-exempt. Bring proof of return or onward travel and a passport valid for the whole visit; border officers may shorten your stay. A USD 75 Tourist Entry Tax applies per person, per visit (USD 10 for children aged 12 and under). Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. Insurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -8260,7 +8260,7 @@
       "passport": "DE",
       "destination": "Bonaire",
       "fields": {
-        "note": "Visa-exempt. Bring proof of return or onward travel and a passport valid for the whole visit; border officers may shorten your stay. A USD 75 Tourist Entry Tax applies per person, per visit (USD 10 for children aged 12 and under). Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Visa-exempt. Bring proof of return or onward travel and a passport valid for the whole visit; border officers may shorten your stay. A USD 75 Tourist Entry Tax applies per person, per visit (USD 10 for children aged 12 and under). Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. Insurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -8276,7 +8276,7 @@
       "passport": "IE",
       "destination": "Bonaire",
       "fields": {
-        "note": "Visa-exempt. Bring proof of return or onward travel and a passport valid for the whole visit; border officers may shorten your stay. A USD 75 Tourist Entry Tax applies per person, per visit (USD 10 for children aged 12 and under). Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Visa-exempt. Bring proof of return or onward travel and a passport valid for the whole visit; border officers may shorten your stay. A USD 75 Tourist Entry Tax applies per person, per visit (USD 10 for children aged 12 and under). Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. Insurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -9479,7 +9479,7 @@
       "passport": "CA",
       "destination": "Bonaire",
       "fields": {
-        "note": "Visa-exempt. A $75 Bonaire Visitor Entry Tax (age 13+; $10 for 12 and under) is payable online up to 7 days before arrival, or by card at the airport — not a visa fee. Anyone diving, snorkelling, swimming, windsurfing or kitesurfing also pays a ~$40/yr STINAPA Nature Fee. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Visa-exempt. A $75 Bonaire Visitor Entry Tax (age 13+; $10 for 12 and under) is payable online up to 7 days before arrival, or by card at the airport — not a visa fee. Anyone diving, snorkelling, swimming, windsurfing or kitesurfing also pays a ~$40/yr STINAPA Nature Fee. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. Insurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -9495,7 +9495,7 @@
       "passport": "NZ",
       "destination": "Bonaire",
       "fields": {
-        "note": "Visa-exempt. A $75 Bonaire Visitor Entry Tax (age 13+; $10 for 12 and under) is payable online up to 7 days before arrival, or by card at the airport — not a visa fee. Anyone diving, snorkelling, swimming, windsurfing or kitesurfing also pays a ~$40/yr STINAPA Nature Fee. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Visa-exempt. A $75 Bonaire Visitor Entry Tax (age 13+; $10 for 12 and under) is payable online up to 7 days before arrival, or by card at the airport — not a visa fee. Anyone diving, snorkelling, swimming, windsurfing or kitesurfing also pays a ~$40/yr STINAPA Nature Fee. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. Insurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -9751,7 +9751,7 @@
       "passport": "AU",
       "destination": "Curaçao",
       "fields": {
-        "note": "Visa-free, but the free Digital Immigration (DI) card is mandatory within 7 days before departure. The 90-day allowance is specific to Curaçao (immigrationcur.org) — it is not pooled with Aruba, Sint Maarten or the Caribbean Netherlands for visa-exempt visitors. Outside the hurricane belt. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+        "note": "Visa-free, but the free Digital Immigration (DI) card is mandatory within 7 days before departure. The 90-day allowance is specific to Curaçao (immigrationcur.org) — it is not pooled with Aruba, Sint Maarten or the Caribbean Netherlands for visa-exempt visitors. Outside the hurricane belt. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk. Insurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -9759,7 +9759,7 @@
       "passport": "DE",
       "destination": "Curaçao",
       "fields": {
-        "note": "Visa-free for 90 days under Curaçao's own tier. The 180-day allowance for other Schengen nationals applies only in Aruba, not here. The free DI card is mandatory within 7 days before departure. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+        "note": "Visa-free for 90 days under Curaçao's own tier. The 180-day allowance for other Schengen nationals applies only in Aruba, not here. The free DI card is mandatory within 7 days before departure. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk. Insurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -9767,7 +9767,7 @@
       "passport": "IE",
       "destination": "Curaçao",
       "fields": {
-        "note": "Visa-free for 90 days. The free DI card is mandatory, completed within 7 days before departure. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+        "note": "Visa-free for 90 days. The free DI card is mandatory, completed within 7 days before departure. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk. Insurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -9791,7 +9791,7 @@
       "passport": "US",
       "destination": "Curaçao",
       "fields": {
-        "note": "Visa-free, and under the 1956 Friendship Treaty US citizens get broadly the same treatment as Dutch nationals here. The free Digital Immigration (DI) card is still mandatory within 7 days before departure. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+        "note": "Visa-free, and under the 1956 Friendship Treaty US citizens get broadly the same treatment as Dutch nationals here. The free Digital Immigration (DI) card is still mandatory within 7 days before departure. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk. Insurance: you must have medical or travel insurance covering at least USD 15,000 in medical expenses, including hospital care, emergency treatment and repatriation."
       },
       "checked": "2026-12-17"
     },
@@ -11895,6 +11895,20 @@
       "destination": "Turkey",
       "fields": {
         "note": "Visa-exempt for up to 90 days within 180 days. Leaving for a single day no longer restarts a fresh 90-day allowance. Passport must have at least one blank page. Medical insurance: Turkish law lists travellers without valid medical insurance for their whole stay among those who can be refused entry, even when no visa is needed. Carry proof of cover."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Turkey",
+      "fields": {
+        "note": "Visa-free for up to 90 days in any 180. Passport valid 150 days from arrival, with at least 1 blank page. For longer stays, contact the Turkish Embassy in the Netherlands. Medical insurance: Turkish law lists travellers without valid medical insurance for their whole stay among those who can be refused entry, even when no visa is needed. Carry proof of cover."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Turkey",
+      "fields": {
+        "note": "Visa-free for tourism or business for up to 90 days in any 180-day period. Passport must have at least 150 days' validity; passport cards are not accepted. Medical insurance: Turkish law lists travellers without valid medical insurance for their whole stay among those who can be refused entry, even when no visa is needed. Carry proof of cover."
       }
     }
   ],
