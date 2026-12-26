@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T14:17:27Z",
+  "generated_at": "2026-12-26T01:32:59Z",
   "entries": [
     {
       "passport": "AU",
@@ -60,6 +60,15 @@
       "destination": "Antarctica",
       "fields": {
         "note": "Entry is arranged entirely through your tour operator, who holds the necessary permits under the Antarctic Treaty System; there is no independent visa process. Should you need to apply for a permit yourself, you must submit your request to the Antarctic Environmental Program at Environment Canada. Season runs October–April only."
+      }
+    },
+    {
+      "passport": "CA",
+      "destination": "Cabo Verde",
+      "fields": {
+        "visa": "eta",
+        "note": "Visa: no tourist visa for Canadians for stays of up to 30 days.\nVisa list: from 1 January 2026 nationals of 91 listed countries must hold a visa before arrival. Canada is not on that list, and Canadian residence permits are separately named as exempting their holders.\nPre-registration: compulsory on the EASE platform for every foreign traveller, ideally at least 5 days before travel. The airport security tax is paid through it.\nETA: Canada's travel advice calls this pre-registration an ETA. Complete the online form and pay the airport security fee at least 5 days before you arrive.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "cost": "Visa: Not required. Airport security tax (TSA): 4,400 CVE on international flights, paid through EASE"
       }
     },
     {
@@ -2041,7 +2050,7 @@
       "fields": {
         "visa": "vf",
         "apply": "Not required",
-        "note": "Visa: German citizens need none for stays of up to 90 days within 180 days. For longer stays, contact a Solomon Islands mission in advance.\nArriving: the only international airport is in Honiara. Arriving by sea is allowed only at official ports of entry. Landing elsewhere brings heavy fines, detention and deportation at your own cost.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
+        "note": "Visa: German citizens need none for stays of up to 90 days within 180 days. For longer stays, contact a Solomon Islands mission in advance.\nBefore you fly: Solomon Islands Immigration also asks EU passport holders to apply online (no fee) and to show the grant letter on arrival, although the same page says the EU agreement allows visa-free travel. Apply before you travel to be safe.\nArriving: the only international airport is in Honiara. Arriving by sea is allowed only at official ports of entry. Landing elsewhere brings heavy fines, detention and deportation at your own cost.\nYellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
@@ -2486,7 +2495,7 @@
       "passport": "UK",
       "destination": "Libya",
       "fields": {
-        "note": "Visa: in advance only. There is no visa on arrival.\nE-visa: an official e-visa portal now exists but is new and unstable.\nEmbassy: Libyan missions issue visas only to residents of the country where the application is made (London handles UK residents).\nPassport: valid at least 6 months.\nProcessing: about 20 working days.",
+        "note": "Visa: in advance only. There is no visa on arrival.\nE-visa: an official e-visa portal now exists but is new and unstable.\nEmbassy: Libyan missions issue visas only to residents of the country where the application is made (London handles UK residents).\nPassport: valid at least 6 months.\nProcessing: about 20 working days.\nIsrael: Libya's Civil Aviation Authority says holders of Israeli passports, or passports containing any Israeli visa, are refused.",
         "ext_cost": "Not applicable",
         "extension": "Not practically available",
         "cost": "£200 (single-entry visitor visa, Libyan Embassy London; paid by bank transfer)",
@@ -3098,8 +3107,9 @@
       "passport": "IN",
       "destination": "Cabo Verde",
       "fields": {
-        "note": "Visa: 30-day tourist visa is granted at the time of entry into Cabo Verde, but EASE online pre-registration is mandatory.\nFee: the CVE 3,400 TSA fee applies on international flights.\nBefore you fly: some airline systems (Timatic) still ask Indian passports for a visa, so carry your EASE registration and check with your airline.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
-        "visa": "voa"
+        "note": "Visa: 30-day tourist visa is granted at the time of entry into Cabo Verde, but EASE online pre-registration is mandatory.\nFee: the CVE 4,400 TSA fee applies on international flights.\nBefore you fly: some airline systems (Timatic) still ask Indian passports for a visa, so carry your EASE registration and check with your airline.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "visa": "voa",
+        "cost": "CVE 4,400 airport security fee; no visa fee"
       }
     },
     {
@@ -4029,7 +4039,7 @@
       "passport": "AU",
       "destination": "Cabo Verde",
       "fields": {
-        "note": "Not all entry points. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "note": "Not all entry points. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk. Airport security tax (TSA): 4,400 CVE on international flights, under a decree-law published on 3 November 2026 that took effect the day after publication.",
         "stay": "Up to 90 days, extendable by at most an equal period"
       },
       "checked": "2026-12-05"
@@ -4046,12 +4056,53 @@
       }
     },
     {
+      "passport": "UK",
+      "destination": "Cabo Verde",
+      "fields": {
+        "note": "Visa-free since 1 Jan 2019. Must pay EASE Airport Security Tax (4,400 CVE) online before travel at ease.gov.cv — mandatory for all visitors. Popular Atlantic beach destination. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "cost": "EASE airport security tax: 4,400 CVE"
+      }
+    },
+    {
+      "passport": "US",
+      "destination": "Cabo Verde",
+      "fields": {
+        "note": "Visa-free for EU. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "cost": "Visa: Not required. Airport security tax (TSA): 4,400 CVE on international flights, paid through EASE"
+      }
+    },
+    {
       "passport": "KR",
       "destination": "Cabo Verde",
       "fields": {
-        "note": "Visa-exempt for South Korean passports, but online EASE pre-registration is required before travel; no visa document is issued. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nPassport: at least 3 months validity remaining, counted from your planned departure date."
+        "note": "Visa-exempt for South Korean passports, but online EASE pre-registration is required before travel; no visa document is issued. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nPassport: at least 3 months validity remaining, counted from your planned departure date.",
+        "cost": "CVE 4,400 airport security fee; no visa fee"
       },
       "checked": "2026-12-04"
+    },
+    {
+      "passport": "DE",
+      "destination": "Cabo Verde",
+      "fields": {
+        "note": "Visa: not needed for tourist stays up to 30 days, but online pre-registration (EASE) is required before travel.\nLonger stay: stays over 30 and up to 90 days need a visa from Cabo Verde's embassy in Berlin.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "cost": "CVE 4,400 airport security fee; no visa fee"
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Cabo Verde",
+      "fields": {
+        "note": "Dutch passport must remain valid 3+ months on arrival. Consulate-General of Cabo Verde in Rotterdam recommended for detailed visa questions. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "cost": "CVE 4,400 airport security fee; no visa fee"
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Cabo Verde",
+      "fields": {
+        "note": "Not verified — ireland.ie's Cabo Verde entry-requirements page did not render, so this note could not be independently confirmed against Ireland's own DFA. A yellow fever certificate is needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "cost": "CVE 4,400 airport security fee; no visa fee"
+      }
     },
     {
       "passport": "AU",
@@ -4666,7 +4717,7 @@
       "passport": "CA",
       "destination": "Libya",
       "fields": {
-        "note": "Visa: must be obtained in advance. There is no visa on arrival.\nOnline: Libya's E-Visa site says Canadian passport holders are eligible and can apply for a visa online now. The sponsor, a tourism company, must be registered with the Passports, Nationality and Foreigners Affairs Authority and hold a delegate card, and a copy of its letter identifying the tourist group and the destination of the visit is uploaded to the system.\nFunds: for the e-visa, at least one thousand US dollars or its equivalent in a convertible currency.\nIn person: Canada's travel advice says visas are only issued to residents of the country where the application is made, so apply in person at a Libyan embassy or consulate. Mail-in applications are not accepted.\nPassport: valid at least 6 months.\nProcessing: normally about 20 working days for an embassy application.\nConsular help: there is no Government of Canada office in Libya. Consular support runs from the Embassy of Canada in Tunis.",
+        "note": "Visa: must be obtained in advance. There is no visa on arrival.\nOnline: Libya's E-Visa site says Canadian passport holders are eligible and can apply for a visa online now. The sponsor, a tourism company, must be registered with the Passports, Nationality and Foreigners Affairs Authority and hold a delegate card, and a copy of its letter identifying the tourist group and the destination of the visit is uploaded to the system.\nFunds: for the e-visa, at least one thousand US dollars or its equivalent in a convertible currency.\nIn person: Canada's travel advice says visas are only issued to residents of the country where the application is made, so apply in person at a Libyan embassy or consulate. Mail-in applications are not accepted.\nPassport: valid at least 6 months.\nProcessing: normally about 20 working days for an embassy application.\nConsular help: there is no Government of Canada office in Libya. Consular support runs from the Embassy of Canada in Tunis.\nIsrael: Libya's Civil Aviation Authority says holders of Israeli passports, or passports containing any Israeli visa, are refused.",
         "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)",
         "visa": "ev",
         "cost": "CAD 102.50 one month single entry; CAD 205.00 three months; CAD 410.00 six months (embassy)",
@@ -5298,7 +5349,7 @@
       "passport": "NZ",
       "destination": "Libya",
       "fields": {
-        "note": "Visa: Libya's official e-visa portal offers an online application for tourist visas with a registered Libyan tourism company as sponsor, but it is new and unstable.\nSources: Be careful what you read elsewhere. Every Libyan embassy on Libya's own official mission register still publishes nothing about visas. The site most often cited for Libyan visa fees is not on that register at all and contradicts itself, so it is not used here.\nIn practice: Entry runs through an in-country sponsor or tour operator, tourist visas are not reliably issued, and you should not book on the assumption of getting one.",
+        "note": "Visa: Libya's official e-visa portal offers an online application for tourist visas with a registered Libyan tourism company as sponsor, but it is new and unstable.\nSources: Be careful what you read elsewhere. Every Libyan embassy on Libya's own official mission register still publishes nothing about visas. The site most often cited for Libyan visa fees is not on that register at all and contradicts itself, so it is not used here.\nIn practice: Entry runs through an in-country sponsor or tour operator, tourist visas are not reliably issued, and you should not book on the assumption of getting one.\nIsrael: Libya's Civil Aviation Authority says holders of Israeli passports, or passports containing any Israeli visa, are refused.",
         "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)",
         "visa": "ev",
         "apply": "Online through Libya's E-Visa system with a registered Libyan tourism company as sponsor"
@@ -6770,7 +6821,7 @@
       "passport": "AU",
       "destination": "Libya",
       "fields": {
-        "note": "Visa in advance only — there is no visa on arrival. An official e-visa portal now exists but is new and unstable, and Libyan missions issue visas only to residents of the country where the application is made. Passport valid 6 months; processing takes about 20 working days.\nOn arrival: you must register your passport with a police station.",
+        "note": "Visa in advance only — there is no visa on arrival. An official e-visa portal now exists but is new and unstable, and Libyan missions issue visas only to residents of the country where the application is made. Passport valid 6 months; processing takes about 20 working days.\nOn arrival: you must register your passport with a police station.\nIsrael: Libya's Civil Aviation Authority says holders of Israeli passports, or passports containing any Israeli visa, are refused.",
         "visa": "ev",
         "apply": "Apply online at https://evisa.gov.ly (official, often unstable) with a registered Libyan tourism company as sponsor, or contact the nearest Libyan embassy"
       }
@@ -7378,7 +7429,7 @@
         "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)",
         "visa": "ev",
         "apply": "Online at https://evisa.gov.ly (official, unstable) with a registered Libyan tourism company as sponsor, or contact the Libyan Embassy in Washington, D.C.",
-        "note": "Visa in advance only — there is no visa on arrival. An official e-visa portal now exists but is new and unstable, and Libyan missions issue visas only to residents of the country where the application is made. Passport valid 6 months; processing takes about 20 working days."
+        "note": "Visa in advance only — there is no visa on arrival. An official e-visa portal now exists but is new and unstable, and Libyan missions issue visas only to residents of the country where the application is made. Passport valid 6 months; processing takes about 20 working days. Israel: Libya's Civil Aviation Authority says holders of Israeli passports, or passports containing any Israeli visa, are refused."
       },
       "checked": "2026-12-09"
     },
@@ -7388,7 +7439,7 @@
       "fields": {
         "stay": "Up to 3 months from entry on an entry visa (Libyan entry and residence law of 1987)",
         "apply": "Online through Libya's E-Visa system with a registered Libyan tourism company as sponsor; Germans living in Germany apply at the Libyan embassy in Berlin (German Foreign Office advice)",
-        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable.",
+        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable. Israel: Libya's Civil Aviation Authority says holders of Israeli passports, or passports containing any Israeli visa, are refused.",
         "visa": "ev"
       },
       "checked": "2026-12-08"
@@ -7650,7 +7701,7 @@
       "destination": "Libya",
       "fields": {
         "visa": "ev",
-        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority; there is no individual route. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable."
+        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority; there is no individual route. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable. Israel: Libya's Civil Aviation Authority says holders of Israeli passports, or passports containing any Israeli visa, are refused."
       }
     },
     {
@@ -7658,7 +7709,7 @@
       "destination": "Libya",
       "fields": {
         "visa": "ev",
-        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority; there is no individual route. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable."
+        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority; there is no individual route. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable. Israel: Libya's Civil Aviation Authority says holders of Israeli passports, or passports containing any Israeli visa, are refused."
       },
       "checked": "2026-12-08"
     },
@@ -8915,7 +8966,7 @@
       "passport": "AU",
       "destination": "Algeria",
       "fields": {
-        "note": "Apply via embassy. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Apply via embassy. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. Insurance: travel insurance is mandatory for Australian citizens, according to Algeria's Consulate General in London."
       },
       "checked": "2026-12-17"
     },
@@ -8923,7 +8974,7 @@
       "passport": "DE",
       "destination": "Algeria",
       "fields": {
-        "note": "Application should be lodged at least four weeks before travel; visas are not issued at airports or border crossings. Travel to southern Algeria additionally requires an invitation from a travel agency recognised by Algeria's Ministry of Tourism and Handicrafts. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Application should be lodged at least four weeks before travel; visas are not issued at airports or border crossings. Travel to southern Algeria additionally requires an invitation from a travel agency recognised by Algeria's Ministry of Tourism and Handicrafts. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. Insurance: travel insurance is mandatory for German citizens, according to Algeria's Consulate General in London."
       },
       "checked": "2026-12-17"
     },
@@ -8955,7 +9006,7 @@
       "passport": "NL",
       "destination": "Algeria",
       "fields": {
-        "note": "Dutch passport must remain valid at least 6 months from arrival. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Dutch passport must remain valid at least 6 months from arrival. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. Insurance: travel insurance is mandatory for Dutch citizens, according to Algeria's Consulate General in London."
       },
       "checked": "2026-12-17"
     },
@@ -8963,7 +9014,7 @@
       "passport": "NZ",
       "destination": "Algeria",
       "fields": {
-        "note": "Algeria's visa exemption list covers only nine nationalities and New Zealand is not one of them. Tourist applications need either a hotel booking confirmed by a travel agency or a legalised invitation from a host in Algeria. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Algeria's visa exemption list covers only nine nationalities and New Zealand is not one of them. Tourist applications need either a hotel booking confirmed by a travel agency or a legalised invitation from a host in Algeria. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. Insurance: travel insurance is mandatory for New Zealand citizens, according to Algeria's Consulate General in London."
       },
       "checked": "2026-12-17"
     },
@@ -9923,7 +9974,8 @@
       "passport": "IN",
       "destination": "Malaysia",
       "fields": {
-        "note": "Visa-free under a temporary, dated exemption. A separate eNTRI pre-registration scheme for Indian nationals also exists; whether it is still needed alongside the exemption is unclear. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Visa-free under a temporary exemption that ends on 31 December 2026. From 1 January 2027 you need a valid visa before you arrive. Apply through the MyVISA portal (https://malaysiavisa.imi.gov.my/), open for these applications since 1 December 2026; visa processing fees are not refunded. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "apply": "No visa needed for arrivals before 1 January 2027. For arrivals from 1 January 2027, get a visa before you travel: apply online through MyVISA at https://malaysiavisa.imi.gov.my/"
       },
       "checked": "2026-12-17"
     },
@@ -10805,9 +10857,11 @@
       "passport": "IN",
       "destination": "South Africa",
       "fields": {
-        "note": "Ordinary Indian passports are not visa-exempt. Get a standard visitor visa in advance through South Africa's e-Visa portal or a VFS Global visa application centre. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "note": "Ordinary Indian passports are not visa-exempt. Get a standard visitor visa in advance through South Africa's e-Visa portal or a VFS Global visa application centre, or apply for the online Electronic Travel Authorisation (ETA) at eta.dha.gov.za (processing fee ZAR 500). At its launch on 12 August 2026 the ETA worked for arrivals at OR Tambo, Cape Town, King Shaka and Lanseria airports, and the government said it will become compulsory in a later phase. Yellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
         "visa": "ev",
-        "apply": "Online through South Africa's e-Visa portal, or a VFS Global South Africa centre in India (not the High Commission)"
+        "apply": "Online through South Africa's ETA (eta.dha.gov.za, airport arrivals) or e-Visa portal, or a VFS Global South Africa centre in India (not the High Commission)",
+        "cost": "INR 2,040–2,301 VFS service fee depending on the centre; visa fee waived. ETA: ZAR 500 processing fee",
+        "extension": "Possible — ETA holders apply through the ETA, for up to 90 more days; otherwise via VFS Global, 60+ days before expiry"
       },
       "checked": "2026-12-17"
     },
@@ -11225,6 +11279,13 @@
       "destination": "Syria",
       "fields": {
         "note": "Visa required in advance. India's foreign ministry (MEA) lists Syria among the countries that provide an e-Visa to Indian nationals, with no details. Syria's eVisa site was not working when checked on 16 Oct 2026, and no Syrian government page sets out the process for Indian passports."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Lesotho",
+      "fields": {
+        "note": "Passport must be valid 6+ months from entry and at least 90 days beyond exit, with at least 2 spare pages. Official Lesotho sources disagree: the Embassy in Dublin says Irish citizens need no visa for up to 44 days, but the country list of the Embassy in Washington says they need a visa. Confirm with the Embassy in Dublin before you travel."
       }
     }
   ],
