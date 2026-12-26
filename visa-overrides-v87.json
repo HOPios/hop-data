@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T01:42:28Z",
+  "generated_at": "2026-12-26T01:45:26Z",
   "entries": [
     {
       "passport": "AU",
@@ -1226,7 +1226,7 @@
       "destination": "Réunion",
       "fields": {
         "stay": "Up to 90 days",
-        "note": "A Schengen visa does not cover Réunion; apply in advance for a French national visa for the overseas territories. Exception: a French-consulate multi-entry visa valid 6 months to 5 years, issued to a 13-country list including India, also allows entry. India's foreign ministry (MEA) also lists a visa on arrival for tourism, for stays of up to 15 days, when the trip is organised through a tour operator in Réunion authorised by the French Government, subject to strict regulations by the French Border Police."
+        "note": "A Schengen visa does not cover Réunion; apply in advance for a French national visa for the overseas territories. Exception: an ordinary Indian passport that carries a multiple-entry visa valid for 6 months to 5 years, issued by a French consulate, also allows entry. French law also waives the visa for Réunion for stays of under 15 days when the trip and stay are organised through an approved agency. Separately, Indian travellers staying in Mauritius or Seychelles under an approved scheme can be given a free visa of up to 15 days at the Réunion border, with the agreement of the State's representative."
       }
     },
     {
@@ -6385,15 +6385,16 @@
       "passport": "NZ",
       "destination": "Mayotte",
       "fields": {
-        "note": "Schengen: Mayotte is a French overseas department outside the Schengen area. A Schengen visa is no use here.\nVisa: Mayotte runs under its own decree, separate from the other overseas departments, so do not assume mainland France rules apply. New Zealand appears in the French government's Mayotte-specific exemption table with no conditions attached.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+        "note": "Schengen: Mayotte is a French overseas department outside the Schengen area. A Schengen visa is no use here.\nVisa: Mayotte runs under its own decree, separate from the other overseas departments, so do not assume mainland France rules apply. New Zealand appears in the French government's Mayotte-specific exemption table with no conditions attached.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "stay": "Up to 90 days in any 180 days"
       }
     },
     {
       "passport": "UK",
       "destination": "Mayotte",
       "fields": {
-        "note": "Schengen: part of the EU but not in Schengen. A Schengen visa is not valid here and ETIAS will not apply.\nStay: entry is governed by the arrêté du 4 février 2015, which sets its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count.\nGood to know: still recovering from Cyclone Chido (Dec 2024). Infrastructure, water supply and accommodation remain patchy in places. Elevated crime and periodic civil unrest.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
-        "stay": "Up to 3 months in any 6 months"
+        "note": "Schengen: part of the EU but not in Schengen. A Schengen visa is not valid here and ETIAS will not apply.\nStay: entry is governed by the arrêté du 4 février 2015, which sets an allowance of up to 90 days in any 180 days.\nGood to know: still recovering from Cyclone Chido (Dec 2024). Infrastructure, water supply and accommodation remain patchy in places. Elevated crime and periodic civil unrest.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "stay": "Up to 90 days in any 180 days"
       }
     },
     {
@@ -6407,8 +6408,8 @@
       "passport": "KR",
       "destination": "Mayotte",
       "fields": {
-        "note": "Visa: visa-free status is inferred, not confirmed on Mayotte's own exemption decree. South Korea holds the same Schengen short-stay waiver as Australia, the US, UK, Canada and New Zealand, all on Mayotte's exemption list.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
-        "stay": "Up to 3 months in any 6 months"
+        "note": "Visa: visa-free. South Korea is named on Mayotte's own exemption list (arrêté du 4 février 2015, Annexe II). South Korea holds the same Schengen short-stay waiver as Australia, the US, UK, Canada and New Zealand, all on Mayotte's exemption list.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "stay": "Up to 90 days in any 180 days"
       }
     },
     {
@@ -6422,7 +6423,8 @@
       "passport": "IN",
       "destination": "Mayotte",
       "fields": {
-        "note": "Visa: a short-stay visa (visa de court séjour) is needed in advance.\nGood to know: this is inferred from other French overseas territories and is not confirmed for Mayotte.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk."
+        "note": "Visa: a short-stay visa (visa de court séjour) is needed in advance.\nGood to know: India is named in Mayotte's own order (arrêté du 4 février 2015, Annexe II). Under that entry the visa is waived for diplomatic passports, for ordinary passports carrying a multiple-entry visa valid for six months to five years issued by a French consulate, and for cruise passengers on a call of up to 24 hours with a stopover certificate from the cruise line.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through, a country with yellow fever risk.",
+        "stay": "Up to 90 days in any 180 days"
       }
     },
     {
@@ -8504,7 +8506,8 @@
       "passport": "NZ",
       "destination": "Martinique",
       "fields": {
-        "note": "Schengen: Martinique is a French overseas department and is not in the Schengen area. A Schengen visa gives no right of entry here, and days spent here do not count against your Schengen 90/180.\nVisa: New Zealand appears in the French government's exemption table for these territories, with no special conditions attached.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Schengen: Martinique is a French overseas department and is not in the Schengen area. A Schengen visa gives no right of entry here, and days spent here do not count against your Schengen 90/180.\nVisa: New Zealand appears in the French government's exemption table for these territories, with no special conditions attached.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "stay": "Up to 90 days in any 180 days"
       },
       "checked": "2026-12-17"
     },
@@ -8991,8 +8994,8 @@
       "passport": "UK",
       "destination": "Martinique",
       "fields": {
-        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid here and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count.\nGood to know: Mount Pelée is an active volcano. Hurricane season runs June to November.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
-        "stay": "Up to 3 months in any 6 months"
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid here and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets an allowance of up to 90 days in any 180 days.\nGood to know: Mount Pelée is an active volcano. Hurricane season runs June to November.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "stay": "Up to 90 days in any 180 days"
       },
       "checked": "2026-12-17"
     },
@@ -9015,16 +9018,16 @@
       "passport": "UK",
       "destination": "Réunion",
       "fields": {
-        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid here and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended, the same instrument covering Guadeloupe, French Guiana, Martinique and Saint-Pierre-et-Miquelon), which sets its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count.\nGood to know: Piton de la Fournaise is one of the world's most active volcanoes.\nSharks: swimming and surfing are banned or heavily restricted on much of the west coast because of shark attacks. Swim only in the protected lagoons.",
-        "stay": "Up to 3 months in any 6 months"
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid here and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended, the same instrument covering Guadeloupe, French Guiana, Martinique and Saint-Pierre-et-Miquelon), which sets an allowance of up to 90 days in any 180 days.\nGood to know: Piton de la Fournaise is one of the world's most active volcanoes.\nSharks: swimming and surfing are banned or heavily restricted on much of the west coast because of shark attacks. Swim only in the protected lagoons.",
+        "stay": "Up to 90 days in any 180 days"
       }
     },
     {
       "passport": "UK",
       "destination": "Saint Barthélemy",
       "fields": {
-        "note": "Visa: visa-free. French overseas collectivity, outside both Schengen and the EU customs area, with its own visa rules.\nGetting there: almost all arrivals connect through Sint Maarten (SXM) by small plane or ferry, so check that territory's rules too.\nStay: entry is governed by the arrêté du 18 avril 2012 (the same instrument covering Saint-Martin), which sets its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count.\nSchengen: Saint Barthélemy is not in the Schengen area.\nYellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
-        "stay": "Up to 3 months in any 6 months"
+        "note": "Visa: visa-free. French overseas collectivity, outside both Schengen and the EU customs area, with its own visa rules.\nGetting there: almost all arrivals connect through Sint Maarten (SXM) by small plane or ferry, so check that territory's rules too.\nStay: entry is governed by the arrêté du 18 avril 2012 (the same instrument covering Saint-Martin), which sets an allowance of up to 90 days in any 180 days.\nSchengen: Saint Barthélemy is not in the Schengen area.\nYellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "stay": "Up to 90 days in any 180 days"
       },
       "checked": "2026-12-17"
     },
@@ -9164,8 +9167,8 @@
       "passport": "US",
       "destination": "Martinique",
       "fields": {
-        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count.\nGood to know: Mount Pelée is an active volcano. Hurricane season is June to November.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
-        "stay": "Up to 3 months in any 6 months"
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended), which sets an allowance of up to 90 days in any 180 days.\nGood to know: Mount Pelée is an active volcano. Hurricane season is June to November.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "stay": "Up to 90 days in any 180 days"
       },
       "checked": "2026-12-17"
     },
@@ -9187,8 +9190,8 @@
       "passport": "US",
       "destination": "Réunion",
       "fields": {
-        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended, the same instrument covering Guadeloupe, French Guiana, Martinique and Saint-Pierre-et-Miquelon), which sets its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count.\nGood to know: Piton de la Fournaise is highly active.\nSea safety: swimming and surfing are banned or restricted on much of the west coast because of shark attacks. Stick to the protected lagoons.",
-        "stay": "Up to 3 months in any 6 months"
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: entry is governed by the arrêté du 26 juillet 2011 (as amended, the same instrument covering Guadeloupe, French Guiana, Martinique and Saint-Pierre-et-Miquelon), which sets an allowance of up to 90 days in any 180 days.\nGood to know: Piton de la Fournaise is highly active.\nSea safety: swimming and surfing are banned or restricted on much of the west coast because of shark attacks. Stick to the protected lagoons.",
+        "stay": "Up to 90 days in any 180 days"
       }
     },
     {
@@ -9204,7 +9207,7 @@
       "destination": "Saint Pierre and Miquelon",
       "fields": {
         "note": "Visa: visa-free.\nGood to know: a small French archipelago off Newfoundland. Not in Schengen.\nGetting there: access is via Canada (ferry from Fortune, Newfoundland, or flights from Montreal and Halifax), so you must also meet Canada's entry rules.\nSummer flight: a seasonal direct flight from Paris CDG also operates in summer (weekly, roughly late June to early September, run by Air Saint-Pierre with ASL Airlines France). Check current dates before relying on it.",
-        "stay": "Up to 3 months in any 6 months"
+        "stay": "Up to 90 days in any 180 days"
       }
     },
     {
@@ -9295,8 +9298,8 @@
       "passport": "AU",
       "destination": "Martinique",
       "fields": {
-        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count, set by the arrêté du 26 juillet 2011 (as amended).\nGood to know: Mount Pelée is an active volcano. Hurricane season June to November.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
-        "stay": "Up to 3 months in any 6 months"
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: an allowance of up to 90 days in any 180 days, set by the arrêté du 26 juillet 2011 (as amended).\nGood to know: Mount Pelée is an active volcano. Hurricane season June to November.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "stay": "Up to 90 days in any 180 days"
       },
       "checked": "2026-12-17"
     },
@@ -9311,8 +9314,8 @@
       "passport": "AU",
       "destination": "Réunion",
       "fields": {
-        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: its own allowance of 3 months in any 6 months, separate from the Schengen 90/180 count, set by the arrêté du 26 juillet 2011 (as amended, the same instrument covering Guadeloupe, French Guiana, Martinique and Saint-Pierre-et-Miquelon).\nVolcano: Piton de la Fournaise is highly active.\nSharks: swimming and surfing are banned or restricted on much of the west coast because of shark attacks. Stick to the protected lagoons.",
-        "stay": "Up to 3 months in any 6 months"
+        "note": "Visa: visa-free.\nSchengen: part of the EU but not in Schengen. A Schengen visa is not valid and ETIAS will not apply.\nStay: an allowance of up to 90 days in any 180 days, set by the arrêté du 26 juillet 2011 (as amended, the same instrument covering Guadeloupe, French Guiana, Martinique and Saint-Pierre-et-Miquelon).\nVolcano: Piton de la Fournaise is highly active.\nSharks: swimming and surfing are banned or restricted on much of the west coast because of shark attacks. Stick to the protected lagoons.",
+        "stay": "Up to 90 days in any 180 days"
       }
     },
     {
@@ -9320,7 +9323,7 @@
       "destination": "Saint Pierre and Miquelon",
       "fields": {
         "note": "Visa: visa-free. Not in Schengen.\nWhere: a small French archipelago off Newfoundland.\nGetting there: access is via Canada (ferry from Fortune, Newfoundland, or flights from Montreal and Halifax), so you must also meet Canada's entry rules, including an eTA.\nSummer flight: a seasonal direct flight from Paris CDG also operates in summer (weekly, roughly late June to early September, run by Air Saint-Pierre with ASL Airlines France). Check current dates before relying on it.",
-        "stay": "Up to 3 months in any 6 months"
+        "stay": "Up to 90 days in any 180 days"
       }
     },
     {
@@ -10227,7 +10230,7 @@
       "passport": "IN",
       "destination": "Saint Pierre and Miquelon",
       "fields": {
-        "note": "A visa issued by a French authority is required. Indian passport holders need no visa if the passport carries a multiple-entry visa, valid for between six months and five years, issued by a French consular authority, or if they hold a valid residence permit or long-stay visa issued by France or another Schengen state (stays of no more than three months in any six). Holders of a Canadian identity document arriving directly from Canada need no passport or visa for a stay of no more than three months in any six. Travel through Canada may need a Canadian visa, which is Canada's rule, not France's."
+        "note": "A visa issued by a French authority is required. Indian passport holders need no visa if the passport carries a multiple-entry visa, valid for between six months and five years, issued by a French consular authority, or if they hold a valid residence permit or long-stay visa issued by France or another Schengen state (stays of no more than 90 days in any 180 days). Holders of a Canadian identity document arriving directly from Canada need no passport or visa for a stay of no more than 90 days in any 180 days. Travel through Canada may need a Canadian visa, which is Canada's rule, not France's."
       },
       "checked": "2026-11-27"
     },
@@ -11677,7 +11680,7 @@
       "passport": "AU",
       "destination": "Saint Barthélemy",
       "fields": {
-        "stay": "Up to 3 months in any 6 months",
+        "stay": "Up to 90 days in any 180 days",
         "note": "Visa-free. French overseas collectivity — outside Schengen and the EU customs area. Nearly all arrivals connect via Sint Maarten (SXM) by small plane or ferry, so check that territory's rules as well. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
@@ -11695,7 +11698,7 @@
       "passport": "US",
       "destination": "Saint Barthélemy",
       "fields": {
-        "stay": "Up to 3 months in any 6 months",
+        "stay": "Up to 90 days in any 180 days",
         "note": "Visa-free. French overseas collectivity — outside Schengen and the EU customs area. Nearly all arrivals connect via Sint Maarten (SXM) by small plane or ferry, so check that territory's rules as well. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
@@ -11731,7 +11734,7 @@
       "passport": "KR",
       "destination": "Martinique",
       "fields": {
-        "stay": "Up to 3 months in any 6 months",
+        "stay": "Up to 90 days in any 180 days",
         "note": "Visa-free, except for paid work, which needs a French work permit. Martinique is a French overseas département, separate from the Schengen area. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
       },
       "checked": "2026-12-17"
@@ -11740,14 +11743,15 @@
       "passport": "KR",
       "destination": "Réunion",
       "fields": {
-        "stay": "Up to 3 months in any 6 months"
+        "stay": "Up to 90 days in any 180 days",
+        "note": "Réunion is French and in the EU but outside Schengen; a separate French overseas visa waiver applies, not a Schengen visa. South Korea is named on the exemption list of the arrêté du 26 juillet 2011, which covers Réunion."
       }
     },
     {
       "passport": "KR",
       "destination": "Saint Pierre and Miquelon",
       "fields": {
-        "stay": "Up to 3 months in any 6 months"
+        "stay": "Up to 90 days in any 180 days"
       }
     },
     {
@@ -13721,7 +13725,8 @@
       "passport": "IN",
       "destination": "Martinique",
       "fields": {
-        "note": "Ordinary passports need a separate outre-mer short-stay visa for Martinique; a Schengen visa does not cover it, and vice versa. Exemptions apply only to diplomatic passports, certain multiple-entry French Schengen visa holders and cruise passengers stopping 24 hours or less. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Ordinary passports need a separate outre-mer short-stay visa for Martinique; a Schengen visa does not cover it, and vice versa. Exemptions apply only to diplomatic passports, certain multiple-entry French Schengen visa holders and cruise passengers stopping 24 hours or less. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "stay": "Up to 90 days in any 180 days"
       },
       "checked": "2026-12-17"
     },
@@ -14219,7 +14224,8 @@
       "passport": "NZ",
       "destination": "Saint Barthélemy",
       "fields": {
-        "note": "A French overseas collectivity outside the Schengen area — a Schengen visa gives no right of entry. New Zealand appears in the French government's exemption table headed specifically for Saint-Barthélemy and Saint-Martin, with no special conditions. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "A French overseas collectivity outside the Schengen area — a Schengen visa gives no right of entry. New Zealand appears in the French government's exemption table headed specifically for Saint-Barthélemy and Saint-Martin, with no special conditions. Yellow fever: certificate needed only if you arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
+        "stay": "Up to 90 days in any 180 days"
       },
       "checked": "2026-12-17"
     },
@@ -15128,6 +15134,20 @@
       "destination": "Turkey",
       "fields": {
         "note": "Visa-free for tourism or business for up to 90 days in any 180-day period. Passport must have at least 150 days' validity; passport cards are not accepted. Medical insurance: Turkish law lists travellers without valid medical insurance for their whole stay among those who can be refused entry, even when no visa is needed. Carry proof of cover."
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Réunion",
+      "fields": {
+        "stay": "Up to 90 days in any 180 days"
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "Saint Pierre and Miquelon",
+      "fields": {
+        "stay": "Up to 90 days in any 180 days"
       }
     }
   ],
