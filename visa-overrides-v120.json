@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T01:32:59Z",
+  "generated_at": "2026-12-26T01:35:28Z",
   "entries": [
     {
       "passport": "AU",
@@ -105,7 +105,7 @@
       "destination": "Mauritius",
       "fields": {
         "visa": "vf",
-        "note": "Visa-free. The Mauritius passport office's visa requirements list says \"No visa required.\" for India. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "note": "Visa-free. The Mauritius passport office's visa requirements list says \"No visa required.\" for India. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Mauritius has extended its Ebola quarantine period to 7 March 2027. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
@@ -145,7 +145,7 @@
       "destination": "Mauritius",
       "fields": {
         "stay": "90 days",
-        "note": "Visa not required. Bring a return ticket, adequate funds and confirmed accommodation, and complete the Mauritius All-in-One Travel Digital Form before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "note": "Visa not required. Bring a return ticket, adequate funds and confirmed accommodation, and complete the Mauritius All-in-One Travel Digital Form before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Mauritius has extended its Ebola quarantine period to 7 March 2027. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
@@ -330,6 +330,14 @@
         "note": "e-Tourist Visa required. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from a country with yellow fever risk."
       },
       "checked": "2026-12-17"
+    },
+    {
+      "passport": "CA",
+      "destination": "Yemen",
+      "fields": {
+        "apply": "In advance from the nearest Yemeni embassy or consulate",
+        "note": "Visa: A visa must be obtained well in advance from the nearest Yemeni diplomatic mission. There is no independent visa on arrival.\nGood to know: Register your passport if staying more than 14 days.\nGood to know: Entry may be refused if the passport shows Israeli visas or stamps, or Egyptian or Jordanian stamps from an office bordering Israel.\nGood to know: The Government of Canada cannot facilitate your entry or exit.\nGood to know: Entry arrangements for Socotra differ in practice from the mainland and cannot be verified against any official portal.\nYemen's embassy in Washington says it is not issuing tourist visas at this time, and its embassy in the Netherlands says entry visa requests are on hold, with visas only for people of Yemeni origin, international organisation staff, journalists and diplomats."
+      }
     },
     {
       "passport": "AU",
@@ -2893,7 +2901,7 @@
       "fields": {
         "stay": "Under 60 days (visa given free on arrival); other types of visit need a visa before you travel",
         "apply": "On arrival",
-        "note": "If you're staying less than 60 days, a visa will be provided to you free of charge on arrival. The immigration officer decides how long you may stay on each visit. Bring a return ticket, adequate funds and a confirmed accommodation booking, and complete the online arrival form.\nEbola: non-Mauritians who were in or passed through DR Congo or South Sudan in the previous 21 days are temporarily banned from entry; holders of a valid work, residence or occupation permit, or a business or student visa, may enter but face a 21-day quarantine.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
+        "note": "If you're staying less than 60 days, a visa will be provided to you free of charge on arrival. The immigration officer decides how long you may stay on each visit. Bring a return ticket, adequate funds and a confirmed accommodation booking, and complete the online arrival form.\nEbola: non-Mauritians who were in or passed through DR Congo or South Sudan in the previous 21 days are temporarily banned from entry; holders of a valid work, residence or occupation permit, or a business or student visa, may enter but face a 21-day quarantine. Mauritius has extended its Ebola quarantine period to 7 March 2027.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.",
         "visa": "voa"
       },
       "checked": "2026-12-17"
@@ -3585,6 +3593,34 @@
       "fields": {
         "note": "Visa: apply on the official e-visa portal (evisa.sl) before travel. Once approved, the visa itself is issued on arrival at the airport or border.\nGood to know: the pre-approved route is the reliable one. Sierra Leonean missions do not advertise an on-arrival alternative.\nYellow fever: certificate required for every arriving traveller.",
         "stay": "Up to 30 days per visit; single-entry visa valid 3 months from issue, multiple-entry 6 months or one year"
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "South Sudan",
+      "fields": {
+        "note": "Visa: must be held before you travel. South Sudan does not reliably issue one on arrival.\nWhere to apply: there is no South Sudanese mission in Australia, confirmed on South Sudan's own register of missions abroad, so the online portal or a mission in a third country are the only routes.\nWashington embassy: its visa page says e-visa or online visa applications are temporarily suspended. The government portal evisa.gov.ss was still inviting applications when last checked, so check with a South Sudanese embassy before relying on it.\nYellow fever: certificate required for every arriving traveller aged 9 months and over."
+      }
+    },
+    {
+      "passport": "CA",
+      "destination": "South Sudan",
+      "fields": {
+        "note": "Visa: Apply online before departure through the Ministry of Interior portal. The visa PDF is downloadable within 72 hours. Show it to the visa officer at the port of entry.\nYellow fever: A vaccination certificate is required of every arriving traveller aged 9 months and over.\nPassport: Valid 6 months.\nGood to know: South Sudan's own foreign ministry still directs applicants to embassies and describes the portal as under development, so both channels may be live. South Sudan's embassy in Washington says e-visa or online visa applications are temporarily suspended. The government portal evisa.gov.ss was still inviting applications when last checked, so check with a South Sudanese embassy before relying on it."
+      }
+    },
+    {
+      "passport": "NZ",
+      "destination": "South Sudan",
+      "fields": {
+        "note": "Visa: must be held before you travel. South Sudan does not reliably issue one on arrival.\nMissions: there is no South Sudanese mission in New Zealand, confirmed on South Sudan's own register of missions abroad. The online portal or a mission in a third country are the only routes.\nWashington: the embassy's visa page says e-visa or online visa applications are temporarily suspended. The government portal evisa.gov.ss was still inviting applications when last checked, so check with a South Sudanese embassy before relying on it.\nYellow fever: certificate required for every arriving traveller aged 9 months and over."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "South Sudan",
+      "fields": {
+        "note": "Visa: must be held before you travel. South Sudan does not reliably issue one on arrival.\nRoutes: the FCDO (updated 23 July 2026) gives two routes: apply online through South Sudan's portal, or through the Embassy of South Sudan in London.\nEmbassy: the Washington embassy's visa page says e-visa or online visa applications are temporarily suspended. The government portal evisa.gov.ss was still inviting applications when last checked, so check with a South Sudanese embassy before relying on it. Embassy fees are cash only and non-refundable.\nPolice: you must register with the police if staying 5 days or more.\nYellow fever: certificate required for every arriving traveller aged 9 months and over."
       }
     },
     {
@@ -4744,7 +4780,7 @@
       "passport": "CA",
       "destination": "Mauritius",
       "fields": {
-        "note": "Visa: no visa for Canadians. Mauritius states plainly that visas and extensions of stay are issued free of charge.\nStay: the total tourist stay is capped at six months in a calendar year, granted case by case.\nBring: a valid return ticket, adequate funds and a confirmed hotel booking or sponsorship for accommodation.\nTravel form: the online Mauritius All-in-One Travel Digital Form is a legal requirement, not optional. Refusal or false information can mean a fine of up to MUR 500,000 and imprisonment of up to five years.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nOverstay: overstaying is a criminal offence prosecuted in court.\nEbola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days."
+        "note": "Visa: no visa for Canadians. Mauritius states plainly that visas and extensions of stay are issued free of charge.\nStay: the total tourist stay is capped at six months in a calendar year, granted case by case.\nBring: a valid return ticket, adequate funds and a confirmed hotel booking or sponsorship for accommodation.\nTravel form: the online Mauritius All-in-One Travel Digital Form is a legal requirement, not optional. Refusal or false information can mean a fine of up to MUR 500,000 and imprisonment of up to five years.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk.\nOverstay: overstaying is a criminal offence prosecuted in court.\nEbola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Mauritius has extended its Ebola quarantine period to 7 March 2027."
       }
     },
     {
@@ -5148,6 +5184,13 @@
       "checked": "2026-12-17"
     },
     {
+      "passport": "KR",
+      "destination": "Yemen",
+      "fields": {
+        "note": "Visa: on-arrival visas ended at the end of 2012.\nPermit: Korean law requires an exceptional passport use permit from Korea's Ministry of Foreign Affairs before a Korean passport is used to enter Yemen. Travel without it risks a fine of up to KRW 10 million or one year's imprisonment.\nGood to know: the permit is separate from any Yemeni visa.\nYemen's embassy in Washington says it is not issuing tourist visas at this time, and its embassy in the Netherlands says entry visa requests are on hold, with visas only for people of Yemeni origin, international organisation staff, journalists and diplomats."
+      }
+    },
+    {
       "passport": "NL",
       "destination": "Honduras",
       "fields": {
@@ -5385,7 +5428,7 @@
       "passport": "NZ",
       "destination": "Mauritius",
       "fields": {
-        "note": "No visa required — New Zealand is named in the immigration office's own country table. It publishes no permitted stay for visa-free nationals anywhere. Entry conditions are a return ticket, adequate funds and confirmed accommodation. The All-in-One Travel Digital Form is a legal requirement, not optional — refusal or false information can mean a fine of up to MUR 500,000 and imprisonment of up to five years. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "note": "No visa required — New Zealand is named in the immigration office's own country table. It publishes no permitted stay for visa-free nationals anywhere. Entry conditions are a return ticket, adequate funds and confirmed accommodation. The All-in-One Travel Digital Form is a legal requirement, not optional — refusal or false information can mean a fine of up to MUR 500,000 and imprisonment of up to five years. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Mauritius has extended its Ebola quarantine period to 7 March 2027. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
@@ -5600,6 +5643,13 @@
     },
     {
       "passport": "NZ",
+      "destination": "Yemen",
+      "fields": {
+        "note": "Visa: tourist entry now runs through Yemen's e-visa portal (yemenevisa.org) via a Yemen-accredited travel agency. That means a group of 10 or more, or an agency-requested urgent visa.\nNationality: New Zealand is on the list of nationalities requiring a visa. There is no independent visa on arrival.\nYemen's embassy in Washington says it is not issuing tourist visas at this time, and its embassy in the Netherlands says entry visa requests are on hold, with visas only for people of Yemeni origin, international organisation staff, journalists and diplomats."
+      }
+    },
+    {
+      "passport": "NZ",
       "destination": "Zimbabwe",
       "fields": {
         "note": "Visa: New Zealand is a Category B country. A visa is required but can be bought at the port of entry, or online beforehand.\nStay: Zimbabwe publishes no permitted stay anywhere official, so do not rely on the 30-days-extendable-to-90 figure that circulates.\nKAZA UniVisa: USD 50, covers Zimbabwe and Zambia for 30 days and is the better buy if you are crossing at Victoria Falls more than once.\nYellow fever: certificate needed only if you are aged over 9 months and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
@@ -5743,6 +5793,13 @@
       "checked": "2026-12-17"
     },
     {
+      "passport": "UK",
+      "destination": "Yemen",
+      "fields": {
+        "note": "Visa: tourist entry now runs through Yemen's e-visa portal (yemenevisa.org) via a Yemen-accredited travel agency, for a group of 10 or more or an agency-requested urgent visa. There is no independent visa on arrival.\nRegister: register your passport if staying more than 14 days.\nYemen's embassy in Washington says it is not issuing tourist visas at this time, and its embassy in the Netherlands says entry visa requests are on hold, with visas only for people of Yemeni origin, international organisation staff, journalists and diplomats."
+      }
+    },
+    {
       "passport": "US",
       "destination": "Bahrain",
       "fields": {
@@ -5835,7 +5892,7 @@
       "passport": "US",
       "destination": "Yemen",
       "fields": {
-        "note": "Visa: tourist entry now runs through Yemen's e-visa portal (yemenevisa.org) via a Yemen-accredited travel agency. This means a group of 10 or more, or an agency-requested urgent visa. There is no independent visa on arrival.\nRegistration: register your passport if staying more than 14 days.",
+        "note": "Visa: tourist entry now runs through Yemen's e-visa portal (yemenevisa.org) via a Yemen-accredited travel agency. This means a group of 10 or more, or an agency-requested urgent visa. There is no independent visa on arrival.\nRegistration: register your passport if staying more than 14 days.\nYemen's embassy in Washington says it is not issuing tourist visas at this time, and its embassy in the Netherlands says entry visa requests are on hold, with visas only for people of Yemeni origin, international organisation staff, journalists and diplomats.",
         "stay": "30 days from arrival (Yemen's 1994 entry regulation; some nationalities may differ on a reciprocity basis)"
       }
     },
@@ -5934,6 +5991,13 @@
         "cost": "The multiple entry e-visa fee is TTD800."
       },
       "checked": "2026-12-04"
+    },
+    {
+      "passport": "AU",
+      "destination": "Yemen",
+      "fields": {
+        "note": "Visa: tourist entry runs through Yemen's e-visa portal (yemenevisa.org) via a Yemen-accredited travel agency: a group of 10 or more, or an agency-requested urgent visa. There is no independent visa on arrival.\nRegistration: register your passport if staying more than 14 days.\nYemen's embassy in Washington says it is not issuing tourist visas at this time, and its embassy in the Netherlands says entry visa requests are on hold, with visas only for people of Yemeni origin, international organisation staff, journalists and diplomats."
+      }
     },
     {
       "passport": "NL",
@@ -6840,7 +6904,7 @@
       "destination": "Yemen",
       "fields": {
         "apply": "Non-Yemenis must obtain entry visa approval from inside Yemen.",
-        "note": "Visa required. Non-Yemenis must obtain entry visa approval from inside Yemen. Passport must be valid at least 6 months; passport cards are not accepted."
+        "note": "Visa required. Non-Yemenis must obtain entry visa approval from inside Yemen. Passport must be valid at least 6 months; passport cards are not accepted. Yemen's embassy in Washington says it is not issuing tourist visas at this time, and its embassy in the Netherlands says entry visa requests are on hold, with visas only for people of Yemeni origin, international organisation staff, journalists and diplomats."
       },
       "checked": "2026-12-04"
     },
@@ -7418,7 +7482,7 @@
       "fields": {
         "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)",
         "visa": "ev",
-        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority; there is no individual route. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable."
+        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority; there is no individual route. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable. Israel: Libya's Civil Aviation Authority says holders of Israeli passports, or passports containing any Israeli visa, are refused."
       },
       "checked": "2026-12-08"
     },
@@ -7718,7 +7782,7 @@
       "destination": "Libya",
       "fields": {
         "visa": "ev",
-        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority; there is no individual route. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable.",
+        "note": "The Tourist Visa needs a sponsoring Libyan tourism company registered with the Passports, Nationality and Foreigners Affairs Authority; there is no individual route. Carry at least USD 1,000 or equivalent. Passport must be valid at least 6 months. The e-visa portal is unstable. Israel: Libya's Civil Aviation Authority says holders of Israeli passports, or passports containing any Israeli visa, are refused.",
         "stay": "Up to 3 months from entry on an entry visa (Libyan Law 6 of 1987)"
       }
     },
@@ -8040,7 +8104,7 @@
       "destination": "Mauritius",
       "fields": {
         "stay": "Up to 60 days",
-        "note": "Visa-free 60 days for tourism, 90 for business. Commonwealth member. Extendable up to 180 days per year. Must fill Mauritius All-In-One travel form online before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "note": "Visa-free 60 days for tourism, 90 for business. Commonwealth member. Extendable up to 180 days per year. Must fill Mauritius All-In-One travel form online before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Mauritius has extended its Ebola quarantine period to 7 March 2027. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
@@ -8517,7 +8581,7 @@
       "passport": "DE",
       "destination": "Mauritius",
       "fields": {
-        "note": "No visa required — European Union member states are named directly on Mauritius' official exempt list. Bring a return ticket, adequate funds and confirmed accommodation, and complete the Mauritius All-in-One Travel Digital Form before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "note": "No visa required — European Union member states are named directly on Mauritius' official exempt list. Bring a return ticket, adequate funds and confirmed accommodation, and complete the Mauritius All-in-One Travel Digital Form before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Mauritius has extended its Ebola quarantine period to 7 March 2027. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
@@ -8525,7 +8589,7 @@
       "passport": "IE",
       "destination": "Mauritius",
       "fields": {
-        "note": "No visa required — European Union member states are named directly on Mauritius' official exempt list. Bring a return ticket, adequate funds and confirmed accommodation, and complete the Mauritius All-in-One Travel Digital Form before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "note": "No visa required — European Union member states are named directly on Mauritius' official exempt list. Bring a return ticket, adequate funds and confirmed accommodation, and complete the Mauritius All-in-One Travel Digital Form before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Mauritius has extended its Ebola quarantine period to 7 March 2027. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
@@ -8533,7 +8597,7 @@
       "passport": "NL",
       "destination": "Mauritius",
       "fields": {
-        "note": "No visa required — European Union member states are named directly on Mauritius' official exempt list. Bring a return ticket, adequate funds and confirmed accommodation, and complete the Mauritius All-in-One Travel Digital Form before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "note": "No visa required — European Union member states are named directly on Mauritius' official exempt list. Bring a return ticket, adequate funds and confirmed accommodation, and complete the Mauritius All-in-One Travel Digital Form before arrival. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Mauritius has extended its Ebola quarantine period to 7 March 2027. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
@@ -8541,7 +8605,7 @@
       "passport": "US",
       "destination": "Mauritius",
       "fields": {
-        "note": "No visa — Mauritius issues visas and extensions of stay free of charge. Tourist time caps at six months in a calendar year, granted case by case. Bring a return ticket, adequate funds and a confirmed accommodation booking, and complete the online arrival form. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+        "note": "No visa — Mauritius issues visas and extensions of stay free of charge. Tourist time caps at six months in a calendar year, granted case by case. Bring a return ticket, adequate funds and a confirmed accommodation booking, and complete the online arrival form. Ebola entry ban: foreign nationals who were in, or passed through, DR Congo or South Sudan in the 21 days before arrival are temporarily barred from entry. Holders of a valid work, residence or occupation permit, or a business or student visa, may enter but must quarantine for 21 days. Mauritius has extended its Ebola quarantine period to 7 March 2027. Yellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
       },
       "checked": "2026-12-17"
     },
@@ -11286,6 +11350,20 @@
       "destination": "Lesotho",
       "fields": {
         "note": "Passport must be valid 6+ months from entry and at least 90 days beyond exit, with at least 2 spare pages. Official Lesotho sources disagree: the Embassy in Dublin says Irish citizens need no visa for up to 44 days, but the country list of the Embassy in Washington says they need a visa. Confirm with the Embassy in Dublin before you travel."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Yemen",
+      "fields": {
+        "note": "Visa required in advance from the Embassy of the Republic of Yemen in Berlin, though the embassy's own visa page covers only applicants of Yemeni origin. Passport valid at least 6 months beyond arrival. Yemen's embassy in Washington says it is not issuing tourist visas at this time, and its embassy in the Netherlands says entry visa requests are on hold, with visas only for people of Yemeni origin, international organisation staff, journalists and diplomats."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Yemen",
+      "fields": {
+        "note": "No functioning consular route could be confirmed for Indian passport holders, and no Yemeni embassy or consulate serving India could be located. A visa in advance is required by default. Yemen's embassy in Washington says it is not issuing tourist visas at this time, and its embassy in the Netherlands says entry visa requests are on hold, with visas only for people of Yemeni origin, international organisation staff, journalists and diplomats."
       }
     }
   ],
