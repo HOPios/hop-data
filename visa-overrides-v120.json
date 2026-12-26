@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T01:35:28Z",
+  "generated_at": "2026-12-26T01:36:41Z",
   "entries": [
     {
       "passport": "AU",
@@ -3633,12 +3633,40 @@
       }
     },
     {
+      "passport": "KR",
+      "destination": "South Sudan",
+      "fields": {
+        "note": "Get the visa in advance at evisa.gov.ss — no visas on arrival. The PDF visa arrives within 72 hours; show it on arrival to be stamped. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over. South Sudan's embassy in Washington says e-visa or online visa applications are temporarily suspended. The government portal evisa.gov.ss was still inviting applications when last checked, so check with a South Sudanese embassy before relying on it."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "South Sudan",
+      "fields": {
+        "note": "Get the visa in advance at evisa.gov.ss — no visas on arrival. The PDF visa arrives within 72 hours; show it on arrival to be stamped. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over. South Sudan's embassy in Washington says e-visa or online visa applications are temporarily suspended. The government portal evisa.gov.ss was still inviting applications when last checked, so check with a South Sudanese embassy before relying on it."
+      }
+    },
+    {
       "passport": "IN",
       "destination": "South Sudan",
       "fields": {
-        "note": "Apply for the e-visa online before travel, or get a one-month visa on arrival. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over.",
+        "note": "Apply for the e-visa online before travel, or get a one-month visa on arrival. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over. South Sudan's embassy in Washington says e-visa or online visa applications are temporarily suspended. The government portal evisa.gov.ss was still inviting applications when last checked, so check with a South Sudanese embassy before relying on it.",
         "stay": "One month",
         "extension": "Can be extended for 1 to 12 months"
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "South Sudan",
+      "fields": {
+        "note": "Visa must be obtained online in advance; not issued on arrival. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over. South Sudan's embassy in Washington says e-visa or online visa applications are temporarily suspended. The government portal evisa.gov.ss was still inviting applications when last checked, so check with a South Sudanese embassy before relying on it."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "South Sudan",
+      "fields": {
+        "note": "Visa must be obtained online in advance; not issued on arrival. A yellow fever vaccination certificate is required of every arriving traveller aged 9 months and over. South Sudan's embassy in Washington says e-visa or online visa applications are temporarily suspended. The government portal evisa.gov.ss was still inviting applications when last checked, so check with a South Sudanese embassy before relying on it."
       }
     },
     {
@@ -4671,6 +4699,13 @@
     },
     {
       "passport": "CA",
+      "destination": "Guam",
+      "fields": {
+        "note": "Visa: Guam is inside the United States immigration zone, so ordinary US rules apply to a Canadian. That means no visa, no ESTA and a valid passport.\nWaiver program: the Guam-CNMI Visa Waiver Program is the wrong instrument here. Canada is not on its eligible-country list and a Canadian does not need it.\nRegistration: the 30-day US alien registration requirement applies on Guam exactly as on the mainland.\nEbola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including Guam. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "CA",
       "destination": "Guatemala",
       "fields": {
         "note": "Stay: CA-4 zone. The 90 days is shared with El Salvador, Honduras and Nicaragua.\nEntry form: an electronic traveller declaration exists. Not verified — that it must be completed before arriving and again before leaving.\nGood to know: Guatemala's own government sites could not be reached, so this rests on the Government of Canada plus El Salvador's CA-4 harmonised table, which records no divergent treatment for Canada.\nYellow fever: certificate needed only if you are aged over 1 year and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk.",
@@ -4860,6 +4895,13 @@
       "destination": "Pitcairn Islands",
       "fields": {
         "note": "Visa: A short-term visitor visa is granted on arrival, via a combined immigration and biosecurity declaration form, for stays of up to 14 days on the same vessel.\nStay: Longer stays (15 days-6 months) need advance Entry Clearance. Apply to admin@pitcairn.gov.pn at least 3 months ahead, with a medical exam, chest X-ray and police certificates.\nFee: NZ$150 (non-refundable) for the Long-Term Visitor Visa. No fee for short visits.\nInsurance: All visitors need comprehensive travel insurance that includes medical evacuation cover.\nYellow fever: certificate needed only if you are aged 1 year or over and arrive from a country with yellow fever risk."
+      }
+    },
+    {
+      "passport": "CA",
+      "destination": "Puerto Rico",
+      "fields": {
+        "note": "Visa: Puerto Rico is inside the United States immigration zone. The Immigration and Nationality Act's definition of 'United States' expressly includes it. There is no separate Puerto Rican visa, permit or entry form.\nPassport: A Canadian needs exactly what they need for Miami: a valid passport, no visa, no ESTA.\nGood to know: The 30-day US registration requirement applies here too.\nGood to know: Travel between Puerto Rico and the mainland is domestic, with no immigration inspection.\nEbola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including Puerto Rico. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
       }
     },
     {
@@ -5336,7 +5378,7 @@
       "passport": "NZ",
       "destination": "Guam",
       "fields": {
-        "note": "Visa: Guam counts as the United States for Visa Waiver Program purposes, so a New Zealander flies in on an approved ESTA and is admitted for up to 90 days.\nOther option: There is a separate Guam-CNMI waiver that gives only 45 days and only for Guam and the Northern Marianas. ESTA is the better route.\nFee: The ESTA fee is adjusted for inflation annually, so re-check it.",
+        "note": "Visa: Guam counts as the United States for Visa Waiver Program purposes, so a New Zealander flies in on an approved ESTA and is admitted for up to 90 days.\nOther option: There is a separate Guam-CNMI waiver that gives only 45 days and only for Guam and the Northern Marianas. ESTA is the better route.\nFee: The ESTA fee is adjusted for inflation annually, so re-check it.\nEbola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including Guam. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight.",
         "stay": "45 days (G-CNMI) or 90 days (ESTA)"
       }
     },
@@ -5492,7 +5534,7 @@
       "passport": "NZ",
       "destination": "Northern Mariana Islands",
       "fields": {
-        "note": "Visa: the Northern Marianas count as the United States for Visa Waiver Program purposes, so a New Zealander can travel on an approved ESTA and is admitted for up to 90 days.\nGuam-CNMI waiver: a separate waiver gives only 45 days for those islands alone, and since 29 November 2024 it needs a Guam-CNMI electronic travel authorization (G-CNMI ETA).\nBefore you fly: an approved ESTA, or a G-CNMI ETA under the Guam-CNMI waiver, is needed before boarding. An e-passport is mandatory for the Visa Waiver Program.",
+        "note": "Visa: the Northern Marianas count as the United States for Visa Waiver Program purposes, so a New Zealander can travel on an approved ESTA and is admitted for up to 90 days.\nGuam-CNMI waiver: a separate waiver gives only 45 days for those islands alone, and since 29 November 2024 it needs a Guam-CNMI electronic travel authorization (G-CNMI ETA).\nBefore you fly: an approved ESTA, or a G-CNMI ETA under the Guam-CNMI waiver, is needed before boarding. An e-passport is mandatory for the Visa Waiver Program.\nEbola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the Northern Mariana Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight.",
         "stay": "45 days (G-CNMI) or 90 days (ESTA)"
       },
       "checked": "2026-12-05"
@@ -7303,7 +7345,7 @@
       "passport": "AU",
       "destination": "Guam",
       "fields": {
-        "note": "Two routes: the Guam-CNMI Visa Waiver Program gives 45 days with a separate electronic travel authorization (the G-CNMI ETA, the electronic Form I-736), for Guam and the Northern Marianas only. A standard ESTA gives 90 days and covers the United States, including Guam.\nEntry form: Before entering Guam, complete the mandatory electronic declaration form, available up to 72 hours before arrival."
+        "note": "Two routes: the Guam-CNMI Visa Waiver Program gives 45 days with a separate electronic travel authorization (the G-CNMI ETA, the electronic Form I-736), for Guam and the Northern Marianas only. A standard ESTA gives 90 days and covers the United States, including Guam.\nEntry form: Before entering Guam, complete the mandatory electronic declaration form, available up to 72 hours before arrival.\nEbola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including Guam. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
       },
       "checked": "2026-12-05"
     },
@@ -7371,7 +7413,8 @@
       "passport": "IN",
       "destination": "Guam",
       "fields": {
-        "stay": "Set by the officer at entry — normally at least six months if your passport is valid, never more than one year"
+        "stay": "Set by the officer at entry — normally at least six months if your passport is valid, never more than one year",
+        "note": "A US B-2 visitor visa is required, obtained in advance from a US Embassy or Consulate — the same as for the US mainland. India is not in the US Visa Waiver Program or the Guam-CNMI Visa Waiver Program. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including Guam. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
       }
     },
     {
@@ -8303,7 +8346,8 @@
       "passport": "KR",
       "destination": "Northern Mariana Islands",
       "fields": {
-        "apply": "Online at https://esta.cbp.dhs.gov/ (ESTA, up to 90 days) — or obtain G-CNMI ETA approval before travel for the 45-day Guam-CNMI route"
+        "apply": "Online at https://esta.cbp.dhs.gov/ (ESTA, up to 90 days) — or obtain G-CNMI ETA approval before travel for the 45-day Guam-CNMI route",
+        "note": "Republic of Korea is one of the ten nationalities named directly in the Guam-CNMI Visa Waiver Program regulation, and is separately a standard US Visa Waiver Program (ESTA) member since 17 Nov 2008, so both routes apply. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the Northern Mariana Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
       },
       "checked": "2026-12-17"
     },
@@ -9398,7 +9442,7 @@
       "passport": "IN",
       "destination": "Cuba",
       "fields": {
-        "note": "Tourist e-visa via the eVisaCuba portal, single entry. Required: travel medical insurance valid in Cuba for the whole stay, and the D'Viajeros arrival declaration within 48 hours before check-in. Passport valid 6+ months. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk."
+        "note": "Tourist e-visa via the eVisaCuba portal, single entry. Required: travel medical insurance valid in Cuba for the whole stay, and the D'Viajeros arrival declaration within 48 hours before check-in. Passport valid 6+ months. Yellow fever: certificate needed only if you are aged 9 months or over and arrive from, or transit more than 12 hours through an airport in, a country with yellow fever risk. Check first: Cuba's embassy in the United Arab Emirates says Indian nationals must apply for a Tourist Visa A1, issued only by a Cuban consular office."
       },
       "checked": "2026-12-17"
     },
@@ -11364,6 +11408,90 @@
       "destination": "Yemen",
       "fields": {
         "note": "No functioning consular route could be confirmed for Indian passport holders, and no Yemeni embassy or consulate serving India could be located. A visa in advance is required by default. Yemen's embassy in Washington says it is not issuing tourist visas at this time, and its embassy in the Netherlands says entry visa requests are on hold, with visas only for people of Yemeni origin, international organisation staff, journalists and diplomats."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Guam",
+      "fields": {
+        "note": "Two routes: the Guam-CNMI Visa Waiver Program gives 45 days with a separate electronic travel authorization (the G-CNMI ETA, the electronic Form I-736), for Guam and the Northern Marianas only. A standard ESTA gives 90 days and covers the United States, including Guam. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including Guam. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "KR",
+      "destination": "Guam",
+      "fields": {
+        "note": "The Republic of Korea is one of the ten nationalities named directly in the Guam-CNMI Visa Waiver Program regulation, and is separately a standard US Visa Waiver Program (ESTA) member since 17 Nov 2008, so both routes apply. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including Guam. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Guam",
+      "fields": {
+        "note": "Standard ESTA covers Guam for 90 days. Germany is not in the separate, shorter Guam-CNMI Visa Waiver Program, and German travellers do not need it. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including Guam. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Guam",
+      "fields": {
+        "note": "The Netherlands is in the US Visa Waiver Program, and ESTA covers Guam. The Guam-CNMI route is not needed. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including Guam. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Guam",
+      "fields": {
+        "note": "Ireland is a US Visa Waiver Program (ESTA) member since 1 April 1995 (DHS's own Visa Waiver Program country table lists \"Ireland Apr. 1, 1995\"), and ESTA covers Guam. Not one of the ten Guam-CNMI-specific list nationalities, but does not need that route. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including Guam. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "CA",
+      "destination": "Northern Mariana Islands",
+      "fields": {
+        "note": "The CNMI is inside the United States immigration zone and under federal immigration control, so ordinary US rules apply: no visa, no ESTA, valid passport. The Guam-CNMI Visa Waiver Program is not the governing instrument for a Canadian. The 30-day US alien registration requirement applies here too. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the Northern Mariana Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "AU",
+      "destination": "Northern Mariana Islands",
+      "fields": {
+        "note": "Same two routes as Guam: the Guam-CNMI Visa Waiver Program (45 days, electronic ETA, no ESTA, Guam/CNMI only) or a standard ESTA (90 days, onward US travel allowed). Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the Northern Mariana Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "UK",
+      "destination": "Northern Mariana Islands",
+      "fields": {
+        "note": "Same two routes as Guam: the Guam-CNMI Visa Waiver Program (45 days, electronic ETA, no ESTA, Guam/CNMI only) or a standard ESTA (90 days, onward US travel allowed). Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the Northern Mariana Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "DE",
+      "destination": "Northern Mariana Islands",
+      "fields": {
+        "note": "Germany is in the US Visa Waiver Program, which covers Guam and the CNMI, so a standard ESTA allows a visit of up to 90 days. The separate 45-day Guam-CNMI Visa Waiver Program does not apply to Germany. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the Northern Mariana Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "IN",
+      "destination": "Northern Mariana Islands",
+      "fields": {
+        "note": "Not eligible for the US Visa Waiver Program or the Guam-CNMI Visa Waiver Program — hold a valid passport and obtain a visa from a US Embassy or Consulate before travel. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the Northern Mariana Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "NL",
+      "destination": "Northern Mariana Islands",
+      "fields": {
+        "note": "The Netherlands is a founding US Visa Waiver Program (ESTA) member since 29 July 1989, and ESTA covers the CNMI. Not one of the ten Guam-CNMI-specific list nationalities, but does not need that route. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the Northern Mariana Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
+      }
+    },
+    {
+      "passport": "IE",
+      "destination": "Northern Mariana Islands",
+      "fields": {
+        "note": "Ireland is a US Visa Waiver Program (ESTA) member since 1 April 1995, and ESTA covers the CNMI. Not one of the ten Guam-CNMI-specific list nationalities, but does not need that route. Ebola entry ban: foreign nationals, including US permanent residents, who were in DR Congo, Uganda or South Sudan in the 21 days before arrival are barred from entering the United States, including the Northern Mariana Islands. US citizens and nationals, US armed forces members, US government personnel serving overseas and associated personnel and their spouses and children (subject to required assurances), and people a customs officer (with supervisor approval) or CDC allows as an exception are not covered. The CDC order of 10 December 2026 lasts 30 days and has been renewed each month since May 2026. Everyone boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the 21 days before the flight."
       }
     }
   ],
