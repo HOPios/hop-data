@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-27T01:00:46.036Z",
+ "generated_at": "2026-12-28T01:39:31.204Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-21",
@@ -277,7 +277,7 @@
    "El Salvador": "2026-12-21",
    "Equatorial Guinea": "2026-12-21",
    "Eritrea": "2026-12-21",
-   "Estonia": "2026-12-21",
+   "Estonia": "2026-12-28",
    "Eswatini": "2026-12-21",
    "Ethiopia": "2026-12-21",
    "Falkland Islands": "2026-12-21",
@@ -957,7 +957,7 @@
    "Dominica": "2026-12-21",
    "Ecuador": "2026-12-21",
    "Eritrea": "2026-12-21",
-   "Estonia": "2026-12-21",
+   "Estonia": "2026-12-28",
    "Ethiopia": "2026-12-21",
    "Falkland Islands": "2026-12-21",
    "Faroe Islands": "2026-12-21",
@@ -1028,7 +1028,7 @@
    "Oman": "2026-12-20",
    "Pakistan": "2026-12-05",
    "Palau": "2026-12-21",
-   "Panama": "2026-12-21",
+   "Panama": "2026-12-28",
    "Papua New Guinea": "2026-12-21",
    "Paraguay": "2026-12-21",
    "Peru": "2026-12-21",
@@ -2784,9 +2784,9 @@
  ],
  "review_sentence": [],
  "stats": {
-  "run_date": "2026-12-27",
+  "run_date": "2026-12-28",
   "destinations_checked": 2,
-  "fetches": 4,
+  "fetches": 6,
   "fetch_failures": 0,
   "failure_rate": 0,
   "sentences_checked": 20,
@@ -2795,7 +2795,7 @@
   "dates_moved": 3,
   "published": true,
   "pages_read": {
-   "plain": 4,
+   "plain": 6,
    "pdf": 0,
    "browser": 0
   }
