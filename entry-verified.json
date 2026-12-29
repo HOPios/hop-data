@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-28T02:46:37.808Z",
+ "generated_at": "2026-12-29T03:58:56.897Z",
  "dates": {
   "AU": {
    "Afghanistan": "2026-12-28",
@@ -454,7 +454,7 @@
   "DE": {
    "Afghanistan": "2026-12-28",
    "Albania": "2026-12-28",
-   "Algeria": "2026-12-17",
+   "Algeria": "2026-12-28",
    "American Samoa": "2026-12-28",
    "Andorra": "2026-12-28",
    "Angola": "2026-12-28",
@@ -752,7 +752,7 @@
    "Eritrea": "2026-12-28",
    "Estonia": "2026-12-21",
    "Eswatini": "2026-12-28",
-   "Ethiopia": "2026-12-28",
+   "Ethiopia": "2026-12-29",
    "Falkland Islands": "2026-12-28",
    "Faroe Islands": "2026-12-28",
    "Fiji": "2026-12-28",
@@ -1204,7 +1204,7 @@
    "Lebanon": "2026-12-28",
    "Lesotho": "2026-12-28",
    "Liberia": "2026-12-28",
-   "Libya": "2026-12-21",
+   "Libya": "2026-12-28",
    "Liechtenstein": "2026-12-28",
    "Lithuania": "2026-12-28",
    "Luxembourg": "2026-12-28",
@@ -2736,7 +2736,6 @@
   "CA|Saint Martin",
   "CA|Solomon Islands",
   "CA|South Georgia and the South Sandwich Islands",
-  "DE|Algeria",
   "DE|Cook Islands",
   "DE|Martinique",
   "DE|Mayotte",
@@ -2765,7 +2764,6 @@
   "IN|South Sudan",
   "IN|Ukraine",
   "KR|Cook Islands",
-  "KR|Libya",
   "KR|Solomon Islands",
   "KR|South Georgia and the South Sandwich Islands",
   "NL|Algeria",
@@ -2820,7 +2818,6 @@
   "NL|Venezuela",
   "NL|Wallis and Futuna",
   "NL|Zimbabwe",
-  "NZ|Cameroon",
   "NZ|Cook Islands",
   "NZ|Ecuador",
   "NZ|Russia",
@@ -2841,19 +2838,20 @@
  ],
  "review_sentence": [],
  "stats": {
-  "run_date": "2026-12-28",
-  "method": "page",
-  "pages": 1259,
-  "entries_checked": 2362,
-  "fetches": 1395,
-  "fetch_failures": 82,
-  "failure_rate": 0.0588,
-  "unchanged": 1994,
-  "changed": 112,
-  "held": 129,
-  "unreachable_entries": 65,
-  "manual_waiting": 0,
-  "dates_moved": 1992,
-  "published": true
+  "run_date": "2026-12-29",
+  "destinations_checked": 2,
+  "fetches": 4,
+  "fetch_failures": 0,
+  "failure_rate": 0,
+  "sentences_checked": 21,
+  "sentences_found": 21,
+  "entries_checked": 2,
+  "dates_moved": 1,
+  "published": true,
+  "pages_read": {
+   "plain": 2,
+   "pdf": 0,
+   "browser": 2
+  }
  }
 }
